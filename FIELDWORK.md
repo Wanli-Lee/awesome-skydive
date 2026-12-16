@@ -308,7 +308,7 @@ TORA reports turning existing slides into three training videos. When Skydive tr
 
 Corporate trainer · *note · 森本 洋平* · 2026-12-15 · [`SD-121`](data/CASES-0001-0250.md#sd-121) · [The trainer’s teaching practice](https://note.com/samurai_worker/n/n441e742cfa9c)
 
-Skydive checked Discord for pending requests, saved and inspected a ZIP of course materials, then attached it. The user corrected a name before authorizing the send.
+The trainer says Skydive inspected a ZIP of course materials, attached it in Discord and revised the message as he spoke. He personally corrected a name, then authorized sending. The illustrations use substitute data.
 
 **Firsthand report**　The trainer says he sent the course archive after fixing the name himself. Screenshots use substitute data. Receipt is unconfirmed.
 

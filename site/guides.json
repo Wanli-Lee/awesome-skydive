@@ -42,9 +42,9 @@
   "SD-536": {
     "title": ["Football · film review", "美式橄榄球 · 录像分析"],
     "steps": [
-      [1301, "Ask for live analysis", "要求逐回合标注"],
-      [1322, "Notes on a running lane", "标注防守方如何封堵"],
-      [1338, "Notes on the pursuit", "标注边路追防"]
+      [1346, "Formation identified", "标注进攻阵型"],
+      [1366, "Ball and result obscured", "更新追防说明，注明看不清球"],
+      [1387, "New shot with the same note", "镜头已变，仍有上一条说明"]
     ]
   },
   "SD-547": {
@@ -296,6 +296,54 @@
     "steps": [
       [12, "Hokkaido results", "北海道住宿结果"],
       [16, "The luxury filter appears in the overlay", "提示正在筛选高档住宿"]
+    ]
+  },
+  "SD-696": {
+    "title": ["Posting before the ticker is ready", "先发出，后补股票代码"],
+    "steps": [
+      [68, "Bosa notices the post is live", "Bosa 发现帖子已发出"],
+      [75, "Edit post is open", "编辑框已打开"],
+      [84, "Ticker in the edit box", "编辑框中出现股票代码"]
+    ]
+  },
+  "SD-1069": {
+    "title": ["Two simulated chats · one revised file", "模拟双会话 · 只发新版"],
+    "steps": [
+      [52, "Second request on the to-do list", "新请求进入第二条待办"],
+      [81, "Sep 19 on the timeline", "时间线改成 9 月 19 日"],
+      [150, "Quote comparison in the other chat", "另一个会话里回复比价结果"]
+    ]
+  },
+  "SD-1084": {
+    "title": ["A contrast problem in the preview", "网页预览中的对比度问题"],
+    "steps": [
+      [15, "Dark text on a dark section", "深色区域内文字难辨"],
+      [18, "Heading and copy in white", "标题与正文变白"],
+      [20, "Two palettes compared", "并排比较两版配色"]
+    ]
+  },
+  "SD-1086": {
+    "title": ["Street view leaves a question open", "街景里的入口还有疑问"],
+    "steps": [
+      [39, "Entrance needs verification", "入口通行情况待核实"],
+      [79, "Playground marked", "标出游乐场"],
+      [93, "Walking preview", "步行路线预览"]
+    ]
+  },
+  "SD-1088": {
+    "title": ["Cutting the demonstration itself", "把演示本身剪成片"],
+    "steps": [
+      [294, "Import dialog", "导入窗口"],
+      [326, "Clip on the timeline", "素材进入时间线"],
+      [379, "Several cuts on the Color page", "调色页显示多个切段"]
+    ]
+  },
+  "SD-073": {
+    "title": ["Drawize · one more stroke", "Drawize · 画面多了一笔"],
+    "steps": [
+      [8, "Wine glass typed", "输入酒杯"],
+      [10, "Guess changes to hourglass", "改猜沙漏"],
+      [12, "Guess accepted", "游戏判对"]
     ]
   }
 }

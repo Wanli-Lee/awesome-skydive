@@ -288,9 +288,9 @@
     ]
   },
   {
-    "url": "https://x.com/dee_bosa/status/2132945315934466381",
-    "en": "Post and edit history",
-    "zh": "原帖与编辑记录",
+    "url": "https://x.com/dee_bosa/status/2132945315934466381/history",
+    "en": "X edit history · 21:03:27 and 21:03:46 UTC",
+    "zh": "X 编辑历史 · 前两版相隔 19 秒",
     "cases": [
       "SD-696"
     ]
@@ -1026,6 +1026,23 @@
     "zh": "三局和结算等待规则原文",
     "cases": [
       "SD-289"
+    ]
+  },
+  {
+    "url": "https://www.reddit.com/r/OpenAI/comments/1yl11q4/comment/19u4s23z77s1u/",
+    "en": "Creator’s follow-up on the guidance",
+    "zh": "作者补充说明指点过程",
+    "cases": [
+      "SD-178"
+    ]
+  },
+  {
+    "url": "https://moderncreator.app/2026-12-15-nate-herk-ai-automation-i-tested-chatgpt-s-skydive-what-you-need-to-know",
+    "en": "Transcript and sampled frames",
+    "zh": "文字稿与抽样静帧",
+    "cases": [
+      "SD-509",
+      "SD-511"
     ]
   }
 ]

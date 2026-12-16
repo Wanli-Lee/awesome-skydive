@@ -24,7 +24,7 @@ const Proposal = (() => {
     const path = u.pathname.replace(/\/+$/, "");
     const parts = path.split("/");
     if (["x.com","twitter.com","mobile.twitter.com"].includes(host)) {
-      const match = path.match(/^\/([a-z0-9_]+)\/status\/([0-9]+)(?:\/(?:photo|video)\/[0-9]+)?$/i);
+      const match = path.match(/^\/([a-z0-9_]+)\/status\/([0-9]+)(?:\/history|\/(?:photo|video)\/[0-9]+)?$/i);
       require(match, "x");
       return {platform:"X", credit:"@" + match[1], url:`https://x.com/${match[1]}/status/${match[2]}`, key:"x:" + match[2]};
     }
