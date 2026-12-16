@@ -230,6 +230,24 @@
           ]
         },
         {
+          "id": "SD-533",
+          "basis": "frames",
+          "cue": 148,
+          "note": [
+            "At 2:28 one side is done while the other is still steering. By 2:31 Skydive’s kart is back on the road. The result names a winner but does not isolate reaction time or explain the loss.",
+            "2:28 一边已经完赛，另一边还在开。2:31 Skydive 的车回到路面。能看到这局谁赢，无法单独测出反应时间或判断输在哪里。"
+          ]
+        },
+        {
+          "id": "SD-408",
+          "basis": "frames",
+          "cue": 151,
+          "note": [
+            "The car crosses from the median to the far sidewalk in three seconds of video. The impact is visible. The clip supplies no aligned record of a corrective command, so the cause and the response delay remain open.",
+            "游戏里从骑上隔离带到冲上另一侧人行道，成片经过三秒。撞墙有画面，没有同步的纠偏口令记录，无法据此判定原因或反应延迟。"
+          ]
+        },
+        {
           "id": "SD-1079",
           "basis": "screen",
           "comparison": true,
@@ -720,8 +738,8 @@
         "共同编辑时分别录下双方输入，标出开始、让出控制、恢复三个时点。后台任务仍在跑，不能单独证明双方都在操作。"
       ],
       "finding": [
-        "The best reports involve a human moving a view or using a second screen. In the snail sketch the presenter explicitly passes the turn. In two editors the typing focus switches sides. No recording here separates two overlapping inputs editing the same workspace.",
-        "有作者说自己移动视角时助手也能操作，另有人分屏协作。蜗牛接画明确交了棒，双编辑器的输入焦点也有先后。还没看到同一工作区里两路可区分的输入同时编辑。"
+        "The closest shared scene lets a person push the cursor itself. In another clip the same chess move appears on a Mac and a Quest. Two reports describe moving a view or working on separate screens. No recording here identifies two simultaneous edits in one workspace.",
+        "最接近的是人能直接推开助手的悬浮光标。另一个片段里，电脑和头显同时显示一步棋。还有两条自述涉及移动视角或分屏操作。尚未看到同一工作区里，两路可区分的输入同时修改内容。"
       ],
       "entries": [
         {
@@ -738,6 +756,16 @@
           "note": [
             "The author kept using the primary display while the assistant worked through a stream of a virtual second display. This is a separate-input setup, with no evidence of two independent pointers in one window.",
             "人操作主屏，助手通过串流操作虚拟副屏。这里分开了操作界面，没展示同一窗口里两支独立的指针。"
+          ]
+        },
+        {
+          "id": "SD-1129",
+          "basis": "frames",
+          "comparison": true,
+          "cue": 35,
+          "note": [
+            "The hand can move the agent’s cursor in the shared simulation. The bubbles are visible before this particular contact. Neither recording separates a new model action from the app’s physics or establishes who generated the bubbles.",
+            "人在共享场景里可以推动助手的光标。这次接触前气泡就已经出现。两段录像都不足以分清新动作来自模型还是应用里的物理模拟，也无法确认气泡怎样生成。"
           ]
         },
         {
@@ -977,6 +1005,16 @@
             "The two pointers look distinct. Only the ringed one clearly changes location between these frames. The footage does not identify two people or systems issuing overlapping inputs.",
             "两个指针外观不同。比较这两帧，只有带圈的指针明显移位。没有证据表明人和助手同时在操作。"
           ]
+        },
+        {
+          "id": "SD-418",
+          "basis": "frames",
+          "comparison": true,
+          "cue": 22,
+          "note": [
+            "The side-by-side video on the author’s page shows a selection reflected on both boards at 0:06. The Mac then changes the side to move. Two synchronized views of a single turn do not establish overlapping inputs.",
+            "作者页双视角短片 0:06，两块棋盘同时显示选中状态，接着电脑提示轮到对方。能对齐同一步棋的两个视角，无法证实双方同时输入。"
+          ]
         }
       ]
     },
@@ -998,6 +1036,15 @@
         "改口后信息流回滚，点赞标志在最后一刻才变色。另一次，助手从幻灯片切回指定的剪辑软件。遇到已发送或已公开的内容，还要核对改令是否赶上撤销窗口。"
       ],
       "entries": [
+        {
+          "id": "SD-327",
+          "basis": "frames",
+          "cue": 22,
+          "note": [
+            "At 0:22 the auto-captions show a request to go back. Max’s page still appears at 0:24. Alex’s stream follows at 0:28 and a second reversal brings Max back by 0:35. The first switch still went through. Caption times alone cannot establish the cause.",
+            "0:22 自动字幕已经要求返回，0:24 第一个直播间仍然打开了。0:28 换到第二个直播间，再次改口后 0:35 回到第一个。第一次打开的动作没有被截住，字幕时间不足以判定原因。"
+          ]
+        },
         {
           "id": "SD-1097",
           "basis": "frames",
@@ -1543,6 +1590,15 @@
           ]
         },
         {
+          "id": "SD-1011",
+          "basis": "frames",
+          "cue": 104,
+          "note": [
+            "A proposed redesign changes into a request for a second version. At 1:58 both are visible. At 2:10 a correction is still in progress. Preserving the first clock is visible. A finished fix for the second remains unverified.",
+            "讲者提出换风格，接着改口说保留原图、另做一版。1:58 两只钟都在。2:10 还在改线。能核实原图保留了，不能确认第二只钟的刻度最终修好。"
+          ]
+        },
+        {
           "id": "SD-1080",
           "basis": "screen",
           "comparison": true,
@@ -1857,6 +1913,16 @@
           "note": [
             "The player describes a previous round together. The recording shows how the later round ended. It has no timed rule from the practice run to test or a documented half-hour gap.",
             "作者说有过一局共同练习。录像能看清后来这一局的结果，没给出练习时设下的特定条件，也没有半小时的时间跨度。"
+          ]
+        },
+        {
+          "id": "SD-246",
+          "basis": "frames",
+          "comparison": true,
+          "cue": 96,
+          "note": [
+            "The answer of 424 million appears at 2:05 and again on another page at 2:38. This is a follow-up after tens of seconds, with visible context and a new question. There is no delayed conditional trigger.",
+            "2:05 的 4.24 亿到 2:38 换页后又用上了。两次只隔几十秒，屏幕上有上下文，人也在追问。没看到预设条件在长时间后自行触发。"
           ]
         }
       ]
@@ -2496,10 +2562,24 @@
       ]
     },
     {
+      "id": "SD-1129",
+      "lesson": [
+        "Watch for the bubbles before the hand reaches the pointer. Then compare the silent clip at 0:04 on the author’s page. The user can affect the shared object, but two independent editing actions have yet to be shown.",
+        "先看手碰到光标之前就有的气泡，再对照作者网页上无声录像的 0:04。人能改变共享物体的状态。要检验并行操作，还要找到同一时段里助手发出的独立输入。"
+      ]
+    },
+    {
       "id": "SD-1102",
       "lesson": [
         "The shared drawing and the handoff are visible. Simultaneous editing would require another piece of evidence, such as both pointers drawing separate strokes at once.",
         "能看清同一张画上的交接。若能看到两支指针各画一笔，而且两笔同时进行，就能进一步检验并行编辑。"
+      ]
+    },
+    {
+      "id": "SD-327",
+      "lesson": [
+        "Keep an eye on the drawing as the viewer changes their mind twice. The first stream has moved on while the viewer is away. The final draft proves neither sending nor a reaction from the host.",
+        "看着画布追两次改口。切去另一个直播间期间，原来的直播还在往下走。最后能看到弹幕草稿，无法确认是否发出或主播是否看到。"
       ]
     },
     {
@@ -2577,6 +2657,20 @@
       "lesson": [
         "Compare the arena clock with the player clock before inferring a lead. The edit also separates a judgment about the likely winner from what happens next.",
         "先对比赛时钟和播放器时钟。中间剪过，而且判断谁更可能获胜，和说中下一个动作，是两件事。"
+      ]
+    },
+    {
+      "id": "SD-533",
+      "lesson": [
+        "At 2:28 both windows show the same kart. The right view has switched to spectator mode. Check the status before assuming that both agents are still driving.",
+        "2:28 两个窗口都在显示同一辆车。留意右边的观战提示，此时只有一边还在比赛。"
+      ]
+    },
+    {
+      "id": "SD-1011",
+      "lesson": [
+        "Check the first clock after the instruction changes. Keeping it while placing a new one beside it is the visible result. A separate correction to the new clock is still underway near the cut.",
+        "看改口之后第一只钟还在不在。旧图保留、新图出现在旁边，这一步有结果。之后还要修正新钟的刻度，切镜头前仍在处理。"
       ]
     },
     {

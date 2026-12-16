@@ -534,5 +534,61 @@
       [60, "Deck B has new artwork and reads 125 BPM. Deck A reads 130.", "B 盘换了封面，速度是 125 BPM，A 盘仍是 130。"],
       [70, "Both now read 130 BPM. Compare the two countdowns here and at 1:18.", "两盘都是 130 BPM。对照此刻和 1:18 两边的倒计时。"]
     ]
+  },
+  "SD-1129": {
+    "title": ["Push the cursor itself", "直接推开光标"],
+    "steps": [
+      [35, "By 0:35.4 reaction bubbles are already visible.", "0:35.4 已经有几个反应气泡。"],
+      [36, "At 0:36.9 the tracked hand crosses the cursor.", "0:36.9 手的轮廓与光标重叠。"],
+      [37, "At 0:37.1 the hand has moved away and the cursor is higher in the view.", "0:37.1 手已移开，光标出现在画面较高处。"]
+    ]
+  },
+  "SD-485": {
+    "title": ["Which cube moved?", "移动的是哪一块"],
+    "steps": [
+      [44, "The cursor draws attention to a cube.", "光标提醒观众看一块积木。"],
+      [46, "A second message suggests it disappeared.", "第二个气泡说它不见了。"],
+      [49, "A bubble claims a teleport. Three blue cubes are visible.", "气泡称积木已瞬移，镜头里能看到三块蓝色积木。"]
+    ]
+  },
+  "SD-533": {
+    "title": ["Read both sides of the finish", "右边完赛，左边还在开"],
+    "steps": [
+      [148, "The kart is on grass. The right view is already spectating.", "车还在草地上，右边已经进入观战。"],
+      [151, "The kart has returned to the road.", "车回到路面。"],
+      [159, "The result panel names Lumine 2 as the winner.", "结算页显示 Lumine 2 获胜。"]
+    ]
+  },
+  "SD-408": {
+    "title": ["Three seconds across the road", "三秒内从隔离带到路边"],
+    "steps": [
+      [134, "Both hands are raised while the car moves.", "作者举着双手，车还在动。"],
+      [151, "The left wheels run onto the median.", "左轮骑上隔离带。"],
+      [154, "The game reports a wall impact on the other side.", "游戏提示撞上了另一侧的墙。"]
+    ]
+  },
+  "SD-327": {
+    "title": ["Leave a stream and return to a changed canvas", "离开直播又切回来，画布已经变了"],
+    "steps": [
+      [24, "The first stream has a blank canvas.", "第一个直播间里画布是空的。"],
+      [28, "A different presenter and a video editor are now on screen.", "屏幕切到了另一位主播和视频编辑器。"],
+      [35, "Back on the first stream, a new outline is visible.", "回到第一个直播间，画布上已经多了一圈轮廓。"]
+    ]
+  },
+  "SD-246": {
+    "title": ["Follow one number across three pages", "换了三个页面，沿用上一个答案"],
+    "steps": [
+      [96, "An answer about ducks is still visible beside the chicken nugget article.", "鸡块词条旁边还留着鸭子问题的回答。"],
+      [125, "The estimate beside the Great Wall is about 424 million nuggets.", "长城页面旁算出约 4.24 亿块鸡块。"],
+      [158, "The previous estimate is reused on a page about the age of Earth.", "地球年龄的页面上又用到了刚才的估算值。"]
+    ]
+  },
+  "SD-1011": {
+    "title": ["Keep the first version", "先别改原图"],
+    "steps": [
+      [104, "There is one clock with numbers on its face.", "画面里只有一只钟，表盘上是数字。"],
+      [109, "The automatic captions now ask to leave the first clock alone.", "自动字幕改成保留第一只钟。"],
+      [118, "A second clock with tick marks appears beside the first.", "第一只钟旁边出现了带刻度的新钟。"]
+    ]
   }
 }

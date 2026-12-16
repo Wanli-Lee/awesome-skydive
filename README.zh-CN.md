@@ -4,9 +4,9 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 1128](#topics)** · **[视频 440](VIDEOS.zh-CN.md)** · **[文章 41](READING.zh-CN.md)** · [遇阻 49](#blocked) · [最新收录](data/CASES-1001-1250.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 1129](#topics)** · **[视频 440](VIDEOS.zh-CN.md)** · **[文章 41](READING.zh-CN.md)** · [遇阻 49](#blocked) · [最新收录](data/CASES-1001-1250.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
-**[公开 Demo · 988](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 38](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 102](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
+**[公开 Demo · 989](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 38](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 102](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
 
 公开 Demo 收录可照着尝试的操作，允许测试数据。业务实测要求本人经办、任务真实、结果明确。每项任务只计一次，证据不足的记录保留在待核区。
 
@@ -57,7 +57,7 @@ X · <code>0:37</code>
 
 数字为案例数，每条按主要目标归入一个场景。点标题看原帖，点编号看结果。
 
-**人机互动**<br>[实时响应 56](#live) · [听写与翻译 21](#voice) · [多任务与接管 39](#multitasking) · [指点与教学 34](#guidance) · [辅助功能 10](#accessibility)
+**人机互动**<br>[实时响应 57](#live) · [听写与翻译 21](#voice) · [多任务与接管 39](#multitasking) · [指点与教学 34](#guidance) · [辅助功能 10](#accessibility)
 
 **生活服务**<br>[差旅出行 26](#travel) · [购物与退换 22](#shopping) · [餐饮与食谱 12](#food) · [票务与客服 13](#services) · [家庭与照护 5](#care) · [政务与公共服务 6](#civic)
 
@@ -261,7 +261,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="live"></a>
 
-## 实时响应 · 56
+## 实时响应 · 57
 
 [▶ 看本类的 32 条原片](VIDEOS.zh-CN.md#watch-live) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live) · [返回分类](#topics)
 
@@ -298,8 +298,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>手势与空间互动 · 另 14 条</strong></summary>
+<summary><strong>手势与空间互动 · 另 15 条</strong></summary>
 
+- **[▶ 人伸手推开助手的悬浮光标](https://x.com/h4nkdog/status/2132846356817485995)** · 🟢 自述完成 · *X · h4nkdog* · [`SD-1129`](data/CASES-1001-1250.zh-CN.md#sd-1129)
 - **[▶ 对着镜头隔空画图，让白板跟着描线](https://www.youtube.com/watch?v=1tGUSXRge2k&t=629s)** · 🟡 部分完成 · *YouTube · Melvynx* · [`SD-982`](data/CASES-0751-1000.zh-CN.md#sd-982)
 - **[▶ 把纸币逐张举到镜头前，看屏幕上的合计怎么变](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=350s)** · 🟢 自述完成 · *YouTube · Muratcan Safyürek* · [`SD-856`](data/CASES-0751-1000.zh-CN.md#sd-856)
 - **[▶ 给摄像头里的手指画一支指示箭头](https://www.youtube.com/watch?v=sGB_RwM2-mY)** · 🟢 自述完成 · *YouTube · แมวนูน* · [`SD-673`](data/CASES-0501-0750.zh-CN.md#sd-673)
@@ -1299,7 +1300,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 穿插音乐演示后，回到肖像上换墨镜](https://x.com/altryne/status/2132546746479702266)** · 🟢 自述完成 · *X · altryne* · [`SD-1114`](data/CASES-1001-1250.zh-CN.md#sd-1114)
 - **[▶ 人先画一条线，助手接笔，最后变成蜗牛磁带](https://x.com/Attack/status/2133001523235848669)** · 🟢 自述完成 · *X · Attack* · [`SD-1102`](data/CASES-1001-1250.zh-CN.md#sd-1102)
 - **[参考个人照片在绘画网站上作画](https://juejin.cn/post/7719378384841031690)** · 🟡 部分完成 · *Juejin · Delock* · [`SD-1076`](data/CASES-1001-1250.zh-CN.md#sd-1076)
-- **[▶ 第二只钟的秒刻度画歪了，直接开口让它修](https://x.com/tahiryildiz/status/2132877133374521422)** · 🟢 自述完成 · *X · tahiryildiz* · [`SD-1011`](data/CASES-1001-1250.zh-CN.md#sd-1011)
+- **[▶ 想改钟面又改了主意，保留原图，在旁边再画一只](https://x.com/tahiryildiz/status/2132877133374521422)** · 🟡 部分完成 · *X · tahiryildiz* · [`SD-1011`](data/CASES-1001-1250.zh-CN.md#sd-1011)
 - **[▶ 在 Keynote 里逐块拼出一张地图示意](https://www.xiaohongshu.com/explore/6b22675e000000002a006a40)** · 🟡 部分完成 · *Xiaohongshu · Momo* · [`SD-1002`](data/CASES-1001-1250.zh-CN.md#sd-1002)
 - **[▶ 松开鼠标，让助手在 Mac 上画一朵花和一颗心](https://www.youtube.com/watch?v=oNbantrpTJs&t=304s)** · 🟢 自述完成 · *YouTube · Feras Byte · RealFeras* · [`SD-977`](data/CASES-0751-1000.zh-CN.md#sd-977)
 - **[▶ 在 Canva 做标志时，临时改口换颜色](https://www.youtube.com/watch?v=4wVlAGfzRNM&t=165s)** · 🟡 部分完成 · *YouTube · DevClub · Programação* · [`SD-974`](data/CASES-0751-1000.zh-CN.md#sd-974)

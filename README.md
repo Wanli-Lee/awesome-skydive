@@ -4,9 +4,9 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[1128 cases](#topics)** · **[440 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [49 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[1129 cases](#topics)** · **[440 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [49 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
-**[Public demos · 988](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 38](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 102](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
+**[Public demos · 989](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 38](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 102](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
 
 Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
 
@@ -57,7 +57,7 @@ X · <code>0:37</code>
 
 Counts show cases by main goal. Open a title for the source or a case ID for the outcome.
 
-**Interaction**<br>[Live reactions 56](#live) · [Dictation and translation 21](#voice) · [Task switching 39](#multitasking) · [On-screen help 34](#guidance) · [Accessibility 10](#accessibility)
+**Interaction**<br>[Live reactions 57](#live) · [Dictation and translation 21](#voice) · [Task switching 39](#multitasking) · [On-screen help 34](#guidance) · [Accessibility 10](#accessibility)
 
 **Daily life**<br>[Travel 26](#travel) · [Shopping 22](#shopping) · [Food and dining 12](#food) · [Tickets and support 13](#services) · [Family and care 5](#care) · [Public services 6](#civic)
 
@@ -261,7 +261,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="live"></a>
 
-## Live reactions · 56
+## Live reactions · 57
 
 [▶ Watch 32 videos](VIDEOS.md#watch-live) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live) · [All categories](#topics)
 
@@ -298,8 +298,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Gestures and shared spaces · 14 more</strong></summary>
+<summary><strong>Gestures and shared spaces · 15 more</strong></summary>
 
+- **[▶ Push a floating cursor out of the way with an open hand](https://x.com/h4nkdog/status/2132846356817485995)** · 🟢 Reported done · *X · h4nkdog* · [`SD-1129`](data/CASES-1001-1250.md#sd-1129)
 - **[▶ Trace a drawing made in midair](https://www.youtube.com/watch?v=1tGUSXRge2k&t=629s)** · 🟡 Partial · *YouTube · Melvynx* · [`SD-982`](data/CASES-0751-1000.md#sd-982)
 - **[▶ Keep a running cash total as banknotes pass the camera](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=350s)** · 🟢 Reported done · *YouTube · Muratcan Safyürek* · [`SD-856`](data/CASES-0751-1000.md#sd-856)
 - **[▶ Point to the presenter’s finger in a camera feed](https://www.youtube.com/watch?v=sGB_RwM2-mY)** · 🟢 Reported done · *YouTube · แมวนูน* · [`SD-673`](data/CASES-0501-0750.md#sd-673)
@@ -1299,7 +1300,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[▶ Return to a portrait after a music break and change the glasses](https://x.com/altryne/status/2132546746479702266)** · 🟢 Reported done · *X · altryne* · [`SD-1114`](data/CASES-1001-1250.md#sd-1114)
 - **[▶ Pass a red outline back and forth until it becomes a snail mixtape](https://x.com/Attack/status/2133001523235848669)** · 🟢 Reported done · *X · Attack* · [`SD-1102`](data/CASES-1001-1250.md#sd-1102)
 - **[Draw a portrait from a personal photo on a drawing website](https://juejin.cn/post/7719378384841031690)** · 🟡 Partial · *Juejin · Delock* · [`SD-1076`](data/CASES-1001-1250.md#sd-1076)
-- **[▶ Call out crooked tick marks on the second clock](https://x.com/tahiryildiz/status/2132877133374521422)** · 🟢 Reported done · *X · tahiryildiz* · [`SD-1011`](data/CASES-1001-1250.md#sd-1011)
+- **[▶ Keep the first clock and draw a second one beside it](https://x.com/tahiryildiz/status/2132877133374521422)** · 🟡 Partial · *X · tahiryildiz* · [`SD-1011`](data/CASES-1001-1250.md#sd-1011)
 - **[▶ Assemble a map from editable polygons in Keynote](https://www.xiaohongshu.com/explore/6b22675e000000002a006a40)** · 🟡 Partial · *Xiaohongshu · Momo* · [`SD-1002`](data/CASES-1001-1250.md#sd-1002)
 - **[▶ Draw a flower and a heart on a Mac](https://www.youtube.com/watch?v=oNbantrpTJs&t=304s)** · 🟢 Reported done · *YouTube · Feras Byte · RealFeras* · [`SD-977`](data/CASES-0751-1000.md#sd-977)
 - **[▶ Change the requested logo color midtask in Canva](https://www.youtube.com/watch?v=4wVlAGfzRNM&t=165s)** · 🟡 Partial · *YouTube · DevClub · Programação* · [`SD-974`](data/CASES-0751-1000.md#sd-974)
