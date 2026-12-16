@@ -5,6 +5,8 @@ import {readFileSync} from "node:fs";
 import {chromium} from "playwright-core";
 
 const html = readFileSync(new URL("../_site/index.html", import.meta.url), "utf8");
+const realtime = readFileSync(new URL("../_site/realtime.html", import.meta.url), "utf8");
+const guide = JSON.parse(realtime.match(/id="dataset">([^<]+)<\/script>/)[1]);
 const data = JSON.parse(html.match(/id="dataset">([^<]+)<\/script>/)[1]);
 const byID = new Map(data.cases.map(row => [row.id, row]));
 const base = "https://example.test/awesome-skydive/";
@@ -14,6 +16,95 @@ before(async () => {
   browser = await chromium.launch({channel: "chrome", headless: true});
 });
 after(async () => { await browser?.close(); });
+
+for (const width of [320, 1366]) {
+  test(`real-time guide, clips, controls and cross-links at ${width}px`, async t => {
+    const page = await browser.newPage({viewport:{width, height:844}, locale:"en-US",
+      colorScheme: width < 600 ? "dark" : "light"});
+    t.after(() => page.close());
+    page.setDefaultTimeout(6500);
+    const errors = [];
+    page.on("pageerror", e => errors.push(e.message));
+    await page.route("**/*", route => {
+      const req = route.request();
+      if (!req.isNavigationRequest() || !req.url().startsWith(base)) return route.abort();
+      const body = new URL(req.url()).pathname.endsWith("/realtime.html") ? realtime : html;
+      return route.fulfill({body, contentType:"text/html; charset=utf-8"});
+    });
+    const find = selector => page.locator(selector);
+    const query = key => new URL(page.url()).searchParams.get(key);
+    const fits = async () => assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width);
+    const ids = () => find(".rt-card").evaluateAll(cards => cards.map(c => c.id));
+    const all = Object.values(guide.groups).flatMap(g => g.entries);
+    const field = all.filter(r => !r.comparison && r.track === "field").map(r => r.id);
+    await page.goto(base + "?lang=zh");
+    await find("#realtime").click();
+    await find("#skills button").first().waitFor();
+    assert.equal(query("lang"), "zh");
+    assert.equal(await find("#skills button").count(), 8);
+    assert.deepEqual(await ids(), all.map(r => r.id));
+    await fits();
+    for (const [id, clip] of Object.entries(guide.walkthroughs)) {
+      await find(`[data-story="${id}"]`).click();
+      assert.equal(query("story"), id);
+      assert.equal(await find("#timeline li").count(), clip.steps.length);
+      assert.equal(await find("#timeline li a").first().getAttribute("href"), clip.steps[0][3]);
+      assert.equal(await find("#timeline .primary").getAttribute("href"), all.find(r => r.id === id).watch);
+      await fits();
+    }
+    await find("#language").click();
+    assert.equal(await find("html").getAttribute("lang"), "en");
+    const mode = await find("html").getAttribute("data-theme");
+    await find("#theme").click();
+    assert.notEqual(await find("html").getAttribute("data-theme"), mode);
+    await find("#jump a").last().click();
+    await find("#track").waitFor();
+    assert.equal(query("track"), "field");
+    assert.equal(query("result"), "match");
+    assert.deepEqual(await ids(), field);
+    await find("#language").click();
+    assert.equal(query("lang"), "zh");
+    await page.reload();
+    assert.deepEqual(await ids(), field);
+    await find("#reset").click();
+    await find("#evidence").selectOption("visual");
+    await find("#result").selectOption("match");
+    const visual = all.filter(r => !r.comparison && ["screen","frames","replay"].includes(r.basis));
+    assert.deepEqual(await ids(), visual.map(r => r.id));
+    await find("#reset").click();
+    for (const [key, group] of Object.entries(guide.groups)) {
+      await find(`[data-skill="${key}"]`).click();
+      assert.equal(query("skill"), key);
+      assert.deepEqual(await ids(), group.entries.map(e => e.id));
+      await fits();
+    }
+    await find("#reset").click();
+    const gap = Object.keys(guide.groups).find(k => guide.groups[k].entries.every(e => e.comparison));
+    if (gap) {
+      await find(`[data-skill="${gap}"]`).click();
+      await find("#result").selectOption("match");
+      assert.equal(await find(".rt-card").count(), 0);
+      assert.ok(await find(".rt-gap").isVisible());
+      await find("#expand").click();
+      assert.equal(await find(".rt-compare").count(), guide.groups[gap].entries.length);
+      await page.goBack();
+      assert.equal(query("result"), "match");
+      await find("#reset").click();
+    }
+    await find("#SD-1077 summary").click();
+    assert.ok(await find("#SD-1077 details p").first().isVisible());
+    await find("#SD-1077 .rt-id").click();
+    await find("#details[open]").waitFor();
+    assert.equal(query("id"), "SD-1077");
+    await page.goto(base + "realtime.html?skill=__proto__&result=bad&story=constructor");
+    assert.deepEqual(await ids(), all.map(r => r.id));
+    await find("#all-link").click();
+    await find("#collection").waitFor();
+    assert.equal(await find("#collection").inputValue(), "realtime");
+    assert.equal(query("view"), "cases");
+    assert.deepEqual(errors, []);
+  });
+}
 
 for (const width of [390, 1366]) {
   test(`browse, filter, share and reopen tasks at ${width}px`, async t => {

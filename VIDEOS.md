@@ -32,7 +32,7 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 ## Demos where timing matters
 
-[Filter live interactions ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&collection=live)
+[Filter these clips ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&collection=live) · [Explore evidence for eight skills ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en#inspect)
 
 | Live demo | What to watch for |
 |---|---|

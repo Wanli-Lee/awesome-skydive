@@ -12,6 +12,19 @@ const read = fields => Library.read(new URLSearchParams(fields), idx);
 const search = fields => Library.filter(idx, read(fields));
 const ids = rows => rows.map(r => r.id).sort();
 
+test("real-time selections include reports and preserve explicit video views", () => {
+  const query = {collection: "realtime"};
+  assert.equal(read(query).view, "cases");
+  assert.deepEqual(search(query).rows.map(r => r.id), data.collections.realtime);
+  const work = search({...query, track: "field"});
+  assert.ok(work.rows.some(r => r.id === "SD-700" && !r.parent));
+  assert.ok(work.rows.every(r => r.track === "field"));
+  for (const view of ["cases", "videos"]) {
+    const state = read({...query, view});
+    assert.deepEqual(Library.read(Library.params(state), idx), state);
+  }
+});
+
 test("recordings, tasks and written cases use different denominators", () => {
   const result = search({});
   assert.equal(result.cards.length, Object.keys(data.videos).length);
@@ -256,7 +269,7 @@ test("a workout log is discoverable by task and by the phone mirroring app", () 
 test("all website links in both languages open existing selections", () => {
   for (const lang of ["en", "zh"]) {
     const suffix = lang === "zh" ? ".zh-CN.md" : ".md";
-    for (const stem of ["README", "VIDEOS", "APPS", "CONTRIBUTING", "FIELDWORK"]) {
+    for (const stem of ["README", "VIDEOS", "APPS", "CONTRIBUTING", "FIELDWORK", "REALTIME"]) {
       const markdown = readFileSync(join(__dirname, "..", stem + suffix), "utf8");
       const targets = markdown.match(/https:\/\/wanli-lee\.github\.io\/awesome-skydive\/\?[^)\s]+/g);
       assert.ok(targets, stem + suffix);
@@ -289,6 +302,10 @@ test("the PR form recognizes all primary sources and recording links", () => {
   }
   const inspect = url => Proposal.inspect(url, lookup);
   assert.ok(inspect("https://twitter.com/AlchainHust/status/2132725733269348396/video/1?s=20").matches.includes("SD-547"));
+  const post = "https://x.com/dee_bosa/status/2132945315934466381";
+  assert.deepEqual(inspect(post + "/history").matches, inspect(post).matches);
+  assert.ok(inspect(post).matches.includes("SD-696"));
+  assert.throws(() => inspect(post + "/history/more"));
   assert.equal(inspect("https://youtu.be/YLgachxBf2Q?t=6m1s").start, "361");
   assert.notEqual(inspect("https://www.bilibili.com/video/BV1zzzzzzzzz?p=2").key,
     inspect("https://www.bilibili.com/video/BV1zzzzzzzzz").key);

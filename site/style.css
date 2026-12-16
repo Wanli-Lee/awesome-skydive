@@ -84,6 +84,18 @@ nav { display: flex; align-items: center; gap: 22px; min-height: 68px; font-size
 #theme { margin-left: -17px; }
 noscript { display: block; padding: 22px 0; }
 noscript a { color: var(--accent); text-decoration: underline; }
+#realtime {
+  display: grid; grid-template-columns: auto 1fr auto auto; gap: 0 12px; align-items: center;
+  margin-top: 14px; padding: 12px 20px; background: var(--soft); color: var(--accent); border-radius: 13px;
+}
+#realtime:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+#realtime-count { font-size: 14px; }
+#realtime b { font-size: 19px; }
+@media (max-width: 640px) {
+  #realtime { grid-template-columns: auto 1fr auto; padding: 11px 14px; gap: 1px 9px; font-size: 14px; }
+  #realtime-count { grid-row: 2; grid-column: 2; font-size: 12px; }
+  #realtime b, #realtime svg { grid-row: span 2; }
+}
 
 /* Featured originals. Both the image and the primary action go to the creator. */
 #featured {

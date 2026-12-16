@@ -10,6 +10,8 @@
 
 公开 Demo 收录可照着尝试的操作，允许测试数据。业务实测要求本人经办、任务真实、结果明确。每项任务只计一次，证据不足的记录保留在待核区。
 
+**[什么时候慢一步就来不及了？](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh)** 看光点移走后的一次误点，和一封已发送的邮件如何退回草稿。[八种实时能力与逐条证据](REALTIME.zh-CN.md)
+
 <table>
 <tr>
 <td width="33%" valign="top">
@@ -117,7 +119,7 @@ X · <code>0:37</code>
 
 ## 环境不会停下来等模型思考
 
-[筛选实时互动 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&collection=live)
+[筛选这组视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&collection=live) · [按八种能力查看复核结果与对照 ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh#inspect)
 
 | 实时演示 | 现场发生了什么 |
 |---|---|

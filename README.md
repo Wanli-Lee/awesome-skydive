@@ -10,6 +10,8 @@ Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). 
 
 Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
 
+**[When does timing matter?](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en)** Watch a moving target slip away and a sent email return to drafts. [Eight skills and their evidence](REALTIME.md)
+
 <table>
 <tr>
 <td width="33%" valign="top">
@@ -117,7 +119,7 @@ These picks include both demos and fieldwork. [See practitioner accounts only](F
 
 ## Demos where timing matters
 
-[Filter live interactions ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&collection=live)
+[Filter these clips ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&collection=live) · [Explore evidence for eight skills ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en#inspect)
 
 | Live demo | What to watch for |
 |---|---|

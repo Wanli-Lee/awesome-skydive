@@ -307,7 +307,7 @@
     ]
   },
   "SD-1069": {
-    "title": ["Two simulated chats · one revised file", "模拟双会话 · 只发新版"],
+    "title": ["Two simulated chats · one revised file", "模拟双会话 · 剪辑中途改期"],
     "steps": [
       [52, "Second request on the to-do list", "新请求进入第二条待办"],
       [81, "Sep 19 on the timeline", "时间线改成 9 月 19 日"],

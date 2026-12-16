@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'sha256-<!--HASH-->'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>When does timing matter? · Awesome Skydive</title>
+  <meta name="description" content="Explore eight real-time skills in Skydive. Compare moving and stationary targets, inspect original clips and distinguish recordings from reports.">
+  <style><!--STYLES--></style>
+</head>
+<body>
+  <a class="skip" href="#inspect" data-en="Skip to evidence" data-zh="跳到逐条证据"></a>
+  <header>
+    <nav class="wrap">
+      <a class="brand" id="home" href="./">
+        <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="11" fill="#0d2538"/>
+          <g transform="rotate(-12 20 20)">
+            <path stroke="#8fedd9" stroke-width="1.2" d="m7 19 13 13 13-13M13 18l7 14 7-14" fill="none"/>
+            <path fill="#5ceacd" d="M5 20Q6 8 18 6 11 10 12 18Q8 17 5 20m9-2Q13 9 20 6q7 3 6 12-6-3-12 0m14 0Q29 10 22 6q12 2 13 14-4-3-7-2"/>
+            <path fill="#dcffa2" d="m17 29 8 2-4 1-2 4Z"/>
+          </g>
+        </svg>
+        Awesome Skydive
+      </a>
+      <a id="library-link" class="wide" href="./" data-en="Case library" data-zh="返回案例库"></a>
+      <a class="text" href="#inspect" data-en="Filters" data-zh="筛选"></a>
+      <button id="language" class="lang"></button>
+      <button id="theme" class="icon"></button>
+    </nav>
+  </header>
+  <main class="wrap" id="start">
+    <noscript>
+      <a href="https://github.com/Wanli-Lee/awesome-skydive/blob/main/REALTIME.md">Read the full guide on GitHub</a> ·
+      <a href="https://github.com/Wanli-Lee/awesome-skydive/blob/main/REALTIME.zh-CN.md">在 GitHub 查看中文版</a>
+    </noscript>
+    <section class="rt-lead" aria-labelledby="title">
+      <div class="rt-overline" data-en="FIELD GUIDE   /   REAL-TIME INTERACTION" data-zh="专题   /   实时互动"></div>
+      <h1 id="title" data-en="When does timing matter?" data-zh="什么时候慢一步就来不及了？"></h1>
+      <p data-en="A target moves. An undo button disappears. Someone changes their mind mid-click. Follow the new signal, the next action and the cost of being late." data-zh="光点会移走，撤销按钮会消失，人也会临时改口。看一段演示时，找出新信号、助手的下一步，以及慢一步的代价。"></p>
+      <div id="jump"></div>
+      <details id="count-method">
+        <summary data-en="How these counts relate to the catalog" data-zh="为什么和首页的「实时响应」数量不一样？"></summary>
+        <p id="scope"></p>
+        <a id="domain" data-en="Browse Live reactions →" data-zh="查看实时响应主分类 →"></a>
+      </details>
+    </section>
+    <section id="walk" aria-labelledby="walk-title">
+      <div class="rt-line">
+        <h2 id="walk-title" data-en="Follow the action" data-zh="逐步看原片"></h2>
+        <span data-en="Seek manually on X and GitHub" data-zh="X 和 GitHub 需手动拖到标记时间"></span>
+      </div>
+      <div class="rt-walk">
+        <div id="clips" role="group" aria-labelledby="walk-title"></div>
+        <div id="timeline" aria-live="polite"></div>
+      </div>
+    </section>
+    <section class="rt-pair" aria-labelledby="pair-title">
+      <h2 id="pair-title" data-en="Same model, two clocks" data-zh="同一个模型，两种时间约束"></h2>
+      <p data-en="Endless Frontier tested GPT-6.1 Terra once per interface on each task. These two trials illustrate a trade-off. They cannot establish a general speedup." data-zh="Endless Frontier 在每项任务里用两种界面各跑了一次 GPT-6.1 Terra。两次对照能看出取舍，样本量不足以推算普遍加速比。"></p>
+      <div id="trials"></div>
+    </section>
+    <section id="inspect" tabindex="-1" aria-labelledby="inspect-title">
+      <div class="rt-line">
+        <h2 id="inspect-title" data-en="Eight real-time skills" data-zh="八种实时能力"></h2>
+        <a id="md" class="text" data-en="Read on GitHub ↗" data-zh="在 GitHub 阅读 ↗"></a>
+      </div>
+      <p data-en="Each task counts once, across all domains. The numbers below count matches for each skill before filtering. Comparisons explain what remains unproven." data-zh="跨领域选取，每条只计一项主要能力。下方数字是筛选前符合条件的条数。对照案例会指出还缺哪一步证据。"></p>
+      <div id="skills" role="group" aria-labelledby="inspect-title"></div>
+      <div class="rt-filters">
+        <label><span class="sr" data-en="Review result" data-zh="复核结论"></span><select id="result">
+          <option value="" data-en="All results" data-zh="符合条件与对照"></option>
+          <option value="match" data-en="Matches only" data-zh="仅符合条件"></option>
+          <option value="comparison" data-en="Comparisons only" data-zh="仅对照"></option>
+        </select></label>
+        <label><span class="sr" data-en="Timing evidence" data-zh="时序证据"></span><select id="evidence">
+          <option value="" data-en="All evidence" data-zh="全部时序证据"></option>
+          <option value="visual" data-en="Visual evidence" data-zh="画面、回放或静帧"></option>
+          <option value="screen" data-en="On screen" data-zh="仅操作画面"></option>
+          <option value="replay" data-en="Test replays" data-zh="仅测试回放"></option>
+          <option value="frames" data-en="Sampled frames" data-zh="仅抽样静帧"></option>
+          <option value="account" data-en="Author accounts" data-zh="作者描述"></option>
+          <option value="log" data-en="Task logs" data-zh="任务记录"></option>
+        </select></label>
+        <label><span class="sr" data-en="Setting" data-zh="使用场景"></span><select id="track">
+          <option value="" data-en="All settings" data-zh="全部使用场景"></option>
+          <option value="field" data-en="Fieldwork" data-zh="真实业务"></option>
+          <option value="demo" data-en="Public demos" data-zh="公开 Demo"></option>
+        </select></label>
+        <button class="text" id="reset" data-en="Reset" data-zh="重置"></button>
+      </div>
+      <div class="rt-meta">
+        <p id="total" role="status"></p>
+        <a id="all-link" class="text"></a>
+      </div>
+      <p class="rt-method" data-en="A match can include a failed attempt. Evidence labels describe the timing of the action. The author may supply the trigger even when a clip shows the result. Seek manually on X. Edited timestamps cannot measure latency." data-zh="符合条件也可能操作失败。证据标签只针对时序，有时视频拍到了结果，触发条件仍来自作者描述。X 需手动拖动进度条。剪辑片的时间点不能用来测系统延迟。"></p>
+      <div id="evidence-list"></div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span data-en="Independent community guide. Original sites may require sign-in." data-zh="社区独立维护。部分原站需要登录。"></span>
+    <a id="submit" data-en="Contribute an example" data-zh="贡献一条案例"></a>
+    <a href="#start" data-en="Back to top ↑" data-zh="回到顶部 ↑"></a>
+  </footer>
+  <script type="application/json" id="dataset"><!--CATALOG--></script>
+  <script><!--JAVASCRIPT--></script>
+</body>
+</html>

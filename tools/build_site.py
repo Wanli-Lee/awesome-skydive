@@ -1,4 +1,4 @@
-"""Build the public browser as a standalone file using the catalog's validated data."""
+"""Build two standalone pages from the same validated catalog and real-time guide."""
 
 import base64
 from collections import defaultdict
@@ -36,9 +36,13 @@ def check_guides(guides, chapters, recordings):
             previous = second
 
 
-def data():
-    records = render.load()
-    videos = render.load_videos(records)
+def data(records=None, videos=None, guide=None):
+    if records is None:
+        records = render.load()
+    if videos is None:
+        videos = render.load_videos(records)
+    if guide is None:
+        guide = render.realtime_guide(records, videos)
     chapters = {}
     recordings = {}
     for parent, media in videos.items():
@@ -94,7 +98,11 @@ def data():
     picks = [*render.PICKS, *render.REALTIME, *render.REVIEW, *render.ROBOT_PICKS]
     picks.extend(code for group in render.LEADS.values() for code in group)
     # A collection may point to a moment later than the start of the task.
-    cues = {}
+    cues = {"realtime": {
+        row["id"]: {"start": row["cue"], "watch": row["watch"]}
+        for group in guide["groups"].values() for row in group["entries"]
+        if "cue" in row and not row.get("comparison")
+    }}
     for collection, entries in (("live", render.LIVE_CUES), ("work", render.WORK_PICKS), ("review", render.REVIEW)):
         cues[collection] = {}
         for code, entry in entries.items():
@@ -110,7 +118,8 @@ def data():
         "appGroups": [{"id": key, "en": en, "zh": zh, "items": labels}
                       for key, (en, zh, labels) in render.app_sections(apps).items()],
         "picks": list(dict.fromkeys(picks)), "spotlights": spotlights, "guides": guides,
-        "collections": {"live": list(render.REALTIME), "review": list(render.REVIEW), "work": list(render.WORK_PICKS)},
+        "collections": {"realtime": guide["matches"], "live": list(render.REALTIME),
+                        "review": list(render.REVIEW), "work": list(render.WORK_PICKS)},
         "evidence": catalog.EVIDENCE, "cues": cues, "issue": catalog.ISSUE, "site": render.SITE,
     }
 
@@ -120,24 +129,40 @@ def script_data(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c").replace(">", r"\u003e")
 
 
-def build():
-    def read(name):
-        return (SOURCE / name).read_text(encoding="utf-8")
+def read(name):
+    return (SOURCE / name).read_text(encoding="utf-8")
 
-    js = "\n".join(read(name) for name in ("filters.js", "proposal.js", "submit.js", "app.js"))
+
+def standalone(page, scripts, styles, dataset, **sections):
+    js = "\n".join(read(name) for name in scripts)
     digest = base64.b64encode(hashlib.sha256(js.encode()).digest()).decode()
-    template = read("index.html")
-    for name, value in (("HASH", digest), ("STYLES", read("style.css") + "\n" + read("submit.css")),
-                        ("PROPOSAL", read("submit.html")), ("JAVASCRIPT", js),
-                        ("CATALOG", script_data(data()))):
+    template = read(page)
+    sections.update(HASH=digest, STYLES="\n".join(read(name) for name in styles),
+                    JAVASCRIPT=js, CATALOG=script_data(dataset))
+    for name, value in sections.items():
         token = f"<!--{name}-->"
         catalog.require(template.count(token) == 1, f"Missing or repeated {token}")
         template = template.replace(token, value)
     return template
 
 
+def build(dataset=None):
+    return standalone("index.html", ("filters.js", "proposal.js", "submit.js", "app.js"),
+                      ("style.css", "submit.css"), dataset if dataset is not None else data(),
+                      PROPOSAL=read("submit.html"))
+
+
+def build_realtime(guide):
+    return standalone("realtime.html", ("realtime.js",), ("style.css", "realtime.css"),
+                      {**guide, "status": render.OUTCOMES})
+
+
 if __name__ == "__main__":
-    content = build()
+    records = render.load()
+    videos = render.load_videos(records)
+    guide = render.realtime_guide(records, videos)
     OUTPUT.parent.mkdir(exist_ok=True)
-    OUTPUT.write_bytes(content.encode("utf-8"))
-    print(f"{OUTPUT.relative_to(render.ROOT)} · {len(content.encode('utf-8')):,} bytes")
+    for path, content in ((OUTPUT, build(data(records, videos, guide))),
+                          (OUTPUT.with_name("realtime.html"), build_realtime(guide))):
+        path.write_bytes(content.encode("utf-8"))
+        print(f"{path.relative_to(render.ROOT)} · {len(content.encode('utf-8')):,} bytes")

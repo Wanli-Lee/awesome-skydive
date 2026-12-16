@@ -32,7 +32,7 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 和文内录屏请�
 
 ## 环境不会停下来等模型思考
 
-[筛选实时互动 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&collection=live)
+[筛选这组视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&collection=live) · [按八种能力查看复核结果与对照 ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh#inspect)
 
 | 实时演示 | 现场发生了什么 |
 |---|---|

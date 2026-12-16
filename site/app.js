@@ -71,6 +71,9 @@
     document.querySelectorAll("[data-en]").forEach(el => { el.textContent = el.dataset[state.lang]; });
     $("language").textContent = t("中文", "EN");
     $("reading").href = $("reads").href = file("READING");
+    $("realtime").href = "./realtime.html?lang=" + state.lang;
+    const matches = data.collections.realtime.length;
+    $("realtime-count").textContent = t(`8 real-time skills · ${matches} matches`, `8 种实时能力 · ${matches} 条符合条件`);
     $("repo").href = $("github-footer").href = repo;
     $("contribute").href = $("submit").href = `?lang=${state.lang}&submit=pr`;
     buttonLabel($("contribute"), t("Submit via PR", "通过 PR 投稿"));
@@ -260,6 +263,7 @@
     select("source", t("Original source", "原始来源"),
       originals.map(([name]) => option(name, name)).join(""), state.view === "cases" || Boolean(state.source));
     select("collection", t("All collections", "全部专题"),
+      option("realtime", t("Real-time skills", "实时能力 · 符合条件")) +
       option("live", t("Live interaction", "实时互动精选")) + option("review", t("Visual review", "查图与审查精选")) +
       option("work", t("Work picks · mixed", "工作精选 · 含演示")));
     select("order", t("Sort", "排序"), option("featured", t("Curated first", "精选优先")) +
@@ -561,6 +565,7 @@
     $(key).addEventListener("change", event => {
       const change = {[key]: event.target.value};
       if (key === "category") Object.assign(change, {group: "", topic: "", env: ""});
+      if (change.collection === "realtime") change.view = "cases";
       update(change);
     });
   }

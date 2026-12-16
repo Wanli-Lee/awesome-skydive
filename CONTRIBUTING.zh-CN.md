@@ -92,6 +92,14 @@ git commit -m "data(services): document the ticket selection and the manual hand
 
 时长填整片秒数，起点也用秒，没有可靠时间点时用 0。YouTube 填不带时间参数的 watch 原链。B 站多分 P 视频保留对应 `?p=2` 等参数，时长填该分 P 的长度。X 先确认附件是视频。只有成片或截图时，避免推测制作过程。文章与视频分开发布时，在 PR 留下两条链接和署名。
 
+## 怎么记录实时互动
+
+给[实时专题](REALTIME.zh-CN.md)补案例时，写清**什么信号出现了、助手接下来做了什么、慢一步会怎样**。说明事先约定、是否再次发令，以及最后能起作用的时刻。每个时码注明对应哪个版本。漏报、失败、人工接手和作者一手自述都有价值。请标出剪辑、缺失的原声、模拟消息和外部脚本。
+
+沿用普通投稿格式即可。已收录的任务请注明编号，补证据时沿用原案例。游戏、剪辑、邮件等案例保留原来的领域，也可以入选实时专题。
+
+维护者在 [realtime.json](data/realtime.json) 中为每个复核过的编号选一个主要能力，写下中英文观察。字段 `basis` 专门标记**时序**的依据。操作画面用 `screen`，抽样静帧用 `frames`，测试回放用 `replay`，作者描述用 `account`，任务记录用 `log`。前三种需要在已登记的对应章节内填整秒 `cue`。相似任务缺少关键证据时标记 `"comparison": true`，同时更新该组的发现和缺口。逐步讲解复用[片段导览](site/guides.json)，真实业务标签沿用 [tracks.json](data/tracks.json)。
+
 ## 怎么写提交说明
 
 标题点出任务或要修的问题。正文附原始链接、定位时间或段落、结果，以及和已有案例的区别。投稿与生成工具改动尽量分开提交。
@@ -124,7 +132,7 @@ git diff --check
 
 ## 维护演示筛选器
 
-运行 `python3 tools/build_site.py` 后，在本地打开 `_site/index.html`。筛选器与 Markdown 索引共用数据。首页轮播内容在[精选配置](site/spotlights.json)，样式和交互在 [site](site/) 目录。无需提交 `_site/`。
+运行 `python3 tools/build_site.py` 后，在本地打开 `_site/index.html` 和 `_site/realtime.html`。两个页面与 Markdown 索引共用数据。首页轮播内容在[精选配置](site/spotlights.json)，样式和交互在 [site](site/) 目录。无需提交 `_site/`。
 
 核对封面能否看出**当前任务**。如果原封面展示的是另一章节，维护者可以在[片段导览](site/guides.json)中写入两三个已核实的时刻，附中英文短句。时间从原片开头算起，填整秒，按先后排列且不能跨出本任务的章节。保留原始封面链接。用手机和桌面检查关键画面是否完整，区分全片时长和片段起点，注明剪辑、倍速和仅有作者自述的结果。
 

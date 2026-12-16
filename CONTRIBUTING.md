@@ -92,6 +92,14 @@ Pick one format for the `video` field.
 
 Use the full duration in whole seconds. Start is the cue in seconds, zero when no reliable point is available. Link the canonical YouTube watch page without a timestamp. For Bilibili use the BV URL and keep `?p=2` for part two, with that part’s duration. Verify X has a video. A still image or finished artifact alone does not establish how it was made. If a clip is hosted separately, send both links and credits in the PR.
 
+## Document a real-time interaction
+
+For the [real-time guide](REALTIME.md), point to **the trigger, the response and what a delay would change**. Give the original instruction, any follow-up prompt, and the last moment when the action could still work. Name the recording version for every timestamp. A failure, missed cue or manual takeover is useful. A description from the person who tried it is welcome. Note any edits, missing audio, simulated messages or external scripts.
+
+Use the usual submission format. For a task already in the catalog, cite its ID and add the new evidence to the same case. The case keeps its primary domain. A timed game, editing session or email can also appear in the guide.
+
+Maintainers can add one entry per reviewed ID in [realtime.json](data/realtime.json). Pick the main skill, write a bilingual observation and set `basis` for **timing**. Use `screen` for visible action, `frames` for sampled stills, `replay` for a test replay, `account` for an author’s description, or `log` for a task log. For the first three, include a whole-second `cue` inside the indexed chapter. Set `"comparison": true` when a similar task leaves the defining condition unverified. Keep the group finding current, including gaps. Walkthroughs reuse [clip guides](site/guides.json). The fieldwork label comes from [tracks.json](data/tracks.json).
+
 ## Write a useful commit
 
 Use a short subject that names the task or correction. In the body, give the source, a cue or paragraph, the outcome and the closest existing task. Keep proposals and renderer changes in separate commits when possible.
@@ -124,7 +132,7 @@ If the original is confirmed gone, keep its ID, credit and URL. Record the check
 
 ## Maintain the demo browser
 
-Run `python3 tools/build_site.py` and open `_site/index.html` locally. The page reads from the same catalog as the Markdown indexes. Edit [spotlights](site/spotlights.json) for the opening carousel and [site](site/) for layout or behavior. Leave `_site/` untracked.
+Run `python3 tools/build_site.py` and open `_site/index.html` and `_site/realtime.html` locally. Both pages read from the same catalog as the Markdown indexes. Edit [spotlights](site/spotlights.json) for the opening carousel and [site](site/) for layout or behavior. Leave `_site/` untracked.
 
 Check the thumbnail against the **specific task**. A creator’s cover can show a different chapter. In that case, maintainers can add a bilingual [clip guide](site/guides.json) with two or three moments from the original recording. Use whole seconds from the beginning of the video, in order and within the task’s chapter. Keep the original poster URL. Check the full frame on mobile and desktop, distinguish runtime from start time, and flag any edits, speed changes or outcomes known only from the creator’s account.
 

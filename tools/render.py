@@ -9,9 +9,10 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlencode, urlparse
 
 if __package__:
-    from . import catalog
+    from . import catalog, realtime
 else:
     import catalog
+    import realtime
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://wanli-lee.github.io/awesome-skydive/"
@@ -599,6 +600,102 @@ def browser_url(cn, **selection):
     return SITE + "?" + urlencode({"lang": "zh" if cn else "en", **selection})
 
 
+def realtime_guide(records, videos):
+    spec = catalog.read_json(ROOT / "data/realtime.json")
+    return realtime.review(spec, records, videos, FOLLOWUPS, watch, GUIDES)
+
+
+def realtime_index(guide, cn):
+    n = int(cn)
+    lang = "zh" if cn else "en"
+    def p(en, zh):
+        return zh if cn else en
+
+    link = SITE + "realtime.html?lang=" + lang
+    groups = guide["groups"]
+    reviewed = [row for group in groups.values() for row in group["entries"]]
+    matches = [row for row in reviewed if not row.get("comparison")]
+    field = sum(row["track"] == "field" for row in matches)
+    scope = guide["scope"]
+    other = len(matches) - scope["liveMatches"]
+    visual = sum(row["basis"] in ("screen", "frames", "replay") for row in matches)
+    out = [
+        p("# When does timing matter?", "# 什么时候慢一步就来不及了？"), "",
+        p("[中文](REALTIME.zh-CN.md) · [Catalog](README.md)", "[English](REALTIME.md) · [案例库](README.zh-CN.md)")
+        + f" · [{p('Interactive guide', '交互专题')} ↗]({link})"
+        + f" · [{p('Fieldwork', '真实业务')} · {field}]({link}&track=field&result=match)", "",
+        p("A moving target can vanish. An undo button can expire. A person can change the goal mid-action. "
+          "For each task, find the new signal, what changed next and what a delay would cost.",
+          "光点会移走，撤销按钮会消失，人也会临时改口。看每条时找三件事。新信号何时出现，助手接下来做了什么，慢一步会怎样。"), "",
+        p("## Same model, two clocks", "## 同一个模型，两种时间约束"), "",
+        p("Endless Frontier ran GPT-6.1 Terra once per interface on each task. These are individual trials. "
+          "The clips on X require manual seeking.",
+          "Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra。样本很小，不能外推总体速度。X 需手动拖到标记时间。"), "",
+        p("| Task | Skydive | Computer Use | What to watch |", "| 任务 | Skydive | Computer Use | 看哪里 |"),
+        "|---|---|---|---|",
+    ]
+    for trial in guide["pair"]:
+        out.append(f"| [{trial['task'][n]} · {length(trial['cue'])}]({trial['watch']}) | "
+                   f"{trial['skydive'][n]} | {trial['cua'][n]} | {trial['takeaway'][n]} |")
+    out += ["", p("## Follow the action", "## 逐步看原片"), "",
+            p("| Demonstration | Moments in the source |", "| 演示 | 原片中的关键时刻 |"), "|---|---|"]
+    index = {row["id"]: row for row in reviewed}
+    for code, item in guide["walkthroughs"].items():
+        row = index[code]
+        steps = " → ".join(f"[{length(step[0])}]({step[3]}) {step[n+1]}" for step in item["steps"])
+        out.append(f"| [{item['title'][n]}]({row['watch']}) · {note_link(code, cn)} | {steps} |")
+    out += ["", p("## Eight questions", "## 八种能力"), "",
+            p(f"**{len(reviewed)} tasks reviewed · {len(matches)} matches · {len(reviewed)-len(matches)} comparisons.** "
+              "One primary skill per task, across all domains. Matches include failures and firsthand accounts. "
+              "Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.",
+              f"**复核 {len(reviewed)} 条 · 符合条件 {len(matches)} 条 · 对照 {len(reviewed)-len(matches)} 条。** "
+              "跨领域选取，每条只计一个主要能力。符合条件也可能失败，或只有作者自述。对照用来说明缺哪一步证据。零表示本次未找到符合条件的记录。"), "",
+            p(f"Of {scope['live']} cases filed under [Live reactions]({browser_url(cn, view='cases', category='live')}), "
+              f"{scope['reviewedLive']} were reviewed here and {scope['liveMatches']} met a rule. Another {other} matches came from other domains. "
+              f"Across all matches, [{visual} have visual evidence]({link}&result=match&evidence=visual).",
+              f"主分类[实时响应]({browser_url(cn, view='cases', category='live')})共 {scope['live']} 条，纳入本次复核 {scope['reviewedLive']} 条，"
+              f"其中 {scope['liveMatches']} 条符合条件。另有 {other} 条符合项来自其他领域。全部符合项中，[有画面证据的共 {visual} 条]({link}&result=match&evidence=visual)。"), "",
+            p("The evidence column refers to timing. A recording can show the result while the author supplies the trigger. "
+              "Times are positions in the source, including edited clips. They are unsuitable for measuring system latency.",
+              "证据列只针对时序。一段视频可能拍到了结果，触发条件却只能听作者描述。时间点用于定位原片，遇到剪辑或倍速，不能据此推算系统延迟。"), "",
+            p("| Skill | Matches | With visual evidence | In fieldwork | Comparisons |",
+              "| 能力 | 符合条件 | 其中有画面证据 | 其中真实业务 | 对照 |"), "|---|---:|---:|---:|---:|"]
+    for key, group in groups.items():
+        rows = group["entries"]
+        hits = [row for row in rows if not row.get("comparison")]
+        count = sum(row["track"] == "field" for row in hits)
+        seen = sum(row["basis"] in ("screen", "frames", "replay") for row in hits)
+        out.append(f"| [{group['label'][n]}](#{key}) | {len(hits)} | {seen} | {count} | {len(rows)-len(hits)} |")
+    for key, group in groups.items():
+        out += ["", f'<a name="{key}"></a>', "", f"## {group['label'][n]}", "", group["finding"][n], "",
+                f"**{p('What counts', '判断条件')}**　{group['rule'][n]}", "",
+                f"**{p('How to test', '复测方法')}**　{group['probe'][n]}", "",
+                f"[{p('Filter this skill', '筛选这项能力')} ↗]({link}&skill={key})"]
+        for comparison in (False, True):
+            rows = [r for r in group["entries"] if bool(r.get("comparison")) == comparison]
+            heading = p("Comparisons", "对照") if comparison else p("Matches", "符合条件")
+            out += ["", f"### {heading} · {len(rows)}", ""]
+            if not rows:
+                out.append(p("No entries in this review.", "本次复核没有对应记录。"))
+                continue
+            out += [p("| Task and source | Timing evidence | What changed and what is still open |",
+                      "| 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |"), "|---|---|"]
+            for row in rows:
+                code = row["id"]
+                title = md(row[lang]["title"])
+                original = f"[{title}]({row['source']['url']}) · {byline(row)}"
+                basis = guide["basis"][row["basis"]][n]
+                if "cue" in row:
+                    basis += f" · [{length(row['cue'])}]({row['watch']})"
+                if row["track"] == "field":
+                    basis += p(" · Fieldwork", " · 真实业务")
+                elif row.get("sample"):
+                    basis += p(" · Test data", " · 测试数据")
+                out.append(f"| {original} · {note_link(code, cn)}{related_link(code, cn)} | "
+                           f"{basis} | {row['note'][n]} |")
+    return "\n".join(out) + "\n"
+
+
 def work_demos(records, videos, cn):
     out = ['<a name="work"></a>', "",
            "## 工作场景速览" if cn else "## Skydive at work", "",
@@ -646,7 +743,9 @@ def realtime_demos(records, videos, cn, compact=False):
         "",
         "## 环境不会停下来等模型思考" if cn else "## Demos where timing matters",
         "",
-        f"[{'筛选实时互动' if cn else 'Filter live interactions'} ↗]({browser_url(cn, collection='live')})",
+        f"[{'筛选这组视频' if cn else 'Filter these clips'} ↗]({browser_url(cn, collection='live')})"
+        + (f" · [按八种能力查看复核结果与对照 ↗]({SITE}realtime.html?lang=zh#inspect)" if cn else
+           f" · [Explore evidence for eight skills ↗]({SITE}realtime.html?lang=en#inspect)"),
         "",
         "| 实时演示 | 现场发生了什么 |" if cn else "| Live demo | What to watch for |",
         "|---|---|",
@@ -1063,6 +1162,11 @@ def render(records, videos, cn, reading):
             "Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.",
             "公开 Demo 收录可照着尝试的操作，允许测试数据。业务实测要求本人经办、任务真实、结果明确。每项任务只计一次，证据不足的记录保留在待核区。",
         ),
+        "",
+        p(f"**[When does timing matter?]({SITE}realtime.html?lang=en)** "
+          "Watch a moving target slip away and a sent email return to drafts. [Eight skills and their evidence](REALTIME.md)",
+          f"**[什么时候慢一步就来不及了？]({SITE}realtime.html?lang=zh)** "
+          "看光点移走后的一次误点，和一封已发送的邮件如何退回草稿。[八种实时能力与逐条证据](REALTIME.zh-CN.md)"),
         "",
         *gallery(records, videos, n),
         "",
@@ -1498,7 +1602,9 @@ def topic_guide(records):
 
 def pages(records, videos, reading):
     output = {"data/TOPICS.md": topic_guide(records)}
+    guide = realtime_guide(records, videos)
     for suffix, cn in [(".md", False), (".zh-CN.md", True)]:
+        output["REALTIME" + suffix] = realtime_index(guide, cn)
         output["FIELDWORK" + suffix] = fieldwork_index(records, videos, cn)
         output.update(case_notes(records, videos, cn))
         for prefix, renderer in [("README", render), ("VIDEOS", video_index),

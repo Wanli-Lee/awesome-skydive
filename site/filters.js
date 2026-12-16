@@ -57,7 +57,7 @@ const Library = (() => {
     const basis = oneOf("basis", track === "field" ? Object.keys(data.evidence) :
       track === "demo" ? ["sample", "recorded", "reported"] : []);
     const view = get("platform") === "post" || basis === "reported" ? "cases" :
-      oneOf("view", ["cases", "videos"], track ? "cases" : defaults.view);
+      oneOf("view", ["cases", "videos"], track || get("collection") === "realtime" ? "cases" : defaults.view);
     const app = idx.apps.has(get("app")) ? get("app") : "";
     const appGroup = app ? "" : oneOf("appGroup", data.appGroups.map(g => g.id));
     return {
@@ -75,7 +75,8 @@ const Library = (() => {
     const result = new URLSearchParams();
     for (const key of ["lang", "view", ...fields, "order", "id"]) {
       if (key === "group" && state.category) continue;
-      if (state[key] && (key === "lang" || (key === "view" && state.track) || state[key] !== defaults[key])) result.set(key, state[key]);
+      const explicitView = key === "view" && (state.track || state.collection === "realtime");
+      if (state[key] && (key === "lang" || explicitView || state[key] !== defaults[key])) result.set(key, state[key]);
     }
     return result;
   }

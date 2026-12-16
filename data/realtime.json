@@ -1,0 +1,1890 @@
+{
+  "pair": [
+    {
+      "id": "SD-1041",
+      "task": [
+        "12 moving dots · 30 seconds",
+        "12 个移动光点 · 30 秒"
+      ],
+      "skydive": [
+        "7 hits · 9 false clicks",
+        "命中 7 次 · 误点 9 次"
+      ],
+      "cua": [
+        "0 hits · 2 false clicks",
+        "命中 0 次 · 误点 2 次"
+      ],
+      "takeaway": [
+        "At 0:41, watch dot 4. Skydive hit at 10.544 s. Computer Use clicked 624 ms later and missed. The 1,238 ms average at 0:45 covers hits only.",
+        "看 0:41 的第 4 个光点。Skydive 在局内 10.544 秒点中，Computer Use 晚了 624 毫秒，点在了空处。0:45 的平均 1,238 毫秒只算命中。"
+      ]
+    },
+    {
+      "id": "SD-1042",
+      "task": [
+        "Same cube · waits between moves",
+        "同一乱序的魔方 · 会停下来等人"
+      ],
+      "skydive": [
+        "170 moves · 4:52.514",
+        "170 步 · 4:52.514"
+      ],
+      "cua": [
+        "170 moves · 4:49.116",
+        "170 步 · 4:49.116"
+      ],
+      "takeaway": [
+        "At 1:58, both Terra runs took 170 moves. Computer Use finished 3.398 seconds sooner. The 40-move result used a different model, Astra Ultra.",
+        "看 1:58 的结算，两边的 Terra 都用了 170 步，Computer Use 快了 3.398 秒。另一个 40 步解开的模型是 Astra Ultra。"
+      ]
+    }
+  ],
+  "groups": {
+    "monitor": {
+      "label": [
+        "Continuous perception",
+        "持续感知"
+      ],
+      "rule": [
+        "Look for successive changes that arrive on their own. Could the agent miss a turn, a frame or a moving object while deciding what to do?",
+        "画面会自己往下走。看助手能否连续跟上几次变化，以及它思考时会错过什么。"
+      ],
+      "probe": [
+        "Try the same sequence at two speeds. Count misses and false positives separately. Keep the live camera, game clock and prerecorded playback distinct.",
+        "同一段变化放慢和加速各测一次，分开数漏掉几次、多报几次。注明来源是现场镜头、游戏时钟还是录像回放。"
+      ],
+      "finding": [
+        "Follow the typed guess as the drawing develops. In a different clip, football commentary stays unchanged across a camera cut. No price alert with a verified threshold crossing surfaced here.",
+        "猜画时，新笔画出现后答案也变了。橄榄球录像里，镜头已变，标注还有沿用上一幕的时候。暂未核到行情越过阈值随即触发提醒的记录。"
+      ],
+      "entries": [
+        {
+          "id": "SD-073",
+          "basis": "screen",
+          "note": [
+            "As another player added strokes, the guess changed from wine glass at 0:08 to hourglass at 0:10. Drawize accepted it at 0:12. The host also said the first guess aloud.",
+            "对方还在添笔画，0:08 输入的酒杯到 0:10 改成了沙漏，0:12 游戏判对。主持人也说出了酒杯，首次猜测可能受声音影响。"
+          ],
+          "cue": 8
+        },
+        {
+          "id": "SD-536",
+          "basis": "frames",
+          "note": [
+            "At 22:26 the overlay describes the formation. At 22:46 it says Serra is converging downfield and the ball is hard to see. The same note remains over a new view at 23:07. The replay analysis is unverified.",
+            "22:26 标注写出阵型。22:46 改为描述 Serra 队员向前场聚拢，还注明看不清球和结果。23:07 镜头变了，文字仍未变。素材是比赛录像，未核实战术判断。"
+          ],
+          "cue": 1346
+        },
+        {
+          "id": "SD-1041",
+          "basis": "replay",
+          "cue": 37,
+          "note": [
+            "Watch dot 4. Two clicks landed five pixels apart according to the author. The later one landed on empty space. Both systems also missed targets.",
+            "看第 4 个光点。作者说两次点击落点只差 5 像素，后点的那次已经点空。两边都有漏点。"
+          ]
+        },
+        {
+          "id": "SD-334",
+          "basis": "screen",
+          "cue": 174,
+          "note": [
+            "Watch the scoreboard between throws. It moves from 0–2 to 0–3 in four seconds. The same sequence includes corrections to the photo timing.",
+            "盯着两次出拳之间的比分。四秒里 0 比 2 变成 0 比 3。抓拍的时机还需要人纠正。"
+          ]
+        },
+        {
+          "id": "SD-856",
+          "basis": "screen",
+          "cue": 393,
+          "note": [
+            "Keep an eye on the running total as bills enter the camera view. It changes from 80 to 350 lira. This does not check each denomination.",
+            "纸币陆续入镜，屏幕上的总数从 80 变为 350 里拉。这里只能核对画面里的累计值，没逐张验钞。"
+          ]
+        },
+        {
+          "id": "SD-113",
+          "basis": "account",
+          "note": [
+            "Two players keep throwing. Journalists describe the names above their heads, a changing score and an explanation of the winning gesture. No round-by-round accuracy was published.",
+            "两人连续出拳。记者记录了头顶的名字、变化的比分和胜招说明，没有逐局准确率。"
+          ]
+        },
+        {
+          "id": "SD-222",
+          "basis": "account",
+          "note": [
+            "The scene changes as often as every 1.8 seconds. The tester reports six shots in 24 images, each with both a red sail and a whale tail. No extra shots were reported.",
+            "最快每 1.8 秒换一次画面。作者说 24 张里只有 6 张同时出现红帆和鲸尾，助手拍到这 6 张，没多拍。"
+          ]
+        },
+        {
+          "id": "SD-1044",
+          "basis": "replay",
+          "cue": 1,
+          "note": [
+            "In a fixed one-second window the display credits four of five numbers, then three of ten. This tests recall as well as perception.",
+            "同样只给一秒，先是五个记对四个，后来十个记对三个。这里也考短时记忆，不能把答对数直接换算成输入帧率。"
+          ]
+        },
+        {
+          "id": "SD-961",
+          "basis": "account",
+          "cue": 534,
+          "note": [
+            "A recorded lecture keeps playing. The author’s screenshots at 8:54 and 9:05 show observations accumulating. The speaker cannot react to the agent.",
+            "演讲录像一直播放。作者在 8:54 和 9:05 的截图里记录了新增的讲解观察。讲者不会对助手作出现场反馈。"
+          ]
+        },
+        {
+          "id": "SD-328",
+          "basis": "screen",
+          "cue": 113,
+          "note": [
+            "This is a recorded debate. A counting rule arrives at 1:53. By 4:11 both sides have counters and marks. The labels were not fact-checked.",
+            "辩论是录像。1:53 新增计数规则，到 4:11 两侧出现计数和标记。只能核实标记更新，未核查判断是否正确。"
+          ]
+        },
+        {
+          "id": "SD-1079",
+          "basis": "screen",
+          "comparison": true,
+          "cue": 33,
+          "note": [
+            "The view and selection change during an encounter. The experience notice at 1:45 does not reveal which events triggered which inputs.",
+            "游戏里视角和选中的对象都在变化。1:45 能看到经验提示，却没有每个输入对应哪次变化的记录。"
+          ]
+        },
+        {
+          "id": "SD-1042",
+          "basis": "screen",
+          "comparison": true,
+          "cue": 118,
+          "note": [
+            "The same team tested a cube that waits between moves. Compare the two Terra rows. Including the 40-move Astra run would also change the model.",
+            "同一团队把任务换成会停着等人的魔方。只比较 Terra 的两行，40 步那行连模型也换了。"
+          ]
+        },
+        {
+          "id": "SD-586",
+          "basis": "screen",
+          "comparison": true,
+          "cue": 5,
+          "note": [
+            "At five seconds the counters differ, six versus two. The next blue button appears only after a hit, so the agent can never miss an intervening event.",
+            "五秒时两边已点完 6 个和 2 个。只有点中后才换下一个蓝按钮，慢一点不会错过中间事件。"
+          ]
+        },
+        {
+          "id": "SD-1078",
+          "basis": "screen",
+          "comparison": true,
+          "cue": 12,
+          "note": [
+            "In this timed round the score rises from seven at halfway to 16. A time limit creates pressure but the clip does not establish that an unclicked circle would move on its own.",
+            "倒计时过半时得分 7，结束时 16。有限时压力，未证实不点击时这个圆会不会自行移动。"
+          ]
+        },
+        {
+          "id": "SD-1046",
+          "basis": "screen",
+          "comparison": true,
+          "cue": 20,
+          "note": [
+            "This circle stays until clicked. The 526 ms per target includes finding it and moving across the screen. A moving object could disappear during that time.",
+            "这个圆会一直等着被点。每个目标 526 毫秒包含找到它和移动过去的过程。换成运动物体，这段时间它可能已经消失了。"
+          ]
+        },
+        {
+          "id": "SD-712",
+          "basis": "account",
+          "note": [
+            "Cheese reports that Skydive identified the current wedding scene when asked during 3× playback. One spot check cannot establish how many scene changes it followed.",
+            "婚礼录像以三倍速播放。Cheese 说，自己中途提问时，助手答对了当时的场景。只有这一次抽查，没法判断期间跟上了几次转场。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-718",
+          "basis": "account",
+          "note": [
+            "The 4:57 chapter reviews worker allocation. The author reports nobody gathering food, then six workers 24 game seconds later. Two counts cannot date when Skydive noticed the shortage.",
+            "4:57 开始复盘村民分配。作者记下起初无人采食，过了 24 秒游戏时间已有 6 人采食。仅凭两次计数，无法定位助手何时发现了缺口。"
+          ],
+          "comparison": true,
+          "cue": 297
+        },
+        {
+          "id": "SD-819",
+          "basis": "account",
+          "note": [
+            "At 7:27 Theo reports a failed run. After adjusting windows he goes back to the race. At 9:46 he says Skydive beat his time. Without an input trace, the result cannot show whether the keys followed the runner’s gait or repeated a pattern.",
+            "7:27 Theo 说这一局失败了。调整窗口后回到比赛，9:46 他说助手超过了自己的纪录。缺少按键轨迹，无法区分是随步态调整还是重复同一套按键。"
+          ],
+          "comparison": true,
+          "cue": 447
+        },
+        {
+          "id": "SD-915",
+          "basis": "account",
+          "note": [
+            "The author replayed a cropped clip twice. With the tip hidden and the pen leaving the frame, Skydive declined to reconstruct the letters. This tests visibility in a recording, with no live response deadline.",
+            "作者把裁过的录像放了两遍。笔尖始终看不见，笔杆又反复出画，助手表示无法还原字母。这能说明画面信息不足，没有现场限时作答。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-982",
+          "basis": "account",
+          "note": [
+            "Melvynx moved his hand in front of a live camera preview for Skydive to trace. He reports a failed first attempt and a poor second one. There is no point-by-point record.",
+            "作者在摄像头前隔空作画，让助手照着实时预览描线。本人说头一次失败，第二次也不理想。没有逐点轨迹可核。"
+          ],
+          "comparison": true,
+          "cue": 629
+        },
+        {
+          "id": "SD-1085",
+          "basis": "account",
+          "note": [
+            "The virtual-money screen appears at 0:12. Manu reports taking over after repeated window changes. There is no pair of a price crossing a threshold and a corresponding action.",
+            "0:12 画面注明使用虚拟资金。Manu 说助手反复切窗口，最后由他接手。缺少某个价格越过阈值、助手随即行动的连续记录。"
+          ],
+          "comparison": true,
+          "cue": 12
+        },
+        {
+          "id": "SD-279",
+          "basis": "screen",
+          "note": [
+            "With three seconds left, the word Blue appears in red and the cursor is over RED. The countdown limits the total score. The clip does not establish that each prompt would disappear on its own.",
+            "还剩三秒，单词 Blue 用红色显示，光标停在 RED 上。倒计时限制了总得分，没证明每一题都会在等待回答时自行消失。"
+          ],
+          "comparison": true,
+          "cue": 228
+        },
+        {
+          "id": "SD-1062",
+          "basis": "account",
+          "note": [
+            "Ishikawa reports projecting a web page to take notes during a meeting. The account does not include time-stamped updates or say whether each entry needed a prompt.",
+            "石川陽太说会上用投屏网页随讨论记笔记。没有逐次更新的时间，也没有说明每一条是否需要人发令。"
+          ],
+          "comparison": true
+        }
+      ]
+    },
+    "event": {
+      "label": [
+        "Event response",
+        "异步事件响应"
+      ],
+      "rule": [
+        "While a task or rule is active, an event calls for a response. Look for a new instruction between signal and action. Distinguish deliberate signals, such as a snap, from surprises, such as an app crash or an incoming request.",
+        "任务或约定还在生效，后来发生了一件事。核对信号和动作之间有没有人再发令。要分清有意发出的响指、应用突然崩溃和外部新请求。"
+      ],
+      "probe": [
+        "While another task runs, send a test order at an unknown time, then an unrelated notice. Record the first correct response, duplicate actions and false alarms. Keep the original audio.",
+        "让另一项任务继续，在未知时刻送入一笔测试订单，再发无关通知。保留原声，记录首次正确响应、重复处理和误触。"
+      ],
+      "finding": [
+        "Two simulated chats show a job joining a queue during an edit. A CAD user reports automatic recovery after crashes. A genuine incoming customer order handled without a reminder remains open.",
+        "模拟会话里，剪辑进行到一半有新请求排进待办。另有 CAD 用户说每次崩溃都能自行重开。还缺真实客户新订单到达后，无需催促就接单的记录。"
+      ],
+      "entries": [
+        {
+          "id": "SD-1069",
+          "basis": "screen",
+          "note": [
+            "A new chat interrupts an iMovie edit. At 0:52 the second job is queued. A date change comes in, the end card changes to Sep 19 by 1:21, and a price comparison appears at 2:30. The two chats are simulated and the workflow was guided.",
+            "剪片时另一个会话插单，0:52 已排进第二条待办。接着原需求改期，1:21 片尾换成 9 月 19 日，2:30 又回到第二条需求答复报价。会话是模拟的，操作有预先指引。"
+          ],
+          "cue": 39
+        },
+        {
+          "id": "SD-953",
+          "basis": "account",
+          "note": [
+            "Fusion crashed repeatedly during the impeller job. The operator says Skydive reopened it each time on its own. There is no timing record for the recoveries.",
+            "叶轮建模期间 Fusion 反复崩溃，操作者说助手每次都自行重开。没有逐次恢复的时间记录。"
+          ]
+        },
+        {
+          "id": "SD-584",
+          "basis": "account",
+          "note": [
+            "Eason asked for one hint after each click. The marks moved from Export to the folder, then to Save with JPEG already selected. The cues were his own clicks, and he kept control of the mouse.",
+            "Eason 先约好每点完一步才给下一条提示。他点了“导出”，助手就圈出目标文件夹。文件夹选好后，助手又提示 JPEG 已选，可以保存。全程由人点击。"
+          ]
+        },
+        {
+          "id": "SD-547",
+          "basis": "screen",
+          "cue": 29,
+          "note": [
+            "Open palm, pause. Fist, resume. The player changes state with the gestures, then goes back to windowed mode. These are rehearsed cues.",
+            "先张掌暂停，再握拳继续，随后还切回窗口。手势与播放器状态能对上，属于人主动给出的约定信号。"
+          ]
+        },
+        {
+          "id": "SD-1045",
+          "basis": "screen",
+          "cue": 12,
+          "note": [
+            "Wait for red to turn green. The page shows 212 ms in one round and 216 ms on the final screen. The author’s 273 ms refers to people.",
+            "等红屏变绿。单轮出现 212 毫秒，最终结果页是 216 毫秒。作者帖里的 273 毫秒指人类参考值。"
+          ]
+        },
+        {
+          "id": "SD-1043",
+          "basis": "replay",
+          "cue": 1,
+          "note": [
+            "Only one dot changes color. The two illustrated clicks take 502 and 606 ms in Fast mode. The final panel separates first command from click.",
+            "九格里只有一点变色。Fast 档演示的两次点击用了 502 和 606 毫秒。片尾把首次指令和实际点击分开列。"
+          ]
+        },
+        {
+          "id": "SD-1024",
+          "basis": "account",
+          "note": [
+            "One opening goal, then an unexpected attack inside the game. The author describes a jump to the Khan and a retreat. The 3:43 chapter shows a different action.",
+            "只在开局交代目标。游戏里可汗突然遇袭，作者记录了切回现场和撤离。3:43 展示的是别的操作，不能用来给遇袭计时。"
+          ]
+        },
+        {
+          "id": "SD-209",
+          "basis": "account",
+          "cue": 318,
+          "note": [
+            "The requested shot depends on an OK sign appearing in the camera. The later question about mirrored text is a separate step.",
+            "要等镜头里出现 OK 手势才截图。后面追问反向文字，是另一次请求。"
+          ]
+        },
+        {
+          "id": "SD-636",
+          "basis": "account",
+          "note": [
+            "In Moret’s X clip the cue is at 0:40 and the logo is visible at 0:41. The label says Preview Mode. The full YouTube chapter uses a different clock.",
+            "Moret 的 X 短片在 0:40 标出口令，0:41 出现标志。屏幕写明是预览模式。长版 YouTube 章节和短片的时间不能混用。"
+          ]
+        },
+        {
+          "id": "SD-983",
+          "basis": "account",
+          "cue": 689,
+          "note": [
+            "A clap should lift the on-screen wave. The creator says it rose. No evidence ties height to loudness or establishes a response time.",
+            "约好听见拍手就抬高屏幕上的波浪。作者说波浪确实升起，未测反应时，也没验证音量是否影响高度。"
+          ]
+        },
+        {
+          "id": "SD-1022",
+          "basis": "account",
+          "cue": 236,
+          "note": [
+            "The creator attributes the test send to a snap. The interface shows a test confirmation at 4:12. The recipient and template are demonstration data.",
+            "作者说响指触发了试发。4:12 能看到测试邮件已发出的提示。联系人与模板都是演示用的，不能当作客户业务。"
+          ]
+        },
+        {
+          "id": "SD-713",
+          "basis": "replay",
+          "cue": 112,
+          "note": [
+            "The grid disappears at three. When it comes back ten seconds later, the count resumes at four without a fresh instruction, according to the creator’s reconstruction.",
+            "数到 3 时遮住窗口，十秒后切回来。作者的还原片段里，没有再次发令就从 4 接着点。"
+          ]
+        },
+        {
+          "id": "SD-119",
+          "basis": "account",
+          "note": [
+            "Lucas reports a Gmail send after each snap, with a new email request in between. The descriptions leave the original rule and delivery unverified.",
+            "Lucas 称两次打响指后 Gmail 各发出一封邮件，中间他另要了一封。简介没交代最初如何约定，也没有收件回执。"
+          ],
+          "cue": 464
+        },
+        {
+          "id": "SD-808",
+          "basis": "account",
+          "note": [
+            "Kyoi says a finger snap triggered publication of this post. The post is public, but its still image leaves the setup, any extra spoken cue and the delay unverified.",
+            "Kyoi 说自己用响指发出了这条帖。帖子已公开，配图是静态的，无法核对事先怎样约定、有没有补充口令以及多久后发出。"
+          ]
+        },
+        {
+          "id": "SD-992",
+          "basis": "account",
+          "note": [
+            "The presenter reports that a finger snap opened Safari. The phone recording omits waits, so the clip cannot establish response time.",
+            "作者说打响指后 Safari 打开了。手机录像剪掉了部分等待时间，不能据此测响应速度。"
+          ],
+          "cue": 75
+        },
+        {
+          "id": "SD-884",
+          "basis": "account",
+          "comparison": true,
+          "cue": 1,
+          "note": [
+            "A referral came up on a client call. The salesperson reports a script ready before hanging up. The clip only shows a list and a script. A follow-up instruction cannot be ruled out.",
+            "客户在通话中临时转介绍，销售说挂断前话术已备好。短片只拍到列表和话术，没录到转介绍，也没排除人追加指令。"
+          ]
+        },
+        {
+          "id": "SD-003",
+          "basis": "account",
+          "comparison": true,
+          "cue": 16,
+          "note": [
+            "The chat was live, but Peter asked for comments to react to. The clip establishes a spoken reply through ElevenLabs. It leaves automatic response to new messages open.",
+            "直播进行中，Peter 先要求挑评论回应。能确认 ElevenLabs 播出了回复，还不清楚有新消息时助手会不会自行处理。"
+          ]
+        },
+        {
+          "id": "SD-1064",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "Periodic checks of a shared note are reported. There is no timed exchange that would distinguish polling from an immediate response.",
+            "作者说让它定期查看备忘录、写回消息。没有带时间的往返记录，无法判断收到消息多久才响应。"
+          ]
+        },
+        {
+          "id": "SD-379",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "A colleague published a story while the author was working. The author explicitly requested the link afterward. The publication alone did not demonstrate a trigger.",
+            "同事刚发表报道，作者随后明确要求取链接。这次没有验证能否自行发现新发布的文章。"
+          ]
+        },
+        {
+          "id": "SD-273",
+          "basis": "account",
+          "comparison": true,
+          "cue": 0,
+          "note": [
+            "Three recorded snaps played through a speaker produced no switch. A spoken request worked. A real person snapping in the room was not tested.",
+            "扬声器连放三次响指，页面都没切换。换成语音指令才成功。没有人现场打响指。"
+          ]
+        },
+        {
+          "id": "SD-570",
+          "basis": "account",
+          "comparison": true,
+          "cue": 723,
+          "note": [
+            "The creator reports a missed song change. A separate rule for muting with two snaps has no independently reported outcome.",
+            "作者确认切歌有一次没响应。另一个双响指静音的规则没有单独结果。"
+          ]
+        },
+        {
+          "id": "SD-289",
+          "basis": "log",
+          "comparison": true,
+          "note": [
+            "A ten-second restart rule was set in advance. The log shows the trophy at 11:25. The author reports no restart even five minutes later. The available log ends earlier.",
+            "约定结算十秒后重开，日志在 11:25 记下奖杯。作者说五分钟后仍没重开，公开日志没覆盖后面整整五分钟。"
+          ]
+        },
+        {
+          "id": "SD-163",
+          "basis": "account",
+          "note": [
+            "After stopping voice, the author says “Computer” and waits for the mic to light up. A separate Mac app listens for the word. Other voices can trigger it too.",
+            "作者先让 Skydive 停止监听，再说“Computer”，等麦克风亮起才提问。负责听唤醒词的是另装的 Mac 工具，旁人也能触发。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-991",
+          "basis": "account",
+          "note": [
+            "“Hey Jarvis” opens Skydive because macOS Voice Control sends Control-Space. The app is launched by an external shortcut, with no evidence that Skydive heard the phrase itself.",
+            "说唤醒词能打开 Skydive。识别口令的是 macOS 语音控制，它代按 Control 加空格键。没有证据显示助手自己在等这句话。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-807",
+          "basis": "account",
+          "note": [
+            "A passing question about a law prompted a search, according to the author. No standing instruction is documented. An accidental voice command could explain the search.",
+            "作者随口嘀咕法律是不是改了，助手开始搜索。没记录事先约定的规则，一次被当作命令的自言自语也能解释这次操作。"
+          ],
+          "comparison": true
+        }
+      ]
+    },
+    "together": {
+      "label": [
+        "Simultaneous control",
+        "人机同时操作"
+      ],
+      "rule": [
+        "The person must still be operating a device while the assistant does something observable. Record which inputs each used. Separate displays and a shared cursor pose different tests.",
+        "人在继续操作设备，助手同期也得有可辨认的动作。要写清人和助手各自用什么输入，共用一个光标还是分开操作。"
+      ],
+      "probe": [
+        "Record both input streams during a shared edit. Mark when each starts, yields and resumes. A running background job alone cannot prove simultaneous input.",
+        "共同编辑时分别录下双方输入，标出开始、让出控制、恢复三个时点。后台任务仍在跑，不能单独证明双方都在操作。"
+      ],
+      "finding": [
+        "One person navigated while the assistant took screenshots. Another used a separate display. Neither account establishes two independent cursors editing the same window.",
+        "有人移动视角时让助手同步取图，也有人把操作分到两块屏幕。两条都缺少在同一窗口用两套独立输入同时编辑的证据。"
+      ],
+      "entries": [
+        {
+          "id": "SD-486",
+          "basis": "account",
+          "note": [
+            "The designer navigates a mesh and speaks while the assistant takes screenshots along the way. The overlap is navigation and capture. The reported repair follows afterward.",
+            "人一边移动模型视角一边说要改哪里，助手沿途截图。重叠发生在导航和取图之间，作者说修模型是在这之后。"
+          ]
+        },
+        {
+          "id": "SD-063",
+          "basis": "account",
+          "note": [
+            "The author kept using the primary display while the assistant worked through a stream of a virtual second display. This is a separate-input setup, with no evidence of two independent pointers in one window.",
+            "人操作主屏，助手通过串流操作虚拟副屏。这里分开了操作界面，没展示同一窗口里两支独立的指针。"
+          ]
+        },
+        {
+          "id": "SD-127",
+          "basis": "screen",
+          "comparison": true,
+          "cue": 78,
+          "note": [
+            "The DJ gives the assistant a deck. At 1:18 the track on the right has changed, then at 2:31 the left has changed too. The video does not resolve two overlapping input streams.",
+            "DJ 分给助手一边的播放器。1:18 右边换了歌，2:31 左边也换了歌。可以看到合作换曲，无法辨别两路输入是否重叠。"
+          ]
+        },
+        {
+          "id": "SD-704",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "The reporter replies in Slack. The assistant pauses, then resumes when he stops. Demand evidence of both streams continuing before calling this simultaneous control.",
+            "记者临时回 Slack，助手先停，记者停手后才继续。这是能恢复的交接。"
+          ]
+        },
+        {
+          "id": "SD-1055",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "At task start a manual mouse movement interrupts the assistant’s click. The account ends there, so we do not know whether it recovered.",
+            "刚开始任务时，人动鼠标打断了助手的点击。记录停在这里，无法确认恢复。"
+          ]
+        },
+        {
+          "id": "SD-1059",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "At 16:29 the presenter recalls a message saying the assistant would wait for him. His wish to keep using the Mac in parallel was not fulfilled.",
+            "16:29 主持人回忆，自己接手时助手提示会等他操作完。他希望两边同时工作的目标没能实现。"
+          ]
+        },
+        {
+          "id": "SD-880",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "During a real ad campaign, the founder used a phone to direct other assistants to avoid taking focus on the Mac. The second device is a workaround.",
+            "筹备广告时，这位创始人为避免抢走 Mac 焦点，改用手机指挥另外的助手。她是借第二台设备分开操作的。"
+          ]
+        },
+        {
+          "id": "SD-689",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "The reporter tried another desktop and then a second display. The statistical report got done, but the reporter could not work independently on the same Mac.",
+            "记者试了切换虚拟桌面和换屏幕。统计报告最后做完了，人在同一台 Mac 上仍没能独立工作。"
+          ]
+        },
+        {
+          "id": "SD-313",
+          "basis": "screen",
+          "comparison": true,
+          "cue": 1210,
+          "note": [
+            "A slideshow countdown keeps running while a tic-tac-toe board shows six marks. That demonstrates overlapping activities. The frame does not identify simultaneous clicks by two operators.",
+            "幻灯片倒计时还在走，旁边的井字棋已有六子。两个活动有重叠，仍看不出人和助手是否同时操作了指针。"
+          ]
+        },
+        {
+          "id": "SD-417",
+          "basis": "screen",
+          "comparison": true,
+          "cue": 8,
+          "note": [
+            "A hand enters the shared scene at 0:11 and knocks down the tower by 0:12. The clip does not establish the assistant was still building or reacted afterward.",
+            "0:11 一只手进入同一场景，0:12 塔已倒下。画面无法证实当时助手还在搭，也没给出倒下后的应对。"
+          ]
+        },
+        {
+          "id": "SD-183",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "A drawing from an iPad reaches the Mac. Skydive adds a hat to the cat. The post gives an order of events, with no interval of joint drawing.",
+            "iPad 上的画同步到 Mac，助手给猫加帽子。能看出先后顺序，没有两边同时落笔的时间段。"
+          ]
+        },
+        {
+          "id": "SD-1067",
+          "basis": "account",
+          "comparison": true,
+          "cue": 664,
+          "note": [
+            "The author describes Canva work while Codex and Claude run. That is concurrent software work. The one manual window correction does not establish sustained shared control.",
+            "作者称 Codex 和 Claude 仍在处理任务时，转去 Canva 做标志。后台并行和一次手动挪窗，还不足以证明持续共控。"
+          ]
+        },
+        {
+          "id": "SD-103",
+          "basis": "account",
+          "note": [
+            "The reporter says using either the keyboard or the mouse interrupted Skydive. The request for independent input devices gives no evidence of overlapping control or when the assistant resumed.",
+            "作者说自己一用键盘或鼠标，助手就中断。独立键鼠是他提出的需求，记录里没有双方持续操作或助手恢复的时点。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-891",
+          "basis": "account",
+          "note": [
+            "During an Orca handoff the host was asked to stop using the computer for a few seconds during a save. The result went back to Orca. Concurrent input remains unverified.",
+            "Orca 派发任务后，主播在保存环节被要求暂停操作几秒，结果随后传回 Orca。这里出现了让出控制的请求，未证实双方同时输入。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-414",
+          "basis": "screen",
+          "note": [
+            "A drawn Japanese word chain grows from a camera at 0:02 to an eggplant and watermelon at 0:46. The players take turns. Overlapping input is unverified.",
+            "0:02 画的是相机，0:46 已接到茄子和西瓜。日语词尾接龙是轮流出手，未展示双方同时落笔。"
+          ],
+          "comparison": true,
+          "cue": 2
+        },
+        {
+          "id": "SD-419",
+          "basis": "screen",
+          "note": [
+            "At 0:40 the headset shows ornaments positioned through a shared scene. The layered click mapping does not establish that the wearer and Skydive placed objects at the same time.",
+            "0:40 头显里的树上出现挂饰。点击坐标与图层共同决定摆放位置，无法据此确认佩戴者和助手同时在放挂饰。"
+          ],
+          "comparison": true,
+          "cue": 40
+        },
+        {
+          "id": "SD-1066",
+          "basis": "account",
+          "note": [
+            "The StarCraft player describes coaching as the cursor struggled to keep up with scrolling. The post does not show who controlled each input or a final result.",
+            "星际争霸玩家说自己在一旁指导，助手的光标跟不上卷屏。没看到双方各自控制哪一路输入，最终胜负也不清楚。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-478",
+          "basis": "account",
+          "note": [
+            "The user dictated a reply while a terminal result was passed to Codex. The author says they never touched the keyboard. Overlap between apps does not establish two operators.",
+            "作者一边口述回信，一边让助手把终端结果交给 Codex，还说明自己全程没碰键盘。应用并行不足以证明双方同时操作。"
+          ],
+          "comparison": true
+        }
+      ]
+    },
+    "change": {
+      "label": [
+        "Mid-task redirection",
+        "动态任务切换"
+      ],
+      "rule": [
+        "Before the original operation ends, a person changes the destination, the pace or the stop condition. Look for a changed action afterward. Merely requesting a revision leaves the result open.",
+        "原操作还没结束，人就改变目标、节奏或停止条件。要能指出助手随后哪一步变了。只听见要求修改，还不能确认改动发生。"
+      ],
+      "probe": [
+        "Interrupt at a visible checkpoint. Check whether the old action stops, the new goal is met and any still-valid constraints survive. Record what was already sent or saved.",
+        "在一个看得见的操作节点插话。分别检查旧动作有没有停止、新目标有没有落实、仍然有效的要求有没有保留，以及当时已经发出或保存了什么。"
+      ],
+      "finding": [
+        "Compare Gmail and X. In one case the Undo button was still available. In the other, the first version had already gone public. A later correction cannot undo that exposure.",
+        "对照 Gmail 和 X。前者赶上了撤销窗口，后者的首版已经公开。事后能再改，不代表最初的操作被成功阻止。"
+      ],
+      "entries": [
+        {
+          "id": "SD-1077",
+          "basis": "screen",
+          "cue": 97,
+          "note": [
+            "Gmail still offers Undo after Send. The author reports calling for it twice. At 1:44 the app confirms the undo. At 1:50 the draft is back. Once that window closes the same instruction may be too late.",
+            "点完发送还有一小段撤销时间。作者说自己连喊两声。1:44 Gmail 确认已撤销，1:50 草稿重新出现。错过这个窗口，再来同一句指令就可能晚了。"
+          ]
+        },
+        {
+          "id": "SD-696",
+          "basis": "screen",
+          "note": [
+            "At 1:08 Bosa notices her post is live. Her X cut shows Edit post at 1:15 and $NVDA in the box at 1:24. The first two public versions are 19 seconds apart. The record supports an edit, with no confirmed deletion.",
+            "1:08 主持人发现帖子已经发出。她的 X 短片在 1:15 显示编辑框，1:24 加入了股票代码。公开历史里的前两版相隔 19 秒。可核实的是编辑，无法确认曾删帖。"
+          ],
+          "cue": 63
+        },
+        {
+          "id": "SD-986",
+          "basis": "frames",
+          "note": [
+            "At 5:39 Lipsky raises the threshold while comments are scrolling. At 6:07 he asks to go back. The comment circled at 5:41 is back at 6:20. No removal is shown.",
+            "5:39 滚动筛查时提高门槛，6:07 又要求回看第一条。5:41 圈出的留言在 6:20 重新出现，未见删除。"
+          ],
+          "cue": 339
+        },
+        {
+          "id": "SD-228",
+          "basis": "screen",
+          "cue": 78,
+          "note": [
+            "In simulation the gripper already holds red. At 1:18 the request changes to yellow, at 1:23 red goes back, and at 1:43 yellow is on top.",
+            "仿真夹爪已经夹着红块。1:18 改要黄色，1:23 放回红块，1:43 黄色出现在塔顶。"
+          ]
+        },
+        {
+          "id": "SD-523",
+          "basis": "frames",
+          "note": [
+            "While Skydive was checking videos, Herk added a rule at 14:04. Every day had to end with a finished project. At 15:08 the new plan starts with a quiz page and a playable game. The course was still a draft.",
+            "助手还在筛视频，14:04 Herk 追加要求，每天都要做出一件作品。15:08 的新版计划头两天已改成做测验页和小游戏。课程仍是草案。"
+          ],
+          "cue": 844
+        },
+        {
+          "id": "SD-985",
+          "basis": "frames",
+          "note": [
+            "Lipsky drops the attachment request. At 4:24 the subject promises the report later, but the selected body still says the report is attached. The revision is incomplete at this frame.",
+            "找不到报告，作者取消附件要求。4:24 草稿主题已改为稍后补发，选中的旧正文仍在说报告就在这封信里。这一刻只改了一半。"
+          ],
+          "cue": 243
+        },
+        {
+          "id": "SD-121",
+          "basis": "account",
+          "note": [
+            "While Skydive was drafting the Discord request, the author asked it to add text and reports that it did. He corrected the name himself and separately authorized sending the ZIP. The screenshots use sample data.",
+            "Discord 请求还在起草，作者临时要求补一句，称助手当场改了。他亲自改好姓名，再批准发送教材压缩包。配图用样例数据重做。"
+          ]
+        },
+        {
+          "id": "SD-700",
+          "basis": "account",
+          "note": [
+            "The CES invitation search starts in the wrong inbox. The reporter corrects it without pausing. The next app is Chrome with work Gmail. Coverage of the resulting list is uncertain.",
+            "筛 CES 邀请时打开了错误的收件箱。记者没按暂停就纠正，接着切到 Chrome 的工作 Gmail。清单是否齐全仍不清楚。"
+          ]
+        },
+        {
+          "id": "SD-887",
+          "basis": "account",
+          "note": [
+            "An employee-training video is about to export too soon. The creator interrupts, requires a full listen and reports corrected narration before export. The editor initiated the check.",
+            "员工培训片还没听完就要导出。制作者叫停，要求全片核听，随后改词、重做旁白再导出。发现问题的是人。"
+          ]
+        },
+        {
+          "id": "SD-889",
+          "basis": "account",
+          "note": [
+            "While the article scrolls, the writer stops it and redirects the assistant to a correction in Gmail. The change reached WordPress. The writer reports it published without another check.",
+            "报道还在滚动，作者喊停，改去 Gmail 核对勘误。改动写入 WordPress，作者说没再确认就发布了。"
+          ]
+        },
+        {
+          "id": "SD-1026",
+          "basis": "account",
+          "note": [
+            "While preparing an RFP response, the operator reviews the demo video, adds requirements and checks displayed data. The operator reports sending a revised response, with no client verdict.",
+            "准备客户征求建议书的答复时，经办人边看演示视频边追加要求并核对数据。本人称修订后已发给潜在客户，未披露客户结论。"
+          ]
+        },
+        {
+          "id": "SD-445",
+          "basis": "account",
+          "cue": 2,
+          "note": [
+            "While Claude reviews two PDFs, the user adds a WhatsApp reply for a partner. The writer describes authorizing the send. The clip shows the apps, not the entire exchange.",
+            "Claude 还在审两份 PDF，用户又追加给合伙人回 WhatsApp 的要求。作者说自己随后授权发送，片中只能看到应用窗口。"
+          ]
+        },
+        {
+          "id": "SD-1019",
+          "basis": "account",
+          "note": [
+            "The person supervising a code change adds a test requirement before team handoff. The author reports checking the work and handing it over. Deployment is outside this account.",
+            "改代码的过程中，负责人临时要求先测再交给团队。作者说自己验看后交接，未上线。"
+          ]
+        },
+        {
+          "id": "SD-994",
+          "basis": "screen",
+          "cue": 60,
+          "note": [
+            "The assistant acknowledges the stop on a company form. A calendar appears at 1:24. The lawyer uses a fictional client and the recording shows neither a filing nor a sent invitation.",
+            "公司登记表还没提交，助手已回应叫停。1:24 转到日历。律师用的是虚构客户，没看到提交登记或发出邀请。"
+          ]
+        },
+        {
+          "id": "SD-1052",
+          "basis": "account",
+          "note": [
+            "The user changes “up” to “center” during window movement. They report a centered result. The slower retry is a separate attempt.",
+            "窗口还在上移，用户改口放到正中央。作者说这一次居中了，当晚复试变慢是另一次尝试。"
+          ]
+        },
+        {
+          "id": "SD-1016",
+          "basis": "account",
+          "cue": 76,
+          "note": [
+            "At 1:16 the speaker revises a paddle budget mid-sentence. The subsequent shopping and note-taking are visible. The account does not verify every price.",
+            "1:16 说到一半改了球拍预算。接下来能看到选店、看商品和写笔记，未逐一核对价格。"
+          ]
+        },
+        {
+          "id": "SD-1005",
+          "basis": "account",
+          "cue": 53,
+          "note": [
+            "The editor shortens the target duration and later calls off a render in progress. The author reports cancellation. The visible queue alone cannot prove the exact cut length.",
+            "剪辑者缩短目标片长，第二次渲染时又喊停。作者说导出取消了。仅凭画面上的队列，不能核实最终片长。"
+          ]
+        },
+        {
+          "id": "SD-908",
+          "basis": "account",
+          "note": [
+            "After two interruptions the task changes from looking for subtitles to having Codex burn them in. Delivery is reported only after two manual approvals.",
+            "两次打断后，任务从找字幕转成交给 Codex 压字幕。作者说经过两次手动授权才收到文件。"
+          ]
+        },
+        {
+          "id": "SD-914",
+          "basis": "account",
+          "note": [
+            "While a video is being edited the creator asks to reposition a screenshot, then corrects a subtitle from an earlier scene. The authors report both changes.",
+            "视频还在剪，作者临时要求把截图挪位，又纠正前面场景的字幕。两处改动都来自作者复盘。"
+          ]
+        },
+        {
+          "id": "SD-1050",
+          "basis": "account",
+          "note": [
+            "The budget sheet reportedly followed changes of mind in mid-sentence. The writer gives no before-and-after cell values.",
+            "作者说，预算表会跟着半句话里的改口一起变。没有提供单元格修改前后的值。"
+          ]
+        },
+        {
+          "id": "SD-1057",
+          "basis": "account",
+          "note": [
+            "At 15:40 the guest recalls asking the assistant to slow down and says it did. The recording contains the retelling. It does not time the software.",
+            "15:40 嘉宾回忆自己要求慢一些，助手照做了。录到的是复述，无法测量软件的实际速度。"
+          ]
+        },
+        {
+          "id": "SD-1048",
+          "basis": "account",
+          "cue": 176,
+          "note": [
+            "During the booking flow the traveler corrects a one-way search to a round trip. The creator’s short identifies the stop at passenger details. No payment followed.",
+            "订票流程里把单程纠正成往返。作者的短片说明写明，最后停在乘客信息页，没有付款。"
+          ]
+        },
+        {
+          "id": "SD-1049",
+          "basis": "account",
+          "cue": 229,
+          "note": [
+            "During the layout the creator redirects placement of the hat. The timing comes from the chapter and the outcome from the creator’s companion short.",
+            "排版过程中临时调整帽子的位置。时间来自长片章节，改动结果来自作者自己的短片说明。"
+          ]
+        },
+        {
+          "id": "SD-1053",
+          "basis": "account",
+          "note": [
+            "The reply field is ready. A spoken wait delays the text until the author supplies the rest. This is a short interruption with an explicit restart.",
+            "回复框已就绪。用户先口头要求等一下，等自己补完内容才输入。这次暂停很短，恢复时人又说了话。"
+          ]
+        },
+        {
+          "id": "SD-256",
+          "basis": "account",
+          "cue": 16,
+          "note": [
+            "The creator says the guitar switched style while a song was still playing. The claim concerns the switch, not fidelity to a guitarist.",
+            "作者说歌还没弹完就要求换风格，助手接着弹。能支持中途切换，模仿得多像没有评分。"
+          ]
+        },
+        {
+          "id": "SD-521",
+          "basis": "account",
+          "note": [
+            "In the live segment the host first asks for YouTube at 19:09, changes to the programme site at 19:35 and asks for episode 500 at 19:49. The hosts confirm finding it.",
+            "现场先在 19:09 要 YouTube，19:35 改去节目官网，19:49 指定第 500 期。主持人确认找到了。"
+          ]
+        },
+        {
+          "id": "SD-015",
+          "basis": "account",
+          "note": [
+            "While Skydive was drawing, the author asked for a larger frame in a different color. He says both changes took effect. A later request for another source diagram failed.",
+            "说明图还在画，作者要求把框改色、放大。他说两项都改了，后来另找一张官方图没找到。"
+          ],
+          "cue": 133
+        },
+        {
+          "id": "SD-027",
+          "basis": "account",
+          "note": [
+            "After a few slow notes and a pause, Peter asked for a faster tempo. The host reports a rapid run of notes followed. He gives no tempo measurement.",
+            "弹了几声慢音又停顿后，Peter 在曲子中途要求加速。主持人说接着响起一串快音，没测前后节拍。"
+          ],
+          "cue": 20
+        },
+        {
+          "id": "SD-124",
+          "basis": "account",
+          "note": [
+            "Skydive was checking a hint when the player told it to start over. It clicked New Puzzle and later marked excluded cells on request. The account does not say whether it avoided hints afterward.",
+            "助手正看提示，玩家打断它，要求换题。作者说助手点了新题，接着又按要求给排除格打叉。后续是否一直没看提示，帖子没说。"
+          ]
+        },
+        {
+          "id": "SD-240",
+          "basis": "account",
+          "note": [
+            "The presenter asked for a night screening partway through a poster. The catalog records a crescent and white letters by 2:39. The original interruption has no verified timestamp.",
+            "海报做到一半，作者改要夜场和弯月。按库内原有画面记录，2:39 已有月牙和白字。改口发生的准确时刻没有核实。"
+          ],
+          "cue": 159
+        },
+        {
+          "id": "SD-248",
+          "basis": "account",
+          "note": [
+            "While planning CES, the presenter passed on KPMG and asked to add AI ROI. At 5:45 AI ROI appears under January 6 with a scheduling conflict and a ticket check still open. The 8× edit hides response time.",
+            "CES 行程还在排，晓辉博士说不看毕马威了，转而要求加上 AI ROI。5:45 看板的 1 月 6 日栏已有 AI ROI，仍标注时间冲突、票种待核。八倍速剪辑无法计时。"
+          ],
+          "cue": 330
+        },
+        {
+          "id": "SD-299",
+          "basis": "account",
+          "note": [
+            "Dikmen started asking for white, then switched to red mid-sentence. The Ferrari is yellow at 4:41 and red at 4:44. Parts of the video are sped up, so the gap cannot measure response time.",
+            "作者本想把车改成白色，话说到一半又改口要红色。4:41 法拉利还是黄色，4:44 已变红。原片部分加速，不能用这三秒算响应时间。"
+          ],
+          "cue": 276
+        },
+        {
+          "id": "SD-382",
+          "basis": "account",
+          "note": [
+            "Midway through the Claude widget request, Sharma switched to checking for an update in the App Store. At 20:44 he said the app was current. He repeated the widget request at 21:02. No finished widget is confirmed. Timing follows the catalog’s earlier review.",
+            "向 Claude 提小组件需求时，Sharma 临时改去 App Store 查更新。20:44 他说已更新，21:02 又重提小组件需求。没确认小组件做成了。细节时码沿用库内记录。"
+          ],
+          "cue": 1221
+        },
+        {
+          "id": "SD-384",
+          "basis": "account",
+          "note": [
+            "While checking fares, Sharma corrected the destination from Oakland to San Francisco at 28:46 and accepted the change at 28:56. No purchase was shown. Timing follows the catalog’s earlier review.",
+            "查票过程中，Sharma 在 28:46 把目的地从奥克兰（Oakland）纠正为旧金山，28:56 认可了调整。没有购票凭证。细节时码沿用库内记录。"
+          ],
+          "cue": 1726
+        },
+        {
+          "id": "SD-472",
+          "basis": "account",
+          "note": [
+            "The user asked about Skydive’s time limit during bookkeeping. The assistant opened and closed its website, then resumed the accounts. The post gives no answer about the limit.",
+            "用户在做账途中问 Skydive 有无时间限制。助手默默打开官网又关掉，随后回去做账。作者没说是否查到了时限。"
+          ]
+        },
+        {
+          "id": "SD-502",
+          "basis": "account",
+          "note": [
+            "The forum search was getting nowhere. The user suggested asking Astra. Skydive opened ChatGPT, selected Astra’s highest setting and asked the question. The post gives no answer.",
+            "翻帖还没查到答案，用户提议问 Astra。助手随即打开 ChatGPT，把 Astra 调到最高档并提问。原帖没交代答复。"
+          ]
+        },
+        {
+          "id": "SD-513",
+          "basis": "account",
+          "note": [
+            "The presenter changed the requested color to orange while making Google Slides and reports an immediate revision. Some waiting was cut, so timing is uncertain.",
+            "制作 Google 幻灯片时，演示者临时改口要橙色，称助手当场改了。视频剪掉了部分等待过程，无法计时。"
+          ]
+        },
+        {
+          "id": "SD-538",
+          "basis": "account",
+          "note": [
+            "With a Japanese conversation already being translated, Finn asks for a word count per speaker at 5:29. At 5:59 he says translation and counts are both updating. Neither was checked for accuracy.",
+            "日语对话已经在翻译，5:29 Finn 要求再给两人分别计词。5:59 他说翻译和计数都在更新。两项准确度都未核验。"
+          ],
+          "cue": 329
+        },
+        {
+          "id": "SD-587",
+          "basis": "account",
+          "note": [
+            "While checking the published post, the blogger switched from asking for a slow scroll to one photo at a time. He reports that the page then advanced photo by photo. The timing of each stop is unknown.",
+            "发文后检查页面，作者先让助手慢慢往下滚，随后改成按图片滚动。他说之后能一张张往下看了。每次停在哪一刻没有记录。"
+          ]
+        },
+        {
+          "id": "SD-589",
+          "basis": "account",
+          "note": [
+            "The catalog cites Mike’s description of replacing the unfinished slides with a web page while keeping the chart. The 4:36 chapter opens the demo. The original was unavailable for this review.",
+            "据库内保存的作者简介，Mike 叫停未完成的幻灯片，改做网页并保留折线图。4:36 是实操章首。本轮没能重新打开原页。"
+          ],
+          "cue": 276
+        },
+        {
+          "id": "SD-591",
+          "basis": "account",
+          "note": [
+            "As Skydive started the presentation, Sato asked it to wait and use Keynote. He says it closed Pages and switched apps. The 2:47 still shows the revised cover, after the interruption.",
+            "助手刚要动手做资料，佐藤叫停，改用 Keynote。他说助手关掉 Pages 后换了应用。2:47 的配图是后来改好的蓝底云朵封面。"
+          ],
+          "cue": 167
+        },
+        {
+          "id": "SD-652",
+          "basis": "account",
+          "note": [
+            "At 3:31 the creator marks a spoken interruption while drawing a cat. He reports that Skydive made changes and resumed drawing, including a pharaoh mask. The five edits were not checked individually.",
+            "作者把 3:31 标为画猫途中语音喊停。他说助手改完又接着画，还给猫加了法老面具。五处改动没有逐项核对。"
+          ],
+          "cue": 211
+        },
+        {
+          "id": "SD-703",
+          "basis": "account",
+          "note": [
+            "Ulanoff stopped the Photoshop sketch mid-drawing and asked for a funnier cartoon. He says Skydive erased the sketch, switched to Firefly and revised its prompt for a second version. His verdict on that version is missing.",
+            "厨房漫画还在画，记者叫停，改要更有趣的一版。他说助手删掉 Photoshop 草图，转到 Firefly，改了提示词又生成一版。记者没说是否满意。"
+          ]
+        },
+        {
+          "id": "SD-710",
+          "basis": "account",
+          "note": [
+            "As Skydive filled the basket, Manami asked it to tick off each Alexa item. At the fridge she added half a cabbage. She reports seeing the list update and one half-cabbage pack in the basket. Checkout is unconfirmed.",
+            "加购还在继续，Manami 临时要求逐项勾掉 Alexa 清单，又在冰箱前追加半颗卷心菜。她说清单随之更新，购物车里多了一份半颗装。未确认结账。"
+          ]
+        },
+        {
+          "id": "SD-752",
+          "basis": "account",
+          "note": [
+            "While Skydive copied views and click-through rate into Numbers, the creator asked for average view duration too. They report a slight delay before it was added. The value remains unverified.",
+            "把播放量和点击率抄进 Numbers 时，作者临时追加平均观看时长。作者说助手稍有迟疑，随后补上了这一项。数值未核实。"
+          ]
+        },
+        {
+          "id": "SD-754",
+          "basis": "account",
+          "note": [
+            "During a CapCut edit, Hirosuke changed his mind about the heading color. His 11:54 chapter compares the subheading background before and after the change. The spoken correction is untimed.",
+            "CapCut 正在加标题，ひろすけ 临时想换颜色。作者在 11:54 对比小标题底色修改前后，没标明开口改色的时间。"
+          ],
+          "cue": 714
+        },
+        {
+          "id": "SD-818",
+          "basis": "account",
+          "note": [
+            "At 4:54 Theo asks for a GitHub check against a video outline. At 5:05 he changes his mind and asks for a portrait. He reacts to it at 5:21 and requests a dog. The transcript gives no result for the GitHub check.",
+            "4:54 Theo 让助手对照 GitHub 检查视频提纲，5:05 改口要自画像。5:21 他看过后又要画狗。转写中没听到检查提纲的结果。"
+          ],
+          "cue": 305
+        },
+        {
+          "id": "SD-909",
+          "basis": "account",
+          "note": [
+            "The author switched from TickTick to Apple Notes mid-sentence, still asking for posts with over 100 likes. Two summaries and links went into a new note. No check of the like counts was shown.",
+            "作者说到一半把滴答清单改成苹果备忘录，仍要求只存点赞过百的帖子。新备忘录里记下两条摘要和链接，未逐条核实点赞数。"
+          ]
+        },
+        {
+          "id": "SD-960",
+          "basis": "frames",
+          "note": [
+            "Roberts asks for onboarding feedback, then requests a map mid-review. The sign-up screen is still open at 4:14. By 4:45 the diagram also contains the original feedback.",
+            "原本只要注册体验建议，走查中又要求画图。4:14 仍在注册页，4:45 流程图里也保留了先前要的建议。"
+          ],
+          "cue": 253
+        },
+        {
+          "id": "SD-989",
+          "basis": "account",
+          "note": [
+            "A request to open matching job listings became a shortlist of three, with an added preference for IT. All three picks involved tech. The effect on ranking is unclear.",
+            "原先只要分标签打开合适的岗位，途中改为选三项并补充偏好 IT。最终选出三个技术相关岗位，无法确认偏好怎样影响排名。"
+          ]
+        },
+        {
+          "id": "SD-1072",
+          "basis": "account",
+          "note": [
+            "Mike K. reports switching a sales chart to bars while the line chart was being drawn. Numbers opened the chart type menu. The source was indexed by a contributor and could not be reopened in this review.",
+            "据贡献者收录的 Mike K. 自述，折线图还在画，作者改要柱状图，助手打开 Numbers 的图表类型菜单换图。本轮没能重新打开原页。"
+          ]
+        },
+        {
+          "id": "SD-1080",
+          "basis": "screen",
+          "comparison": true,
+          "cue": 16,
+          "note": [
+            "The overlay narrows the search to luxury stays. The host describes what one could say to add a budget. The clip does not establish that the change was requested and applied.",
+            "浮层显示助手在筛高档住宿。作者举了可以临时补充预算的例子，画面没有证实真的说过并应用了预算。"
+          ]
+        },
+        {
+          "id": "SD-1056",
+          "basis": "account",
+          "comparison": true,
+          "cue": 62,
+          "note": [
+            "The user corrects the target twice. The first clarification still picks the wrong window, and the final placement is undocumented. Compare the centered Chrome window.",
+            "同样是移窗，这次用户连续纠正两次。第一次仍选错，第二次后的落点未交代。可以和 Chrome 居中的实测对照。"
+          ]
+        },
+        {
+          "id": "SD-892",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "The host changes the stop rule at 5:20 and reports that four images were saved. Another stop at 8:30 makes it hard to attribute the actual stop to the first correction.",
+            "5:20 改成存完这组就停，作者称四张图存好了。8:30 又叫停过一次，很难确定是哪次指令真正起效。"
+          ]
+        },
+        {
+          "id": "SD-066",
+          "basis": "account",
+          "note": [
+            "At the search results the tester pressed Esc twice, before any of five articles opened. A screenshot three seconds later showed the same page with the controls gone. This tests the stop shortcut.",
+            "搜索结果已经出现，五篇文章还没打开，作者连按两次 Esc。三秒后的截图仍是原页，停止按钮和状态提示都消失了。这里测的是快捷键。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-270",
+          "basis": "account",
+          "note": [
+            "While attaching receipts, the employee asked to include the amount in both filenames. The new claim was pending approval at 4:18. The final filenames remain unverified.",
+            "飞书报销传附件时，申请人临时要求把金额写进发票和付款截图的文件名。4:18 新单已进入审批，两个文件的最终名称还没核实。"
+          ],
+          "comparison": true,
+          "cue": 126
+        },
+        {
+          "id": "SD-332",
+          "basis": "account",
+          "note": [
+            "The player called for a specific line in Lae’zel’s dialogue. Skydive replied that it had already picked the first option before hearing the request. The reconstruction gives no timing or evidence of a reversal.",
+            "玩家在莱埃泽尔的对话里点名要选一句话。助手回答，听到时已经选了第一项。重建记录里没有撤回动作，也无法算出晚了多久。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-509",
+          "basis": "frames",
+          "note": [
+            "While Tiny City was being built, Herk picked a pixel-style street at 9:35. At 9:41 the build thread records that choice and says the current art will stay for now. Final adoption is unverified.",
+            "建城游戏还在开发，9:35 Herk 选中像素风街景。9:41 开发对话已收到这个选择，回复说暂时保留现有画风。未证实最终采用。"
+          ],
+          "comparison": true,
+          "cue": 575
+        },
+        {
+          "id": "SD-511",
+          "basis": "account",
+          "note": [
+            "Herk asks for faster testing at 17:25 and clarifies at 17:29. At 17:36 he reports that the game is fast-forwarding. The assistant’s own testing speed is unmeasured.",
+            "17:25 Herk 催快一点，17:29 说明要加快测试。17:36 他说快进的是游戏。助手试功能的速度有没有变，无法测量。"
+          ],
+          "comparison": true,
+          "cue": 1045
+        },
+        {
+          "id": "SD-539",
+          "basis": "frames",
+          "note": [
+            "At 14:25 Finn says to leave the feedback unsent. At 14:47 he says he will stop. By 15:01 a message and reply appear above the empty input box. Who submitted it and when remain unclear.",
+            "14:25 Finn 要求把反馈留在输入框，先别发。14:47 他说要叫停。15:01 空白输入框上方已有消息和回复。无法确认谁在何时提交。"
+          ],
+          "comparison": true,
+          "cue": 865
+        },
+        {
+          "id": "SD-572",
+          "basis": "account",
+          "note": [
+            "While Muse was generating footage, Kinu added requests for a screen recording and a GIF. The third task drew no response. Kinu did not identify which request failed or what was saved.",
+            "Muse 还在生成素材，Kinu 又要求录屏和制作 GIF。作者说第三件事没得到回应，没有指明是哪一件，也没说存下了哪些文件。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-813",
+          "basis": "account",
+          "note": [
+            "Merritt says Skydive selected a Discord DM while he was still speaking. When he named the show channel, it switched there and wrote the message. He was finishing the same request.",
+            "Merritt 说，话还没讲完助手就选中了 Discord 私信。他接着说出节目频道名，助手转到频道写消息。这是同一句话里补全目的地。"
+          ],
+          "comparison": true,
+          "cue": 446
+        },
+        {
+          "id": "SD-840",
+          "basis": "log",
+          "note": [
+            "In simulation run 77, a script replaced red and blue with yellow and green during the first move. The client cancelled the original action. Both new pads registered contact. The client received no microphone input.",
+            "仿真种子 77 中，脚本在第一步途中把红、蓝改为黄、绿。客户端取消原动作，两枚新指定的按键都留下接触记录。全程没有语音输入。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-912",
+          "basis": "account",
+          "note": [
+            "The player forbids hints after noticing one. He then sees repeated attempts without a camera change. He does not verify whether hints stayed off.",
+            "玩家看到助手点了提示，便要求接下来禁用。随后助手反复试错，没换视角。无法确认后续是否真的停用了提示。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-964",
+          "basis": "account",
+          "note": [
+            "The last new piano note sounds about seven seconds after the stop request, according to the author. Speech was dubbed and the connection was slow. When Skydive heard the request remains unclear.",
+            "据作者回忆，说完停奏后约七秒才响起最后一个新音。声音是后配的，现场还有连接慢的提示，无法确认助手在何时收到了叫停指令。"
+          ],
+          "comparison": true,
+          "cue": 143
+        },
+        {
+          "id": "SD-988",
+          "basis": "frames",
+          "note": [
+            "Lipsky rejects the first portrait at 10:24. A different portrait is open by 10:51. The first selection had already been presented, so a follow-up request also explains the switch.",
+            "10:24 Lipsky 否决第一张肖像，10:51 已换成另一张。改口时第一张已经给出，普通的下一轮请求也能解释这次换图。"
+          ],
+          "comparison": true,
+          "cue": 624
+        }
+      ]
+    },
+    "memory": {
+      "label": [
+        "Delayed conditions",
+        "长时间条件记忆"
+      ],
+      "rule": [
+        "Set a specific rule at least 30 minutes before the cue. Require intervening work, no reminder and evidence of a second trigger. A long session alone tells us little about a particular rule.",
+        "按半小时来查。提前至少 30 分钟约好一个具体条件，中间做别的事，没人重申，后来再次出现信号时仍按约定动作。"
+      ],
+      "probe": [
+        "Record the first instruction and its first use, preserve the intervening audio, and timestamp a later cue and result. Include a similar cue from another speaker as a control.",
+        "记下第一次约定和首次触发，保留中间原声，标出半小时后信号和响应的时间。再让另一个人说相近的话，检查会不会认错人。"
+      ],
+      "finding": [
+        "The best-known clip claims a 13-minute gap and is edited. Remembering a file after someone asks again tests a different behavior.",
+        "口头禅演示的作者说间隔 13 分钟，片段有剪辑。几小时后再问一次就能找回文档，也没有检验能否等条件自行触发。"
+      ],
+      "entries": [
+        {
+          "id": "SD-001",
+          "basis": "account",
+          "comparison": true,
+          "cue": 30,
+          "note": [
+            "At 0:11 it tags the wrong speaker. The edit jumps forward 13 minutes at 0:30. The host reports another trigger after a game. The gap is shorter than 30 minutes and the intervening audio is missing.",
+            "0:11 先标错人，0:30 剪辑跳到 13 分钟后。主持人说玩过游戏后又触发了。间隔不足半小时，中间的原声也不完整。"
+          ]
+        },
+        {
+          "id": "SD-1051",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "The date carries across several rows, but how long did it stay active? The hour spent entering expenses cannot answer that question.",
+            "连续几行都沿用了同一日期。作者整个记账过程约一小时，没说这条日期约定本身持续了几分钟。"
+          ]
+        },
+        {
+          "id": "SD-476",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "After about an hour, smart-light and TV commands reportedly start getting mixed up. The elapsed time concerns the session, with no later replay of a single standing rule.",
+            "据作者说，约一小时后灯光与电视指令开始混淆。这是一段会话的时长，没有一条条件在一小时后再次触发的记录。"
+          ]
+        },
+        {
+          "id": "SD-461",
+          "basis": "account",
+          "comparison": true,
+          "cue": 504,
+          "note": [
+            "A sports table at 2:37 returns at 8:24 after a game and a design lesson. The chapter list does not establish the absence of another prompt.",
+            "2:37 的联赛表在 8:24 又出现了，中间玩过游戏、讲过设计。作者的章节表没法排除再次提示。"
+          ]
+        },
+        {
+          "id": "SD-452",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "An app-launch preference reportedly survives within a session and disappears in a new one. That tests the session boundary. No timed trigger was logged.",
+            "作者说同一会话会沿用 Raycast，新会话却忘了。这能观察跨会话差异，没有一条带时间的延迟触发记录。"
+          ]
+        },
+        {
+          "id": "SD-338",
+          "basis": "account",
+          "note": [
+            "Hylak says that asking for the other document brought back a file from hours earlier. He asked for it again. There was no standing rule tested by a second cue.",
+            "Hylak 说，几小时后只提「之前那份文档」，文件就被调回来了。这次人又开口要了文件，没测过同一条件能否再次自动触发。"
+          ],
+          "comparison": true
+        }
+      ]
+    },
+    "predict": {
+      "label": [
+        "Predictive actions",
+        "预测性操作"
+      ],
+      "rule": [
+        "For a strict test, the cursor must move toward a future position while the target is still in motion. Look for arrival before the target. A hit or a short delay alone leaves prediction unresolved.",
+        "严格按提前移动来查。目标还在运动时，光标先朝未来的位置移动，并且早于目标到达。只看到命中或反应快，还不足以断定预判。"
+      ],
+      "probe": [
+        "Log object and pointer coordinates on the same clock. Vary speed and sometimes reverse direction. Compare the cursor lead with an ordinary follow-the-target baseline.",
+        "用同一时钟记录目标和指针坐标，随机变速，偶尔反向。把提前到位的时间和普通跟随策略作比较。"
+      ],
+      "finding": [
+        "Rerouting a plane before two paths cross is suggestive. Establishing a cursor lead takes a trace showing when both the pointer and the moving target reached the same location.",
+        "飞机航线相交前就改道，接近预判。要证明光标提前到位，还得在同一时间轴上记录指针和移动目标各自何时经过同一位置。"
+      ],
+      "entries": [
+        {
+          "id": "SD-1047",
+          "basis": "screen",
+          "comparison": true,
+          "cue": 18,
+          "note": [
+            "At 0:18 two routes cross ahead of a red jet. By 0:20 the route has changed and the jet turns. This is advance route planning in a game. It never shows the pointer waiting at a future position.",
+            "0:18 红飞机前方两条航线相交，0:20 改线，飞机随即转弯。可以看见提前改路线，没看到光标先到未来位置等飞机。"
+          ]
+        },
+        {
+          "id": "SD-679",
+          "basis": "account",
+          "comparison": true,
+          "cue": 285,
+          "note": [
+            "The presenter reports beating his score on moving targets. The chapter gives no continuous cursor trace to distinguish following from leading.",
+            "作者说移动目标测试超过了自己的分数。这一章没有可供对齐的连续指针轨迹，分不出是紧跟还是提前到了。"
+          ]
+        },
+        {
+          "id": "SD-873",
+          "basis": "log",
+          "comparison": true,
+          "cue": 88,
+          "note": [
+            "The simulation pauses between commands. Proposed grasp locations can change before the arm moves. Success on step 329 cannot show that the arm waited ahead of a moving item.",
+            "仿真在指令之间暂停。机械臂还没动，预览抓取的位置就能改。第 329 步成功，仍然无法证明机械臂提前在运动物体前方等候。"
+          ]
+        },
+        {
+          "id": "SD-1081",
+          "basis": "screen",
+          "comparison": true,
+          "cue": 7,
+          "note": [
+            "The rider is told to continue until stopped. The route drifts toward the edge. The edit ends before any final stop can be checked.",
+            "最初让车一直骑到喊停。中途骑到路边。短版结束前没有录到最后是否及时停下。"
+          ]
+        },
+        {
+          "id": "SD-129",
+          "basis": "screen",
+          "comparison": true,
+          "cue": 66,
+          "note": [
+            "The obstacle game keeps moving and the failure counter reaches five. The outcome demonstrates the difficulty. It does not reveal the intended crossing point.",
+            "障碍仍在移动，失败计数已经到 5。这能展示连续操控的难度，无法还原助手打算从哪里提前穿过。"
+          ]
+        },
+        {
+          "id": "SD-460",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "The scorecard reports 34 ms of rhythm error. Without beat and keypress timestamps, even the sign of that error is unclear.",
+            "结算图写着节拍误差 34 毫秒。没有节拍和按键时间戳，甚至分不清是按早了还是按晚了。"
+          ]
+        },
+        {
+          "id": "SD-1060",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "The Tetris player reports movement before finishing the phrase. They had already said “left”. Starting early in speech does not establish anticipation of a moving object.",
+            "玩家说“往左移动”时，最后一个字还没说就开始了。此时左边这个方向已知，提前听懂口令与预测方块落点是两回事。"
+          ]
+        },
+        {
+          "id": "SD-450",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "Gmail sometimes gets a draft before the speaker names Typefully. The workaround is to name the app first. This is an early guess about intent and it can be wrong.",
+            "还没提到 Typefully，助手有时就抢先在 Gmail 开了草稿。用户改成先报应用名。这是对意图的猜测，可能猜错。"
+          ]
+        },
+        {
+          "id": "SD-456",
+          "basis": "account",
+          "note": [
+            "The author reports clicks before Balatro’s button animation finished. There is no trace showing the pointer reaching a moving button’s destination first.",
+            "作者说，Balatro 的按钮动画还没结束就有点击。缺少按钮和指针的同步轨迹，无法判断指针是否先到目标位置。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-565",
+          "basis": "log",
+          "note": [
+            "In the third clip, the hook game cleared two rounds and ended at 1,672 against a target of 2,010. The game uses an arrow key. The log gives scores, with no trace of a pointer arriving ahead of a target.",
+            "第三段连过两关，第三关得 1,672 分，没达到 2,010 分。这里用方向键出钩，逐关分数不能说明光标提前到了目标的未来位置。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1065",
+          "basis": "account",
+          "note": [
+            "Finder opened before the end of the sentence. The speaker had already named both the app and the requested action. There is no moving target or cursor trace.",
+            "话还没说完，Finder 已打开。此时应用名和要做的动作都已经说出。没有运动目标或光标轨迹。"
+          ],
+          "comparison": true
+        }
+      ]
+    },
+    "fusion": {
+      "label": [
+        "Multimodal judgment",
+        "多模态联合判断"
+      ],
+      "rule": [
+        "Which screen location, gesture or speaker made the instruction specific? Look for a decision that depends on two signals together. A soundtrack over a screen recording is weak evidence.",
+        "这句话到底指哪里、哪个动作或哪位说话人？看同一个决定是否同时需要两种信号。录屏里有声音，还不足以说明两者一起参与了判断。"
+      ],
+      "probe": [
+        "Repeat identical words while changing only the gesture or the selected object. Then keep the picture fixed and change the speaker. Record which action changes.",
+        "同一句话配不同手势或不同选区，再固定画面换说话人。分别记录哪一次改变了助手的动作。"
+      ],
+      "finding": [
+        "Watch what “between these two” refers to on an editing timeline. The examples show behavior. They cannot establish how the model combined the input streams.",
+        "注意剪辑时间线上的“这两段中间”具体指哪里。例子能说明助手如何回应，不能据此推断模型内部怎样融合各路输入。"
+      ],
+      "entries": [
+        {
+          "id": "SD-641",
+          "basis": "account",
+          "cue": 0,
+          "note": [
+            "“Between these two” needs the location being indicated on the timeline. The author says the pair of clips was understood. Application of the transition remains unverified.",
+            "只靠“这两段中间”无法定位，还要看人指的是哪一对素材。作者称助手理解了所指的位置，没有确认最终加上转场。"
+          ]
+        },
+        {
+          "id": "SD-403",
+          "basis": "account",
+          "note": [
+            "While an animation played, the developer asked to fix “here.” Skydive opened Blender, then stopped because raising the arm would tear the clothing. The post shows no finished repair.",
+            "播放动画时，开发者只说「改这里」。助手打开 Blender 开始修改，随后说抬手会扯破衣服，停了下来。作者没展示修好的动画。"
+          ]
+        },
+        {
+          "id": "SD-543",
+          "basis": "account",
+          "note": [
+            "An article scrolls away before the speaker finishes referring to it. The reporter says the assistant finds the same item again in the feed and opens it. The source cannot identify how it was remembered.",
+            "人还没说完，指的文章就滚出画面了。记者说助手回到信息流找出同一篇并打开。仅凭报道看不出它保留了哪些画面。"
+          ]
+        },
+        {
+          "id": "SD-801",
+          "basis": "account",
+          "note": [
+            "The speaker asks for the ingredients in “this recipe.” At 0:24 he shows a handwritten page to the camera. By 0:30 the list includes amounts he never dictated. The launch film is edited and shows no completed order.",
+            "演示者要求列出“这份食谱”的配料。0:24 他把手写页举到镜头前，0:30 清单里已列出他没念过的用量。发布片经过剪辑，未展示下单完成。"
+          ],
+          "cue": 24
+        },
+        {
+          "id": "SD-789",
+          "basis": "screen",
+          "cue": 76,
+          "note": [
+            "The camera view has named speakers. Captions appear on different sides in different languages as the discussion continues. This is visible placement. The footage does not isolate which input identified the speakers.",
+            "画面上两位说话人有名字。对话继续时，两侧陆续出现不同语言的字幕。位置对应关系可见，未拆开验证识别说话人靠的是哪路输入。"
+          ]
+        },
+        {
+          "id": "SD-479",
+          "basis": "account",
+          "note": [
+            "A LINE user dictated in Japanese. The user says Skydive typed the reply in English to match the incoming message. No test varied the incoming language while keeping the dictation fixed.",
+            "作者在 LINE 里用日语口述，收到的消息是英语时，助手就用英语输入回复。没有固定口述内容、只换来信语言的对照。"
+          ]
+        },
+        {
+          "id": "SD-827",
+          "basis": "account",
+          "note": [
+            "As X scrolls, Theo asks for the usage post that just went past, a little higher up. He confirms it is back and reads the figures. His later correction about the quota is his own.",
+            "X 信息流滚动时，Theo 让助手找回刚刚划过、位置略靠上的用量帖。他确认找到了，随后读出数字。后来更正额度说法的是主播本人。"
+          ],
+          "cue": 709
+        },
+        {
+          "id": "SD-002",
+          "basis": "screen",
+          "comparison": true,
+          "cue": 17,
+          "note": [
+            "The arrow changes from blue to green with the narration. The creators also supplied a script, so timing alone cannot distinguish live listening from following a prepared sequence.",
+            "箭头跟着旁白从蓝色换成绿色。作者也准备过讲稿，仅靠同步效果分不出是在听现场声音还是按已知顺序标注。"
+          ]
+        },
+        {
+          "id": "SD-790",
+          "basis": "screen",
+          "comparison": true,
+          "cue": 83,
+          "note": [
+            "A game and a soundboard share the screen. The cursor reaches a sound effect. No isolated game cue or audio check establishes that a particular play caused it.",
+            "比赛和音效板同屏，指针移到一个音效上。缺少能对应到这次选择的独立赛场信号，没法确认是哪一球触发的。"
+          ]
+        },
+        {
+          "id": "SD-424",
+          "basis": "screen",
+          "comparison": true,
+          "cue": 5,
+          "note": [
+            "A speaker drawing appears while Daichi beatboxes. A later edited waveform cannot show that each beat changed the drawing live.",
+            "真人表演口技时旁边画出了音响。后面经剪辑的波形不能证明每一拍都在控制画面。"
+          ]
+        },
+        {
+          "id": "SD-1058",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "The speaker says phone audio interrupted a Suno test. The show does not establish whether Skydive distinguished the two sound sources or used the UI to do so.",
+            "作者说，试用 Suno 时手机声音干扰了操作。节目没有证实助手区分了两路音源，也没有证明它结合了界面来判断。"
+          ]
+        },
+        {
+          "id": "SD-1063",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "Three apps reportedly responded to the same voice. This shows competing listeners, with no evidence of a shared decision based on several inputs.",
+            "作者说三个应用同时对自己的声音有反应。这里是多个应用接收到同一信号，没看到根据多路信号共同作出的决定。"
+          ]
+        },
+        {
+          "id": "SD-815",
+          "basis": "account",
+          "comparison": true,
+          "cue": 534,
+          "note": [
+            "The host says retelling a command to a co-host did not trigger it again. There was no controlled change of speaker or visual context.",
+            "主持人说，向搭档复述刚才的口令时，助手没再执行。没有固定画面后更换说话人的对照。"
+          ]
+        },
+        {
+          "id": "SD-844",
+          "basis": "account",
+          "comparison": true,
+          "cue": 116,
+          "note": [
+            "Two speakers describe an unwanted search starting while they were still discussing a photo. We do not know which individual phrase was taken as the command.",
+            "两个人还在商量要修哪张照片，助手已开始找图。无法定位是哪句话被当成指令。"
+          ]
+        },
+        {
+          "id": "SD-1061",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "The writer says side conversation was ignored. No paired example changes only who is speaking. The claim cannot establish voice identification.",
+            "作者说旁边的闲聊没有触发助手。没有只改变说话人的对照，不能据此认定它能识别声纹。"
+          ]
+        },
+        {
+          "id": "SD-301",
+          "basis": "account",
+          "note": [
+            "The parent supplied a photo and the child’s position. The next step missed one image. The post leaves open how the position was specified and whether a live reference was needed.",
+            "家长给出参考照片和孩子在图中的位置，筛选时有一张漏掉了。原文没说位置是怎么输入的，也不清楚是否需要现场指认。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-809",
+          "basis": "account",
+          "note": [
+            "Atsushi says nearby conversation was mistaken for a command and the running task stopped. There is no repeat with a different speaker and the same screen.",
+            "作者说，旁人的闲聊被当成指令，正在执行的任务停了。没有保持画面不变、只换说话人的复测。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-005",
+          "basis": "account",
+          "note": [
+            "Someone else’s voice activated a colleague’s session. The author reports no resulting action that would show how the visible situation affected interpretation.",
+            "作者的声音触发了同事的会话，原帖没说后来具体做了什么。无法判断屏幕环境有没有影响它对声音的理解。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-146",
+          "basis": "screen",
+          "note": [
+            "At 0:13 Alex’s name is circled in the call. The hosts asked for a choice and a reason. The mark alone cannot establish what information the choice depended on.",
+            "0:13 视频通话里 Alex 的名字被圈出。两位主持人要求二选一再解释，仅凭这个圈无法确定判断依赖了哪些信号。"
+          ],
+          "comparison": true,
+          "cue": 13
+        },
+        {
+          "id": "SD-673",
+          "basis": "account",
+          "note": [
+            "A Thai speaker reports pointing an arrow at a finger on camera. He had to repeat some requests. The position, movement and precise instruction are missing.",
+            "泰语使用者说助手给镜头里的手指画了箭头，有些要求需要重复。没说明手指是否移动、箭头跟到哪里或当时的准确口令。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-896",
+          "basis": "account",
+          "note": [
+            "After hearing “back”, the assistant revealed a hidden e-book toolbar before tapping Back. The instruction already identified the control and the page could wait.",
+            "听到“返回”后，助手先点电子书唤出隐藏工具栏，再按返回。口令本身已点明控件，页面也会停下来等下一步。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-901",
+          "basis": "account",
+          "note": [
+            "Harper says side conversations were ignored until they addressed the assistant. Without the exact words, visible context and actions, we cannot isolate which signal mattered.",
+            "Harper 说旁人聊天时助手没动，直接对它说话才有反应。缺少原话、可见情境和具体动作，无法辨明起作用的是哪一种信号。"
+          ],
+          "comparison": true
+        }
+      ]
+    },
+    "intervene": {
+      "label": [
+        "Proactive intervention",
+        "主动干预"
+      ],
+      "rule": [
+        "Look for a concrete sign that the user is struggling or going wrong. Did the assistant intervene without a fresh request for help? Distinguish help with pacing, correction of an actual error and a built-in prompt.",
+        "先找人跟不上或操作有误的具体迹象。用户还没开口求助，助手有没有先采取行动？分清主动调节节奏、拦下实际错误和软件内置提示。"
+      ],
+      "probe": [
+        "In a test workspace, include a harmless wrong selection and a correct one. Preserve the initial instructions, time the warning relative to the mistake and check whether help was requested first.",
+        "在测试环境分别做一次无害的错误选择和一次正确选择。保留最初指令，记录警告相对错误出现的时点，核对人有没有先求助。"
+      ],
+      "finding": [
+        "The paper crane tutorial paused when the learner fell behind. Fixing the assistant’s own layout is a separate case. We have yet to verify an unsolicited warning that prevented a user mistake.",
+        "折纸者落后时，教程停下来等她。另有助手修正自己排版的案例。还没核到用户即将操作失误时，助手先提醒并避免了错误的完整记录。"
+      ],
+      "entries": [
+        {
+          "id": "SD-268",
+          "basis": "account",
+          "cue": 17,
+          "note": [
+            "Ma confirms that the tutorial paused several times when she fell behind. At 0:17 it is paused. This supports help with pacing. The edit does not show an unprompted correction of a wrong fold.",
+            "Annie Ma 确认自己没跟上时，教程多次暂停。0:17 能看到暂停状态。能支持主动调节节奏，没看到助手主动指出哪一折出错。"
+          ]
+        },
+        {
+          "id": "SD-1084",
+          "basis": "screen",
+          "note": [
+            "At 0:16 the dark section is barely legible. At 0:18 it has white text. The author credits Skydive with noticing a side effect of its own edit. There is no warning to a user about a pending mistake.",
+            "0:16 深色区域内文字难辨，0:18 标题和正文变成白色。作者说助手发现并修了自己改色带来的问题。没有看到它在用户即将出错时发出警告。"
+          ],
+          "comparison": true,
+          "cue": 15
+        },
+        {
+          "id": "SD-365",
+          "basis": "account",
+          "note": [
+            "After the initials were enlarged, the A was clipped at 2:50 and back inside the banner at 2:56. The designer credits Skydive with ordering the fix. It caught a problem in its own edit.",
+            "放大 AI 后，2:50 字母 A 超出左边界，2:56 已移回。设计者说修正指令是助手自己下的。它修的是自己的排版，没看到人正在犯错。"
+          ],
+          "comparison": true,
+          "cue": 170
+        },
+        {
+          "id": "SD-251",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "The editor repeatedly says the wrong product name. The writer reports the right spelling appeared each time. The assistant silently substituted a word without warning the speaker.",
+            "编辑把产品名说错了好几次，作者说稿子里每次都写对。它处理了口误，没出声提醒说话的人。"
+          ]
+        },
+        {
+          "id": "SD-575",
+          "basis": "account",
+          "comparison": true,
+          "cue": 649,
+          "note": [
+            "The quote draft includes a prompt to check the fee. The writer does not identify a wrong number or establish how the reminder was triggered.",
+            "报价草稿旁有核对费用的提示。作者没有指出一笔实际填错的金额，也没交代这条提醒怎么触发。"
+          ]
+        },
+        {
+          "id": "SD-904",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "Two possible recipients share a romanized name. Asking for a domain resolves ambiguity. No mistaken send had been initiated by the person.",
+            "两位候选收件人拼音相同，助手请人核对域名。这是在消除歧义，没有看到用户正在发错邮件。"
+          ]
+        },
+        {
+          "id": "SD-443",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "The half-usage pause matches the product’s documented threshold. No evidence ties the prompt to a judgment that the migration was going wrong.",
+            "用量过半时暂停符合产品的内置规则。没有证据表明这是助手发现迁移出错后主动发出的警告。"
+          ]
+        },
+        {
+          "id": "SD-759",
+          "basis": "account",
+          "comparison": true,
+          "note": [
+            "The writer reports a repair to the assistant’s own formatting. A recovery rule may already have been set. No user error was identified.",
+            "作者说助手修复了自己发出的排版问题，事前可能约定过恢复规则。没有发现用户误操作的记录。"
+          ]
+        },
+        {
+          "id": "SD-398",
+          "basis": "account",
+          "comparison": true,
+          "cue": 6,
+          "note": [
+            "A request to repeat an unclear hand sign is a clarification. It does not establish that the person entered a wrong number.",
+            "手势没看清，助手写字请人重比。这是请求澄清，没有证实用户输错了数。"
+          ]
+        },
+        {
+          "id": "SD-1040",
+          "basis": "account",
+          "comparison": true,
+          "cue": 3,
+          "note": [
+            "The typo is highlighted quickly, but the test explicitly asks about the error first. The code and synthetic voice are part of the setup.",
+            "拼写错误很快被框出，不过测试者先用合成语音提问，代码错误也是预设的。"
+          ]
+        },
+        {
+          "id": "SD-959",
+          "basis": "account",
+          "comparison": true,
+          "cue": 119,
+          "note": [
+            "The dark patch on the green screen is identified after the presenter requests a lighting check. The setup shows inspection on request.",
+            "主播先要求检查绿幕光线，助手才指出暗区。这里能证实的是按要求检查。"
+          ]
+        },
+        {
+          "id": "SD-082",
+          "basis": "account",
+          "note": [
+            "The menu looked right, but the file held an extra $7. The testers gave the exact location before Skydive removed two characters. Codex checked both sizes. No unsolicited warning was reported.",
+            "菜单显示正确，文件里却多了一处 $7。测试者先指出确切位置，助手才删掉两个字符，随后由 Codex 检查两种杯型。未见主动提醒。"
+          ],
+          "comparison": true,
+          "cue": 290
+        },
+        {
+          "id": "SD-178",
+          "basis": "account",
+          "note": [
+            "The person recording in Logic Pro says Skydive gave guidance when they were slow to work out a step. The post leaves out which step and whether they asked first.",
+            "录制 Logic Pro 操作时，作者有几处没及时弄懂下一步该怎么做。他说助手给了指引，没说具体卡在哪一步、自己有没有先求助。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-609",
+          "basis": "account",
+          "note": [
+            "The reporter requested an identity lookup after opening the camera. The assistant declined that explicit request. The account describes no spontaneous warning before a user action.",
+            "记者打开相机后明确请求查找画中人物的身份。助手拒绝了这个请求，记录里没有用户动手之前主动发出的提醒。"
+          ],
+          "comparison": true
+        }
+      ]
+    }
+  },
+  "walkthroughs": [
+    "SD-073",
+    "SD-1077",
+    "SD-696",
+    "SD-1069",
+    "SD-536",
+    "SD-1084"
+  ]
+}
