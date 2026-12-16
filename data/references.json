@@ -24,9 +24,9 @@
     ]
   },
   {
-    "url": "https://www.youtube.com/watch?v=Nhs6sTIxsb4&t=417s",
-    "en": "Full episode",
-    "zh": "完整节目",
+    "url": "https://x.com/altryne/status/2132546746479702266",
+    "en": "Scoreboard in the full broadcast · 1:27:10",
+    "zh": "整场直播的结算页 · 1:27:10",
     "cases": [
       "SD-071"
     ]
@@ -719,9 +719,9 @@
     ]
   },
   {
-    "url": "https://book.oiloil.org/assets/issues/openai-skydive-review/demo-cross-app-voice-poster.webp?v=95673b",
-    "en": "Public preview",
-    "zh": "公开预览图",
+    "url": "https://x.com/I_am_oil_oil/status/2132714793194987794",
+    "en": "Longer recording · X 4:30",
+    "zh": "长版录屏 · X 4:30",
     "cases": [
       "SD-905"
     ]
@@ -1043,6 +1043,127 @@
     "cases": [
       "SD-509",
       "SD-511"
+    ]
+  },
+  {
+    "url": "https://x.com/vibe_walking/status/2133211148174417953",
+    "en": "Presenter on commands and translation",
+    "zh": "讲者说明如何区分口令和翻译",
+    "cases": [
+      "SD-1089"
+    ]
+  },
+  {
+    "url": "https://x.com/_nishankj/status/2132756399377760756",
+    "en": "Earlier post on the one-hour session",
+    "zh": "一小时会话的原帖",
+    "cases": [
+      "SD-1093"
+    ]
+  },
+  {
+    "url": "https://nimvo.cwb.sh/guides/use-skydive-from-iphone/",
+    "en": "How the phone connects to the Mac",
+    "zh": "手机和 Mac 的连接方式",
+    "cases": [
+      "SD-1095"
+    ]
+  },
+  {
+    "url": "https://x.com/KitatakuJP/status/2133224446035169659",
+    "en": "Creator’s post with full session",
+    "zh": "作者附长版的跟帖",
+    "cases": [
+      "SD-1097"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=suIHOhNhgao&t=1277s",
+    "en": "OpenAI presentation at 21:17",
+    "zh": "OpenAI 发布会 21:17",
+    "cases": [
+      "SD-1100"
+    ]
+  },
+  {
+    "url": "https://x.com/ultrathink75/status/2133235205381275923",
+    "en": "Creator’s list of instructions",
+    "zh": "作者列出的语音指令",
+    "cases": [
+      "SD-1108"
+    ]
+  },
+  {
+    "url": "https://aiqazaqstan.com/en/v2/articles/openai-s-skydive-is-wild",
+    "en": "Public transcript of the session",
+    "zh": "节目公开转写",
+    "cases": [
+      "SD-1111"
+    ]
+  },
+  {
+    "url": "https://x.com/toecheese/status/2132756399981809842",
+    "en": "Editing session · X 0:30",
+    "zh": "操作录像 · X 0:30",
+    "cases": [
+      "SD-429"
+    ]
+  },
+  {
+    "url": "https://x.com/jkubicki/status/2132605751709307241",
+    "en": "iMovie process · X 1:40",
+    "zh": "iMovie 操作过程 · X 1:40",
+    "cases": [
+      "SD-022"
+    ]
+  },
+  {
+    "url": "https://x.com/HarukaKayaDev/status/2132805125148446796",
+    "en": "Presenter’s account",
+    "zh": "讲者本人说明",
+    "cases": [
+      "SD-404"
+    ]
+  },
+  {
+    "url": "https://github.com/OnlyTerp/skydive-audio-routing#verification-and-limits",
+    "en": "Author’s verification notes",
+    "zh": "作者验证记录",
+    "cases": [
+      "SD-131"
+    ]
+  },
+  {
+    "url": "https://note.com/mbbs/n/n311d100b9775",
+    "en": "Creator’s annotated editing notes",
+    "zh": "作者的剪辑复盘和时码",
+    "cases": [
+      "SD-094",
+      "SD-095"
+    ]
+  },
+  {
+    "url": "https://x.com/Sagasa8045/status/2133178846828806604",
+    "en": "Second attendee on the CoreP4X",
+    "zh": "另一位现场观众的设备说明",
+    "cases": [
+      "SD-1123"
+    ]
+  },
+  {
+    "url": "https://x.com/yasei_no_otoko/status/2132751138567123068",
+    "en": "Creator on the early stop",
+    "zh": "作者补充为何提前结束",
+    "cases": [
+      "SD-1126"
+    ]
+  },
+  {
+    "url": "https://dotai.hk/blog/2026-chatgpt-skydive-mac-guide-update-blog-xiao",
+    "en": "DotAI on the flight test",
+    "zh": "DotAI 对飞行片段的记录",
+    "cases": [
+      "SD-1127"
     ]
   }
 ]

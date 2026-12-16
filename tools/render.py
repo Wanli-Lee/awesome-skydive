@@ -153,8 +153,8 @@ REALTIME = {
     "SD-001": (
         "🎙️ Catch “um”",
         "🎙️ 抓口头禅",
-        "At 0:11 it tags the wrong person. At 0:30 the clip jumps ahead 13 minutes. Alex says it caught his next “um” after a game while transcribing Peter.",
-        "0:11 标错人。0:30 剪辑跳到 13 分钟后。Alex 说，玩过一轮游戏后，助手在转写 Peter 的话时又抓到了自己的一声“嗯”。",
+        "The short jumps ahead 13 minutes. In the [full broadcast](https://x.com/altryne/status/2132546746479702266), the rule appears at 1:13:15 and the marker changes again at 1:45:59. A reminder in between is still possible.",
+        "短片跳过了 13 分钟。[整场直播](https://x.com/altryne/status/2132546746479702266)里，1:13:15 确认规则，1:45:59 标记又更新了。两处相隔 32 分 44 秒，尚未排除中途提醒。",
     ),
     "SD-003": (
         "🎥 Live replies",
@@ -183,8 +183,8 @@ REALTIME = {
     "SD-417": (
         "🧱 Disrupt the build",
         "🧱 推倒刚搭的积木塔",
-        "At 0:08 the blocks are stacked. By 0:12 they are scattered. The creator says he knocked them over in a shared simulation, using a Quest while Skydive used a Mac.",
-        "0:08 积木叠成塔，0:12 已经散开。作者说是他戴着 Quest 推倒的，助手从 Mac 操作同一仿真场景。",
+        "At 0:10 the assistant celebrates. A tracked hand pushes the virtual tower over. By 0:12 a new bubble asks WHY five times. The creator uses a Quest and Skydive uses a Mac.",
+        "0:10 助手还在庆祝。作者戴着 Quest 伸手推倒积木塔，0:12 新气泡已连问五次 WHY。助手从 Mac 操作同一个仿真场景。",
     ),
     "SD-790": (
         "⛳ Cue a sound effect",
@@ -630,9 +630,9 @@ def realtime_index(guide, cn):
         p("# When does timing matter?", "# 什么时候慢一步就来不及了？"), "",
         p("[中文](REALTIME.zh-CN.md) · [Catalog](README.md)", "[English](REALTIME.md) · [案例库](README.zh-CN.md)")
         + f" · [{p('Interactive guide', '交互专题')} ↗]({link})"
-        + f" · [{p('Tasks with X video', '有 X 视频的任务')} · {x_count}]({link}&medium=x)"
-        + f" · [{p('Shared control, memory and prediction', '并行操作、条件记忆与预判')}]({link}&skill=focus)"
-        + f" · [{p('Fieldwork', '真实业务')} · {field}]({link}&track=field&result=match)", "",
+        + f" · [{p('Tasks with X video', '有 X 视频的任务')} · {x_count}]({link}&medium=x#inspect)"
+        + f" · [{p('Shared control, memory and prediction', '并行操作、条件记忆与预判')}]({link}&skill=focus#inspect)"
+        + f" · [{p('Fieldwork', '真实业务')} · {field}]({link}&track=field&result=match#inspect)", "",
         p("A moving target can vanish. An undo button can expire. A person can change the goal mid-action. "
           "For each task, find the new signal, what changed next and what a delay would cost.",
           "光点会移走，撤销按钮会消失，人也会临时改口。看每条时找三件事。新信号何时出现，助手接下来做了什么，慢一步会怎样。"), "",
@@ -1191,9 +1191,9 @@ def render(records, videos, cn, reading):
         ),
         "",
         p(f"**[When does timing matter?]({SITE}realtime.html?lang=en)** "
-          f"Watch a moving target slip away and a sent email return to drafts. [Eight skills and their evidence](REALTIME.md) · [X videos]({SITE}realtime.html?lang=en&medium=x)",
+          f"Watch a moving target slip away and a sent email return to drafts. [Eight skills and their evidence](REALTIME.md) · [X videos]({SITE}realtime.html?lang=en&medium=x#inspect)",
           f"**[什么时候慢一步就来不及了？]({SITE}realtime.html?lang=zh)** "
-          f"看光点移走后的一次误点，和一封已发送的邮件如何退回草稿。[八种实时能力与逐条证据](REALTIME.zh-CN.md) · [看 X 视频]({SITE}realtime.html?lang=zh&medium=x)"),
+          f"看光点移走后的一次误点，和一封已发送的邮件如何退回草稿。[八种实时能力与逐条证据](REALTIME.zh-CN.md) · [看 X 视频]({SITE}realtime.html?lang=zh&medium=x#inspect)"),
         "",
         *gallery(records, videos, n),
         "",

@@ -2,8 +2,9 @@
   "SD-001": {
     "title": ["A cue after a game", "玩过游戏后再听到“嗯”"],
     "steps": [
-      [11, "Arrow on the wrong speaker", "箭头指错了人"],
-      [30, "Cut to “13 minutes later”", "画面跳到“13 分钟后”"]
+      [11, "The arrow points to the wrong participant.", "红箭头指错人。"],
+      [30, "The short edit jumps ahead 13 minutes.", "短剪字幕写着「13 分钟后」。"],
+      [39, "UM appears over the score of 24,827.", "结算页显示 24,827 分，旁边出现 UM。"]
     ]
   },
   "SD-228": {
@@ -33,9 +34,9 @@
   "SD-417": {
     "title": ["Quest + Mac · shared VR", "Quest + Mac · 共享场景"],
     "steps": [
-      [8, "A tower of blue blocks", "蓝色积木叠成塔"],
-      [11, "A hand comes into view", "画面里出现一只手"],
-      [12, "The tower falls apart", "积木散开"]
+      [10, "A bubble celebrates the finished tower.", "助手正在庆祝积木塔搭好了。"],
+      [11, "At 0:11.25 the tracked hand and scattered blocks share a frame.", "0:11.25 画面里能同时看到手的轮廓和散开的积木。"],
+      [12, "A second bubble asks WHY five times.", "新的对话气泡连问五次 WHY。"]
     ]
   },
   "SD-445": {
@@ -351,6 +352,187 @@
       [8, "Wine glass typed", "输入酒杯"],
       [10, "Guess changes to hourglass", "改猜沙漏"],
       [12, "Guess accepted", "游戏判对"]
+    ]
+  },
+  "SD-1089": {
+    "title": ["From single moves to free play", "从逐步口令到自行走棋"],
+    "steps": [
+      [37, "English captions name one move at a time.", "英文字幕逐个报方向。"],
+      [55, "The caption says there is no need to wait for instructions.", "字幕说不用再等指示。"],
+      [59, "The presenter asks for more speed. The board continues to change.", "讲者催快，棋局继续变化。"]
+    ]
+  },
+  "SD-1090": {
+    "title": ["Catch the post that scrolled away", "追回刚刚滑走的帖子"],
+    "steps": [
+      [70, "The caption asks to go back as the feed scrolls.", "信息流还在滚动，字幕要求退回去。"],
+      [74, "Angel’s post is back. The heart is still an outline.", "Angel 的帖子回来了，爱心还是空的。"],
+      [76, "The heart has filled in and the count reads 251.", "爱心已经变粉，计数显示 251。"]
+    ]
+  },
+  "SD-1091": {
+    "title": ["Two clocks, one edit", "成片走了四秒，赛场过了多久"],
+    "steps": [
+      [31, "The annotation starts to appear.", "屏幕开始出现判断文字。"],
+      [33, "Barch is slightly favored. The match clock reads 7:36.", "文字略看好 Barch，比赛时钟显示 7:36。"],
+      [37, "Both athletes reach the mat. The clock reads 6:53.", "两人触垫，比赛时钟显示 6:53。"]
+    ]
+  },
+  "SD-1092": {
+    "title": ["Change the speed of the world", "把游戏时钟调慢"],
+    "steps": [
+      [2, "The first attempt ends in a fall.", "前一次尝试坠落失败。"],
+      [7, "A boat appears at the landing point.", "落点出现小船。"],
+      [8, "The game now offers a dismount action.", "界面出现下船提示。"]
+    ]
+  },
+  "SD-1097": {
+    "title": ["Change the editor", "换掉用错的软件"],
+    "steps": [
+      [17, "The edit starts in a slide deck.", "工作画面还是幻灯片。"],
+      [20, "The caption asks for the editor already open.", "字幕指名已经打开的 Final Cut Pro。"],
+      [28, "The title appears above a video timeline.", "标题已经出现在视频时间线上方。"]
+    ]
+  },
+  "SD-1099": {
+    "title": ["When the belt won’t wait", "传送带不等人"],
+    "steps": [
+      [33, "The world is paused. The success label follows at 0:37.", "世界暂停。到 0:37，挂杯成功。"],
+      [73, "The real-time log reports a dropped mug. The rack has moved right.", "实时轮日志显示掉杯，杯架已向右移动。"],
+      [91, "The clock runs out and the test marks a failure.", "倒计时结束，测试判定失败。"]
+    ]
+  },
+  "SD-1100": {
+    "title": ["Where 178 ms comes from", "178 毫秒是怎么来的"],
+    "steps": [
+      [15, "The fastest panel briefly reads 327 clicks a minute.", "最快档的即时速率一度显示每分钟 327 次。"],
+      [46, "The running average reads 178 ms.", "当前平均反应显示 178 毫秒。"],
+      [61, "The final panels show 12, 210 and 322 hits.", "最终三栏分别命中 12、210 和 322 次。"]
+    ]
+  },
+  "SD-1101": {
+    "title": ["A jump that comes too early", "跳得太早也会扣分"],
+    "steps": [
+      [34, "At 0:34.35 the runner is on the ground. The phone approaches from the right.", "0:34.35 角色还在地上，电话图标从右侧靠近。"],
+      [35, "By 0:34.65 the runner is airborne. At 0:35.4 the phone still lies ahead as the runner comes down.", "0:34.65 已经起跳。到 0:35.4 快落地了，电话还在前方。"],
+      [36, "The call penalty appears. Energy falls from 73 to 70.", "来电扣分，能量从 73 降到 70。"]
+    ]
+  },
+  "SD-1102": {
+    "title": ["One canvas, two turns", "共用画布，轮流接笔"],
+    "steps": [
+      [10, "Skydive says it is ready for the first line.", "助手表示可以等人画第一笔了。"],
+      [15, "The presenter hands over a red outline.", "讲者把红色轮廓交给助手。"],
+      [21, "A caption marks Skydive’s turn as antennae appear.", "蜗牛长出触角，字幕标明轮到助手。"]
+    ]
+  },
+  "SD-1103": {
+    "title": ["Two panes, one typing focus", "两个编辑器，一个输入焦点"],
+    "steps": [
+      [105, "The automatic captions request parallel work. Ten seconds later only the left pane has changed.", "自动字幕提到并行操作。十秒后只有左边换成指定示例。"],
+      [123, "The right code is now in place, but its console still asks to run.", "右边已填入代码，控制台还在提示点击运行。"],
+      [136, "Both have results. An overlay explains the typing focus.", "两边都有结果，浮层解释了输入焦点的限制。"]
+    ]
+  },
+  "SD-1105": {
+    "title": ["A second mask appears", "悬浮卡片上的第二块黑框"],
+    "steps": [
+      [29, "The upper reply has a black box.", "上方回复有一块黑框。"],
+      [30, "The hover card also has a mask.", "悬浮卡片上也有遮挡。"],
+      [32, "The lower card and mask have gone. The upper mask remains.", "下方卡片和遮挡一起消失，上方遮挡仍在。"]
+    ]
+  },
+  "SD-1106": {
+    "title": ["Stopped before the crossing", "横穿之前车就停了"],
+    "steps": [
+      [351, "The speed reads zero and a stop sign is visible.", "车速为零，路边有停车标志。"],
+      [355, "A gray vehicle passes across the lane.", "灰车横穿车道。"],
+      [359, "The road clears and the speed rises.", "前方腾空，速度回升。"]
+    ]
+  },
+  "SD-821": {
+    "title": ["One snap or a toggle?", "响一次，还是每次都切换"],
+    "steps": [
+      [692, "Theo asks for one snap to exit full screen.", "Theo 要求打响指退出全屏。"],
+      [700, "He changes the rule to a toggle.", "他把规则改为每次都切换。"]
+    ]
+  },
+  "SD-1114": {
+    "title": ["Come back to a half-finished portrait", "回到画了一半的肖像"],
+    "steps": [
+      [6000, "A new request asks for sunglasses.", "屏幕出现换墨镜的要求。"],
+      [6060, "Both lenses are now dark blue.", "两边镜片都染成了深蓝。"]
+    ]
+  },
+  "SD-1117": {
+    "title": ["New prompt, new sketch", "题目换了，画布也换了"],
+    "steps": [
+      [6180, "A flower is on the canvas.", "画布上是花。"],
+      [6183, "The next word is passport. The timer shows 19.", "新题是护照，倒计时为 19。"],
+      [6188, "A booklet with a globe appears.", "带地球图案的小册子出现了。"]
+    ]
+  },
+  "SD-1118": {
+    "title": ["Lose on time", "来不及落子"],
+    "steps": [
+      [6640, "White has about 22 seconds left.", "白方还剩约 22 秒。"],
+      [6670, "White is below two seconds.", "白方已经不到两秒。"],
+      [6679, "Lichess says White ran out of time. Black has 27 seconds left.", "系统判白方超时，黑方还剩 27 秒。"]
+    ]
+  },
+  "SD-1119": {
+    "title": ["Play-by-play, then freeze the frame", "跟播解说和停帧复盘"],
+    "steps": [
+      [7347, "A note beside the playing video locates the run near midfield.", "比赛画面还在播，右侧标出中线附近的起点。"],
+      [7368, "The notes now include the goal and the replay.", "旁边已经列出进球和回放。"],
+      [7440, "The video is held on a frame for a separate offside check.", "播放器停在一个画面上，圈人画线判断越位。"]
+    ]
+  },
+  "SD-1123": {
+    "title": ["One picture on two displays", "两块屏幕上的同一幅画"],
+    "steps": [
+      [30, "The projector shows the outline.", "投影上是猫头轮廓。"],
+      [32, "White pixels fill the outline.", "轮廓里填满白色像素。"],
+      [35, "The handheld display is in view beside the projection.", "手里举着的小屏和背后投影同时入镜。"]
+    ]
+  },
+  "SD-1125": {
+    "title": ["The result screen matters", "结算画面给出答案"],
+    "steps": [
+      [24, "The run is at 0/39.", "进度为 0/39。"],
+      [389, "The counter reads 25/39.", "进度已到 25/39。"],
+      [394, "The game reports failure.", "游戏明确显示任务失败。"]
+    ]
+  },
+  "SD-1126": {
+    "title": ["Compare the pointers", "比较两处指针"],
+    "steps": [
+      [8, "One small pointer sits high on the screen. A ringed one is near the middle.", "上方有一个小指针，带圈的指针在画面中间。"],
+      [30, "The ringed pointer is now far to the left.", "带圈的指针已经移到画面左侧。"]
+    ]
+  },
+  "SD-1127": {
+    "title": ["Change course in midair", "飞行中途改口"],
+    "steps": [
+      [7, "The automatic captions call for a climb. At 0:10 the altitude is 3,782 m.", "自动字幕提到往上飞。0:10 高度为 3,782 米。"],
+      [13, "The caption reverses direction. The display reads about 4,240 m at 0:14.", "字幕改成别再往上飞。0:14 高度约 4,240 米。"],
+      [21, "The altitude is down to 3,667 m.", "高度已经降到 3,667 米。"]
+    ]
+  },
+  "SD-1128": {
+    "title": ["What the camera can confirm", "镜头能证实什么"],
+    "steps": [
+      [5, "The desktop has given way to a browser.", "从桌面进入浏览器。"],
+      [11, "X begins loading.", "开始加载 X。"],
+      [217, "The conversation contains a link and a five-part graphic.", "对话里出现链接和一张五项功能图。"]
+    ]
+  },
+  "SD-127": {
+    "title": ["One deck cues while the other plays", "一盘在放，另一盘在备歌"],
+    "steps": [
+      [54, "The auto-captions call for the next track on deck B.", "自动字幕提示要给 B 盘备歌。"],
+      [60, "Deck B has new artwork and reads 125 BPM. Deck A reads 130.", "B 盘换了封面，速度是 125 BPM，A 盘仍是 130。"],
+      [70, "Both now read 130 BPM. Compare the two countdowns here and at 1:18.", "两盘都是 130 BPM。对照此刻和 1:18 两边的倒计时。"]
     ]
   }
 }

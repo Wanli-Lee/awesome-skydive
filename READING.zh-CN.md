@@ -80,7 +80,7 @@
 
 **[Skydive 怎么走进客厅](https://skydive.h4nk.com/)** · Hank Berger<br>先试试页面上的深度滑杆，再看人手怎样推倒虚拟积木。作者解释了 Mac 和 Quest 如何共用场景，也指出挪动真实桌子会让位置对不上。<br>[实时响应 · SD-417](data/CASES-0251-0500.zh-CN.md#sd-417) / [棋牌与解谜 · SD-418](data/CASES-0251-0500.zh-CN.md#sd-418)
 
-**[把直播和麦克风混成一路输入](https://github.com/OnlyTerp/skydive-audio-routing)** · OnlyTerp · GitHub<br>作者在 Mac 上实测 OBS 和 BlackHole。两路声音能混进来，谁在发指令依然需要辨别。
+**[把直播和麦克风混成一路输入](https://github.com/OnlyTerp/skydive-audio-routing)** · OnlyTerp · GitHub<br>作者在 Mac 上实测 OBS 和 BlackHole。两路声音能混进来，谁在发指令依然需要辨别。<br>[直播与播客 · SD-131](data/CASES-0001-0250.zh-CN.md#sd-131)
 
 **[用实体按钮控制语音会话](https://github.com/ddrager/dive-bar)** · ddrager · GitHub<br>维护者附有 BUSY Bar 实机状态照片，并明确指出额度警告是模拟示例。<br>[跨设备与智能家居 · SD-165](data/CASES-0001-0250.zh-CN.md#sd-165)
 

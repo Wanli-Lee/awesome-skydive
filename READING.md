@@ -80,7 +80,7 @@
 
 **[I gave Skydive a 3D body](https://skydive.h4nk.com/)** · Hank Berger<br>Try the depth slider, then watch a hand knock over virtual blocks. Berger explains how his Mac and Quest share the same scene and why moving a real table breaks the alignment.<br>[Live reactions · SD-417](data/CASES-0251-0500.md#sd-417) / [Boards and puzzles · SD-418](data/CASES-0251-0500.md#sd-418)
 
-**[A Twitch stream and a microphone in one input](https://github.com/OnlyTerp/skydive-audio-routing)** · OnlyTerp · GitHub<br>The author tested OBS and BlackHole on a Mac. The write-up explains why mixing two speakers does not identify which one is giving instructions.
+**[A Twitch stream and a microphone in one input](https://github.com/OnlyTerp/skydive-audio-routing)** · OnlyTerp · GitHub<br>The author tested OBS and BlackHole on a Mac. The write-up explains why mixing two speakers does not identify which one is giving instructions.<br>[Streaming and podcasts · SD-131](data/CASES-0001-0250.md#sd-131)
 
 **[A physical button for a voice session](https://github.com/ddrager/dive-bar)** · ddrager · GitHub<br>The maintainer shows a BUSY Bar indicating actual session states and explicitly labels the simulated quota warning.<br>[Connected devices · SD-165](data/CASES-0001-0250.md#sd-165)
 
