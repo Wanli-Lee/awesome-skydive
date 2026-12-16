@@ -1880,11 +1880,75 @@
     }
   },
   "walkthroughs": [
-    "SD-073",
-    "SD-1077",
-    "SD-696",
-    "SD-1069",
-    "SD-536",
-    "SD-1084"
+    {
+      "id": "SD-073",
+      "lesson": [
+        "Pause before the next stroke. A wine glass still fits, and the host says it aloud. The useful evidence comes when the extra lines change the answer to hourglass while the round is still open.",
+        "先在画到一半时暂停。酒杯还说得通，主持人也念出了这个答案。关键在后面几笔，画手还在画，助手已经改猜沙漏，赶在本轮结束前答对。"
+      ]
+    },
+    {
+      "id": "SD-1077",
+      "lesson": [
+        "The author says he asked twice. Watch the short window after Send. Gmail confirms the undo and restores the draft. Once that option expires, the same instruction cannot use this route. The clip shows only the sender’s side.",
+        "作者说自己连喊了两次撤销。看点击发送后那段短窗口，Gmail 确认撤销，草稿恢复。撤销按钮一旦消失，同一句话就没法再走这条路径。这里只拍到了发件端。"
+      ]
+    },
+    {
+      "id": "SD-1069",
+      "lesson": [
+        "Keep the two requests separate. A second job enters the queue during the edit. The first requester then changes the date. At 2:08 the revised file is in the composer. Delivery is unconfirmed at that point. Both chats were simulated with advance instructions.",
+        "分开看两条需求。剪片时第二个会话插单，原会话又临时改日期。到 2:08，新版文件还在发送框里，此时不能算交付。两个会话都是模拟的，操作有预先指引。"
+      ]
+    },
+    {
+      "id": "SD-789",
+      "lesson": [
+        "Follow the side of the screen as the speakers take turns. The assistant first asks about Sam’s language, then places captions on different sides. Swapping seats mid-conversation would test whether the captions follow the speaker.",
+        "听谁在说，再看字幕落在哪一侧。助手先问 Sam 用哪种语言，随后左右两边出现不同语言的字幕。要检验字幕是否跟人走，可以让两人在谈话中途换座。"
+      ]
+    },
+    {
+      "id": "SD-001",
+      "lesson": [
+        "Check who gets tagged and whether anyone repeats the rule. The host reports a second trigger after a game. The cut skips 13 minutes, leaving a possible reminder off screen. A 30-minute test would need continuous audio and a session clock.",
+        "看箭头指向谁，也要听中间有没有人重申规则。主持人说玩过游戏又触发了，但剪辑跳过 13 分钟，无法排除中途提醒。要检验半小时记忆，需要连续原声和会话时钟。"
+      ]
+    },
+    {
+      "id": "SD-1047",
+      "lesson": [
+        "The red jet changes course before the paths meet. A test of cursor prediction needs two more observations at the same spot. When did the pointer arrive, and when did the moving object get there?",
+        "航线交叉前，红飞机已经改道。要判断光标有没有预判目标位置，还得在同一个落点量两次时间。光标何时到？运动目标何时到？"
+      ]
+    },
+    {
+      "id": "SD-417",
+      "lesson": [
+        "The hand and the tower share one scene. To establish overlapping control, watch for the assistant moving a block while the hand is still pushing. The clip leaves the overlap and the response to the collapse unresolved.",
+        "手和积木塔确实在同一个场景里。人推塔时，助手有没有同时移动另一块积木？倒塌后有没有立即改动作？片段没展示这两点。"
+      ]
+    },
+    {
+      "id": "SD-1084",
+      "lesson": [
+        "The author attributes the contrast fix to Skydive. The text has already become hard to read when the fix appears. A warning before a person accepts a bad palette would show a different kind of intervention. The edit could omit a prompt.",
+        "作者说助手自行修正了配色，画面里是文字已经难读才变白。若要验证主动提醒，得看到人在确认错误配色之前就被叫停。剪辑也可能省去了追加指令。"
+      ]
+    },
+    {
+      "id": "SD-696",
+      "lesson": [
+        "Compare this with Gmail. The first version went public before the ticker was added. X shows an edit 19 seconds later. That gap measures the interval between versions. It cannot identify the editor, prove a deletion or measure model response time.",
+        "和 Gmail 对照看。首版已公开，下一版才补上股票代码。X 编辑历史能核对前两版相隔 19 秒，不能确认编辑者或删帖，也不能拿这个间隔测模型延迟。"
+      ]
+    },
+    {
+      "id": "SD-536",
+      "lesson": [
+        "Read the annotation again after the camera changes. A useful description can go stale even when it was right a moment ago. The sampled frames show the same note across shots. They cannot tell us how long it lasted or verify the play call.",
+        "切镜头后再看一眼标注。上一幕说得再准，留到下一幕也可能误导人。抽样静帧能对上两处相同的说明，无法测出它保留了多久，也没核实战术判断。"
+      ]
+    }
   ]
 }

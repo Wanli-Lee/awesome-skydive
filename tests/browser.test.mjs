@@ -50,10 +50,15 @@ for (const width of [320, 1366]) {
       assert.equal(await find("#timeline li").count(), clip.steps.length);
       assert.equal(await find("#timeline li a").first().getAttribute("href"), clip.steps[0][3]);
       assert.equal(await find("#timeline .primary").getAttribute("href"), all.find(r => r.id === id).watch);
+      assert.equal(await find("#timeline p").textContent(), clip.lesson[1]);
+      const more = new URL(await find("#timeline .rt-caption a").getAttribute("href"), page.url());
+      assert.equal(more.searchParams.get("skill"), clip.skill);
+      assert.equal(more.hash, "#inspect");
       await fits();
     }
     await find("#language").click();
     assert.equal(await find("html").getAttribute("lang"), "en");
+    assert.equal(await find("#timeline p").textContent(), guide.walkthroughs[query("story")].lesson[0]);
     const mode = await find("html").getAttribute("data-theme");
     await find("#theme").click();
     assert.notEqual(await find("html").getAttribute("data-theme"), mode);

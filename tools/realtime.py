@@ -42,6 +42,7 @@ def review(spec, records, videos, references, watch, guides):
     tracks = catalog.tracks(records)
     ranges = chapter_ranges(videos)
     rows = {}
+    skills_by_id = {}
     result = {}
     matches = []
     for key in SKILLS:
@@ -80,6 +81,7 @@ def review(spec, records, videos, references, watch, guides):
                 matches.append(code)
             entries.append(row)
             rows[code] = row
+            skills_by_id[code] = key
         result[key] = {**group, "entries": entries}
 
     pair = spec["pair"]
@@ -96,15 +98,19 @@ def review(spec, records, videos, references, watch, guides):
     require(trials[0]["id"] in matches and trials[1]["id"] not in matches, "Show a match and a control")
     require(isinstance(spec["walkthroughs"], list) and spec["walkthroughs"], "Choose some walkthroughs")
     stories = {}
-    for code in spec["walkthroughs"]:
+    for story in spec["walkthroughs"]:
+        require(isinstance(story, dict) and set(story) == {"id", "lesson"}, "Check walkthrough fields")
+        code = story["id"]
         require(isinstance(code, str) and code in rows and "watch" in rows[code]
                 and code in guides and code not in stories, f"Check walkthrough for {code}")
+        bilingual(story, ("lesson",), f"walkthrough {code}")
         parent, start, end = ranges[code]
         url = videos[parent].get("url", records[parent]["source"]["url"])
         steps = guides[code]["steps"]
         require(all(start <= step[0] < end for step in steps), f"Check walkthrough times for {code}")
-        stories[code] = {"title": guides[code]["title"],
+        stories[code] = {"title": guides[code]["title"], "skill": skills_by_id[code], "lesson": story["lesson"],
                          "steps": [[*step, watch(url, step[0])] for step in steps]}
+    require({item["skill"] for item in stories.values()} == set(SKILLS), "Include a walkthrough per skill")
     primary = {code for code, record in records.items() if record["category"] == "live"}
     scope = {
         "sources": len({r["source"]["url"] for r in rows.values()}),

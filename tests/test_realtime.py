@@ -56,6 +56,8 @@ class RealtimeTests(unittest.TestCase):
     def test_walkthroughs_link_to_their_own_recording_and_its_clock(self):
         ranges = realtime.chapter_ranges(self.videos)
         for code, item in self.guide["walkthroughs"].items():
+            members = self.guide["groups"][item["skill"]]["entries"]
+            self.assertIn(code, [row["id"] for row in members])
             parent, start, end = ranges[code]
             url = render.video_url(parent, self.records, self.videos)
             for second, en, zh, link in item["steps"]:
@@ -80,9 +82,24 @@ class RealtimeTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.validate(spec)
         spec = deepcopy(self.spec)
-        spec["walkthroughs"].append("SD-700")
+        spec["walkthroughs"][0]["id"] = "SD-700"
         with self.assertRaisesRegex(ValueError, "walkthrough"):
             self.validate(spec)
+
+    def test_walkthroughs_explain_every_skill_in_both_languages(self):
+        spec = deepcopy(self.spec)
+        spec["walkthroughs"][0]["lesson"][1] = ""
+        with self.assertRaisesRegex(ValueError, "lesson"):
+            self.validate(spec)
+        spec = deepcopy(self.spec)
+        spec["walkthroughs"] = [s for s in spec["walkthroughs"]
+                                if self.guide["walkthroughs"][s["id"]]["skill"] != "memory"]
+        with self.assertRaisesRegex(ValueError, "per skill"):
+            self.validate(spec)
+        for cn in (False, True):
+            page = render.realtime_index(self.guide, cn)
+            for story in self.guide["walkthroughs"].values():
+                self.assertIn(story["lesson"][cn], page)
 
     def test_chapter_boundary_and_missing_cue(self):
         spec = deepcopy(self.spec)

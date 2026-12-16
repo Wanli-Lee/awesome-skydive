@@ -638,12 +638,18 @@ def realtime_index(guide, cn):
         out.append(f"| [{trial['task'][n]} · {length(trial['cue'])}]({trial['watch']}) | "
                    f"{trial['skydive'][n]} | {trial['cua'][n]} | {trial['takeaway'][n]} |")
     out += ["", p("## Follow the action", "## 逐步看原片"), "",
-            p("| Demonstration | Moments in the source |", "| 演示 | 原片中的关键时刻 |"), "|---|---|"]
+            p("| Skill and clip | Moments in the source | What timing changes |",
+              "| 能力与演示 | 原片中的关键时刻 | 时机有什么影响 |"), "|---|---|---|"]
     index = {row["id"]: row for row in reviewed}
     for code, item in guide["walkthroughs"].items():
         row = index[code]
         steps = " → ".join(f"[{length(step[0])}]({step[3]}) {step[n+1]}" for step in item["steps"])
-        out.append(f"| [{item['title'][n]}]({row['watch']}) · {note_link(code, cn)} | {steps} |")
+        skill = item["skill"]
+        flag = p("Comparison", "对照") if row.get("comparison") else p("Match", "符合条件")
+        ref = row.get("reference")
+        more = f" [{ref[n]} ↗]({ref[2]})" if ref else ""
+        out.append(f"| [{groups[skill]['label'][n]}](#{skill}) · {flag}<br>"
+                   f"[{item['title'][n]}]({row['watch']}) · {note_link(code, cn)} | {steps} | {item['lesson'][n]}{more} |")
     out += ["", p("## Eight questions", "## 八种能力"), "",
             p(f"**{len(reviewed)} tasks reviewed · {len(matches)} matches · {len(reviewed)-len(matches)} comparisons.** "
               "One primary skill per task, across all domains. Matches include failures and firsthand accounts. "

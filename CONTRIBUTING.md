@@ -100,6 +100,8 @@ Use the usual submission format. For a task already in the catalog, cite its ID 
 
 Maintainers can add one entry per reviewed ID in [realtime.json](data/realtime.json). Pick the main skill, write a bilingual observation and set `basis` for **timing**. Use `screen` for visible action, `frames` for sampled stills, `replay` for a test replay, `account` for an author’s description, or `log` for a task log. For the first three, include a whole-second `cue` inside the indexed chapter. Set `"comparison": true` when a similar task leaves the defining condition unverified. Keep the group finding current, including gaps. Walkthroughs reuse [clip guides](site/guides.json). The fieldwork label comes from [tracks.json](data/tracks.json).
 
+In `walkthroughs`, pair each case ID with a bilingual `lesson` about what a delay would change and what the clip cannot establish. Each skill has a walkthrough. An explicitly marked comparison can illustrate a gap.
+
 ## Write a useful commit
 
 Use a short subject that names the task or correction. In the body, give the source, a cue or paragraph, the outcome and the closest existing task. Keep proposals and renderer changes in separate commits when possible.

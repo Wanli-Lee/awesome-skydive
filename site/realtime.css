@@ -12,6 +12,7 @@
   color: #88f5df; letter-spacing: 1.8px; font-size: 12px; font-weight: 700; white-space: pre-wrap;
 }
 .rt-lead h1 { font-size: clamp(27px, 4vw, 48px); line-height: 1.2; letter-spacing: -.03em; margin: 10px 0 12px; }
+.rt-lead h1, .rt-lead > p, #clips button, #timeline h3 { text-wrap: balance; }
 .rt-lead p { max-width: 770px; color: #cce1eb; font-size: 17px; line-height: 1.6; }
 #jump { display: flex; gap: 12px 28px; flex-wrap: wrap; margin-top: 24px; align-items: baseline; }
 #jump a { color: #e2f6f4; font-size: 14px; font-weight: 550; }

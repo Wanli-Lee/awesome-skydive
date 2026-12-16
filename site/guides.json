@@ -1,4 +1,11 @@
 {
+  "SD-001": {
+    "title": ["A cue after a game", "玩过游戏后再听到“嗯”"],
+    "steps": [
+      [11, "Arrow on the wrong speaker", "箭头指错了人"],
+      [30, "Cut to “13 minutes later”", "画面跳到“13 分钟后”"]
+    ]
+  },
   "SD-228": {
     "title": ["Panda Bench · simulation", "Panda Bench · 仿真"],
     "steps": [

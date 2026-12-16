@@ -100,6 +100,8 @@ git commit -m "data(services): document the ticket selection and the manual hand
 
 维护者在 [realtime.json](data/realtime.json) 中为每个复核过的编号选一个主要能力，写下中英文观察。字段 `basis` 专门标记**时序**的依据。操作画面用 `screen`，抽样静帧用 `frames`，测试回放用 `replay`，作者描述用 `account`，任务记录用 `log`。前三种需要在已登记的对应章节内填整秒 `cue`。相似任务缺少关键证据时标记 `"comparison": true`，同时更新该组的发现和缺口。逐步讲解复用[片段导览](site/guides.json)，真实业务标签沿用 [tracks.json](data/tracks.json)。
 
+在 `walkthroughs` 中为每个讲解编号配上中英文 `lesson`，说明慢一步会怎样，以及原片无法证明什么。八种能力各保留一段讲解，缺证据的能力可以用明确标注的对照片段说明。
+
 ## 怎么写提交说明
 
 标题点出任务或要修的问题。正文附原始链接、定位时间或段落、结果，以及和已有案例的区别。投稿与生成工具改动尽量分开提交。

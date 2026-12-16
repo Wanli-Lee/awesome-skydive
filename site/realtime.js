@@ -108,17 +108,22 @@
     const id = state.story || Object.keys(data.walkthroughs)[0];
     for (const el of $("clips").children) el.setAttribute("aria-pressed", String(el.dataset.story === id));
     const row = reviewed.find(r => r.id === id);
-    const steps = data.walkthroughs[id].steps.map(([second, en, zh, href]) =>
+    const {skill, lesson, steps: moments} = data.walkthroughs[id];
+    const more = url({story: "", skill, result: "", evidence: "", track: ""});
+    const reference = row.reference ? `<a class="text" ${original(row.reference[2])}>${label(row.reference)} ↗</a>` : "";
+    const steps = moments.map(([second, en, zh, href]) =>
       `<li><a ${original(href)}>${time(second)} ↗</a><span>${txt(t(en, zh))}</span></li>`).join("");
     $("timeline").innerHTML = `
       <div class="rt-caption"><b>${row.comparison ? t("Comparison", "对照") : t("Match", "符合条件")}</b>
-        <span>${label(data.basis[row.basis])}</span><span>${txt(row.credit)}</span></div>
+        <span>${label(data.basis[row.basis])}</span><span>${txt(row.credit)}</span>
+        <a class="text" href="${txt(more)}#inspect">${label(data.groups[skill].label)} ↓</a></div>
       <h3>${txt(row[state.lang].title)}</h3>
       <ol>${steps}</ol>
-      <p>${label(row.note)}</p>
+      <p>${label(lesson)}</p>
       <div class="rt-actions">
         <a class="primary" ${original(row.watch)}>▶ ${t("Watch original", "看原片")} ↗</a>
         <a class="text" href="${library()}&amp;view=cases&amp;id=${id}">${id} · ${t("Case details", "案例详情")}</a>
+        ${reference}
       </div>`;
   }
 
