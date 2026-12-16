@@ -4,9 +4,9 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 1081](#topics)** · **[视频 406](VIDEOS.zh-CN.md)** · **[文章 41](READING.zh-CN.md)** · [遇阻 45](#blocked) · [最新收录](data/CASES-1001-1250.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 1083](#topics)** · **[视频 407](VIDEOS.zh-CN.md)** · **[文章 41](READING.zh-CN.md)** · [遇阻 45](#blocked) · [最新收录](data/CASES-1001-1250.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
-**[公开 Demo · 939](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 36](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 106](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
+**[公开 Demo · 939](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 38](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 106](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
 
 公开 Demo 收录可照着尝试的操作，允许测试数据。业务实测要求本人经办、任务真实、结果明确。每项任务只计一次，证据不足的记录保留在待核区。
 
@@ -59,9 +59,9 @@ X · <code>0:37</code>
 
 **生活服务**<br>[差旅出行 25](#travel) · [购物与退换 22](#shopping) · [餐饮与食谱 12](#food) · [票务与客服 13](#services) · [家庭与照护 5](#care) · [政务与公共服务 6](#civic)
 
-**办公与经营**<br>[沟通与日程 52](#office) · [文档与表单 25](#documents) · [财务与行情 36](#finance) · [销售、广告与招聘 16](#business) · [编辑与发布 39](#publishing) · [房产与建筑 10](#property)
+**办公与经营**<br>[沟通与日程 52](#office) · [文档与表单 25](#documents) · [财务与行情 36](#finance) · [销售、广告与招聘 17](#business) · [编辑与发布 39](#publishing) · [房产与建筑 10](#property)
 
-**学习与研究**<br>[教育学习 11](#education) · [检索与核实 44](#research) · [查图与审片 15](#visual) · [数据分析 32](#data)
+**学习与研究**<br>[教育学习 11](#education) · [检索与核实 44](#research) · [查图与审片 15](#visual) · [数据分析 33](#data)
 
 **内容创作**<br>[绘图与设计 79](#design) · [照片处理 18](#photo) · [三维与动画 22](#modeling) · [视频制作 72](#media) · [音乐与音频 23](#music) · [直播与播客 11](#streaming)
 
@@ -937,9 +937,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="business"></a>
 
-## 销售、广告与招聘 · 16
+## 销售、广告与招聘 · 17
 
-[▶ 看本类的 11 条原片](VIDEOS.zh-CN.md#watch-business) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=business) · [返回分类](#topics)
+[▶ 看本类的 12 条原片](VIDEOS.zh-CN.md#watch-business) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=business) · [返回分类](#topics)
 
 - **[▶ 按归因购买金额找出排名第一的 Meta 广告活动](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=221s)** · 🟢 自述完成<br>3:41，屏幕显示广告活动表。4:40，助手按归因购买金额排出第一名，列出 9,166 笔购买、3.66 倍广告支出回报率，并提示该活动已停投。5:48，数字出现在邮件草稿中。未核实指标或邮件是否发出。<br>Meta Ads Manager + Email · *YouTube · Manuel Suarez Marketing* · [`SD-777`](data/CASES-0751-1000.zh-CN.md#sd-777)
 - **[▶ 在塔尔萨寻找有意尝试 AI 的潜在客户](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=468s)** · 🟢 自述完成<br>Fleagle 想找十家潜在客户。8:59 的 Google 文档列出多家企业、参考链接和建议联系的岗位，另列一组待核实的联系人。片段无法确认是否有十家符合条件，也没展示实际联络。<br>Google Drive + Google Docs · *YouTube · Jason Fleagle · AI Tutorials · AI News* · [`SD-742`](data/CASES-0501-0750.zh-CN.md#sd-742)
@@ -958,8 +958,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>推广与投放 · 另 7 条</strong></summary>
+<summary><strong>推广与投放 · 另 8 条</strong></summary>
 
+- **[▶ 把自家的服务和优惠交给助手拟 Facebook 广告，投放前叫停](https://www.youtube.com/watch?v=SyxdPlGsLyY&t=206s)** · 🟡 部分完成 · *YouTube · Griffin Thomas* · [`SD-1083`](data/CASES-1001-1250.zh-CN.md#sd-1083)
 - **[▶ 从 Shopify 帽子商品页取图，做到 Meta 广告设置](https://x.com/kevinzwong/status/2133014986662486040)** · 🟡 部分完成 · *X · kevinzwong* · [`SD-1017`](data/CASES-1001-1250.zh-CN.md#sd-1017)
 - **[▶ 配置 Meta 广告时，助手追问总预算](https://www.youtube.com/watch?v=_61p9ma5hPo&t=846s)** · 🟡 部分完成 · *YouTube · หัวหน้าแบงค์ Full Funnel* · [`SD-931`](data/CASES-0751-1000.zh-CN.md#sd-931)
 - **[▶ 口述配置转化跟踪，在 G4 的分析后台编辑漏斗](https://x.com/joaovitor2763/status/2133036134133387551)** · 🟢 自述完成 · *X · joaovitor2763* · [`SD-890`](data/CASES-0751-1000.zh-CN.md#sd-890)
@@ -1204,9 +1205,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="data"></a>
 
-## 数据分析 · 32
+## 数据分析 · 33
 
-[▶ 看本类的 21 条原片](VIDEOS.zh-CN.md#watch-data) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=data) · [返回分类](#topics)
+[▶ 看本类的 22 条原片](VIDEOS.zh-CN.md#watch-data) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=data) · [返回分类](#topics)
 
 - **[▶ 口头改房价区间，地图上成片的县随之消失](https://x.com/kyle_e_walker/status/2132592022380745062)** · 🟢 自述完成<br>1:12 在 Positron 里用 R 的 tidycensus 读取美国社区调查 2024 年五年期估算。2:26 出现各县住房价值中位数地图。2:40 调整区间后大片县被筛掉，4:24 悬停可见堪萨斯州巴特勒县。未独立复算数据。<br>Positron + R + tidycensus · *X · kyle\_e\_walker* · [`SD-410`](data/CASES-0251-0500.zh-CN.md#sd-410)
 - **[▶ 在留存曲线上指出观众在哪里离开](https://x.com/fumanpnp/status/2132620358641713202)** · 🟢 自述完成<br>4:18 助手在曲线旁标出第 30 秒还有 58.7% 的观众，平均观看时长为 7 分 35 秒，比平常长 40 秒。它也指出，现有数字不足以确定原因。<br>YouTube Studio · *X · fumanpnp* · [`SD-326`](data/CASES-0251-0500.zh-CN.md#sd-326)
@@ -1225,8 +1226,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>受众与内容指标 · 另 14 条</strong></summary>
+<summary><strong>受众与内容指标 · 另 15 条</strong></summary>
 
+- **[▶ 为自己的虫害防治公司调查搜索点击下滑](https://www.youtube.com/watch?v=SyxdPlGsLyY&t=63s)** · 🟢 自述完成 · *YouTube · Griffin Thomas* · [`SD-1082`](data/CASES-1001-1250.zh-CN.md#sd-1082)
 - **[提取项目数字并存三张截图，再交给 Claude 复核](https://www.linkedin.com/posts/brentewalker_youre-the-machine-learn-how-to-work-with-activity-7538665961638490112-go30)** · 🟢 自述完成 · *LinkedIn · Brent Walker* · [`SD-999`](data/CASES-0751-1000.zh-CN.md#sd-999)
 - **[▶ 查近 28 天播放量最高的视频，再看前 30 秒留住了多少人](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=38s)** · 🟢 自述完成 · *YouTube · Jack Roberts* · [`SD-957`](data/CASES-0751-1000.zh-CN.md#sd-957)
 - **[▶ 对比前后两个 28 天，找出有展示却没点击的搜索词](https://www.youtube.com/watch?v=J75A6ExlMfA&t=94s)** · 🟢 自述完成 · *YouTube · Ryan Leonard · Lemur Marketing* · [`SD-948`](data/CASES-0751-1000.zh-CN.md#sd-948)

@@ -2508,5 +2508,13 @@
   "SD-1081": {
     "seconds": 28,
     "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2133217702474846208/pu/img/lrtlp7OXOW6tn5ZO.jpg"
+  },
+  "SD-1082": {
+    "seconds": 394,
+    "chapters": {
+      "SD-1082": 63,
+      "SD-1083": 206
+    },
+    "poster": "https://i.ytimg.com/vi/SyxdPlGsLyY/mqdefault.jpg"
   }
 }

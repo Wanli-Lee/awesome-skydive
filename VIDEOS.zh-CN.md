@@ -2,7 +2,7 @@
 
 **[▶ 打开视频筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**406 条原片** · [YouTube · 146](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 83](#short) · [X 长视频 · 97](#long) · [文内录屏 · 30](#embedded)
+**407 条原片** · [YouTube · 147](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 83](#short) · [X 长视频 · 97](#long) · [文内录屏 · 30](#embedded)
 
 [🤖 跨平台机器人演示 · 36](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
 
@@ -18,9 +18,9 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 和文内录屏请�
 
 **生活服务**<br>[差旅出行 18](#watch-travel) · [购物与退换 12](#watch-shopping) · [餐饮与食谱 6](#watch-food) · [票务与客服 2](#watch-services) · [家庭与照护 1](#watch-care) · [政务与公共服务 4](#watch-civic)
 
-**办公与经营**<br>[沟通与日程 19](#watch-office) · [文档与表单 13](#watch-documents) · [财务与行情 20](#watch-finance) · [销售、广告与招聘 11](#watch-business) · [编辑与发布 11](#watch-publishing) · [房产与建筑 5](#watch-property)
+**办公与经营**<br>[沟通与日程 19](#watch-office) · [文档与表单 13](#watch-documents) · [财务与行情 20](#watch-finance) · [销售、广告与招聘 12](#watch-business) · [编辑与发布 11](#watch-publishing) · [房产与建筑 5](#watch-property)
 
-**学习与研究**<br>[教育学习 6](#watch-education) · [检索与核实 22](#watch-research) · [查图与审片 10](#watch-visual) · [数据分析 21](#watch-data)
+**学习与研究**<br>[教育学习 6](#watch-education) · [检索与核实 22](#watch-research) · [查图与审片 10](#watch-visual) · [数据分析 22](#watch-data)
 
 **内容创作**<br>[绘图与设计 53](#watch-design) · [照片处理 9](#watch-photo) · [三维与动画 13](#watch-modeling) · [视频制作 51](#watch-media) · [音乐与音频 16](#watch-music) · [直播与播客 9](#watch-streaming)
 
@@ -574,6 +574,11 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 - [▶ 1:25　为同一个发件人的邮件建过滤规则](https://www.youtube.com/watch?v=yHxK3k6es6Y&t=85s) · Gmail · 🟢 自述完成 · [`SD-386`](data/CASES-0251-0500.zh-CN.md#sd-386)
 - [▶ 1:53　在 YouTube 检索，把链接一起留在 Excel 表里](https://www.youtube.com/watch?v=yHxK3k6es6Y&t=113s) · YouTube + Excel · 🟢 自述完成 · [`SD-387`](data/CASES-0251-0500.zh-CN.md#sd-387)
+
+### [Griffin Thomas](https://www.youtube.com/watch?v=SyxdPlGsLyY) · 6:34
+
+- [▶ 1:03　为自己的虫害防治公司调查搜索点击下滑](https://www.youtube.com/watch?v=SyxdPlGsLyY&t=63s) · Google Search Console · 🟢 自述完成 · [`SD-1082`](data/CASES-1001-1250.zh-CN.md#sd-1082)
+- [▶ 3:26　把自家的服务和优惠交给助手拟 Facebook 广告，投放前叫停](https://www.youtube.com/watch?v=SyxdPlGsLyY&t=206s) · Facebook · 🟡 部分完成 · [`SD-1083`](data/CASES-1001-1250.zh-CN.md#sd-1083)
 
 ### [Prof. Andrey Alencar Quadros](https://www.youtube.com/watch?v=MscWea-9eGY) · 6:35
 
@@ -1687,12 +1692,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-business"></a>
 
-## 销售、广告与招聘 · 11
+## 销售、广告与招聘 · 12
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=business) · [本类全部案例和结果](README.zh-CN.md#business) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 6:34 | [▶ 3:26 把自家的服务和优惠交给助手拟 Facebook 广告，投放前叫停](https://www.youtube.com/watch?v=SyxdPlGsLyY&t=206s) · 🟡 [部分完成](data/CASES-1001-1250.zh-CN.md#sd-1083)<br>YouTube · *Griffin Thomas* |
 | 0:47 | [▶ 从 Shopify 帽子商品页取图，做到 Meta 广告设置](https://x.com/kevinzwong/status/2133014986662486040) · 🟡 [部分完成](data/CASES-1001-1250.zh-CN.md#sd-1017)<br>X · *kevinzwong* |
 | 14:57 | [▶ 10:05 从地图查到暖通商家，再建 GoHighLevel 子账户](https://www.youtube.com/watch?v=Gpf4VRoFqdE&t=605s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-944)<br>YouTube · *Jasper Aiken* |
 | 19:12 | [▶ 14:06 配置 Meta 广告时，助手追问总预算](https://www.youtube.com/watch?v=_61p9ma5hPo&t=846s) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-931)<br>YouTube · *หัวหน้าแบงค์ Full Funnel* |
@@ -1806,12 +1812,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-data"></a>
 
-## 数据分析 · 21
+## 数据分析 · 22
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=data) · [本类全部案例和结果](README.zh-CN.md#data) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 6:34 | [▶ 1:03 为自己的虫害防治公司调查搜索点击下滑](https://www.youtube.com/watch?v=SyxdPlGsLyY&t=63s) · 🟢 [自述完成](data/CASES-1001-1250.zh-CN.md#sd-1082)<br>YouTube · *Griffin Thomas* |
 | 1:10 | [▶ 把 Excel 柱状图改成饼图，再用红圈标出最大开支](https://www.tiktok.com/@kam.ai/video/7719387845374299422) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-996)<br>TikTok · *kam.ai* |
 | 0:41 | [▶ 把咖啡销量折线图改成柱状图，再核对三个数值](https://www.youtube.com/watch?v=FJ_QyPUB_Wk) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-965)<br>YouTube · *AI Tool Drop* |
 | 12:59 | [▶ 1:34 对比前后两个 28 天，找出有展示却没点击的搜索词](https://www.youtube.com/watch?v=J75A6ExlMfA&t=94s) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-948)<br>YouTube · *Ryan Leonard · Lemur Marketing* |

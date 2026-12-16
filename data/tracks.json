@@ -401,6 +401,30 @@
         "The author reports sending their own proposal. The post does not include the video, the underlying figures or a delivery record. Receipt and contract award are unconfirmed.",
         "本人自述已发出自己准备的答复。原帖未公开演示视频、数据或发送凭据，未核实客户签收或中标。"
       ]
+    },
+    "SD-1082": {
+      "role": [
+        "Pest control business owner",
+        "虫害防治公司业主"
+      ],
+      "basis": "account",
+      "scope": [
+        "The owner describes reviewing traffic for his Dallas-area business. The two time windows and claimed turnaround come from his description. No independent report audit.",
+        "业主用达拉斯地区自家公司的真实流量做排查。两个统计周期和耗时来自本人说明，未独立核验报告。"
+      ],
+      "role_url": "https://preferredpestmanagement.org/about-us/"
+    },
+    "SD-1083": {
+      "role": [
+        "Pest control business owner",
+        "虫害防治公司业主"
+      ],
+      "basis": "account",
+      "scope": [
+        "The same owner describes developing a campaign using the business’s actual offers. The test stopped at review. No spend or conversion results are reported.",
+        "业主用自家实际服务和优惠准备广告。到审阅建议为止，未披露花费或转化。"
+      ],
+      "role_url": "https://preferredpestmanagement.org/about-us/"
     }
   },
   "sample": [

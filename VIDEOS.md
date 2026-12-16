@@ -2,7 +2,7 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**406 original videos** · [YouTube · 146](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 83](#short) · [Longer X clips · 97](#long) · [In posts · 30](#embedded)
+**407 original videos** · [YouTube · 147](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 83](#short) · [Longer X clips · 97](#long) · [In posts · 30](#embedded)
 
 [🤖 Robotics across platforms · 36](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -18,9 +18,9 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 **Daily life**<br>[Travel 18](#watch-travel) · [Shopping 12](#watch-shopping) · [Food and dining 6](#watch-food) · [Tickets and support 2](#watch-services) · [Family and care 1](#watch-care) · [Public services 4](#watch-civic)
 
-**Work**<br>[Mail and meetings 19](#watch-office) · [Documents and forms 13](#watch-documents) · [Finance 20](#watch-finance) · [Sales, ads and hiring 11](#watch-business) · [Writing and publishing 11](#watch-publishing) · [Property and construction 5](#watch-property)
+**Work**<br>[Mail and meetings 19](#watch-office) · [Documents and forms 13](#watch-documents) · [Finance 20](#watch-finance) · [Sales, ads and hiring 12](#watch-business) · [Writing and publishing 11](#watch-publishing) · [Property and construction 5](#watch-property)
 
-**Learning and research**<br>[Education 6](#watch-education) · [Research 22](#watch-research) · [Visual search and review 10](#watch-visual) · [Data analysis 21](#watch-data)
+**Learning and research**<br>[Education 6](#watch-education) · [Research 22](#watch-research) · [Visual search and review 10](#watch-visual) · [Data analysis 22](#watch-data)
 
 **Creative work**<br>[Drawing and design 53](#watch-design) · [Photo editing 9](#watch-photo) · [3D and animation 13](#watch-modeling) · [Video production 51](#watch-media) · [Music and audio 16](#watch-music) · [Streaming and podcasts 9](#watch-streaming)
 
@@ -574,6 +574,11 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 - [▶ 1:25　Label a sender’s mail with a Gmail filter](https://www.youtube.com/watch?v=yHxK3k6es6Y&t=85s) · Gmail · 🟢 Reported done · [`SD-386`](data/CASES-0251-0500.md#sd-386)
 - [▶ 1:53　Keep a link to each video in an Excel research table](https://www.youtube.com/watch?v=yHxK3k6es6Y&t=113s) · YouTube + Excel · 🟢 Reported done · [`SD-387`](data/CASES-0251-0500.md#sd-387)
+
+### [Griffin Thomas](https://www.youtube.com/watch?v=SyxdPlGsLyY) · 6:34
+
+- [▶ 1:03　Investigate a drop in clicks at a pest control company](https://www.youtube.com/watch?v=SyxdPlGsLyY&t=63s) · Google Search Console · 🟢 Reported done · [`SD-1082`](data/CASES-1001-1250.md#sd-1082)
+- [▶ 3:26　Review a pest control campaign before launch](https://www.youtube.com/watch?v=SyxdPlGsLyY&t=206s) · Facebook · 🟡 Partial · [`SD-1083`](data/CASES-1001-1250.md#sd-1083)
 
 ### [Prof. Andrey Alencar Quadros](https://www.youtube.com/watch?v=MscWea-9eGY) · 6:35
 
@@ -1687,12 +1692,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-business"></a>
 
-## Sales, ads and hiring · 11
+## Sales, ads and hiring · 12
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=business) · [All cases and outcomes](README.md#business) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 6:34 | [▶ 3:26 Review a pest control campaign before launch](https://www.youtube.com/watch?v=SyxdPlGsLyY&t=206s) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1083)<br>YouTube · *Griffin Thomas* |
 | 0:47 | [▶ Take a hat from a Shopify store to a Meta ad campaign](https://x.com/kevinzwong/status/2133014986662486040) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1017)<br>X · *kevinzwong* |
 | 14:57 | [▶ 10:05 Create a GoHighLevel sub-account for an HVAC business](https://www.youtube.com/watch?v=Gpf4VRoFqdE&t=605s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-944)<br>YouTube · *Jasper Aiken* |
 | 19:12 | [▶ 14:06 Set up a Meta ad until Skydive asks for the budget](https://www.youtube.com/watch?v=_61p9ma5hPo&t=846s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-931)<br>YouTube · *หัวหน้าแบงค์ Full Funnel* |
@@ -1806,12 +1812,13 @@ At 0:20 Peter calls for a faster tempo mid-song. The post gives no measurement o
 
 <a name="watch-data"></a>
 
-## Data analysis · 21
+## Data analysis · 22
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=data) · [All cases and outcomes](README.md#data) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 6:34 | [▶ 1:03 Investigate a drop in clicks at a pest control company](https://www.youtube.com/watch?v=SyxdPlGsLyY&t=63s) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1082)<br>YouTube · *Griffin Thomas* |
 | 1:10 | [▶ Switch to a pie chart and circle the biggest expense](https://www.tiktok.com/@kam.ai/video/7719387845374299422) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-996)<br>TikTok · *kam.ai* |
 | 0:41 | [▶ Turn a coffee sales line chart into bars and rename it](https://www.youtube.com/watch?v=FJ_QyPUB_Wk) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-965)<br>YouTube · *AI Tool Drop* |
 | 12:59 | [▶ 1:34 Compare two 28-day periods in Search Console](https://www.youtube.com/watch?v=J75A6ExlMfA&t=94s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-948)<br>YouTube · *Ryan Leonard · Lemur Marketing* |

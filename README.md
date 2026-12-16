@@ -4,9 +4,9 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[1081 cases](#topics)** · **[406 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [45 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[1083 cases](#topics)** · **[407 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [45 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
-**[Public demos · 939](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 36](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 106](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
+**[Public demos · 939](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 38](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 106](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
 
 Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
 
@@ -59,9 +59,9 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Daily life**<br>[Travel 25](#travel) · [Shopping 22](#shopping) · [Food and dining 12](#food) · [Tickets and support 13](#services) · [Family and care 5](#care) · [Public services 6](#civic)
 
-**Work**<br>[Mail and meetings 52](#office) · [Documents and forms 25](#documents) · [Finance 36](#finance) · [Sales, ads and hiring 16](#business) · [Writing and publishing 39](#publishing) · [Property and construction 10](#property)
+**Work**<br>[Mail and meetings 52](#office) · [Documents and forms 25](#documents) · [Finance 36](#finance) · [Sales, ads and hiring 17](#business) · [Writing and publishing 39](#publishing) · [Property and construction 10](#property)
 
-**Learning and research**<br>[Education 11](#education) · [Research 44](#research) · [Visual search and review 15](#visual) · [Data analysis 32](#data)
+**Learning and research**<br>[Education 11](#education) · [Research 44](#research) · [Visual search and review 15](#visual) · [Data analysis 33](#data)
 
 **Creative work**<br>[Drawing and design 79](#design) · [Photo editing 18](#photo) · [3D and animation 22](#modeling) · [Video production 72](#media) · [Music and audio 23](#music) · [Streaming and podcasts 11](#streaming)
 
@@ -937,9 +937,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="business"></a>
 
-## Sales, ads and hiring · 16
+## Sales, ads and hiring · 17
 
-[▶ Watch 11 videos](VIDEOS.md#watch-business) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=business) · [All categories](#topics)
+[▶ Watch 12 videos](VIDEOS.md#watch-business) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=business) · [All categories](#topics)
 
 - **[▶ Find the top Meta campaign by attributed purchase value](https://www.youtube.com/watch?v=Y3P_zFj69wY&t=221s)** · 🟢 Reported done<br>At 3:41 the campaigns table is open. At 4:40 Skydive ranks a paused campaign first by attributed purchase value, with 9,166 purchases and 3.66× reported return on ad spend. At 5:48 the figures appear in a draft email. Neither the metrics nor a send were verified.<br>Meta Ads Manager + Email · *YouTube · Manuel Suarez Marketing* · [`SD-777`](data/CASES-0751-1000.md#sd-777)
 - **[▶ Find potential clients exploring AI in Tulsa](https://www.youtube.com/watch?v=s-Gtj6s0Tb4&t=468s)** · 🟢 Reported done<br>Fleagle asked for ten prospects. At 8:59 the Google Doc lists companies, links to sources and suggests roles to approach, with a separate list of names to verify. The clip does not confirm ten qualified leads or any outreach.<br>Google Drive + Google Docs · *YouTube · Jason Fleagle · AI Tutorials · AI News* · [`SD-742`](data/CASES-0501-0750.md#sd-742)
@@ -958,8 +958,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Campaigns and ads · 7 more</strong></summary>
+<summary><strong>Campaigns and ads · 8 more</strong></summary>
 
+- **[▶ Review a pest control campaign before launch](https://www.youtube.com/watch?v=SyxdPlGsLyY&t=206s)** · 🟡 Partial · *YouTube · Griffin Thomas* · [`SD-1083`](data/CASES-1001-1250.md#sd-1083)
 - **[▶ Take a hat from a Shopify store to a Meta ad campaign](https://x.com/kevinzwong/status/2133014986662486040)** · 🟡 Partial · *X · kevinzwong* · [`SD-1017`](data/CASES-1001-1250.md#sd-1017)
 - **[▶ Set up a Meta ad until Skydive asks for the budget](https://www.youtube.com/watch?v=_61p9ma5hPo&t=846s)** · 🟡 Partial · *YouTube · หัวหน้าแบงค์ Full Funnel* · [`SD-931`](data/CASES-0751-1000.md#sd-931)
 - **[▶ Set up campaign tracking and define a funnel in Analytics](https://x.com/joaovitor2763/status/2133036134133387551)** · 🟢 Reported done · *X · joaovitor2763* · [`SD-890`](data/CASES-0751-1000.md#sd-890)
@@ -1204,9 +1205,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="data"></a>
 
-## Data analysis · 32
+## Data analysis · 33
 
-[▶ Watch 21 videos](VIDEOS.md#watch-data) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=data) · [All categories](#topics)
+[▶ Watch 22 videos](VIDEOS.md#watch-data) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=data) · [All categories](#topics)
 
 - **[▶ Ask for a price range and watch counties drop off a map](https://x.com/kyle_e_walker/status/2132592022380745062)** · 🟢 Reported done<br>At 1:12 Positron shows R pulling 2024 ACS five-year estimates with tidycensus. A county map of median home values appears at 2:26. After the range changes at 2:40, many counties disappear. At 4:24 a tooltip identifies Butler County, Kansas. Values were not independently checked.<br>Positron + R + tidycensus · *X · kyle\_e\_walker* · [`SD-410`](data/CASES-0251-0500.md#sd-410)
 - **[▶ Point to the drop in a viewer retention curve](https://x.com/fumanpnp/status/2132620358641713202)** · 🟢 Reported done<br>At 4:18 the overlay reports that 58.7% of viewers were still watching at 30 seconds. Average view duration was 7:35, up 40 seconds. Skydive says the available numbers cannot explain the drop on their own.<br>YouTube Studio · *X · fumanpnp* · [`SD-326`](data/CASES-0251-0500.md#sd-326)
@@ -1225,8 +1226,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Audience and content metrics · 14 more</strong></summary>
+<summary><strong>Audience and content metrics · 15 more</strong></summary>
 
+- **[▶ Investigate a drop in clicks at a pest control company](https://www.youtube.com/watch?v=SyxdPlGsLyY&t=63s)** · 🟢 Reported done · *YouTube · Griffin Thomas* · [`SD-1082`](data/CASES-1001-1250.md#sd-1082)
 - **[Save three screenshots with project figures for a second check](https://www.linkedin.com/posts/brentewalker_youre-the-machine-learn-how-to-work-with-activity-7538665961638490112-go30)** · 🟢 Reported done · *LinkedIn · Brent Walker* · [`SD-999`](data/CASES-0751-1000.md#sd-999)
 - **[▶ Check 30-second retention on the most-viewed video of the past 28 days](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=38s)** · 🟢 Reported done · *YouTube · Jack Roberts* · [`SD-957`](data/CASES-0751-1000.md#sd-957)
 - **[▶ Compare two 28-day periods in Search Console](https://www.youtube.com/watch?v=J75A6ExlMfA&t=94s)** · 🟢 Reported done · *YouTube · Ryan Leonard · Lemur Marketing* · [`SD-948`](data/CASES-0751-1000.md#sd-948)

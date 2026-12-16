@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [简体中文](FIELDWORK.zh-CN.md) · [Filter fieldwork ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)
 
-36 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
+38 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
 
 ## Dictation and translation · 1
 
@@ -136,7 +136,17 @@ The author says Skydive found the invoice and proof of payment in Feishu. At 2:0
 
 **Recorded steps**　At 4:18 the new claim is pending. The approval shown belongs to an earlier purchase request. No payment is confirmed.
 
-## Sales, ads and hiring · 6
+## Sales, ads and hiring · 7
+
+<a name="sd-1083"></a>
+
+**[▶ Review a pest control campaign before launch](https://www.youtube.com/watch?v=SyxdPlGsLyY&t=206s)** · Partial
+
+[Pest control business owner](https://preferredpestmanagement.org/about-us/) · *YouTube · Griffin Thomas* · 2026-12-16 · [`SD-1083`](data/CASES-1001-1250.md#sd-1083)
+
+At 3:26 Thomas turns to a Facebook campaign for the same business. At 4:06 he sets goals using actual services and offers. He reviews recommendations at 5:01 and says he stopped before launch. No ad delivery or performance is claimed.
+
+**Firsthand report**　The same owner describes developing a campaign using the business’s actual offers. The test stopped at review. No spend or conversion results are reported.
 
 <a name="sd-1026"></a>
 
@@ -313,6 +323,18 @@ Product co-founder · *LinkedIn · Hyeonji Hwang* · 2026-12-16 · [`SD-880`](da
 Hyeonji Hwang says Skydive failed to find a Notion strategy document for a Latent Studio campaign. She located it herself. To avoid taking focus from Skydive on the Mac, she used her phone to direct other assistants. The post gives no ad performance results.
 
 **Firsthand report**　The founder had to locate the campaign strategy herself. The outcome concerns document retrieval alone.
+
+## Data analysis · 1
+
+<a name="sd-1082"></a>
+
+**[▶ Investigate a drop in clicks at a pest control company](https://www.youtube.com/watch?v=SyxdPlGsLyY&t=63s)** · Reported done
+
+[Pest control business owner](https://preferredpestmanagement.org/about-us/) · *YouTube · Griffin Thomas* · 2026-12-16 · [`SD-1082`](data/CASES-1001-1250.md#sd-1082)
+
+Griffin Thomas asks Skydive to inspect Search Console at 1:03. At 2:15 he discusses a drop from 167 to 47 clicks across two 28-day periods. The owner says the investigation and report took under five minutes. The cause and any subsequent recovery remain unverified.
+
+**Firsthand report**　The owner describes reviewing traffic for his Dallas-area business. The two time windows and claimed turnaround come from his description. No independent report audit.
 
 ## Video production · 1
 
