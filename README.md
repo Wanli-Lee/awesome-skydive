@@ -4,9 +4,9 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[1076 cases](#topics)** · **[401 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [45 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[1081 cases](#topics)** · **[406 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [45 failures](#blocked) · [Latest](data/CASES-1001-1250.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
-**[Public demos · 933](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 36](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 107](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
+**[Public demos · 939](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 36](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 106](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
 
 Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
 
@@ -55,11 +55,11 @@ X · <code>0:37</code>
 
 Counts show cases by main goal. Open a title for the source or a case ID for the outcome.
 
-**Interaction**<br>[Live reactions 53](#live) · [Dictation and translation 21](#voice) · [Task switching 38](#multitasking) · [On-screen help 33](#guidance) · [Accessibility 10](#accessibility)
+**Interaction**<br>[Live reactions 54](#live) · [Dictation and translation 21](#voice) · [Task switching 38](#multitasking) · [On-screen help 33](#guidance) · [Accessibility 10](#accessibility)
 
-**Daily life**<br>[Travel 24](#travel) · [Shopping 22](#shopping) · [Food and dining 12](#food) · [Tickets and support 13](#services) · [Family and care 5](#care) · [Public services 6](#civic)
+**Daily life**<br>[Travel 25](#travel) · [Shopping 22](#shopping) · [Food and dining 12](#food) · [Tickets and support 13](#services) · [Family and care 5](#care) · [Public services 6](#civic)
 
-**Work**<br>[Mail and meetings 51](#office) · [Documents and forms 25](#documents) · [Finance 36](#finance) · [Sales, ads and hiring 16](#business) · [Writing and publishing 39](#publishing) · [Property and construction 10](#property)
+**Work**<br>[Mail and meetings 52](#office) · [Documents and forms 25](#documents) · [Finance 36](#finance) · [Sales, ads and hiring 16](#business) · [Writing and publishing 39](#publishing) · [Property and construction 10](#property)
 
 **Learning and research**<br>[Education 11](#education) · [Research 44](#research) · [Visual search and review 15](#visual) · [Data analysis 32](#data)
 
@@ -67,7 +67,7 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Tech**<br>[Development 17](#development) · [Testing and debugging 23](#testing) · [AI collaboration 29](#agents) · [Engineering and print 21](#engineering) · [Desktop and IT 59](#desktop) · [Connected devices 25](#devices) · [Robotics & Embodied AI 48](#robotics)
 
-**Games and sport**<br>[Boards and puzzles 39](#tabletop) · [Action and strategy 69](#games) · [Sports and fitness 5](#sports)
+**Games and sport**<br>[Boards and puzzles 39](#tabletop) · [Action and strategy 71](#games) · [Sports and fitness 5](#sports)
 
 <a name="work"></a>
 
@@ -255,9 +255,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="live"></a>
 
-## Live reactions · 53
+## Live reactions · 54
 
-[▶ Watch 29 videos](VIDEOS.md#watch-live) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live) · [All categories](#topics)
+[▶ Watch 30 videos](VIDEOS.md#watch-live) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live) · [All categories](#topics)
 
 - **[▶ Pause an origami lesson to let the learner catch up](https://x.com/annietma/status/2132561445179314680)** · 🟢 Reported done<br>OpenAI’s Annie Ma follows a red crane tutorial with white paper. At 0:17 the tutorial is paused. She says Skydive paused it several times to let her catch up. In the last frame it scores her crane 8/10, noting an uneven center. Parts play at 2×.<br>YouTube + Camera · *X · annietma* · [`SD-268`](data/CASES-0251-0500.md#sd-268) · [Annie Ma on automatic pauses](https://x.com/annietma/status/2132596864444928159)
 - **[▶ A conversation between two presenters starts a photo search](https://www.youtube.com/watch?v=j7pXJoDDG88&t=116s)** · 🟢 Reported done<br>Nil proposed editing a picture of Tofi and Tarık agreed. The presenters say that while they were still talking to each other, Skydive had already begun looking for the photo on the Mac. At 3:24 they return to what it overheard.<br>Skydive + macOS · *YouTube · Nil Arkan & Tarık Gandur* · [`SD-844`](data/CASES-0751-1000.md#sd-844)
@@ -312,8 +312,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Following a changing screen · 14 more</strong></summary>
+<summary><strong>Following a changing screen · 15 more</strong></summary>
 
+- **[▶ Count hits before QuickPop runs out of time](https://x.com/tdinh_me/status/2133048263934894470)** · 🟢 Reported done · *X · tdinh\_me* · [`SD-1078`](data/CASES-1001-1250.md#sd-1078)
 - **[▶ Find the next circle after each click](https://x.com/jke_kang/status/2133056143916138883)** · 🟢 Reported done · *X · jke\_kang* · [`SD-1046`](data/CASES-1001-1250.md#sd-1046)
 - **[▶ Click on green across repeated color changes](https://x.com/juberti/status/2132629321743581617)** · 🟢 Reported done · *X · juberti* · [`SD-1045`](data/CASES-1001-1250.md#sd-1045)
 - **[▶ Recall five or ten numbers flashed in one second](https://x.com/csparks1919/status/2132942884378972233)** · 🟡 Partial · *X · csparks1919* · [`SD-1044`](data/CASES-1001-1250.md#sd-1044)
@@ -527,16 +528,17 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="travel"></a>
 
-## Travel · 24
+## Travel · 25
 
-[▶ Watch 17 videos](VIDEOS.md#watch-travel) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=travel) · [All categories](#topics)
+[▶ Watch 18 videos](VIDEOS.md#watch-travel) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=travel) · [All categories](#topics)
 
 - **[▶ Change a CES shortlist as events come into view](https://www.youtube.com/watch?v=YLgachxBf2Q&t=224s)** · 🟡 Partial<br>At 5:06 the presenter asks about AI House, rules out KPMG at 5:30 and adds AI ROI at 5:42. At 5:45 the Excalidraw board lists it under January 6 with a ticket check and a time conflict. This part runs at 8× speed.<br>Chrome + Excalidraw · *YouTube · 晓辉博士* · [`SD-248`](data/CASES-0001-0250.md#sd-248) · [Presenter’s cross-post, itinerary at 5:45](https://x.com/xiaohuiyuan/status/2132799766807355847)
 - **[Number a day trip directly on the map](https://note.com/kousuke_nishino/n/n2535541400fe)** · [▶ Watch](https://www.youtube.com/watch?v=Yq6-ars5k9U&t=443s) · 🟢 Reported done<br>Nishino reports that as the map moved, Skydive labeled four stops on a trip from Tokyo to Kamakura and overlaid an itinerary. The proposed travel times were not checked against a timetable.<br>Google Maps · *note · 西埜巧祐* · [`SD-303`](data/CASES-0251-0500.md#sd-303) · [Map clip](https://x.com/nishinokousuke/status/2133043647436538349)
 
 <details>
-<summary><strong>Itineraries and stays · 4 more</strong></summary>
+<summary><strong>Itineraries and stays · 5 more</strong></summary>
 
+- **[▶ Watch an unrequested luxury filter appear in a hotel search](https://x.com/shupeiman/status/2133132529020657844)** · 🟡 Partial · *X · shupeiman* · [`SD-1080`](data/CASES-1001-1250.md#sd-1080)
 - **[▶ Check neighborhoods before picking a San Francisco hotel](https://www.youtube.com/watch?v=YLgachxBf2Q&t=361s)** · 🟡 Partial · *YouTube · 晓辉博士* · [`SD-611`](data/CASES-0501-0750.md#sd-611)
 - **[▶ Build an illustrated family itinerary for Okinawa](https://www.youtube.com/watch?v=kZaRPOocdck&t=1775s)** · 🟢 Reported done · *YouTube · neco.🐈‍⬛　焚き火をみながらAIの話* · [`SD-588`](data/CASES-0501-0750.md#sd-588)
 - **[Can six people visit Okinawa for ¥300,000?](https://ktlog.net/posts/chatgpt-skydive-guide)** · [▶ Watch](https://www.youtube.com/watch?v=Hw-r6TkfZ0g&t=769s) · 🟢 Reported done · *Blog · KEITO（三浦圭人）* · [`SD-576`](data/CASES-0501-0750.md#sd-576)
@@ -735,16 +737,17 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="office"></a>
 
-## Mail and meetings · 51
+## Mail and meetings · 52
 
-[▶ Watch 18 videos](VIDEOS.md#watch-office) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=office) · [All categories](#topics)
+[▶ Watch 19 videos](VIDEOS.md#watch-office) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=office) · [All categories](#topics)
 
 - **[▶ Label a sender’s mail with a Gmail filter](https://www.youtube.com/watch?v=yHxK3k6es6Y&t=85s)** · 🟢 Reported done<br>In his second test Shukla says Skydive built a filter to label a sender’s messages. The chapter description gives no message count or evidence of what happened to later mail.<br>Gmail · *YouTube · Rushi Shukla* · [`SD-386`](data/CASES-0251-0500.md#sd-386)
 - **[Hold tentative dates from an email subject](https://shift-ai.co.jp/blog/77918/)** · 🟢 Reported done<br>Suzuki says Skydive located a message by subject and entered the proposed meeting dates as tentative events. This account does not confirm that invitations were sent.<br>Gmail + Google Calendar · *Blog · Chie Suzuki · SHIFT AI TIMES* · [`SD-297`](data/CASES-0251-0500.md#sd-297) · [SHIFT AI · Tentative calendar dates (linked from the article)](https://www.youtube.com/watch?v=2ptQT8vrZvI)
 
 <details>
-<summary><strong>Email and inbox rules · 18 more</strong></summary>
+<summary><strong>Email and inbox rules · 19 more</strong></summary>
 
+- **[▶ Undo a Gmail send while the button is still there](https://x.com/baileymullens/status/2133034144217055404)** · 🟢 Reported done · *X · baileymullens* · [`SD-1077`](data/CASES-1001-1250.md#sd-1077)
 - **[Compare the send pause for a self-addressed and an outside email](https://notai.jp/blog/openai-skydive-guide/)** · 🟢 Reported done · *Blog · Mike K. · AIじゃないよ* · [`SD-1068`](data/CASES-1001-1250.md#sd-1068)
 - **[▶ Revise a Gmail draft when the attachment is missing](https://www.youtube.com/watch?v=LWGo6K3vrM0&t=190s)** · 🟡 Partial · *YouTube · Paul J Lipsky* · [`SD-985`](data/CASES-0751-1000.md#sd-985)
 - **[Play lo-fi music and ask for a biography by email](https://de.linkedin.com/posts/julian-yogeshwar_es-ist-so-faszinierend-und-gleichzeitig-komplett-activity-7538527666040197121--z8k)** · 🟡 Partial · *LinkedIn · Julian Yogeshwar* · [`SD-978`](data/CASES-0751-1000.md#sd-978)
@@ -1636,7 +1639,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 - **[▶ Ask for two Twitch roles, then return to the stream dashboard](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=1302s)** · ⚪ Unclear · *YouTube · Theo - t3․gg* · [`SD-831`](data/CASES-0751-1000.md#sd-831)
 - **[▶ Dictate notes, move them into the show rundown and add emphasis](https://www.youtube.com/watch?v=hi9qzouwN4s&t=495s)** · 🟢 Reported done · *YouTube · Tom Merritt · Daily Tech News Show* · [`SD-814`](data/CASES-0751-1000.md#sd-814)
-- **[▶ Cue a new camera position, background and logo](https://www.youtube.com/watch?v=bdaJIZwkqR8&t=478s)** · 🟡 Partial · *YouTube · Shanee Moret* · [`SD-636`](data/CASES-0501-0750.md#sd-636)
+- **[▶ Cue a new camera position, background and logo](https://www.youtube.com/watch?v=bdaJIZwkqR8&t=478s)** · 🟢 Reported done · *YouTube · Shanee Moret* · [`SD-636`](data/CASES-0501-0750.md#sd-636)
 - **[▶ Update a livestream thumbnail during a game](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=244s)** · 🟢 Reported done · *YouTube · Max Blade* · [`SD-606`](data/CASES-0501-0750.md#sd-606)
 - **[▶ Rename a broadcast while it is still live](https://www.youtube.com/watch?v=NrH3L3r-aTo&t=10090s)** · 🟢 Reported done · *YouTube · Ray Fernando* · [`SD-159`](data/CASES-0001-0250.md#sd-159)
 - **[▶ Mix a live stream with a microphone](https://x.com/OnlyTerp/status/2132732334587662343)** · 🟢 Reported done · *X · OnlyTerp* · [`SD-131`](data/CASES-0001-0250.md#sd-131)
@@ -2161,9 +2164,9 @@ X · <code>1:00</code><br>Simulation
 
 <a name="games"></a>
 
-## Action and strategy · 69
+## Action and strategy · 71
 
-[▶ Watch 39 videos](VIDEOS.md#watch-games) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=games) · [All categories](#topics)
+[▶ Watch 41 videos](VIDEOS.md#watch-games) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=games) · [All categories](#topics)
 
 - **[▶ Put out a lava fire with two hearts left](https://x.com/ValsAI/status/2132620448202637597)** · 🟢 Reported done<br>The screen is on fire by 0:04. At 0:05 the selected slot switches to a water bucket. Before 0:06 water spreads and the flames disappear with two hearts left. Health begins recovering by 0:09. These are timestamps in a clip, not a response-time measurement.<br>Minecraft · *X · ValsAI* · [`SD-448`](data/CASES-0251-0500.md#sd-448)
 - **[Play StarCraft II against the computer](https://x.com/petergyang/status/2132709803478905193)** · [▶ Watch](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · 🟡 Partial<br>Peter Yang’s StarCraft II chapter starts at 0:40. He reports beating Easy opponents and losing on Hard, where controlling individual units was a struggle. His comparison comes from follow-up matches.<br>StarCraft II · *X · petergyang* · [`SD-074`](data/CASES-0001-0250.md#sd-074)
@@ -2196,8 +2199,9 @@ X · <code>1:00</code><br>Simulation
 </details>
 
 <details>
-<summary><strong>Exploration and survival · 24 more</strong></summary>
+<summary><strong>Exploration and survival · 25 more</strong></summary>
 
+- **[▶ Follow a changing encounter in World of Warcraft](https://x.com/janicduplessis/status/2132917180841017719)** · 🟡 Partial · *X · janicduplessis* · [`SD-1079`](data/CASES-1001-1250.md#sd-1079)
 - **[Try to move around in Jump Space](https://news.ycombinator.com/item?id=50906047)** · 🟡 Partial · *Hacker News · mtklein* · [`SD-850`](data/CASES-0751-1000.md#sd-850)
 - **[▶ Steer away from Messages during a Minecraft house build](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=1382s)** · 🟡 Partial · *YouTube · Theo - t3․gg* · [`SD-825`](data/CASES-0751-1000.md#sd-825)
 - **[Look up the controls before playing a cloud game](https://x.com/mweinbach/status/2132558210552791353)** · 🟢 Reported done · *X · mweinbach* · [`SD-782`](data/CASES-0751-1000.md#sd-782)
@@ -2226,8 +2230,9 @@ X · <code>1:00</code><br>Simulation
 </details>
 
 <details>
-<summary><strong>Timing and precision · 22 more</strong></summary>
+<summary><strong>Timing and precision · 23 more</strong></summary>
 
+- **[▶ Keep a bike moving in GTA until a spoken stop](https://x.com/TheArthiAI/status/2133217730220167487)** · 🟡 Partial · *X · TheArthiAI* · [`SD-1081`](data/CASES-1001-1250.md#sd-1081)
 - **[▶ Reroute a moving jet before two paths cross in a game](https://x.com/jxnlco/status/2132916897314488359)** · 🟢 Reported done · *X · jxnlco* · [`SD-1047`](data/CASES-1001-1250.md#sd-1047)
 - **[▶ Give Skydive the first run in an HTML racing game](https://www.youtube.com/watch?v=IJIwd4RqytY&t=166s)** · 🟢 Reported done · *YouTube · Justin Diaz* · [`SD-969`](data/CASES-0751-1000.md#sd-969)
 - **[Miss a jump in LIMBO and take directions in Celeste](https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1612762)** · 🟡 Partial · *DC Inside · 특갤러* · [`SD-900`](data/CASES-0751-1000.md#sd-900)

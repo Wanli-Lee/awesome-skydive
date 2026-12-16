@@ -274,5 +274,28 @@
       [19, "The red jet is selected", "选中红飞机"],
       [20, "The jet follows a new line", "改道后飞机开始转弯"]
     ]
+  },
+  "SD-1077": {
+    "title": ["Gmail · a short window to undo", "Gmail · 撤销有时限"],
+    "steps": [
+      [97, "The author calls for undo", "作者说自己在这里要求撤销"],
+      [104, "Gmail confirms the undo", "Gmail 确认已撤销"],
+      [110, "Draft back on screen", "回到草稿，助手表示等待"]
+    ]
+  },
+  "SD-1078": {
+    "title": ["QuickPop · count the hits", "QuickPop · 只看这轮得分"],
+    "steps": [
+      [3, "Zero hits, 19 seconds left", "剩 19 秒，得分 0"],
+      [12, "Seven hits at halfway", "过半时得分 7"],
+      [24, "16 hits in 20 seconds", "20 秒点中 16 个"]
+    ]
+  },
+  "SD-1080": {
+    "title": ["Rakuten Travel · added constraint", "乐天旅行 · 额外条件"],
+    "steps": [
+      [12, "Hokkaido results", "北海道住宿结果"],
+      [16, "The luxury filter appears in the overlay", "提示正在筛选高档住宿"]
+    ]
   }
 }

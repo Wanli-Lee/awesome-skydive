@@ -995,5 +995,37 @@
     "cases": [
       "SD-443"
     ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=iNA_QJvidP4&t=97s",
+    "en": "Mullens’ YouTube version at 1:37",
+    "zh": "作者的 YouTube 版 · 1:37",
+    "cases": [
+      "SD-1077"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=wJPhHkJB2ZM",
+    "en": "The full video linked by the creator",
+    "zh": "作者附的长版",
+    "cases": [
+      "SD-1081"
+    ]
+  },
+  {
+    "url": "https://x.com/theshaneemoret/status/2133017613575889322",
+    "en": "Moret’s X clip · cue at 0:40, logo at 0:41",
+    "zh": "作者的 X 短片 · 0:40 口令，0:41 标志出现",
+    "cases": [
+      "SD-636"
+    ]
+  },
+  {
+    "url": "https://github.com/anneheartrecord/skydive-eval/blob/main/prompt.md",
+    "en": "Original three-round rule and delay",
+    "zh": "三局和结算等待规则原文",
+    "cases": [
+      "SD-289"
+    ]
   }
 ]
