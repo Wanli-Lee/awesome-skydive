@@ -46,6 +46,12 @@ for (const width of [320, 1366]) {
     await fits();
     const xVideos = all.filter(r => r.watch?.startsWith("https://x.com/") || r.xclip);
     const focus = ["together", "memory", "predict"].flatMap(k => guide.groups[k].entries);
+    const focusVideos = focus.filter(r => r.xVideo);
+    const posts = new Set(focusVideos.flatMap(row => [row.watch, row.xclip?.url])
+      .filter(url => url?.startsWith("https://x.com/")));
+    await find("#focus-x").click();
+    assert.deepEqual(await ids(), focusVideos.map(r => r.id));
+    assert.ok((await find("#total").innerText()).includes(`${posts.size} 个 X 视频帖`));
     await find("#x-clips").click();
     assert.equal(query("medium"), "x");
     assert.deepEqual(await ids(), xVideos.map(r => r.id));
@@ -79,7 +85,10 @@ for (const width of [320, 1366]) {
       const other = all.find(r => r.id === id).xclip;
       if (other) assert.equal(await find("#timeline .rt-alt").getAttribute("href"), other.url);
       assert.equal(await find("#timeline .rt-second li").count(), other?.steps?.length || 0);
-      if (other?.steps) assert.equal(await find(".rt-second li a").last().getAttribute("href"), other.url);
+      if (other?.steps) {
+        assert.equal(await find("#timeline .rt-first").getAttribute("href"), all.find(r => r.id === id).watch);
+        assert.equal(await find(".rt-second li a").last().getAttribute("href"), other.url);
+      }
       assert.equal(await find("#timeline p").textContent(), clip.lesson[1]);
       const more = new URL(await find("#timeline .rt-caption a").getAttribute("href"), page.url());
       assert.equal(more.searchParams.get("skill"), clip.skill);

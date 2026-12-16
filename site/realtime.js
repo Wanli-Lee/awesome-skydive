@@ -11,6 +11,8 @@
   const fields = ["medium", "result", "evidence", "track"];
   const clear = Object.fromEntries(fields.map(key => [key, ""]));
   const focusSkills = ["together", "memory", "predict"];
+  const xPosts = rows => new Set(rows.flatMap(r => [r.watch, r.xclip?.url])
+    .filter(url => url?.startsWith("https://x.com/"))).size;
   const own = (obj, key) => Object.prototype.hasOwnProperty.call(obj, key);
   const txt = value => String(value).replace(/[&<>"']/g, c => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
@@ -96,6 +98,10 @@
     $("x-clips").textContent = t(`▶ X videos · ${count} tasks ↓`, `▶ 有 X 视频的 ${count} 项任务 ↓`);
     $("x-clips").href = inspect({medium: "x"});
     $("focus-link").href = inspect({skill: "focus"});
+    const focusX = groups.filter(([skill]) => focusSkills.includes(skill))
+      .flatMap(([, group]) => group.entries).filter(row => row.xVideo);
+    $("focus-x").href = inspect({skill: "focus", medium: "x"});
+    $("focus-x").textContent = t(`These three on X · ${focusX.length} tasks ↓`, `只看这三项的 X 视频 · ${focusX.length} 条 ↓`);
     $("clips").innerHTML = Object.entries(data.walkthroughs).map(([id, clip], i) =>
       `<button data-story="${id}"><span>${String(i + 1).padStart(2,"0")}</span>${label(clip.title)}</button>`
     ).join("");
@@ -138,6 +144,7 @@
         <span>${label(data.basis[row.basis])}</span><span>${txt(row.credit)}</span>
         <a class="text" href="${txt(more)}#inspect">${label(data.groups[skill].label)} ↓</a></div>
       <h3>${txt(row[state.lang].title)}</h3>
+      ${secondClock ? `<a class="rt-first" ${original(row.watch)}>▶ ${t("Primary recording", "主录像")} · ${time(moments[0][0])} ↗</a>` : ""}
       <ol>${steps(moments)}</ol>
       ${secondClock}
       <p>${label(lesson)}</p>
@@ -198,6 +205,10 @@
     const count = hits(rows).length;
     $("total").textContent = t(`${rows.length} tasks · ${count} matches · ${rows.length - count} comparisons`,
       `共 ${rows.length} 条 · 符合条件 ${count} 条 · 对照 ${rows.length - count} 条`);
+    if (state.medium === "x" && rows.length) {
+      const posts = xPosts(rows);
+      $("total").textContent += t(` · ${posts} X video ${posts === 1 ? "post" : "posts"}`, ` · ${posts} 个 X 视频帖`);
+    }
     $("evidence-list").innerHTML = selected.map(([key, group, entries]) => {
       if (!state.skill && !entries.length) return "";
       const all = hits(group.entries).length;

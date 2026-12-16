@@ -58,8 +58,8 @@
 #timeline li::before { width: 8px; height: 8px; left: 0; top: 11px; background: var(--accent); border-radius: 50%; }
 #timeline li a { color: var(--accent); font-weight: 650; min-width: 64px; white-space: nowrap; font-variant-numeric: tabular-nums; }
 #timeline .rt-second { padding: 14px 0 0; border-top: 1px solid var(--edge); }
-#timeline .rt-second ol { margin-top: 6px; }
-.rt-alt { color: var(--accent); font-weight: 600; }
+#timeline .rt-second ol, #timeline .rt-first + ol { margin-top: 6px; }
+.rt-first, .rt-alt { color: var(--accent); font-weight: 600; }
 #timeline li a:hover { text-decoration: underline; }
 #timeline p { color: var(--muted); line-height: 1.65; }
 .rt-actions { display: flex; align-items: center; gap: 12px 20px; flex-wrap: wrap; font-size: 14px; margin-top: 17px; }
