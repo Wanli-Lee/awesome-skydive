@@ -65,6 +65,46 @@ class RealtimeTests(unittest.TestCase):
                 self.assertIn([second, en, zh], render.GUIDES[code]["steps"])
                 self.assertEqual(link, render.watch(url, second))
 
+    def test_x_filter_uses_recordings_and_keeps_each_task_once(self):
+        rows = {row["id"]: row for row in self.entries}
+        for code, row in rows.items():
+            primary = urlsplit(row.get("watch", "")).hostname == "x.com"
+            self.assertEqual(bool(row.get("xVideo")), primary or "xclip" in row, code)
+        self.assertTrue(any(r["source"]["platform"] == "X" and not r.get("xVideo") for r in self.entries))
+        alternate = deepcopy(self.spec)
+        control = next(e for g in alternate["groups"].values() for e in g["entries"] if e["id"] == "SD-636")
+        control["xclip"] = {"label": ["Preview", "预览"], "url": rows["SD-636"]["reference"][2],
+                            "cue": 40, "seconds": 69}
+        checked = self.validate(alternate)
+        items = [r for group in checked["groups"].values() for r in group["entries"] if r["id"] == "SD-636"]
+        self.assertEqual(len(items), 1)
+        self.assertTrue(items[0]["xVideo"])
+        self.assertNotIn("cue", items[0])
+        self.assertIn("youtube.com", items[0]["watch"])
+        for cn in (False, True):
+            page = render.realtime_index(self.guide, cn)
+            self.assertIn("&medium=x", page)
+            self.assertIn("&skill=focus", page)
+            for row in rows.values():
+                if "xclip" in row:
+                    clip = row["xclip"]
+                    self.assertIn(f"{clip['label'][cn]} · X {render.length(clip['cue'])}]({clip['url']})", page)
+
+    def test_alternate_x_clip_has_its_own_clock_and_url(self):
+        for patch in ({"url": "https://x.com/not-a-video"}, {"url": "https://x.com/a/status/1?x=y"},
+                      {"url": "javascript:alert(1)"}, {"url": None}, {"cue": -1}, {"cue": False},
+                      {"seconds": True}, {"cue": 5, "seconds": 5}, {"label": ["No translation"]},
+                      {"steps": [[5, "Later", "后"], [3, "Early", "早"]]},
+                      {"steps": [[4, "OK", "对"], [69, "Late", "晚"]]},
+                      {"steps": [[4, "Missing", ""], [6, "OK", "好"]]}, {"steps": []},
+                      {"extra": True}, {"url": "https://x.com/another/status/2132623111292145728"}):
+            spec = deepcopy(self.spec)
+            row = next(e for e in spec["groups"]["memory"]["entries"] if e["id"] == "SD-001")
+            row["xclip"] = {"label": ["Another angle", "另一机位"], "cue": 4, "seconds": 69,
+                            "url": "https://x.com/example/status/123456789", **patch}
+            with self.subTest(patch=patch), self.assertRaises(ValueError):
+                self.validate(spec)
+
     def test_invalid_review_is_rejected(self):
         for patch in ({"id": "SD-9999999"}, {"id": "SD-368"}, {"track": "field"},
                       {"comparison": False}, {"basis": "maybe"}, {"cue": True}, {"cue": -1},

@@ -41,6 +41,10 @@
       <h1 id="title" data-en="When does timing matter?" data-zh="什么时候慢一步就来不及了？"></h1>
       <p data-en="A target moves. An undo button disappears. Someone changes their mind mid-click. Follow the new signal, the next action and the cost of being late." data-zh="光点会移走，撤销按钮会消失，人也会临时改口。看一段演示时，找出新信号、助手的下一步，以及慢一步的代价。"></p>
       <div id="jump"></div>
+      <div class="rt-links">
+        <a id="x-clips"></a>
+        <a id="focus-link" data-en="Shared control, memory and prediction ↓" data-zh="并行操作、条件记忆与预判 ↓"></a>
+      </div>
       <details id="count-method">
         <summary data-en="How these counts relate to the catalog" data-zh="为什么和首页的「实时响应」数量不一样？"></summary>
         <p id="scope"></p>
@@ -69,7 +73,13 @@
       </div>
       <p data-en="Each task counts once, across all domains. The numbers below count matches for each skill before filtering. Comparisons explain what remains unproven." data-zh="跨领域选取，每条只计一项主要能力。下方数字是筛选前符合条件的条数。对照案例会指出还缺哪一步证据。"></p>
       <div id="skills" role="group" aria-labelledby="inspect-title"></div>
+      <button id="focus" aria-pressed="false" data-en="Shared control, memory and prediction" data-zh="一起看并行操作、条件记忆与预判"></button>
       <div class="rt-filters">
+        <label><span class="sr" data-en="Recording" data-zh="录像来源"></span><select id="medium">
+          <option value="" data-en="All sources" data-zh="全部来源"></option>
+          <option value="x" data-en="X videos" data-zh="有 X 视频"></option>
+          <option value="video" data-en="Any video" data-zh="有视频"></option>
+        </select></label>
         <label><span class="sr" data-en="Review result" data-zh="复核结论"></span><select id="result">
           <option value="" data-en="All results" data-zh="符合条件与对照"></option>
           <option value="match" data-en="Matches only" data-zh="仅符合条件"></option>

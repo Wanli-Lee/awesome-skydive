@@ -17,6 +17,13 @@
 #jump { display: flex; gap: 12px 28px; flex-wrap: wrap; margin-top: 24px; align-items: baseline; }
 #jump a { color: #e2f6f4; font-size: 14px; font-weight: 550; }
 #jump b { color: #82f8d9; font-size: 24px; margin-right: 3px; font-variant-numeric: tabular-nums; }
+.rt-links { display: flex; flex-wrap: wrap; gap: 8px 12px; margin: 20px 0; }
+.rt-links a {
+  display: inline-flex; align-items: center; min-height: 42px; padding: 9px 14px;
+  border-radius: 10px; border: 1px solid #94d4d6; color: #e2f6f4; font-size: 14px; font-weight: 600;
+}
+.rt-links a:first-child { background: #82f8d9; border-color: #82f8d9; color: #0b2134; }
+.rt-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
 #count-method { margin-top: 14px; font-size: 13px; color: #cce1eb; }
 #count-method summary { width: fit-content; }
 #count-method p { font-size: 14px; margin: 8px 0; }
@@ -30,7 +37,10 @@
   display: grid; grid-template-columns: minmax(246px, 32%) 1fr; margin-top: 14px;
   border-radius: 16px; border: 1px solid var(--edge); background: var(--surface);
 }
-#clips { padding: 12px; display: grid; gap: 5px; border-right: 1px solid var(--edge); }
+#clips {
+  padding: 12px; display: grid; gap: 5px; border-right: 1px solid var(--edge);
+  max-height: 475px; overflow-y: auto; align-content: start; scrollbar-color: var(--edge) transparent;
+}
 #clips button {
   display: flex; align-items: center; gap: 11px; text-align: left; padding: 10px 13px;
   font-size: 14px; font-weight: 600; border-radius: 9px;
@@ -46,7 +56,10 @@
 #timeline li::before, #timeline li:not(:last-child)::after { content: ""; position: absolute; background: var(--edge); }
 #timeline li:not(:last-child)::after { top: 18px; height: calc(100% - 6px); width: 2px; left: 3px; }
 #timeline li::before { width: 8px; height: 8px; left: 0; top: 11px; background: var(--accent); border-radius: 50%; }
-#timeline li a { color: var(--accent); font-weight: 650; min-width: 64px; font-variant-numeric: tabular-nums; }
+#timeline li a { color: var(--accent); font-weight: 650; min-width: 64px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+#timeline .rt-second { padding: 14px 0 0; border-top: 1px solid var(--edge); }
+#timeline .rt-second ol { margin-top: 6px; }
+.rt-alt { color: var(--accent); font-weight: 600; }
 #timeline li a:hover { text-decoration: underline; }
 #timeline p { color: var(--muted); line-height: 1.65; }
 .rt-actions { display: flex; align-items: center; gap: 12px 20px; flex-wrap: wrap; font-size: 14px; margin-top: 17px; }
@@ -82,6 +95,13 @@ h3 { font-size: 21px; letter-spacing: -.015em; }
 #skills button[aria-pressed=true] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 #skills button[aria-pressed=true] b { color: inherit; }
 .rt-filters { display: flex; flex-wrap: wrap; gap: 9px; margin: 17px 0; }
+#focus {
+  padding: 10px 13px; margin-top: 10px; color: var(--accent); font-size: 14px;
+  border: 1px solid var(--edge); border-radius: 10px; text-align: left;
+}
+#focus:hover { border-color: var(--accent); }
+#focus[aria-pressed=true] { background: var(--ink); color: var(--bg); }
+#focus[aria-pressed=true]::before { content: "✓  "; }
 .rt-filters select {
   background: var(--surface); border: 1px solid var(--edge); border-radius: 9px;
   padding: 8px 9px; font-size: 14px; width: 100%; height: 42px;
@@ -121,7 +141,7 @@ h3 { font-size: 21px; letter-spacing: -.015em; }
   .rt-pair, #inspect, #walk { margin: 24px 0; }
   #walk > .rt-line > span { font-size: 13px; }
   .rt-walk { grid-template-columns: 1fr; }
-  #clips { grid-template-columns: 1fr 1fr; border-right: none; border-bottom: 1px solid var(--edge); padding: 9px; }
+  #clips { grid-template-columns: 1fr 1fr; max-height: 215px; border-right: none; border-bottom: 1px solid var(--edge); padding: 9px; }
   #clips button { padding: 8px; font-size: 13px; background: var(--bg); gap: 6px; line-height: 1.4; min-height: 44px; }
   #clips button span { display: none; }
   #timeline { padding: 16px; font-size: 14px; }
@@ -133,6 +153,7 @@ h3 { font-size: 21px; letter-spacing: -.015em; }
   #jump { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 6px; margin-top: 16px; }
   #jump a { display: flex; flex-direction: column; font-size: 13px; }
   #jump b { font-size: 22px; }
+  .rt-links a, #focus { font-size: 13px; padding-inline: 10px; }
   .rt-score { gap: 5px 6px; font-size: 14px; }
   .rt-score b { font-size: 14px; }
   .rt-meta a, .rt-line a { font-size: 13px; }

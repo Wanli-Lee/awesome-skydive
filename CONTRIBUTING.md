@@ -102,6 +102,10 @@ Maintainers can add one entry per reviewed ID in [realtime.json](data/realtime.j
 
 In `walkthroughs`, pair each case ID with a bilingual `lesson` about what a delay would change and what the clip cannot establish. Each skill has a walkthrough. An explicitly marked comparison can illustrate a gap.
 
+For another view of the same event, keep one task ID. Attach the other recording to the existing review as `xclip` with a bilingual `label`, the public X post `url`, its duration in `seconds` and its own whole-second `cue`. A walkthrough can also give two to four ordered `steps` on that recording’s clock, starting at or after its cue. Use the same time and translation format as the primary clip. The [X video filter](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&medium=x) includes either recording and counts each task once. A text post alone does not qualify.
+
+For [shared control, memory and prediction](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=focus), look for overlapping inputs with identifiable owners, a rule followed 30 minutes later without prompting, or the pointer reaching a location before a moving target. Explain what the recording lets a viewer check, including any gaps in audio.
+
 ## Write a useful commit
 
 Use a short subject that names the task or correction. In the body, give the source, a cue or paragraph, the outcome and the closest existing task. Keep proposals and renderer changes in separate commits when possible.

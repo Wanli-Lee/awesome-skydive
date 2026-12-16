@@ -8,7 +8,9 @@
   const visual = row => ["screen", "replay", "frames"].includes(row.basis);
   const field = row => row.track === "field";
   const matched = hits(reviewed);
-  const fields = ["result", "evidence", "track"];
+  const fields = ["medium", "result", "evidence", "track"];
+  const clear = Object.fromEntries(fields.map(key => [key, ""]));
+  const focusSkills = ["together", "memory", "predict"];
   const own = (obj, key) => Object.prototype.hasOwnProperty.call(obj, key);
   const txt = value => String(value).replace(/[&<>"']/g, c => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
@@ -31,7 +33,7 @@
     const skill = params.get("skill");
     const result = {lang: ["zh", "en"].includes(lang) ? lang : locale,
       story: own(data.walkthroughs, params.get("story")) ? params.get("story") : "",
-      skill: own(data.groups, skill) ? skill : ""};
+      skill: own(data.groups, skill) || skill === "focus" ? skill : ""};
     for (const key of fields) {
       const value = params.get(key);
       result[key] = Array.from($(key).options).some(option => option.value === value) ? value : "";
@@ -42,6 +44,11 @@
   function url(changes) {
     const values = Object.entries({...state, ...changes}).filter(([, value]) => value);
     return "?" + new URLSearchParams(values);
+  }
+
+  function alternate(row) {
+    const clip = row.xclip;
+    return clip ? `<a class="rt-alt" ${original(clip.url)}>▶ ${label(clip.label)} · X ${time(clip.cue)} ↗</a>` : "";
   }
 
   let dark = matchMedia("(prefers-color-scheme: dark)").matches;
@@ -81,9 +88,14 @@
       [{result: "match", evidence: "visual"}, matched.filter(visual).length, t("visual matches", "条有画面证据")],
       [{result: "match", track: "field"}, matched.filter(field).length, t("in fieldwork", "条真实业务")]
     ];
+    const inspect = query => url({story: "", skill: "", ...clear, ...query}) + "#inspect";
     $("jump").innerHTML = shortcuts.map(([query, count, text]) =>
-      `<a href="${txt(url({story:"", skill:"", result:"", evidence:"", track:"", ...query}))}#inspect"><b>${count}</b> ${text} ↓</a>`
+      `<a href="${txt(inspect(query))}"><b>${count}</b> ${text} ↓</a>`
     ).join("");
+    const count = reviewed.filter(row => row.xVideo).length;
+    $("x-clips").textContent = t(`▶ X videos · ${count} tasks ↓`, `▶ 有 X 视频的 ${count} 项任务 ↓`);
+    $("x-clips").href = inspect({medium: "x"});
+    $("focus-link").href = inspect({skill: "focus"});
     $("clips").innerHTML = Object.entries(data.walkthroughs).map(([id, clip], i) =>
       `<button data-story="${id}"><span>${String(i + 1).padStart(2,"0")}</span>${label(clip.title)}</button>`
     ).join("");
@@ -107,23 +119,32 @@
   function walkthrough() {
     const id = state.story || Object.keys(data.walkthroughs)[0];
     for (const el of $("clips").children) el.setAttribute("aria-pressed", String(el.dataset.story === id));
+    const clips = $("clips");
+    const selected = clips.querySelector('[aria-pressed=true]');
+    const top = selected.getBoundingClientRect().top - clips.getBoundingClientRect().top;
+    if (top < 0 || top + selected.offsetHeight > clips.clientHeight) {
+      clips.scrollTop += top - (clips.clientHeight - selected.offsetHeight) / 2;
+    }
     const row = reviewed.find(r => r.id === id);
     const {skill, lesson, steps: moments} = data.walkthroughs[id];
-    const more = url({story: "", skill, result: "", evidence: "", track: ""});
+    const more = url({story: "", skill, ...clear});
     const reference = row.reference ? `<a class="text" ${original(row.reference[2])}>${label(row.reference)} ↗</a>` : "";
-    const steps = moments.map(([second, en, zh, href]) =>
-      `<li><a ${original(href)}>${time(second)} ↗</a><span>${txt(t(en, zh))}</span></li>`).join("");
+    const steps = list => list.map(([second, en, zh, href]) =>
+      `<li><a ${original(href || row.xclip.url)}>${time(second)} ↗</a><span>${txt(t(en, zh))}</span></li>`).join("");
+    const secondClock = row.xclip?.steps ?
+      `<div class="rt-second">${alternate(row)}<ol>${steps(row.xclip.steps)}</ol></div>` : "";
     $("timeline").innerHTML = `
       <div class="rt-caption"><b>${row.comparison ? t("Comparison", "对照") : t("Match", "符合条件")}</b>
         <span>${label(data.basis[row.basis])}</span><span>${txt(row.credit)}</span>
         <a class="text" href="${txt(more)}#inspect">${label(data.groups[skill].label)} ↓</a></div>
       <h3>${txt(row[state.lang].title)}</h3>
-      <ol>${steps}</ol>
+      <ol>${steps(moments)}</ol>
+      ${secondClock}
       <p>${label(lesson)}</p>
       <div class="rt-actions">
         <a class="primary" ${original(row.watch)}>▶ ${t("Watch original", "看原片")} ↗</a>
         <a class="text" href="${library()}&amp;view=cases&amp;id=${id}">${id} · ${t("Case details", "案例详情")}</a>
-        ${reference}
+        ${secondClock ? "" : alternate(row)}${reference}
       </div>`;
   }
 
@@ -133,8 +154,10 @@
     const type = row.comparison ? t("Comparison", "对照") : t("Match", "符合条件");
     const setting = row.field ? label(row.field.role) : row.sample ? t("Test data", "测试数据") : t("Demo", "公开 Demo");
     const scope = row.field ? `<p>${label(row.field.scope)}</p>` : "";
-    const watch = row.watch ? `<a class="rt-watch" ${original(row.watch)}>▶ ${time(row.cue)} · ${t("Watch", "看原片")} ↗</a>` : "";
-    const reference = row.reference ? `<a ${original(row.reference[2])}>${label(row.reference)} ↗</a>` : "";
+    const point = row.cue === undefined ? t("Full segment", "整段视频") : time(row.cue) + " · " + t("Watch", "看原片");
+    const watch = row.watch ? `<a class="rt-watch" ${original(row.watch)}>▶ ${point} ↗</a>` : "";
+    const reference = row.reference && row.reference[2] !== row.xclip?.url ?
+      `<a ${original(row.reference[2])}>${label(row.reference)} ↗</a>` : "";
     const credit = row.credit && row.credit !== source.credit ? ` · ${t("Video", "录屏")} ${txt(row.credit)}` : "";
     const link = `${library()}&amp;view=cases&amp;id=${row.id}`;
     return `<article id="${row.id}" class="rt-card${row.comparison ? " rt-compare" : ""}">
@@ -147,7 +170,7 @@
         <p>${txt(record.summary)}</p>${scope}
         <small>${txt(row.apps)} · ${txt(source.date)}${credit}</small>
       </details>
-      <div class="rt-sources">${watch}
+      <div class="rt-sources">${watch}${alternate(row)}
         <a ${original(source.url)}>${txt(source.platform)} · ${txt(source.credit)} ↗</a>
         ${reference}<a class="rt-id" href="${link}">${row.id}</a>
       </div>
@@ -155,6 +178,8 @@
   }
 
   function visible(row) {
+    if (state.medium === "x" && !row.xVideo) return false;
+    if (state.medium === "video" && !row.watch && !row.xclip) return false;
     if (state.result && state.result !== (row.comparison ? "comparison" : "match")) return false;
     if (state.track && row.track !== state.track) return false;
     return !state.evidence || (state.evidence === "visual" ? visual(row) : row.basis === state.evidence);
@@ -165,7 +190,9 @@
     for (const button of $("skills").children) {
       button.setAttribute("aria-pressed", String(state.skill === button.dataset.skill));
     }
-    const selected = groups.filter(([key]) => !state.skill || key === state.skill)
+    const focused = state.skill === "focus";
+    $("focus").setAttribute("aria-pressed", String(focused));
+    const selected = groups.filter(([key]) => focused ? focusSkills.includes(key) : !state.skill || key === state.skill)
       .map(([key, group]) => [key, group, group.entries.filter(visible)]);
     const rows = selected.flatMap(([, , entries]) => entries);
     const count = hits(rows).length;
@@ -189,7 +216,7 @@
     if (!rows.length) {
       $("evidence-list").insertAdjacentHTML("beforeend", `<div class="rt-empty">
         <p>${t("No tasks meet this combination of filters.", "这组筛选条件下没有记录。")}</p>
-        <button class="primary" id="expand">${state.skill ? t("Show this skill with comparisons", "查看这项能力及对照") : t("Show all reviews", "查看全部复核")}</button></div>`);
+        <button class="primary" id="expand">${state.skill ? t("Include all comparisons", "查看所选能力及全部对照") : t("Show all reviews", "查看全部复核")}</button></div>`);
     }
   }
 
@@ -219,10 +246,11 @@
     const key = event.target.closest("[data-skill]")?.dataset.skill;
     if (key) update({skill: state.skill === key ? "" : key});
   };
+  $("focus").onclick = () => update({skill: state.skill === "focus" ? "" : "focus"});
   for (const key of fields) $(key).onchange = () => update({[key]: $(key).value});
-  $("reset").onclick = () => update({skill: "", result: "", evidence: "", track: ""});
+  $("reset").onclick = () => update({skill: "", ...clear});
   $("evidence-list").onclick = event => {
-    if (event.target.id === "expand") update({result: "", evidence: "", track: ""}, true);
+    if (event.target.id === "expand") update(clear, true);
   };
   window.addEventListener("popstate", () => {
     const previous = state;

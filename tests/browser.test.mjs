@@ -44,12 +44,42 @@ for (const width of [320, 1366]) {
     assert.equal(await find("#skills button").count(), 8);
     assert.deepEqual(await ids(), all.map(r => r.id));
     await fits();
+    const xVideos = all.filter(r => r.watch?.startsWith("https://x.com/") || r.xclip);
+    const focus = ["together", "memory", "predict"].flatMap(k => guide.groups[k].entries);
+    await find("#x-clips").click();
+    assert.equal(query("medium"), "x");
+    assert.deepEqual(await ids(), xVideos.map(r => r.id));
+    await find("#focus").click();
+    assert.equal(query("skill"), "focus");
+    assert.deepEqual(await ids(), focus.filter(r => r.xVideo).map(r => r.id));
+    await find("#language").click();
+    await page.reload();
+    assert.equal(await find("#medium").inputValue(), "x");
+    assert.equal(await find("#focus").getAttribute("aria-pressed"), "true");
+    await fits();
+    await find("#focus-link").click();
+    assert.deepEqual(await ids(), focus.map(r => r.id));
+    assert.equal(query("medium"), null);
+    await find("#reset").click();
+    await find("#medium").selectOption("video");
+    assert.deepEqual(await ids(), all.filter(r => r.watch || r.xclip).map(r => r.id));
+    await find("#reset").click();
+    await find("#language").click();
+    for (const row of xVideos.filter(r => r.xclip)) {
+      const alt = find(`#${row.id} .rt-alt`);
+      assert.equal(await alt.getAttribute("href"), row.xclip.url);
+      assert.ok((await alt.textContent()).includes(row.xclip.label[1]));
+    }
     for (const [id, clip] of Object.entries(guide.walkthroughs)) {
       await find(`[data-story="${id}"]`).click();
       assert.equal(query("story"), id);
-      assert.equal(await find("#timeline li").count(), clip.steps.length);
+      assert.equal(await find("#timeline > ol li").count(), clip.steps.length);
       assert.equal(await find("#timeline li a").first().getAttribute("href"), clip.steps[0][3]);
       assert.equal(await find("#timeline .primary").getAttribute("href"), all.find(r => r.id === id).watch);
+      const other = all.find(r => r.id === id).xclip;
+      if (other) assert.equal(await find("#timeline .rt-alt").getAttribute("href"), other.url);
+      assert.equal(await find("#timeline .rt-second li").count(), other?.steps?.length || 0);
+      if (other?.steps) assert.equal(await find(".rt-second li a").last().getAttribute("href"), other.url);
       assert.equal(await find("#timeline p").textContent(), clip.lesson[1]);
       const more = new URL(await find("#timeline .rt-caption a").getAttribute("href"), page.url());
       assert.equal(more.searchParams.get("skill"), clip.skill);

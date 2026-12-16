@@ -102,6 +102,10 @@ git commit -m "data(services): document the ticket selection and the manual hand
 
 在 `walkthroughs` 中为每个讲解编号配上中英文 `lesson`，说明慢一步会怎样，以及原片无法证明什么。八种能力各保留一段讲解，缺证据的能力可以用明确标注的对照片段说明。
 
+同一次操作有第二机位或长版回放时，沿用原编号。在复核条目的 `xclip` 中填写中英文 `label`、公开 X 帖子 `url`、该片的总秒数 `seconds` 和该片自己的整秒 `cue`。逐步讲解还可以按这段录像的时钟添加两到四个依次递增的 `steps`，格式与主片相同，从定位点或之后开始。[X 视频筛选](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&medium=x) 会查主片和补充录像，同一任务只计一次，纯文字帖不计。
+
+补充[并行操作、条件记忆与预判](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&skill=focus)时，分别找能区分操作者的重叠输入、半小时后没有重申就触发的规则，或光标先到而移动目标随后经过的同一位置。请写明原片能核对到哪一步，尤其要说明原声有无缺口。
+
 ## 怎么写提交说明
 
 标题点出任务或要修的问题。正文附原始链接、定位时间或段落、结果，以及和已有案例的区别。投稿与生成工具改动尽量分开提交。

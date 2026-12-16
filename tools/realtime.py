@@ -1,11 +1,14 @@
 """Editorial checks for the real-time guide, independent of a task's primary domain."""
 
+import re
+
 if __package__:
     from . import catalog
 else:
     import catalog
 
 SKILLS = ("monitor", "event", "together", "change", "memory", "predict", "fusion", "intervene")
+X_STATUS = re.compile(r"https://x\.com/[A-Za-z0-9_]{1,15}/status/([0-9]+)")
 BASIS = {
     "screen": ["On screen", "操作画面"],
     "replay": ["Test replay", "测试回放"],
@@ -53,7 +56,7 @@ def review(spec, records, videos, references, watch, guides):
         require(isinstance(group["entries"], list), f"Check entries in {key}")
         entries = []
         for item in group["entries"]:
-            require(isinstance(item, dict) and set(item) <= {"id", "basis", "comparison", "cue", "note"},
+            require(isinstance(item, dict) and set(item) <= {"id", "basis", "comparison", "cue", "note", "xclip"},
                     f"Unexpected field in {key}")
             code = item.get("id")
             require(isinstance(code, str) and code in records and tracks[code]["track"] != "archive",
@@ -68,15 +71,38 @@ def review(spec, records, videos, references, watch, guides):
                 row["reference"] = references[code]
             if "cue" in item:
                 require(code in ranges, f"No recording for {code}")
+            else:
+                require(item["basis"] not in ("screen", "replay", "frames"), f"Missing recording cue for {code}")
+            if code in ranges:
                 parent, start, end = ranges[code]
-                cue = item["cue"]
+                cue = item.get("cue", start)
                 require(type(cue) is int and start <= cue < end, f"Cue outside chapter for {code}")
                 media = videos[parent]
                 source = records[parent]["source"]
                 url = media.get("url", source["url"])
                 row.update(watch=watch(url, cue), credit=media.get("credit", source["credit"]))
-            else:
-                require(item["basis"] not in ("screen", "replay", "frames"), f"Missing recording cue for {code}")
+            if "xclip" in item:
+                clip = item["xclip"]
+                require(isinstance(clip, dict) and set(clip) - {"steps"} == {"label", "url", "cue", "seconds"},
+                        f"Check alternate clip fields for {code}")
+                bilingual(clip, ["label"], code)
+                alternate = X_STATUS.fullmatch(clip["url"]) if isinstance(clip["url"], str) else None
+                primary = X_STATUS.fullmatch(row.get("watch", ""))
+                require(alternate and (not primary or primary[1] != alternate[1]),
+                        f"Provide a separate public X recording for {code}")
+                require(type(clip["cue"]) is int and type(clip["seconds"]) is int
+                        and 0 <= clip["cue"] < clip["seconds"], f"Check alternate clip time for {code}")
+                if "steps" in clip:
+                    require(isinstance(clip["steps"], list) and 2 <= len(clip["steps"]) <= 4,
+                            f"Check alternate clip steps for {code}")
+                    previous = clip["cue"] - 1
+                    for step in clip["steps"]:
+                        require(isinstance(step, list) and len(step) == 3 and type(step[0]) is int
+                                and previous < step[0] < clip["seconds"] and all(catalog.plain(s) for s in step[1:]),
+                                f"Check alternate clip step for {code}")
+                        previous = step[0]
+            if "xclip" in item or X_STATUS.fullmatch(row.get("watch", "")):
+                row["xVideo"] = True
             if not item.get("comparison"):
                 matches.append(code)
             entries.append(row)
@@ -91,7 +117,7 @@ def review(spec, records, videos, references, watch, guides):
         fields = ("task", "skydive", "cua", "takeaway")
         require(isinstance(trial, dict) and set(trial) == {"id", *fields}, "Check side-by-side trial")
         code = trial["id"]
-        require(isinstance(code, str) and code in rows and "watch" in rows[code], f"Missing trial cue for {code}")
+        require(isinstance(code, str) and code in rows and "cue" in rows[code], f"Missing trial cue for {code}")
         bilingual(trial, fields, code)
         row = rows[code]
         trials.append({**trial, "watch": row["watch"], "cue": row["cue"]})
@@ -101,7 +127,7 @@ def review(spec, records, videos, references, watch, guides):
     for story in spec["walkthroughs"]:
         require(isinstance(story, dict) and set(story) == {"id", "lesson"}, "Check walkthrough fields")
         code = story["id"]
-        require(isinstance(code, str) and code in rows and "watch" in rows[code]
+        require(isinstance(code, str) and code in rows and "cue" in rows[code]
                 and code in guides and code not in stories, f"Check walkthrough for {code}")
         bilingual(story, ("lesson",), f"walkthrough {code}")
         parent, start, end = ranges[code]

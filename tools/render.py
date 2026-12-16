@@ -611,6 +611,12 @@ def realtime_index(guide, cn):
     def p(en, zh):
         return zh if cn else en
 
+    def alternate(row):
+        clip = row.get("xclip")
+        if not clip:
+            return ""
+        return f" · [{md(clip['label'][n])} · X {length(clip['cue'])}]({clip['url']})"
+
     link = SITE + "realtime.html?lang=" + lang
     groups = guide["groups"]
     reviewed = [row for group in groups.values() for row in group["entries"]]
@@ -619,10 +625,13 @@ def realtime_index(guide, cn):
     scope = guide["scope"]
     other = len(matches) - scope["liveMatches"]
     visual = sum(row["basis"] in ("screen", "frames", "replay") for row in matches)
+    x_count = sum(bool(row.get("xVideo")) for row in reviewed)
     out = [
         p("# When does timing matter?", "# 什么时候慢一步就来不及了？"), "",
         p("[中文](REALTIME.zh-CN.md) · [Catalog](README.md)", "[English](REALTIME.md) · [案例库](README.zh-CN.md)")
         + f" · [{p('Interactive guide', '交互专题')} ↗]({link})"
+        + f" · [{p('Tasks with X video', '有 X 视频的任务')} · {x_count}]({link}&medium=x)"
+        + f" · [{p('Shared control, memory and prediction', '并行操作、条件记忆与预判')}]({link}&skill=focus)"
         + f" · [{p('Fieldwork', '真实业务')} · {field}]({link}&track=field&result=match)", "",
         p("A moving target can vanish. An undo button can expire. A person can change the goal mid-action. "
           "For each task, find the new signal, what changed next and what a delay would cost.",
@@ -648,6 +657,12 @@ def realtime_index(guide, cn):
         flag = p("Comparison", "对照") if row.get("comparison") else p("Match", "符合条件")
         ref = row.get("reference")
         more = f" [{ref[n]} ↗]({ref[2]})" if ref else ""
+        extra = row.get("xclip", {})
+        if extra.get("steps"):
+            steps += f"<br>**[{extra['label'][n]} · X]({extra['url']})** "
+            steps += " → ".join(f"{length(step[0])} {step[n+1]}" for step in extra["steps"])
+        else:
+            more += alternate(row)
         out.append(f"| [{groups[skill]['label'][n]}](#{skill}) · {flag}<br>"
                    f"[{item['title'][n]}]({row['watch']}) · {note_link(code, cn)} | {steps} | {item['lesson'][n]}{more} |")
     out += ["", p("## Eight questions", "## 八种能力"), "",
@@ -693,11 +708,17 @@ def realtime_index(guide, cn):
                 basis = guide["basis"][row["basis"]][n]
                 if "cue" in row:
                     basis += f" · [{length(row['cue'])}]({row['watch']})"
+                elif "watch" in row:
+                    basis += f" · [{p('Full segment', '整段视频')}]({row['watch']})"
+                basis += alternate(row)
                 if row["track"] == "field":
                     basis += p(" · Fieldwork", " · 真实业务")
                 elif row.get("sample"):
                     basis += p(" · Test data", " · 测试数据")
-                out.append(f"| {original} · {note_link(code, cn)}{related_link(code, cn)} | "
+                related = related_link(code, cn)
+                if row.get("reference") and row["reference"][2] == row.get("xclip", {}).get("url"):
+                    related = ""
+                out.append(f"| {original} · {note_link(code, cn)}{related} | "
                            f"{basis} | {row['note'][n]} |")
     return "\n".join(out) + "\n"
 
@@ -1170,9 +1191,9 @@ def render(records, videos, cn, reading):
         ),
         "",
         p(f"**[When does timing matter?]({SITE}realtime.html?lang=en)** "
-          "Watch a moving target slip away and a sent email return to drafts. [Eight skills and their evidence](REALTIME.md)",
+          f"Watch a moving target slip away and a sent email return to drafts. [Eight skills and their evidence](REALTIME.md) · [X videos]({SITE}realtime.html?lang=en&medium=x)",
           f"**[什么时候慢一步就来不及了？]({SITE}realtime.html?lang=zh)** "
-          "看光点移走后的一次误点，和一封已发送的邮件如何退回草稿。[八种实时能力与逐条证据](REALTIME.zh-CN.md)"),
+          f"看光点移走后的一次误点，和一封已发送的邮件如何退回草稿。[八种实时能力与逐条证据](REALTIME.zh-CN.md) · [看 X 视频]({SITE}realtime.html?lang=zh&medium=x)"),
         "",
         *gallery(records, videos, n),
         "",
