@@ -59,7 +59,6 @@
   .pr-box input:not([type=checkbox]), .pr-box textarea, .pr-box select { font-size: 16px; }
 }
 @media (max-width: 480px) {
-  #repo { display: none; }
   #github-footer { display: inline; }
   #contribute { font-size: 13px; }
   .pr-box { padding: 16px; gap: 14px; }

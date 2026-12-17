@@ -38,6 +38,11 @@ for (const width of [320, 1366]) {
     const all = Object.values(guide.groups).flatMap(g => g.entries);
     const field = all.filter(r => !r.comparison && r.track === "field").map(r => r.id);
     await page.goto(base + "?lang=zh");
+    const star = find("#repo");
+    assert.ok(await star.isVisible());
+    assert.equal(await star.getAttribute("href"), "https://github.com/Wanli-Lee/awesome-skydive");
+    assert.match(await star.getAttribute("aria-label"), /GitHub.*Star/);
+    await fits();
     await find("#realtime").click();
     await find("#skills button").first().waitFor();
     assert.equal(query("lang"), "zh");

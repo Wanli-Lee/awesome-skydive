@@ -75,6 +75,8 @@
     const matches = data.collections.realtime.length;
     $("realtime-count").textContent = t(`8 real-time skills · ${matches} matches`, `8 种实时能力 · ${matches} 条符合条件`);
     $("repo").href = $("github-footer").href = repo;
+    $("repo").title = t("Star this project on GitHub", "前往 GitHub 给项目点 Star");
+    $("repo").setAttribute("aria-label", $("repo").title);
     $("contribute").href = $("submit").href = `?lang=${state.lang}&submit=pr`;
     buttonLabel($("contribute"), t("Submit via PR", "通过 PR 投稿"));
     $("method").href = file("README") + "#method";
