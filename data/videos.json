@@ -2723,7 +2723,7 @@
       "SD-1119": 7340,
       "SD-1120": 7515,
       "SD-1121": 7854,
-      "SD-1122": 8260
+      "SD-1122": 8211
     }
   },
   "SD-1123": {
@@ -3258,5 +3258,55 @@
       "SD-1252": 452
     },
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2133352007192731648/img/vYld45F3wkf24Wcq.jpg"
+  },
+  "SD-1254": {
+    "seconds": 2014,
+    "chapters": {
+      "SD-1254": 234,
+      "SD-1255": 594
+    },
+    "poster": "https://i.ytimg.com/vi/bdOSSOsW50Y/mqdefault.jpg"
+  },
+  "SD-1256": {
+    "seconds": 971,
+    "chapters": {
+      "SD-1256": 567
+    },
+    "poster": "https://i.ytimg.com/vi/_iRZ-xFh9GE/mqdefault.jpg"
+  },
+  "SD-1257": {
+    "seconds": 2759,
+    "chapters": {
+      "SD-1257": 728
+    },
+    "poster": "https://i.ytimg.com/vi/0eVPC0vVNhs/mqdefault.jpg"
+  },
+  "SD-1258": {
+    "seconds": 100,
+    "chapters": {
+      "SD-1258": 93
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2134484440298803200/img/ia9C-lkMr6rhok-u.jpg"
+  },
+  "SD-1259": {
+    "seconds": 45,
+    "chapters": {
+      "SD-1259": 11
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132796620286857217/img/JlcNIzhbrjyxP2Tz.jpg"
+  },
+  "SD-1260": {
+    "seconds": 427,
+    "chapters": {
+      "SD-1260": 203
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2134325863004913666/img/XldeGEbrkYNwVrKX.jpg"
+  },
+  "SD-1261": {
+    "seconds": 157,
+    "chapters": {
+      "SD-1261": 9
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132677920233558016/img/avWIPjVDwAOfEkY-.jpg"
   }
 }

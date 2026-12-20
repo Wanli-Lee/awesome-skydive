@@ -726,5 +726,61 @@
       [6803, "An overlay says the assistant lacks the immediate context.", "屏幕提示没跟上刚才的话。"],
       [6843, "The text to be spoken names three earlier activities.", "待朗读文字里出现先前的三项活动。"]
     ]
+  },
+  "SD-1254": {
+    "title": ["Find the two changes of operator", "找出控制权交接的两个节点"],
+    "steps": [
+      [234, "He opens the notice and asks the assistant to stop at a personal field.", "作者让助手打开税单，遇到个人信息时叫停。"],
+      [290, "He asks it to fill the remaining fields.", "他重新开口，要求填完剩余字段。"],
+      [336, "He asks for the next page, amount and payment type and describes a lookup.", "他要求翻页、填金额和缴费类型，并描述了查找类型的过程。"]
+    ]
+  },
+  "SD-1255": {
+    "title": ["Who is being addressed?", "分辨这句话说给谁听"],
+    "steps": [
+      [638, "The host tells Skydive he is addressing the audience.", "作者说接下来是对观众讲话。"],
+      [680, "He gives three concrete slide revisions.", "他开始逐项口述课件修改要求。"],
+      [781, "He repeats the audience instruction during another task.", "换到另一个任务时，他再次提醒助手忽略解说。"]
+    ]
+  },
+  "SD-1256": {
+    "title": ["Separate tool concurrency from desktop access", "区分工具并发与桌面共用"],
+    "steps": [
+      [567, "The host requests 90 days of traffic and a chart.", "作者要求统计 90 天流量并制图。"],
+      [622, "He explains what happens when he stops listening.", "作者说明停掉收音会怎样。"],
+      [678, "He asks about completion and reviews the first sheet.", "他询问进度，随后介绍第一份表格。"]
+    ]
+  },
+  "SD-1257": {
+    "title": ["Listen for the last instruction before the deadline", "听清截止前最后一次指令"],
+    "steps": [
+      [836, "The transcript places approval here. Its quote card says 14:40. Neither time fixes the click.", "逐字稿在此标出同意剩 8 秒出价，同页摘录却标成 14:40。两者都不是点击时刻。"],
+      [914, "On the Wii listing he asks for 18 and then 23.", "换到 Wii 后，作者先后要求出 18、23。"],
+      [936, "He says he lost the second auction.", "他明确说第二场没拍到。"]
+    ]
+  },
+  "SD-1258": {
+    "title": ["Follow the active clock", "跟着正在走的时钟看"],
+    "steps": [
+      [94, "Black to move. White has 1.8 seconds.", "轮到黑方，白方剩 1.8 秒。"],
+      [97, "The last move is Qc7. White has less than a second.", "最后一步是黑后走到 c7，白方不足一秒。"],
+      [99, "The final result says timeout.", "结算页标明超时。"]
+    ]
+  },
+  "SD-1259": {
+    "title": ["Check how far the upload gets", "核对排期进行到哪一步"],
+    "steps": [
+      [11, "The editor shows text and a video preview.", "页面显示文案和视频预览。"],
+      [33, "The publication controls are in view.", "可以看到发布设置。"],
+      [42, "The date picker is open.", "日期选择器已打开。"]
+    ]
+  },
+  "SD-1260": {
+    "title": ["Watch the examples accumulate", "留意后面补了哪些示例"],
+    "steps": [
+      [203, "Follow the arrows from an ad to a call.", "顺着箭头，从广告看到预约通话。"],
+      [365, "Two cost boxes sit above one example.", "两个成本框下有一行示例。"],
+      [410, "Two further ranges and a question have appeared.", "又添了两个区间和一个问题。"]
+    ]
   }
 }

@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [简体中文](FIELDWORK.zh-CN.md) · [Filter fieldwork ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)
 
-44 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
+46 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
 
 ## Dictation and translation · 1
 
@@ -82,7 +82,17 @@ Skydive opened iCloud while looking for CES invitations. Ulanoff redirected it t
 
 **Firsthand report**　The reporter describes screening his own work invitations. He questioned the short list and did not confirm coverage or bookings.
 
-## Documents and forms · 3
+## Documents and forms · 4
+
+<a name="sd-1254"></a>
+
+**[▶ Hand a tax form back after entering a private field](https://www.youtube.com/watch?v=bdOSSOsW50Y&t=234s)** · Partial
+
+Property investor · *YouTube · David Bitton* · 2026-12-16 · [`SD-1254`](data/CASES-1251-1500.md#sd-1254) · [Bitton’s chapters and transcript](https://www.davidmbitton.com/videos/chatgpt-skydive/)
+
+Bitton describes a Georgia tax notice for a property investment. He asks Skydive to stop, enters a private identifier himself and explicitly hands the form back. It looks up the payment type. He says he used a dummy phone number. No payment is confirmed.
+
+**Firsthand report**　The author describes his own Georgia tax notice. He enters a private field and reports using a placeholder number. The record ends before payment.
 
 <a name="sd-885"></a>
 
@@ -364,7 +374,17 @@ Hyeonji Hwang says Skydive failed to find a Notion strategy document for a Laten
 
 **Firsthand report**　The founder had to locate the campaign strategy herself. The outcome concerns document retrieval alone.
 
-## Data analysis · 1
+## Data analysis · 2
+
+<a name="sd-1256"></a>
+
+**[▶ Three tools start a traffic report while one occupies the desktop](https://www.youtube.com/watch?v=_iRZ-xFh9GE&t=567s)** · Reported done
+
+Website operator · *YouTube · David Bitton* · 2026-12-18 · [`SD-1256`](data/CASES-1251-1500.md#sd-1256) · [Author’s transcript and report comparison](https://www.davidmbitton.com/videos/claude-voice-mode/)
+
+Bitton asks three tools to chart 90 days of traffic for his site. He says Skydive finishes first with a summary, data and a chart, but occupies the visible desktop. The reports differ in scope. The timings are his estimates.
+
+**Firsthand report**　The site operator uses his own analytics and describes the sheet he received. The numbers were not independently checked.
 
 <a name="sd-1082"></a>
 

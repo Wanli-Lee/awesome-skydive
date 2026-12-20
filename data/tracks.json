@@ -491,6 +491,28 @@
         "Calacanis describes his own workflow and says he bought a domain. The schedule and transaction were not independently verified.",
         "Calacanis 讲述本人找域名的流程，并自述有购买。定时执行与交易结果未独立核实。"
       ]
+    },
+    "SD-1254": {
+      "role": [
+        "Property investor",
+        "房产投资人"
+      ],
+      "basis": "account",
+      "scope": [
+        "The author describes his own Georgia tax notice. He enters a private field and reports using a placeholder number. The record ends before payment.",
+        "作者称用的是自己在佐治亚州的投资税单。敏感字段本人填，电话用了占位值。只核到缴款前的步骤。"
+      ]
+    },
+    "SD-1256": {
+      "role": [
+        "Website operator",
+        "网站运营者"
+      ],
+      "basis": "account",
+      "scope": [
+        "The site operator uses his own analytics and describes the sheet he received. The numbers were not independently checked.",
+        "作者用自己网站的分析数据，描述了收到的表格。流量数字未独立核实。"
+      ]
     }
   },
   "sample": [
@@ -569,7 +591,10 @@
     "SD-1240",
     "SD-1241",
     "SD-1242",
-    "SD-1243"
+    "SD-1243",
+    "SD-1262",
+    "SD-1263",
+    "SD-1264"
   ],
   "hold": [
     "SD-004",

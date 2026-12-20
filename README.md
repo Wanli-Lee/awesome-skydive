@@ -4,9 +4,9 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[1253 cases](#topics)** · **[510 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [63 failures](#blocked) · [Latest](data/CASES-1251-1500.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[1265 cases](#topics)** · **[517 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [63 failures](#blocked) · [Latest](data/CASES-1251-1500.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
-**[Public demos · 1108](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 44](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 101](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
+**[Public demos · 1119](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 46](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 100](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
 
 Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
 
@@ -57,19 +57,19 @@ X · <code>0:37</code>
 
 Counts show cases by main goal. Open a title for the source or a case ID for the outcome.
 
-**Interaction**<br>[Live reactions 67](#live) · [Dictation and translation 21](#voice) · [Task switching 47](#multitasking) · [On-screen help 39](#guidance) · [Accessibility 12](#accessibility)
+**Interaction**<br>[Live reactions 68](#live) · [Dictation and translation 21](#voice) · [Task switching 48](#multitasking) · [On-screen help 39](#guidance) · [Accessibility 12](#accessibility)
 
-**Daily life**<br>[Travel 26](#travel) · [Shopping 22](#shopping) · [Food and dining 13](#food) · [Tickets and support 14](#services) · [Family and care 5](#care) · [Public services 6](#civic)
+**Daily life**<br>[Travel 26](#travel) · [Shopping 23](#shopping) · [Food and dining 13](#food) · [Tickets and support 14](#services) · [Family and care 5](#care) · [Public services 6](#civic)
 
-**Work**<br>[Mail and meetings 57](#office) · [Documents and forms 33](#documents) · [Finance 40](#finance) · [Sales, ads and hiring 20](#business) · [Writing and publishing 42](#publishing) · [Property and construction 11](#property)
+**Work**<br>[Mail and meetings 57](#office) · [Documents and forms 35](#documents) · [Finance 40](#finance) · [Sales, ads and hiring 20](#business) · [Writing and publishing 42](#publishing) · [Property and construction 11](#property)
 
-**Learning and research**<br>[Education 11](#education) · [Research 46](#research) · [Visual search and review 16](#visual) · [Data analysis 34](#data)
+**Learning and research**<br>[Education 11](#education) · [Research 46](#research) · [Visual search and review 16](#visual) · [Data analysis 35](#data)
 
-**Creative work**<br>[Drawing and design 85](#design) · [Photo editing 19](#photo) · [3D and animation 27](#modeling) · [Video production 78](#media) · [Music and audio 27](#music) · [Streaming and podcasts 18](#streaming)
+**Creative work**<br>[Drawing and design 86](#design) · [Photo editing 19](#photo) · [3D and animation 27](#modeling) · [Video production 79](#media) · [Music and audio 27](#music) · [Streaming and podcasts 18](#streaming)
 
-**Tech**<br>[Development 17](#development) · [Testing and debugging 23](#testing) · [AI collaboration 31](#agents) · [Engineering and print 22](#engineering) · [Desktop and IT 67](#desktop) · [Connected devices 35](#devices) · [Robotics & Embodied AI 52](#robotics)
+**Tech**<br>[Development 17](#development) · [Testing and debugging 24](#testing) · [AI collaboration 31](#agents) · [Engineering and print 22](#engineering) · [Desktop and IT 67](#desktop) · [Connected devices 35](#devices) · [Robotics & Embodied AI 52](#robotics)
 
-**Games and sport**<br>[Boards and puzzles 45](#tabletop) · [Action and strategy 116](#games) · [Sports and fitness 9](#sports)
+**Games and sport**<br>[Boards and puzzles 46](#tabletop) · [Action and strategy 118](#games) · [Sports and fitness 9](#sports)
 
 <a name="work"></a>
 
@@ -275,7 +275,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="live"></a>
 
-## Live reactions · 67
+## Live reactions · 68
 
 [▶ Watch 39 videos](VIDEOS.md#watch-live) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live) · [All categories](#topics)
 
@@ -284,8 +284,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[▶ Control Bilibili playback with four hand gestures](https://x.com/AlchainHust/status/2132725733269348396)** · 🟢 Reported done<br>At 0:15 the overlay lists four gestures. Spread two fingers to enter full screen and pinch to exit. At 0:29 an open palm pauses the night scene. After a fist, it moves again by 0:32. The player is windowed at 0:34 and full screen again by 0:38. The creator reports a slight delay.<br>Webcam + Bilibili · *X · AlchainHust* · [`SD-547`](data/CASES-0501-0750.md#sd-547)
 
 <details>
-<summary><strong>Sound and speech cues · 28 more</strong></summary>
+<summary><strong>Sound and speech cues · 29 more</strong></summary>
 
+- **[Ring only when a person has to confirm](https://x.com/DaichiBeatboxer/status/2134187206881530315)** · 🟢 Reported done · *X · DaichiBeatboxer* · [`SD-1265`](data/CASES-1251-1500.md#sd-1265)
 - **[Select the right stage cue, then fire it too early](https://realtimeagents.org/leaderboard/?task=rt_cuewright_street_wash_at_the_door_a)** · 🔴 Blocked · *Realtime Agents · Realtime Agents* · [`SD-1240`](data/CASES-1001-1250.md#sd-1240)
 - **[▶ Retry a color change test live](https://www.youtube.com/watch?v=9kn3bckgESI&t=3071s)** · 🟢 Reported done · *YouTube · Alex Volkov from ThursdAI* · [`SD-1165`](data/CASES-1001-1250.md#sd-1165)
 - **[▶ Keep a model rotating until a spoken stop](https://www.youtube.com/watch?v=gRuWbVwvkHs)** · 🟢 Reported done · *YouTube · 与 AI 共进化* · [`SD-1141`](data/CASES-1001-1250.md#sd-1141)
@@ -411,9 +412,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="multitasking"></a>
 
-## Task switching · 47
+## Task switching · 48
 
-[▶ Watch 25 videos](VIDEOS.md#watch-multitasking) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=multitasking) · [All categories](#topics)
+[▶ Watch 26 videos](VIDEOS.md#watch-multitasking) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=multitasking) · [All categories](#topics)
 
 - **[▶ Switch between four changing windows](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=1315s)** · 🟢 Reported done<br>At 23:39 Max Blade has chess, Shorts, a running game and GeoGuessr open. At 24:01 Skydive switches to scrolling Shorts. At 24:36 GeoGuessr reports a guess 1,013 yards away. The edited clip shows switching between tasks. It cannot establish four simultaneous decisions.<br>Chess.com + YouTube Shorts + GeoGuessr · *YouTube · Max Blade* · [`SD-350`](data/CASES-0251-0500.md#sd-350)
 - **[▶ Move the mouse during a video edit](https://www.youtube.com/watch?v=p-o3cCNQhPc&t=449s)** · 🟡 Partial<br>Lennox Saint starts the edit at 6:52, moves the mouse at 7:29 and resumes at 8:58. The chapter list includes feedback and a second export. It gives no final quality check.<br>DaVinci Resolve · *YouTube · Lennox Saint* · [`SD-148`](data/CASES-0001-0250.md#sd-148)
@@ -446,8 +447,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Interruption and handoff · 24 more</strong></summary>
+<summary><strong>Interruption and handoff · 25 more</strong></summary>
 
+- **[▶ Return to the opening note after playing a card game](https://x.com/gavinpurcell/status/2132678760218710195)** · 🟢 Reported done · *X · gavinpurcell* · [`SD-1261`](data/CASES-1251-1500.md#sd-1261)
 - **[▶ Lose the thread after a reconnect but name earlier games](https://x.com/altryne/status/2132546746479702266)** · 🟡 Partial · *X · altryne* · [`SD-1253`](data/CASES-1251-1500.md#sd-1253)
 - **[Resume a subscription change after spoken approval](https://note.com/porin140/n/nf36f16e51d93)** · 🟡 Partial · *note · ポリん* · [`SD-1180`](data/CASES-1001-1250.md#sd-1180)
 - **[Take over after a click opens a context menu](https://github.com/openai/codex/issues/69305)** · 🔴 Blocked · *GitHub · lokesh267272* · [`SD-1153`](data/CASES-1001-1250.md#sd-1153)
@@ -631,9 +633,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="shopping"></a>
 
-## Shopping · 22
+## Shopping · 23
 
-[▶ Watch 12 videos](VIDEOS.md#watch-shopping) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=shopping) · [All categories](#topics)
+[▶ Watch 13 videos](VIDEOS.md#watch-shopping) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=shopping) · [All categories](#topics)
 
 - **[▶ Change payment and ask to drop two items in Blinkit](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=1049s)** · 🟢 Reported done<br>At 18:30 Sharma asks for payment on delivery. At 18:49 he asks Skydive to remove both packs of cookies from Blinkit on his mirrored iPhone. He says the order went through at 19:29 and arrived at 25:18. The final contents weren’t independently checked.<br>Blinkit + iPhone Mirroring · *YouTube · Ishan Sharma* · [`SD-381`](data/CASES-0251-0500.md#sd-381)
 - **[▶ Make a lower offer for a kayak on OLX](https://www.youtube.com/watch?v=xAqJqvHyglI&t=545s)** · 🟢 Reported done<br>Bernardes asked Skydive to find a kayak on his iPhone and offer R$5,000 against a listed Pix price of R$6,150. He says the sent offer appears on screen. He reports neither a seller response nor a payment.<br>OLX + iPhone Mirroring · *YouTube · Copfy (Lucas Bernardes)* · [`SD-779`](data/CASES-0751-1000.md#sd-779)
@@ -656,8 +658,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Cart and checkout · 6 more</strong></summary>
+<summary><strong>Cart and checkout · 7 more</strong></summary>
 
+- **[▶ Wait for eight seconds left, then change bids in a second auction](https://www.youtube.com/watch?v=0eVPC0vVNhs&t=728s)** · 🟡 Partial · *YouTube · Bijan Bowen* · [`SD-1257`](data/CASES-1251-1500.md#sd-1257)
 - **[Buy a Uniqlo sweatshirt](https://x.com/mdaisuke/status/2133032437504671812)** · 🟢 Reported done · *X · mdaisuke* · [`SD-769`](data/CASES-0751-1000.md#sd-769)
 - **[Reach the final prompt for a cat litter order](https://x.com/dnk115wtk/status/2132743659280060864)** · 🟡 Partial · *X · dnk115wtk* · [`SD-767`](data/CASES-0751-1000.md#sd-767)
 - **[▶ Change a repeat purchase to two units mid-order](https://www.youtube.com/watch?v=5unvoKLTTHA&t=69s)** · ⚪ Unclear · *YouTube · Vinicius da IA Rodrigues* · [`SD-624`](data/CASES-0501-0750.md#sd-624)
@@ -874,9 +877,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="documents"></a>
 
-## Documents and forms · 33
+## Documents and forms · 35
 
-[▶ Watch 17 videos](VIDEOS.md#watch-documents) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=documents) · [All categories](#topics)
+[▶ Watch 18 videos](VIDEOS.md#watch-documents) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=documents) · [All categories](#topics)
 
 - **[Fill only the first slide of a venue proposal](https://note.com/lucky_fox8724/n/ncc26478345a3)** · 🟢 Reported done<br>In a mock training proposal, GenLab supplied the wording and restricted Skydive to slide one. It entered Room D and the figures for 30 people, five hours and ¥74,400. Codex finished the layout of the three-slide deck.<br>Google Slides + Codex · *note · GenLab所長* · [`SD-614`](data/CASES-0501-0750.md#sd-614)
 - **[▶ Work through a supplier questionnaire in an Excel file](https://www.youtube.com/watch?v=m33aKci70LI&t=1345s)** · 🟡 Partial<br>At 23:35 Apple Numbers has an Excel workbook open for a technical, security and architecture review. Some yellow supplier fields contain values and others are blank. The frame does not establish who filled each field or whether the form was submitted.<br>Numbers + Excel workbook · *YouTube · Carlos Alarcón - AI* · [`SD-787`](data/CASES-0751-1000.md#sd-787)
@@ -899,8 +902,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Slides and presentations · 14 more</strong></summary>
+<summary><strong>Slides and presentations · 15 more</strong></summary>
 
+- **[▶ Listen for the change from narration back to slide edits](https://www.youtube.com/watch?v=bdOSSOsW50Y&t=594s)** · 🟢 Reported done · *YouTube · David Bitton* · [`SD-1255`](data/CASES-1251-1500.md#sd-1255)
 - **[▶ Build an LLM deck on a studio display](https://x.com/gabrielchua/status/2134107420523929923)** · 🟢 Reported done · *X · gabrielchua* · [`SD-1207`](data/CASES-1001-1250.md#sd-1207)
 - **[Insert the demo recording and trace a changed save folder](https://de.linkedin.com/posts/antonia-zahner_skydive-hat-meine-folie-selbst-gebaut-und-activity-7539584471268933632-PEvm)** · 🟡 Partial · *LinkedIn · Antonia Zahner* · [`SD-1203`](data/CASES-1001-1250.md#sd-1203)
 - **[▶ Recover a slide after a table covers the picture](https://www.youtube.com/watch?v=35ARnBYN8Y4&t=109s)** · 🟢 Reported done · *YouTube · esor huang* · [`SD-1193`](data/CASES-1001-1250.md#sd-1193)
@@ -919,8 +923,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Forms and time sheets · 6 more</strong></summary>
+<summary><strong>Forms and time sheets · 7 more</strong></summary>
 
+- **[▶ Hand a tax form back after entering a private field](https://www.youtube.com/watch?v=bdOSSOsW50Y&t=234s)** · 🟡 Partial · *YouTube · David Bitton* · [`SD-1254`](data/CASES-1251-1500.md#sd-1254)
 - **[▶ Add confetti to a quote form in progress](https://www.youtube.com/watch?v=Kkec51cGnWE&t=50s)** · 🟡 Partial · *YouTube · Dominique Silvestre - Noxcod* · [`SD-1167`](data/CASES-1001-1250.md#sd-1167)
 - **[Allocate a day’s work across clients using records from two Macs](https://www.linkedin.com/posts/tatumbisley_ok-so-this-is-really-amazing-first-openai-activity-7538646673963765760-U4ll)** · 🟢 Reported done · *LinkedIn · Tatum Bisley* · [`SD-885`](data/CASES-0751-1000.md#sd-885)
 - **[▶ Move a Shenzhen event from Luma to 观猹 and submit it for review](https://x.com/cgnot996/status/2132777887438868788)** · 🟢 Reported done · *X · cgnot996* · [`SD-879`](data/CASES-0751-1000.md#sd-879)
@@ -1285,9 +1290,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="data"></a>
 
-## Data analysis · 34
+## Data analysis · 35
 
-[▶ Watch 23 videos](VIDEOS.md#watch-data) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=data) · [All categories](#topics)
+[▶ Watch 24 videos](VIDEOS.md#watch-data) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=data) · [All categories](#topics)
 
 - **[▶ Ask for a price range and watch counties drop off a map](https://x.com/kyle_e_walker/status/2132592022380745062)** · 🟢 Reported done<br>At 1:12 Positron shows R pulling 2024 ACS five-year estimates with tidycensus. A county map of median home values appears at 2:26. After the range changes at 2:40, many counties disappear. At 4:24 a tooltip identifies Butler County, Kansas. Values were not independently checked.<br>Positron + R + tidycensus · *X · kyle\_e\_walker* · [`SD-410`](data/CASES-0251-0500.md#sd-410)
 - **[▶ Point to the drop in a viewer retention curve](https://x.com/fumanpnp/status/2132620358641713202)** · 🟢 Reported done<br>At 4:18 the overlay reports that 58.7% of viewers were still watching at 30 seconds. Average view duration was 7:35, up 40 seconds. Skydive says the available numbers cannot explain the drop on their own.<br>YouTube Studio · *X · fumanpnp* · [`SD-326`](data/CASES-0251-0500.md#sd-326)
@@ -1307,8 +1312,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Audience and content metrics · 15 more</strong></summary>
+<summary><strong>Audience and content metrics · 16 more</strong></summary>
 
+- **[▶ Three tools start a traffic report while one occupies the desktop](https://www.youtube.com/watch?v=_iRZ-xFh9GE&t=567s)** · 🟢 Reported done · *YouTube · David Bitton* · [`SD-1256`](data/CASES-1251-1500.md#sd-1256)
 - **[▶ Investigate a drop in clicks at a pest control company](https://www.youtube.com/watch?v=SyxdPlGsLyY&t=63s)** · 🟢 Reported done · *YouTube · Griffin Thomas* · [`SD-1082`](data/CASES-1001-1250.md#sd-1082)
 - **[Save three screenshots with project figures for a second check](https://www.linkedin.com/posts/brentewalker_youre-the-machine-learn-how-to-work-with-activity-7538665961638490112-go30)** · 🟢 Reported done · *LinkedIn · Brent Walker* · [`SD-999`](data/CASES-0751-1000.md#sd-999)
 - **[▶ Check 30-second retention on the most-viewed video of the past 28 days](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=38s)** · 🟢 Reported done · *YouTube · Jack Roberts* · [`SD-957`](data/CASES-0751-1000.md#sd-957)
@@ -1346,9 +1352,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="design"></a>
 
-## Drawing and design · 85
+## Drawing and design · 86
 
-[▶ Watch 59 videos](VIDEOS.md#watch-design) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=design) · [All categories](#topics)
+[▶ Watch 60 videos](VIDEOS.md#watch-design) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=design) · [All categories](#topics)
 
 - **[▶ Did it draw the portrait or just copy it?](https://x.com/maddiedreese/status/2132590953244627331)** · 🟡 Partial<br>Reese asks for an exact recreation. At 1:10 a resize dialog is open. At 1:32 she challenges the result. By 1:40 Skydive acknowledges copying the photograph. The two similar images are not evidence of a hand-drawn reconstruction.<br>Image editor · *X · maddiedreese* · [`SD-454`](data/CASES-0251-0500.md#sd-454)
 - **[▶ Reject a thumbnail and pick a new reference mid-edit](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=713s)** · 🟡 Partial<br>Sharma asks for a cover built around a downloaded photo. He rejects the first attempt at 13:32, points out a reference and specifies type and colors. At 14:46 he reads the new headline aloud. No export is confirmed.<br>Canva · *YouTube · Ishan Sharma* · [`SD-385`](data/CASES-0251-0500.md#sd-385)
@@ -1402,8 +1408,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Diagrams and whiteboards · 14 more</strong></summary>
+<summary><strong>Diagrams and whiteboards · 15 more</strong></summary>
 
+- **[▶ Draw a sales funnel and its costs as the presenter talks](https://x.com/danielfazio/status/2134326302358290785)** · 🟢 Reported done · *X · danielfazio* · [`SD-1260`](data/CASES-1251-1500.md#sd-1260)
 - **[▶ Diagram two ways to control a computer in Excalidraw](https://www.youtube.com/watch?v=1tGUSXRge2k&t=430s)** · 🟢 Reported done · *YouTube · Melvynx* · [`SD-979`](data/CASES-0751-1000.md#sd-979)
 - **[▶ Map Glaido’s sign-up paths and suggest a clearer entry point](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=241s)** · 🟢 Reported done · *YouTube · Jack Roberts* · [`SD-960`](data/CASES-0751-1000.md#sd-960)
 - **[▶ Watch a diagram take shape in Excalidraw at normal speed](https://www.youtube.com/watch?v=w_qSAdzX8Xw&t=292s)** · ⚪ Unclear · *YouTube · NiceKate AI* · [`SD-740`](data/CASES-0501-0750.md#sd-740)
@@ -1552,9 +1559,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="media"></a>
 
-## Video production · 78
+## Video production · 79
 
-[▶ Watch 56 videos](VIDEOS.md#watch-media) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=media) · [All categories](#topics)
+[▶ Watch 57 videos](VIDEOS.md#watch-media) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=media) · [All categories](#topics)
 
 - **[▶ Remove the opening shot and close the gap](https://www.youtube.com/watch?v=PMIqurhGkOI&t=115s)** · 🟢 Reported done<br>At 2:19 the first shot is a house. It disappears by 2:28. At 2:35 the Meteor and Bramblekeep clips have both shifted earlier on the timeline. An export is not shown.<br>Kdenlive · *YouTube · Nimrod* · [`SD-344`](data/CASES-0251-0500.md#sd-344)
 - **[▶ Demonstrate an edit and ask Skydive to repeat it elsewhere](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1421s)** · 🟡 Partial<br>The presenter says he demonstrated a repetitive edit in Descript and asked Skydive to apply it to another section. At 24:20 a transcript and a selected screen capture are visible. The footage we checked does not establish how closely the second edit matched.<br>Descript · *YouTube · AI with Amit* · [`SD-354`](data/CASES-0251-0500.md#sd-354) · [Creator on demonstrating an edit](https://www.reddit.com/r/ChatGPT/comments/1ylku3a/i_let_chatgpt_take_over_my_computer_with_openai/)
@@ -1648,8 +1655,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Upload and playback · 12 more</strong></summary>
+<summary><strong>Upload and playback · 13 more</strong></summary>
 
+- **[▶ Schedule a TikTok upload with one pointer](https://x.com/lucian__03/status/2132796731804844071)** · 🟡 Partial · *X · lucian\_\_03* · [`SD-1259`](data/CASES-1251-1500.md#sd-1259)
 - **[▶ Upload a recording and hand the Publish step back to the user](https://x.com/vista8/status/2132856658384859359)** · 🟡 Partial · *X · vista8* · [`SD-1010`](data/CASES-1001-1250.md#sd-1010)
 - **[Switch browsers, add bilingual captions and prepare the Weibo post](https://m.weibo.cn/2/detail/5376724842842287)** · 🟢 Reported done · *Weibo · 陈两把* · [`SD-1009`](data/CASES-1001-1250.md#sd-1009)
 - **[Start a Netflix show in Chrome and ask to pause it](https://m.blog.naver.com/hwanys2/224517550886)** · 🟢 Reported done · *Naver Blog · 포에듀케이터 박진환 (hwanys2)* · [`SD-897`](data/CASES-0751-1000.md#sd-897)
@@ -1800,7 +1808,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="testing"></a>
 
-## Testing and debugging · 23
+## Testing and debugging · 24
 
 [▶ Watch 12 videos](VIDEOS.md#watch-testing) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=testing) · [All categories](#topics)
 
@@ -1808,8 +1816,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[▶ Notice the old scroll position after switching settings](https://x.com/shinshin86/status/2132667225958158672)** · 🟢 Reported done<br>At 0:53 four groups of UI notes flank the virtual presenter. At 1:50 an overlay flags that changing categories can leave the new page scrolled past its heading. The walkthrough does not test sending messages or connecting to a live service.<br>AITuber OnAir + Chrome · *X · shinshin86* · [`SD-402`](data/CASES-0251-0500.md#sd-402)
 
 <details>
-<summary><strong>Usability and app checks · 13 more</strong></summary>
+<summary><strong>Usability and app checks · 14 more</strong></summary>
 
+- **[One extra click when the panel opens with an animation](https://github.com/lexmount/ostone-site/blob/aee4cf88876e49da63218a9fc2736b69f8679ad8/results/spoken.json#L692-L741)** · 🟢 Reported done · *GitHub · Lexmount* · [`SD-1262`](data/CASES-1251-1500.md#sd-1262)
 - **[Review a staging build with an on-screen checklist, then dictate revisions](https://www.reddit.com/r/OpenAI/comments/1ym6vbf/i_was_skeptical_about_how_useful_skydive_would_be/)** · 🟢 Reported done · *Reddit · TheBBBfromB* · [`SD-1030`](data/CASES-1001-1250.md#sd-1030)
 - **[▶ Pause a Salesforce flow and run a test case on approval](https://www.linkedin.com/posts/krrish-joshi-b145b1197_salesforce-salesforceflow-openai-activity-7538808411371503616-wxT0)** · 🟢 Reported done · *LinkedIn · Krrish Joshi* · [`SD-993`](data/CASES-0751-1000.md#sd-993)
 - **[▶ Check which travel inquiry fields can wait](https://www.youtube.com/watch?v=J75A6ExlMfA&t=180s)** · 🟢 Reported done · *YouTube · Ryan Leonard · Lemur Marketing* · [`SD-945`](data/CASES-0751-1000.md#sd-945)
@@ -1872,7 +1881,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[Dictate an article brief for a second Mac](https://note.com/samurai_worker/n/n3826b1752ac3)** · 🟢 Reported done · *note · 森本 洋平* · [`SD-488`](data/CASES-0251-0500.md#sd-488)
 - **[▶ Start a video search on a Mac and see it reach a PC](https://www.youtube.com/watch?v=2o0pDll1Z3U&t=716s)** · 🟡 Partial · *YouTube · Copfy · Lucas Bernardes* · [`SD-358`](data/CASES-0251-0500.md#sd-358)
 - **[▶ Hand a usage-tracking feature to Codex](https://www.bilibili.com/video/BV1vWUTzSEdb)** · 🟢 Reported done · *Bilibili · 程序员阿江-Relakkes* · [`SD-275`](data/CASES-0251-0500.md#sd-275)
-- **[▶ Ask Claude Code for a live thumbnail](https://www.youtube.com/watch?v=NrH3L3r-aTo&t=12565s)** · ⚪ Unclear · *YouTube · Ray Fernando* · [`SD-161`](data/CASES-0001-0250.md#sd-161)
+- **[▶ Ask Claude Code for a live thumbnail](https://www.youtube.com/watch?v=NrH3L3r-aTo&t=12565s)** · 🟢 Reported done · *YouTube · Ray Fernando* · [`SD-161`](data/CASES-0001-0250.md#sd-161)
 - **[▶ Carry suggestions into a GitHub edit](https://x.com/mustafaergisi/status/2132631802858856933)** · 🟢 Reported done · *X · mustafaergisi* · [`SD-134`](data/CASES-0001-0250.md#sd-134)
 - **[▶ Turn an app walkthrough into a build brief](https://x.com/nicbstme/status/2132679570008760400)** · 🟢 Reported done · *X · nicbstme* · [`SD-133`](data/CASES-0001-0250.md#sd-133)
 - **[Watch for unexpected delegation](https://x.com/dom_ritz/status/2132702533738955224)** · ⚪ Unclear · *X · dom\_ritz* · [`SD-069`](data/CASES-0001-0250.md#sd-069)
@@ -2241,16 +2250,17 @@ X · <code>1:00</code><br>Simulation
 
 <a name="tabletop"></a>
 
-## Boards and puzzles · 45
+## Boards and puzzles · 46
 
-[▶ Watch 32 videos](VIDEOS.md#watch-tabletop) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=tabletop) · [All categories](#topics)
+[▶ Watch 33 videos](VIDEOS.md#watch-tabletop) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=tabletop) · [All categories](#topics)
 
 - **[▶ Guess as a sketch develops](https://x.com/altryne/status/2132623125582164135)** · 🟢 Reported done<br>At 0:08 the typed guess is a wine glass. Two seconds later the extra strokes suggest an hourglass, and the guess changes. By 0:12 the game accepts it.<br>Drawize · *X · altryne* · [`SD-073`](data/CASES-0001-0250.md#sd-073)
 - **[▶ Find the last difference with help from the player](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248167)** · Clip 2 · 🟡 Partial<br>In the second recording, Level 5 shows 12 of 13 and a red cross at 0:45. Level 6 stays at 14 of 15 from 1:18 to 1:24 and reaches 15 at 1:28. The author says they switched to full screen and gave hints for the last few differences. The footage does not establish who found each one.<br>Spot the Diff · Dream Style · *DC Inside · Beatz* · [`SD-455`](data/CASES-0251-0500.md#sd-455)
 
 <details>
-<summary><strong>Board games and cards · 19 more</strong></summary>
+<summary><strong>Board games and cards · 20 more</strong></summary>
 
+- **[▶ Watch which clock runs in one-minute chess](https://x.com/junkim_100/status/2134484545705795698)** · 🟢 Reported done · *X · junkim\_100* · [`SD-1258`](data/CASES-1251-1500.md#sd-1258)
 - **[Add live win estimates during an Arena run](https://blog.naver.com/fje0978bb/224523386903)** · 🟢 Reported done · *Naver Blog · 정오* · [`SD-1186`](data/CASES-1001-1250.md#sd-1186)
 - **[▶ Watch the clock expire in a one-minute game](https://x.com/altryne/status/2132546746479702266)** · 🔴 Blocked · *X · altryne* · [`SD-1118`](data/CASES-1001-1250.md#sd-1118)
 - **[▶ A human takes over the closing moves of a blitz game](https://x.com/gautam_jajoo/status/2132833497106854278)** · 🟡 Partial · *X · gautam\_jajoo* · [`SD-1104`](data/CASES-1001-1250.md#sd-1104)
@@ -2307,7 +2317,7 @@ X · <code>1:00</code><br>Simulation
 
 <a name="games"></a>
 
-## Action and strategy · 116
+## Action and strategy · 118
 
 [▶ Watch 73 videos](VIDEOS.md#watch-games) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=games) · [All categories](#topics)
 
@@ -2390,8 +2400,10 @@ X · <code>1:00</code><br>Simulation
 </details>
 
 <details>
-<summary><strong>Timing and precision · 51 more</strong></summary>
+<summary><strong>Timing and precision · 53 more</strong></summary>
 
+- **[Steer the bouncing ball until all 40 bricks break](https://github.com/game2player/game2player.github.io/blob/91818f98a89e1a22cfedd2939fbb6b34c497e94f/assets/skydives/data.js)** · 🟢 Reported done · *GitHub · Game2Player* · [`SD-1264`](data/CASES-1251-1500.md#sd-1264)
+- **[Time five falling yolks into a moving pan](https://github.com/game2player/game2player.github.io/blob/91818f98a89e1a22cfedd2939fbb6b34c497e94f/assets/skydives/data.js)** · 🟢 Reported done · *GitHub · Game2Player* · [`SD-1263`](data/CASES-1251-1500.md#sd-1263)
 - **[Three stars with pauses between taps](https://www.jiguo.com/article/article/121284.html)** · 🟢 Reported done · *Jiguo · 极果* · [`SD-1249`](data/CASES-1001-1250.md#sd-1249)
 - **[▶ Mash keys and choose a route by voice in a rhythm game](https://x.com/nayuengin/status/2134276767947055362)** · 🟢 Reported done · *X · nayuengin* · [`SD-1248`](data/CASES-1001-1250.md#sd-1248)
 - **[▶ Watch a typing timer grow as the game continues](https://x.com/AI_News_KACKY/status/2133740774911344936)** · 🟢 Reported done · *X · AI\_News\_KACKY* · [`SD-1247`](data/CASES-1001-1250.md#sd-1247)

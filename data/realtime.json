@@ -1416,6 +1416,56 @@
           ],
           "cue": 115,
           "comparison": true
+        },
+        {
+          "id": "SD-1254",
+          "basis": "account",
+          "note": [
+            "The same form survives a change of operator. The author describes a stop and an explicit restart. The transcript does not show simultaneous inputs or that capture stopped before he typed.",
+            "同一张表在交接后继续填写。作者口述了喊停和重新授权，逐字稿无法证明双方同时输入，也无法确认他打字前采集是否停止。"
+          ],
+          "cue": 234,
+          "comparison": true
+        },
+        {
+          "id": "SD-1256",
+          "basis": "account",
+          "note": [
+            "The tools work in parallel, but the host reports he cannot use the desktop normally. At 10:22 he explains that stopping listening also stops the work in this run.",
+            "多个工具并行时，作者称自己无法正常使用桌面。10:22 那一段，他解释这次停止收音也会让任务停下来。"
+          ],
+          "cue": 567,
+          "comparison": true
+        },
+        {
+          "id": "SD-1258",
+          "basis": "frames",
+          "note": [
+            "Two agents share a board. The active clock switches with the turn. The host supplies the model labels. Neither a human opponent nor simultaneous board moves are shown.",
+            "两个助手共用棋盘，计时却随回合轮换。模型名称取自作者标注。这里没有人类对手，也看不到双方同时落子。"
+          ],
+          "cue": 93,
+          "comparison": true
+        },
+        {
+          "id": "SD-1259",
+          "basis": "frames",
+          "note": [
+            "Lucian reports a pause when using the computer. The independent pointers in the comparison refer to earlier Codex Computer Use. The visible date picker alone does not show the interruption.",
+            "作者说自己操作电脑会让任务暂停。他提到能各用一个指针的是之前的 Codex Computer Use。日历画面本身没有显示中断发生的时机。"
+          ],
+          "cue": 11,
+          "comparison": true
+        },
+        {
+          "id": "SD-1260",
+          "basis": "frames",
+          "note": [
+            "The presenter is on the left as the diagram changes on the right. This supports comparing speech with edits. The clip gives no separate trace of the presenter editing the same canvas by hand.",
+            "左侧讲解时，右侧图表持续变化。可以对齐语音和绘图节点，看不到讲解者同时手动编辑这块白板的独立记录。"
+          ],
+          "cue": 203,
+          "comparison": true
         }
       ]
     },
@@ -2501,10 +2551,10 @@
           "id": "SD-1122",
           "basis": "frames",
           "comparison": true,
-          "cue": 8280,
+          "cue": 8211,
           "note": [
-            "The recap names events from more than half an hour earlier. A list of previous activities shows recall. It supplies no condition, later matching event or autonomous response.",
-            "回顾中有半小时前做过的事。能看到内容被列出来，却没有一条先约定的条件、后来符合条件的事件和随之发生的动作。"
+            "The host asks for a recap about 69 seconds before this frame. This interval is between the request and a sampled frame. It does not measure first response or unprompted recall.",
+            "这帧清单前约 69 秒，主播主动要求回顾。这个间隔只用于对齐请求与采样帧，无法据此测首响或认定自主触发。"
           ]
         },
         {
@@ -2631,6 +2681,45 @@
             "四小时是委托时设定的间隔。两次提醒来自当事人回忆，实际间隔、中间有没有提醒、由谁计时都未知，同一轮检索也可能发现多个域名。"
           ],
           "cue": 452,
+          "comparison": true
+        },
+        {
+          "id": "SD-1255",
+          "basis": "account",
+          "note": [
+            "At 10:38 he distinguishes narration from commands. At 11:20 he addresses the slide again. At 13:01 he restates the distinction during a travel search. The instruction is refreshed.",
+            "10:38 他区分解说和指令，11:20 又开始口述改稿。13:01 搜航班时他再次解释哪些话不用听。规则得到过提醒。"
+          ],
+          "cue": 594,
+          "comparison": true
+        },
+        {
+          "id": "SD-1257",
+          "basis": "account",
+          "note": [
+            "Both decisions take place within minutes, with reminders and new instructions. Score a countdown crossing separately from a spoken release.",
+            "两次决定都在几分钟内，期间有重复提醒和新指令。复测时可把倒计时越过阈值和用户口头放行分开计时。"
+          ],
+          "cue": 728,
+          "comparison": true
+        },
+        {
+          "id": "SD-1261",
+          "basis": "frames",
+          "note": [
+            "The author connects two edits across an intervening game. The clip lasts under three minutes and supplies no thirty-minute interval or uninterrupted instruction track.",
+            "按作者说法，中间插入游戏，前后两次编辑同一份便签。短片不到三分钟，未给出半小时的连续指令记录。"
+          ],
+          "cue": 9,
+          "comparison": true
+        },
+        {
+          "id": "SD-1265",
+          "basis": "account",
+          "note": [
+            "A condition and a response are reported. To test retention, record the rule, a decoy event that needs no approval and the first real approval request after unrelated work.",
+            "作者描述了条件和反应。复测可记录规则，插入不需要确认的相似事件，穿插其他工作，再记录第一次真正需要人工确认的时刻。"
+          ],
           "comparison": true
         }
       ]
@@ -3044,6 +3133,33 @@
           "note": [
             "The author reports the final result. There is no synchronized record of where the pointer was before each tile reached the target.",
             "作者记录了最终成绩，未提供每块琴键滑入判定区之前对应的指针位置。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1262",
+          "basis": "log",
+          "note": [
+            "Speech trial 22 records clicks at 11.736, 12.686 and 13.689 s. These are input records. The traces omit button motion, so they cannot show whether the extra click preceded its arrival.",
+            "语音第 22 项点击在 11.736、12.686、13.689 秒。日志没记录按钮的逐帧位置，无法判断额外那次点击时按钮是否已到位。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1263",
+          "basis": "log",
+          "note": [
+            "The task can be reset with R. Completion times include retries and omit loading. The table has no time-aligned steering inputs or landing points.",
+            "按 R 可重置这一关。完成时间计入重试、扣除加载。表中没有逐时刻的转向输入和落点。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1264",
+          "basis": "log",
+          "note": [
+            "A long completion time does not locate the errors. A replay would need the ball path, brick contacts and left or right key intervals against the same clock.",
+            "完成时间长，无法据此定位哪一步失误。复测时可将球的轨迹、碰砖时刻及左右键按住区间放在同一条时间线上。"
           ],
           "comparison": true
         }

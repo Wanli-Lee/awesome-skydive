@@ -1387,5 +1387,63 @@
       "SD-1251",
       "SD-1252"
     ]
+  },
+  {
+    "url": "https://www.davidmbitton.com/videos/chatgpt-skydive/",
+    "en": "Bitton’s chapters and transcript",
+    "zh": "作者章节和逐字稿",
+    "cases": [
+      "SD-1254",
+      "SD-1255"
+    ]
+  },
+  {
+    "url": "https://www.davidmbitton.com/videos/claude-voice-mode/",
+    "en": "Author’s transcript and report comparison",
+    "zh": "作者逐字稿及报表比较",
+    "cases": [
+      "SD-1256"
+    ]
+  },
+  {
+    "url": "https://moderncreator.app/2026-12-17-bijan-bowen-openai-skydive-at-max-speed-my-weirdest-most-expensive-test",
+    "en": "Indexed transcript of the two auctions",
+    "zh": "两次竞拍的带时间逐字稿",
+    "cases": [
+      "SD-1257"
+    ]
+  },
+  {
+    "url": "https://x.com/jadenarthurgray/status/2132649344461336994",
+    "en": "Producer’s estimate of time by hand",
+    "zh": "制作人补充手动操作的估计用时",
+    "cases": [
+      "SD-136"
+    ]
+  },
+  {
+    "url": "https://x.com/RayFernando1337/status/2132936804940571126",
+    "en": "Fernando’s 35-second edit of the live thumbnail task",
+    "zh": "作者发布的 35 秒直播封面剪辑",
+    "cases": [
+      "SD-161"
+    ]
+  },
+  {
+    "url": "https://github.com/lexmount/ostone-site/blob/aee4cf88876e49da63218a9fc2736b69f8679ad8/results/study.json",
+    "en": "Typed trials in skydiveWob, zero-based indices 21 and 22",
+    "zh": "文字输入对照，skydiveWob 零基索引 21、22",
+    "cases": [
+      "SD-1262"
+    ]
+  },
+  {
+    "url": "https://github.com/game2player/Game2Player/blob/ea62b0db14efd2a85d30240d7b89dc36077a91fa/benchmark/playerbench/tasks/252_alfonzo-s-bowling-challenge.yaml#L6-L139",
+    "en": "Controls, reset and scoring for 252_02 and 252_03",
+    "zh": "两关的按键、重置和判分定义",
+    "cases": [
+      "SD-1263",
+      "SD-1264"
+    ]
   }
 ]

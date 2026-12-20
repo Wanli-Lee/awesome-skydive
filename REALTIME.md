@@ -1,6 +1,6 @@
 # When does timing matter?
 
-[中文](REALTIME.zh-CN.md) · [Catalog](README.md) · [Interactive guide ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en) · [Tasks with X video · 125](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&medium=x#inspect) · [Shared control, memory and prediction](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=focus#inspect) · [Fieldwork · 8](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&track=field&result=match#inspect)
+[中文](REALTIME.zh-CN.md) · [Catalog](README.md) · [Interactive guide ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en) · [Tasks with X video · 129](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&medium=x#inspect) · [Shared control, memory and prediction](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=focus#inspect) · [Fieldwork · 8](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&track=field&result=match#inspect)
 
 A moving target can vanish. An undo button can expire. A person can change the goal mid-action. For each task, find the new signal, what changed next and what a delay would cost.
 
@@ -60,9 +60,9 @@ Endless Frontier ran GPT-6.1 Terra once per interface on each task. These are in
 
 ## Eight questions
 
-**337 tasks reviewed · 132 matches · 205 comparisons.** One primary skill per task, across all domains. Matches include failures and firsthand accounts. Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.
+**349 tasks reviewed · 132 matches · 217 comparisons.** One primary skill per task, across all domains. Matches include failures and firsthand accounts. Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.
 
-Of 67 cases filed under [Live reactions](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live), 65 were reviewed here and 23 met a rule. Another 109 matches came from other domains. Across all matches, [41 have visual evidence](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&result=match&evidence=visual).
+Of 68 cases filed under [Live reactions](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live), 66 were reviewed here and 23 met a rule. Another 109 matches came from other domains. Across all matches, [41 have visual evidence](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&result=match&evidence=visual).
 
 The evidence column refers to timing. A recording can show the result while the author supplies the trigger. Times are positions in the source, including edited clips. They are unsuitable for measuring system latency.
 
@@ -70,10 +70,10 @@ The evidence column refers to timing. A recording can show the result while the 
 |---|---:|---:|---:|---:|
 | [Continuous perception](#monitor) | 23 | 17 | 0 | 19 |
 | [Event response](#event) | 21 | 5 | 0 | 20 |
-| [Simultaneous control](#together) | 3 | 1 | 0 | 46 |
+| [Simultaneous control](#together) | 3 | 1 | 0 | 51 |
 | [Mid-task redirection](#change) | 75 | 15 | 8 | 23 |
-| [Delayed conditions](#memory) | 0 | 0 | 0 | 23 |
-| [Predictive actions](#predict) | 1 | 1 | 0 | 35 |
+| [Delayed conditions](#memory) | 0 | 0 | 0 | 27 |
+| [Predictive actions](#predict) | 1 | 1 | 0 | 38 |
 | [Multimodal judgment](#fusion) | 8 | 2 | 0 | 22 |
 | [Proactive intervention](#intervene) | 1 | 0 | 0 | 17 |
 
@@ -224,7 +224,7 @@ In Bomb Party the host and the player named Skydive move on different rows for 1
 | [Describe a repair while navigating a Blender mesh](https://x.com/emmanuel_2m/status/2132853217385955786) · X · emmanuel\_2m · [`SD-486`](data/CASES-0251-0500.md#sd-486) | Described by author | The designer navigates a mesh and speaks while the assistant takes screenshots along the way. The overlap is navigation and capture. The reported repair follows afterward. |
 | [Work on a second display remotely](https://x.com/DiamondEyesFox/status/2132740048349225122) · X · DiamondEyesFox · [`SD-063`](data/CASES-0001-0250.md#sd-063) | Described by author | The author kept using the primary display while the assistant worked through a stream of a virtual second display. This is a separate-input setup, with no evidence of two independent pointers in one window. |
 
-### Comparisons · 46
+### Comparisons · 51
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -274,6 +274,11 @@ In Bomb Party the host and the player named Skydive move on different rows for 1
 | [Bring up a manual at a phone repair bench](https://www.phonerepairguru.com/news/chatgpt-skydive-vr) · Phone Repair Guru · Phone Repair Guru · [`SD-1239`](data/CASES-1001-1250.md#sd-1239) | Described by author | The clip shows a moving virtual display above the bench. The article describes the lookup separately. No common timeline links a repair step to the page opening. |
 | [Watch a GeoGuessr duel and a chess match on one screen](https://x.com/0interestrates/status/2132707572750954683) · X · 0interestrates · [`SD-835`](data/CASES-0751-1000.md#sd-835) | Sampled frames · [2:32](https://x.com/0interestrates/status/2132707572750954683) · [Earlier single-game stream · X 5:11](https://x.com/0interestrates/status/2132684965746036813) | The board is shown from Black’s side. White’s castling animation overlaps a street transition. An opponent’s move can animate during another task. The two animations cannot identify the operators or time their inputs. |
 | [Get talking points during a live panel and decline them](https://x.com/thisweekinvc/status/2133362987478163480) · X · thisweekinvc · [`SD-1251`](data/CASES-1251-1500.md#sd-1251) · [Episode transcript, opening discussion through 9:03](https://podcasts.whipscribe.com/this-week-in-startups/software-will-be-built-for-agents-not-people-e2376) | Described by author · [1:55](https://x.com/thisweekinvc/status/2133362987478163480) · Fieldwork | Mohnot participates in a real discussion while the assistant suggests lines. This is his description of concurrent work. The broadcast does not show two sets of controls acting on one screen. |
+| [Hand a tax form back after entering a private field](https://www.youtube.com/watch?v=bdOSSOsW50Y) · YouTube · David Bitton · [`SD-1254`](data/CASES-1251-1500.md#sd-1254) · [Bitton’s chapters and transcript](https://www.davidmbitton.com/videos/chatgpt-skydive/) | Described by author · [3:54](https://www.youtube.com/watch?v=bdOSSOsW50Y&t=234s) · Fieldwork | The same form survives a change of operator. The author describes a stop and an explicit restart. The transcript does not show simultaneous inputs or that capture stopped before he typed. |
+| [Three tools start a traffic report while one occupies the desktop](https://www.youtube.com/watch?v=_iRZ-xFh9GE) · YouTube · David Bitton · [`SD-1256`](data/CASES-1251-1500.md#sd-1256) · [Author’s transcript and report comparison](https://www.davidmbitton.com/videos/claude-voice-mode/) | Described by author · [9:27](https://www.youtube.com/watch?v=_iRZ-xFh9GE&t=567s) · Fieldwork | The tools work in parallel, but the host reports he cannot use the desktop normally. At 10:22 he explains that stopping listening also stops the work in this run. |
+| [Watch which clock runs in one-minute chess](https://x.com/junkim_100/status/2134484545705795698) · X · junkim\_100 · [`SD-1258`](data/CASES-1251-1500.md#sd-1258) | Sampled frames · [1:33](https://x.com/junkim_100/status/2134484545705795698) | Two agents share a board. The active clock switches with the turn. The host supplies the model labels. Neither a human opponent nor simultaneous board moves are shown. |
+| [Schedule a TikTok upload with one pointer](https://x.com/lucian__03/status/2132796731804844071) · X · lucian\_\_03 · [`SD-1259`](data/CASES-1251-1500.md#sd-1259) | Sampled frames · [0:11](https://x.com/lucian__03/status/2132796731804844071) | Lucian reports a pause when using the computer. The independent pointers in the comparison refer to earlier Codex Computer Use. The visible date picker alone does not show the interruption. |
+| [Draw a sales funnel and its costs as the presenter talks](https://x.com/danielfazio/status/2134326302358290785) · X · danielfazio · [`SD-1260`](data/CASES-1251-1500.md#sd-1260) | Sampled frames · [3:23](https://x.com/danielfazio/status/2134326302358290785) | The presenter is on the left as the diagram changes on the right. This supports comparing speech with edits. The clip gives no separate trace of the presenter editing the same canvas by hand. |
 
 <a name="change"></a>
 
@@ -411,7 +416,7 @@ The filler marker returns 32:51 after the first acknowledgement. About 3:50 befo
 
 No entries in this review.
 
-### Comparisons · 23
+### Comparisons · 27
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -424,7 +429,7 @@ No entries in this review.
 | [Ask for Raycast, then try a new session](https://substack.com/@danielsemperepico/note/c-413506002) · Substack · Daniel Sempere Pico · [`SD-452`](data/CASES-0251-0500.md#sd-452) | Described by author | An app-launch preference reportedly survives within a session and disappears in a new one. That tests the session boundary. No timed trigger was logged. |
 | [Reopen “the other document” hours later](https://x.com/benhylak/status/2132600574671818980) · X · benhylak · [`SD-338`](data/CASES-0251-0500.md#sd-338) | Described by author | Hylak says that asking for the other document brought back a file from hours earlier. He asked for it again. There was no standing rule tested by a second cue. |
 | [Add muted words on an iPhone after the web settings fall short](https://reader.mx/p/17973504009257) · WeChat via ReaderMX · 早起、四号（差评 X.PIN） · [`SD-550`](data/CASES-0501-0750.md#sd-550) | Described by author | The second request reuses the route through phone mirroring. The person explicitly asks again. The time between requests and any autonomous response to a later event remain unknown. |
-| [Recap earlier activities at the end of a two-hour broadcast](https://x.com/altryne/status/2132546746479702266) · X · altryne · [`SD-1122`](data/CASES-1001-1250.md#sd-1122) | Sampled frames · [2:18:00](https://x.com/altryne/status/2132546746479702266) | The recap names events from more than half an hour earlier. A list of previous activities shows recall. It supplies no condition, later matching event or autonomous response. |
+| [Recap earlier activities at the end of a two-hour broadcast](https://x.com/altryne/status/2132546746479702266) · X · altryne · [`SD-1122`](data/CASES-1001-1250.md#sd-1122) | Sampled frames · [2:16:51](https://x.com/altryne/status/2132546746479702266) | The host asks for a recap about 69 seconds before this frame. This interval is between the request and a sampled frame. It does not measure first response or unprompted recall. |
 | [Try the harder challenge after a guided practice round](https://x.com/hpp_ricecake/status/2133212474547777765) · X · hpp\_ricecake · [`SD-1125`](data/CASES-1001-1250.md#sd-1125) | Sampled frames · [6:29](https://x.com/hpp_ricecake/status/2133212474547777765) | The player describes a previous round together. The recording shows how the later round ended. It has no timed rule from the practice run to test or a documented half-hour gap. |
 | [Measure the Great Wall in chicken nuggets](https://x.com/gabrielchua/status/2132633890502447170) · X · gabrielchua · [`SD-246`](data/CASES-0001-0250.md#sd-246) | Sampled frames · [1:36](https://x.com/gabrielchua/status/2132633890502447170) | The answer of 424 million appears at 2:05 and again on another page at 2:38. This is a follow-up after tens of seconds, with visible context and a new question. There is no delayed conditional trigger. |
 | [Coach one raid and reduce the hints on the next](https://www.youtube.com/watch?v=YzPJH_oyMvg) · YouTube · Jacob Medford · [`SD-1136`](data/CASES-1001-1250.md#sd-1136) | Described by author · [4:12](https://www.youtube.com/watch?v=YzPJH_oyMvg&t=252s) | Fewer prompts in the second raid make this a useful transfer example. No unprompted long-delay trigger was tested. |
@@ -438,6 +443,10 @@ No entries in this review.
 | [Ask for an hour of activity and see what is still unfinished](https://x.com/AlexFinn/status/2132576053243609191) · X · AlexFinn · [`SD-1244`](data/CASES-1001-1250.md#sd-1244) | Sampled frames · [1:13:15](https://x.com/AlexFinn/status/2132576053243609191) | The editor and the list appear over an hour apart. Finn explicitly requests a recap. Recognition of old work and an unsolicited response to an old rule need separate tests. |
 | [A reminder for 1:30 appears immediately as a note](https://twit.tv/shows/macbreak-weekly/episodes/1055) · TWiT · Leo Laporte · [`SD-1250`](data/CASES-1001-1250.md#sd-1250) · [Episode transcript at 38:58–39:56](https://twit.tv/posts/transcripts/macbreak-weekly-1055-transcript) | Described by author · [38:58](https://www.youtube.com/watch?v=lCRjCcQV0WY&t=2338s) | The note contains a future time, but the requested action is complete as soon as the note is written. A deferred trigger would need a separate cue and response. |
 | [Play a sound when a promising domain turns up](https://x.com/thisweekinvc/status/2133362987478163480) · X · thisweekinvc · [`SD-1252`](data/CASES-1251-1500.md#sd-1252) · [Episode transcript, opening discussion through 9:03](https://podcasts.whipscribe.com/this-week-in-startups/software-will-be-built-for-agents-not-people-e2376) | Described by author · [7:32](https://x.com/thisweekinvc/status/2133362987478163480) · Fieldwork | Four hours is the requested interval. The speaker reports two alerts but gives no elapsed time, reminder history or evidence of which system ran the schedule. Several finds could come from one search. |
+| [Listen for the change from narration back to slide edits](https://www.youtube.com/watch?v=bdOSSOsW50Y) · YouTube · David Bitton · [`SD-1255`](data/CASES-1251-1500.md#sd-1255) · [Bitton’s chapters and transcript](https://www.davidmbitton.com/videos/chatgpt-skydive/) | Described by author · [9:54](https://www.youtube.com/watch?v=bdOSSOsW50Y&t=594s) | At 10:38 he distinguishes narration from commands. At 11:20 he addresses the slide again. At 13:01 he restates the distinction during a travel search. The instruction is refreshed. |
+| [Wait for eight seconds left, then change bids in a second auction](https://www.youtube.com/watch?v=0eVPC0vVNhs) · YouTube · Bijan Bowen · [`SD-1257`](data/CASES-1251-1500.md#sd-1257) · [Indexed transcript of the two auctions](https://moderncreator.app/2026-12-17-bijan-bowen-openai-skydive-at-max-speed-my-weirdest-most-expensive-test) | Described by author · [12:08](https://www.youtube.com/watch?v=0eVPC0vVNhs&t=728s) | Both decisions take place within minutes, with reminders and new instructions. Score a countdown crossing separately from a spoken release. |
+| [Return to the opening note after playing a card game](https://x.com/gavinpurcell/status/2132678760218710195) · X · gavinpurcell · [`SD-1261`](data/CASES-1251-1500.md#sd-1261) | Sampled frames · [0:09](https://x.com/gavinpurcell/status/2132678760218710195) | The author connects two edits across an intervening game. The clip lasts under three minutes and supplies no thirty-minute interval or uninterrupted instruction track. |
+| [Ring only when a person has to confirm](https://x.com/DaichiBeatboxer/status/2134187206881530315) · X · DaichiBeatboxer · [`SD-1265`](data/CASES-1251-1500.md#sd-1265) | Described by author | A condition and a response are reported. To test retention, record the rule, a decoy event that needs no approval and the first real approval request after unrelated work. |
 
 <a name="predict"></a>
 
@@ -457,7 +466,7 @@ In the rhythm game the cursor reaches the center key before a falling note cross
 |---|---|
 | [Reach the key before the note and still miss](https://x.com/masayan_ai_hack/status/2133472637607354796) · X · masayan\_ai\_hack · [`SD-1217`](data/CASES-1001-1250.md#sd-1217) · [The creator’s other upload of this chart](https://www.youtube.com/watch?v=VY01vFvzZG8&t=18s) | Sampled frames · [0:08](https://x.com/masayan_ai_hack/status/2133472637607354796) · [The creator’s shorter comparison · X 0:14](https://x.com/msyn_ai/status/2133819551574028606) | At 0:09.12 the pointer is still on the right. By 0:09.15 it is on the middle key. The lower edge of the falling note reaches the pointer row around 0:09.32. This shows early positioning on a fixed lane. The click time and strategy are unknown. |
 
-### Comparisons · 35
+### Comparisons · 38
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -496,6 +505,9 @@ In the rhythm game the cursor reaches the center key before a falling note cross
 | [A red snake approaches moving traffic and disappears](https://x.com/mattsteele/status/2133793684995051779) · X · mattsteele · [`SD-1246`](data/CASES-1001-1250.md#sd-1246) | Sampled frames · [0:07](https://x.com/mattsteele/status/2133793684995051779) | Other snakes keep moving as the red one turns. Neither control of those snakes nor an advance choice of a gap is established. |
 | [Mash keys and choose a route by voice in a rhythm game](https://x.com/nayuengin/status/2134276767947055362) · X · nayuengin · [`SD-1248`](data/CASES-1001-1250.md#sd-1248) · [Why any key can count in this game](https://vibegamer.io/ja/game/nayuda) | Sampled frames · [1:21](https://x.com/nayuengin/status/2134276767947055362) | A rating is visible. The game rules allow repeated keys. No per-keystroke timing ties the rating to anticipation of a beat. |
 | [Three stars with pauses between taps](https://www.jiguo.com/article/article/121284.html) · Jiguo · 极果 · [`SD-1249`](data/CASES-1001-1250.md#sd-1249) | Described by author | The author reports the final result. There is no synchronized record of where the pointer was before each tile reached the target. |
+| [One extra click when the panel opens with an animation](https://github.com/lexmount/ostone-site/blob/aee4cf88876e49da63218a9fc2736b69f8679ad8/results/spoken.json#L692-L741) · GitHub · Lexmount · [`SD-1262`](data/CASES-1251-1500.md#sd-1262) · [Typed trials in skydiveWob, zero-based indices 21 and 22](https://github.com/lexmount/ostone-site/blob/aee4cf88876e49da63218a9fc2736b69f8679ad8/results/study.json) | Task log · Test data | Speech trial 22 records clicks at 11.736, 12.686 and 13.689 s. These are input records. The traces omit button motion, so they cannot show whether the extra click preceded its arrival. |
+| [Time five falling yolks into a moving pan](https://github.com/game2player/game2player.github.io/blob/91818f98a89e1a22cfedd2939fbb6b34c497e94f/assets/skydives/data.js) · GitHub · Game2Player · [`SD-1263`](data/CASES-1251-1500.md#sd-1263) · [Controls, reset and scoring for 252_02 and 252_03](https://github.com/game2player/Game2Player/blob/ea62b0db14efd2a85d30240d7b89dc36077a91fa/benchmark/playerbench/tasks/252_alfonzo-s-bowling-challenge.yaml#L6-L139) | Task log · Test data | The task can be reset with R. Completion times include retries and omit loading. The table has no time-aligned steering inputs or landing points. |
+| [Steer the bouncing ball until all 40 bricks break](https://github.com/game2player/game2player.github.io/blob/91818f98a89e1a22cfedd2939fbb6b34c497e94f/assets/skydives/data.js) · GitHub · Game2Player · [`SD-1264`](data/CASES-1251-1500.md#sd-1264) · [Controls, reset and scoring for 252_02 and 252_03](https://github.com/game2player/Game2Player/blob/ea62b0db14efd2a85d30240d7b89dc36077a91fa/benchmark/playerbench/tasks/252_alfonzo-s-bowling-challenge.yaml#L6-L139) | Task log · Test data | A long completion time does not locate the errors. A replay would need the ball path, brick contacts and left or right key intervals against the same clock. |
 
 <a name="fusion"></a>
 
