@@ -590,5 +590,37 @@
       [109, "The automatic captions now ask to leave the first clock alone.", "自动字幕改成保留第一只钟。"],
       [118, "A second clock with tick marks appears beside the first.", "第一只钟旁边出现了带刻度的新钟。"]
     ]
+  },
+  "SD-1154": {
+    "title": ["A painting lesson by webcam", "摄像头前的绘画课"],
+    "steps": [
+      [13, "A blank canvas sits beside the reference.", "画布还是空白，旁边有参考图。"],
+      [194, "A hand adds dark foliage.", "画笔在补深色树叶。"],
+      [223, "The overlay explains how to shade the windows.", "屏幕上出现给窗户上色的建议。"]
+    ]
+  },
+  "SD-1189": {
+    "title": ["Change parts by voice", "开口换部件"],
+    "steps": [
+      [13, "A suspension component fills the view.", "画面放大悬挂部件。"],
+      [20, "The caption asks for the battery.", "字幕要求看电池。"],
+      [25, "The blue pack is pulled out of the car.", "蓝色电池包移出车身。"]
+    ]
+  },
+  "SD-1213": {
+    "title": ["Who is directing the stream?", "谁在给直播切机位？"],
+    "steps": [
+      [75, "The close-up shows the host looking sideways.", "特写里主播侧过头。"],
+      [77, "A wider camera now faces him.", "新机位正对主播，取景更宽。"],
+      [123, "The shared article takes over the main view.", "分享的文章占据主画面。"]
+    ]
+  },
+  "SD-1162": {
+    "title": ["Cancel before sending", "发送前改口"],
+    "steps": [
+      [62, "The caption asks for Mandarin.", "字幕要求改成中文。"],
+      [67, "The speaker calls off sending.", "用户明确说不要发送。"],
+      [82, "A chessboard is visible.", "画面已经换成棋盘。"]
+    ]
   }
 }

@@ -425,6 +425,39 @@
         "业主用自家实际服务和优惠准备广告。到审阅建议为止，未披露花费或转化。"
       ],
       "role_url": "https://preferredpestmanagement.org/about-us/"
+    },
+    "SD-1175": {
+      "role": [
+        "Invoice issuer",
+        "开票经办人"
+      ],
+      "basis": "account",
+      "scope": [
+        "Two client invoices were in progress. The author reports the warning and leaves issuance open.",
+        "本人正在为客户开两张发票，确认收到提醒，未说明是否开出。"
+      ]
+    },
+    "SD-1176": {
+      "role": [
+        "Independent marketer",
+        "独立营销人员"
+      ],
+      "basis": "account",
+      "scope": [
+        "The client video and Slack replies are the author’s work. Claude Code performed the edits.",
+        "客户宣传片和 Slack 回复属于作者日常工作，实际剪辑由 Claude Code 完成。"
+      ]
+    },
+    "SD-1178": {
+      "role": [
+        "Business owner reviewing expenses",
+        "经营者核对支出"
+      ],
+      "basis": "account",
+      "scope": [
+        "The host reviewed his own year-end list. No independent check of tax treatment or delivery.",
+        "主持人复核本人年终清单，未核税务处理或送达。"
+      ]
     }
   },
   "sample": [
@@ -494,7 +527,10 @@
     "SD-1108",
     "SD-1109",
     "SD-1137",
-    "SD-1150"
+    "SD-1150",
+    "SD-1204",
+    "SD-1207",
+    "SD-1156"
   ],
   "hold": [
     "SD-004",

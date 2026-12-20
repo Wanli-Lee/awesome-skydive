@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [简体中文](FIELDWORK.zh-CN.md) · [Filter fieldwork ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)
 
-38 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
+41 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
 
 ## Dictation and translation · 1
 
@@ -40,7 +40,17 @@ The company director reports booking transport, lodging and a rental car for a w
 
 **Firsthand report**　The author reports forwarding work travel receipts to administration. A booking photo supports the trip, with no confirmation of receipt or reimbursement.
 
-## Mail and meetings · 3
+## Mail and meetings · 4
+
+<a name="sd-1176"></a>
+
+**[Redirect a client revision search to the right Slack channel](https://note.com/inou_ame/n/nd9858665c7bc)** · Reported done
+
+Independent marketer · *note · 井ノ雨* · 2026-12-17 · [`SD-1176`](data/CASES-1001-1250.md#sd-1176)
+
+At 11 a.m. the marketer says a spoken correction moved the search into the video project channel. Claude Code handled two revisions. The author reviewed the replies before they went out that afternoon.
+
+**Firsthand report**　The client video and Slack replies are the author’s work. Claude Code performed the edits.
 
 <a name="sd-883"></a>
 
@@ -104,7 +114,27 @@ A consultant says Skydive copied the last Excel workbook, followed the file nami
 
 **Firsthand report**　The client requested the timesheet. The consultant confirmed the send with Tab. The time saved is an estimate.
 
-## Finance · 3
+## Finance · 5
+
+<a name="sd-1178"></a>
+
+**[Review a year of purchases for business expenses](https://podcasts.apple.com/ie/podcast/openais-stunning-new-voice-ai-metas-2027-ambitions/id1522960417?i=1000808315403)** · Partial
+
+Business owner reviewing expenses · *Apple Podcasts · Alex Kantrowitz* · 2026-12-18 · [`SD-1178`](data/CASES-1001-1250.md#sd-1178) · [Podcast transcript at 4:17](https://bringnoise.com/s/big-technology-podcast/e/big-technology-podcast-52/transcript)
+
+At 4:49 on the linked transcript Kantrowitz describes checking Amazon orders and listing possible work purchases. At 5:23 he reviews the list and requests deletions and delivery to his accountant. Receipt is unconfirmed.
+
+**Firsthand report**　The host reviewed his own year-end list. No independent check of tax treatment or delivery.
+
+<a name="sd-1175"></a>
+
+**[Flag a client address mismatch while preparing two invoices](https://techprincess.it/skydive-openai-prova/)** · Partial
+
+Invoice issuer · *Tech Princess · Marco Paretti* · 2026-12-17 · [`SD-1175`](data/CASES-1001-1250.md#sd-1175)
+
+Paretti says Skydive read client instructions and purchase orders and filled invoice fields. It flagged a registered address that differed from his saved contact and proposed a correction. He does not say whether he accepted it or issued the invoices.
+
+**Firsthand report**　Two client invoices were in progress. The author reports the warning and leaves issuance open.
 
 <a name="sd-546"></a>
 

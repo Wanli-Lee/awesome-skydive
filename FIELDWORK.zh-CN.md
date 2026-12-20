@@ -2,7 +2,7 @@
 
 [← 案例库](README.zh-CN.md) · [English](FIELDWORK.md) · [筛选实测 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)
 
-38 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
+41 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
 
 ## 听写与翻译 · 1
 
@@ -40,7 +40,17 @@ Gencay 要在合伙人开会前检查两份 PDF。文章里的 10 秒片段在 0
 
 **本人自述**　作者自述将出差收据转交行政。照片支持订票环节，未见行政签收或报销凭据。
 
-## 沟通与日程 · 3
+## 沟通与日程 · 4
+
+<a name="sd-1176"></a>
+
+**[查客户修改意见时，口头纠正 Slack 频道](https://note.com/inou_ame/n/nd9858665c7bc)** · 自述完成
+
+独立营销人员 · *note · 井ノ雨* · 2026-12-17 · [`SD-1176`](data/CASES-1001-1250.zh-CN.md#sd-1176)
+
+营销人员说上午 11 点查客户宣传片修改意见时找错了频道，口头纠正后助手转到视频项目频道。两处修改交给 Claude Code，下午回复前本人逐条确认。
+
+**本人自述**　客户宣传片和 Slack 回复属于作者日常工作，实际剪辑由 Claude Code 完成。
 
 <a name="sd-883"></a>
 
@@ -104,7 +114,27 @@ WayToBot 联合发起人请 Skydive 在观猹创建同一场活动。0:41 在 Ma
 
 **本人自述**　客户要求补交工时表，顾问按 Tab 确认发送。节省的时间是本人估计。
 
-## 财务与行情 · 3
+## 财务与行情 · 5
+
+<a name="sd-1178"></a>
+
+**[从全年订单中找可能报销的采购](https://podcasts.apple.com/ie/podcast/openais-stunning-new-voice-ai-metas-2027-ambitions/id1522960417?i=1000808315403)** · 部分完成
+
+经营者核对支出 · *Apple Podcasts · Alex Kantrowitz* · 2026-12-18 · [`SD-1178`](data/CASES-1001-1250.zh-CN.md#sd-1178) · [播客逐字稿 4:17](https://bringnoise.com/s/big-technology-podcast/e/big-technology-podcast-52/transcript)
+
+配套逐字稿 4:49，Kantrowitz 讲述助手如何翻查全年亚马逊订单，列出疑似办公采购。5:23 他复核后要求删项并发给会计。未确认送达。
+
+**本人自述**　主持人复核本人年终清单，未核税务处理或送达。
+
+<a name="sd-1175"></a>
+
+**[开两张发票时，助手主动指出客户地址有出入](https://techprincess.it/skydive-openai-prova/)** · 部分完成
+
+开票经办人 · *Tech Princess · Marco Paretti* · 2026-12-17 · [`SD-1175`](data/CASES-1001-1250.zh-CN.md#sd-1175)
+
+Paretti 说助手读了客户来信和采购订单，填单时主动指出注册地址与通讯录不符，建议改正。他没有说明是否接受或开出了发票。
+
+**本人自述**　本人正在为客户开两张发票，确认收到提醒，未说明是否开出。
 
 <a name="sd-546"></a>
 

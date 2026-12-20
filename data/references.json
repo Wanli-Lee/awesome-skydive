@@ -1173,5 +1173,87 @@
     "cases": [
       "SD-1129"
     ]
+  },
+  {
+    "url": "https://game2player.github.io/skydives.html",
+    "en": "PlayerBench trials and full runs",
+    "zh": "PlayerBench 逐次记录与完整录像",
+    "cases": [
+      "SD-1164"
+    ]
+  },
+  {
+    "url": "https://sub.thursdai.news/p/ai-christmas-is-here-gpt-63-astra",
+    "en": "Host’s two scores",
+    "zh": "主持人公布的两次成绩",
+    "cases": [
+      "SD-1165"
+    ]
+  },
+  {
+    "url": "https://thursdai.news/ep/dec-17-2026",
+    "en": "ThursdAI timestamped transcript",
+    "zh": "ThursdAI 带时码逐字稿",
+    "cases": [
+      "SD-1166"
+    ]
+  },
+  {
+    "url": "https://www.noxcod.com/blog/skydive-mac",
+    "en": "Creator’s workflow and screenshots",
+    "zh": "作者流程记录与截图",
+    "cases": [
+      "SD-1167",
+      "SD-1168"
+    ]
+  },
+  {
+    "url": "https://nativecampus.com/blog/chatgpt-skydive",
+    "en": "Native Campus chapter notes",
+    "zh": "Native Campus 分段说明",
+    "cases": [
+      "SD-1170",
+      "SD-1171"
+    ]
+  },
+  {
+    "url": "https://es.linkedin.com/posts/antonio-devexpert_estos-d%C3%ADas-he-estado-probando-skydive-lo-activity-7539362615710453761-_uGd",
+    "en": "Leiva’s account",
+    "zh": "Leiva 的操作说明",
+    "cases": [
+      "SD-1172"
+    ]
+  },
+  {
+    "url": "https://es.linkedin.com/posts/ricardohoyosperez_he-probado-skydive-lo-nuevo-de-chatgpt-para-activity-7538982281487597568-Sdcs",
+    "en": "Hoyos’s six tests",
+    "zh": "Hoyos 的六项测试",
+    "cases": [
+      "SD-1173"
+    ]
+  },
+  {
+    "url": "https://bringnoise.com/s/big-technology-podcast/e/big-technology-podcast-52/transcript",
+    "en": "Podcast transcript at 4:17",
+    "zh": "播客逐字稿 4:17",
+    "cases": [
+      "SD-1178"
+    ]
+  },
+  {
+    "url": "https://digitalmarketmentoring.com/chatgpt-skydive-computer-use-2026/",
+    "en": "Yılmaz on the jump, collision and manual takeover",
+    "zh": "Yılmaz 回顾跳跃、碰撞与人工接手",
+    "cases": [
+      "SD-694"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/shorts/izrBeJ0a2is",
+    "en": "Creator’s short recap",
+    "zh": "作者短版复盘",
+    "cases": [
+      "SD-1209"
+    ]
   }
 ]

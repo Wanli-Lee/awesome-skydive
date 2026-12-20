@@ -412,6 +412,43 @@
             "每次出拳都会产生一次计分机会。二十是测试局数，正确局数未知。"
           ],
           "cue": 162
+        },
+        {
+          "id": "SD-1174",
+          "basis": "frames",
+          "note": [
+            "The requested moment depends on the play. The operator can pause this recording and inspect it again.",
+            "目标时刻由比赛动作决定。这里播放的是可暂停、可回看的录像。"
+          ],
+          "cue": 14,
+          "comparison": true
+        },
+        {
+          "id": "SD-1184",
+          "basis": "account",
+          "note": [
+            "The player reports missing the useful window for advice. There is no sequence of matched cues and responses.",
+            "作者错过了建议能用上的时机。没有逐次对应的信号和反馈记录。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1186",
+          "basis": "account",
+          "note": [
+            "The reported estimate changes during play. There is no calibration test or timestamped series of values.",
+            "作者称估计随对局变化，未给出带时码的完整数列，也未验证概率准不准。"
+          ]
+        },
+        {
+          "id": "SD-1195",
+          "basis": "account",
+          "note": [
+            "The human demonstrates the workflow. The description leaves the completeness of the observation open.",
+            "操作由人演示，作者简介没有逐项验证助手看到了多少步骤。"
+          ],
+          "cue": 309,
+          "comparison": true
         }
       ]
     },
@@ -778,6 +815,76 @@
           ],
           "cue": 118,
           "comparison": true
+        },
+        {
+          "id": "SD-1165",
+          "basis": "account",
+          "note": [
+            "The site changes color after the instruction. These are two game scores with no separate model latency measurement.",
+            "先下指令，再等网站变色。两个数字来自游戏计分，模型本身的延迟没有单独测量。"
+          ],
+          "cue": 3071
+        },
+        {
+          "id": "SD-1177",
+          "basis": "account",
+          "note": [
+            "The order is present in chat. The account gives no standing rule to react to the next arrival.",
+            "能确认聊天中已有订单。原帖没说助手按事先约定等新单到达。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1180",
+          "basis": "account",
+          "note": [
+            "The user supplies a fresh approval. The pause alone cannot establish an autonomous decision.",
+            "用户另行给了许可，单凭停顿无法确认是谁决定暂停。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1196",
+          "basis": "account",
+          "note": [
+            "New messages arrived during the broadcast. A correction was needed to move from private preview to public output.",
+            "直播中不断有新留言，从主播预览切到观众可见还需要人纠正。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1200",
+          "basis": "account",
+          "note": [
+            "The setup failed before a recurring check could be tested. A proposed interval supplies no observed trigger.",
+            "准备阶段就遇到问题，没能验证周期检查。预设间隔不能算观察到的触发。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1201",
+          "basis": "account",
+          "note": [
+            "The reported cue is task completion on the other machine. The sound comes from the operating system.",
+            "作者报告的触发条件是另一台电脑任务完成，声音由操作系统发出。"
+          ]
+        },
+        {
+          "id": "SD-1213",
+          "basis": "account",
+          "note": [
+            "The host attributes camera changes to his head turns. The edit confirms the views changed but cannot establish the delay or rule out a hidden cue.",
+            "主播说触发条件是转头。剪辑里能核实机位变化，无法量出延迟或排除别的提示。"
+          ],
+          "cue": 68
+        },
+        {
+          "id": "SD-1214",
+          "basis": "account",
+          "note": [
+            "The author describes a nonverbal cue after the rule was set. Response time and false triggers were not tested.",
+            "作者先约定规则，再发出非语言信号。未测反应时间或误触发。"
+          ]
         }
       ]
     },
@@ -1100,6 +1207,44 @@
             "A reported takeover warning without deliberate human input. The report has no device event log or repeat trials.",
             "作者说没有主动操作就被判接手。缺少设备事件日志和重复试验。"
           ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1179",
+          "basis": "account",
+          "note": [
+            "The phone task is unspecified. The two devices provide no evidence of independent inputs to one workspace.",
+            "手机上的工作没有展开。两台设备分开用，无法确认共用工作区的独立输入。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1189",
+          "basis": "frames",
+          "note": [
+            "A separate hand tracker and a spoken part request share a scene. The recording does not isolate simultaneous commands from both controllers.",
+            "手势追踪和语音选部件共用场景，录像没能分离出两路同时生效的控制指令。"
+          ],
+          "cue": 13,
+          "comparison": true
+        },
+        {
+          "id": "SD-1197",
+          "basis": "account",
+          "note": [
+            "The foreground changes away from the viewer. Watching a video supplies no independent pointer trace.",
+            "前台被切走，观看视频本身没有提供另一条独立指针轨迹。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1205",
+          "basis": "frames",
+          "note": [
+            "The phone carries the operator’s instructions to the Mac. The recording gives no second independent control stream.",
+            "手机把用户指令转给 Mac，没有看到第二路独立操控。"
+          ],
+          "cue": 19,
           "comparison": true
         }
       ]
@@ -1909,6 +2054,143 @@
             "要改的部件不变，颜色要求变了。验收时还应检查相邻部件。"
           ],
           "cue": 316
+        },
+        {
+          "id": "SD-1155",
+          "basis": "frames",
+          "note": [
+            "The requested format changes on screen. The recipe page was already open when he asked.",
+            "菜谱已打开后才提出换视频，能看到新页面，无法确认旧操作仍在进行。"
+          ],
+          "cue": 11,
+          "comparison": true
+        },
+        {
+          "id": "SD-1158",
+          "basis": "frames",
+          "note": [
+            "The player revises the route during play. The sampled frames do not establish compliance.",
+            "玩家在对局中调整路线，取样画面不足以确认部队照做。"
+          ],
+          "cue": 6,
+          "comparison": true
+        },
+        {
+          "id": "SD-1162",
+          "basis": "frames",
+          "note": [
+            "Check the message history after the interruption. Moving to chess alone leaves the send state open.",
+            "中断后还得检查消息记录。转去下棋并不能确认发送状态。"
+          ],
+          "cue": 62,
+          "comparison": true
+        },
+        {
+          "id": "SD-1166",
+          "basis": "account",
+          "note": [
+            "An explicit stop interrupts the performance. The transcript does not time the last note after that request.",
+            "演奏中出现明确停止指令，逐字稿无法定位指令后最后一个音。"
+          ],
+          "cue": 3158,
+          "comparison": true
+        },
+        {
+          "id": "SD-1167",
+          "basis": "account",
+          "note": [
+            "The submission behavior changes during the build. A saved row confirms only the data path.",
+            "搭建中途改变了提交后的效果。查到记录只说明数据写进去了。"
+          ],
+          "cue": 50
+        },
+        {
+          "id": "SD-1168",
+          "basis": "account",
+          "note": [
+            "The replacement leaves a visible subtitle track. The creator separately drops the animation requirement.",
+            "能检查时间线上新增的字幕轨。动画是作者后来另行放弃的要求。"
+          ],
+          "cue": 304
+        },
+        {
+          "id": "SD-1169",
+          "basis": "account",
+          "note": [
+            "Check the selected clip after the interruption. The creator confirms insertion but does not audit the full sort.",
+            "中断后检查选中片段。作者确认插入了模板，没有逐条核对分拣结果。"
+          ],
+          "cue": 289
+        },
+        {
+          "id": "SD-1170",
+          "basis": "account",
+          "note": [
+            "The same board continues while responsibility for choosing the next move changes hands.",
+            "沿用同一盘棋，改变的是下一步由谁来选。"
+          ],
+          "cue": 18
+        },
+        {
+          "id": "SD-1171",
+          "basis": "account",
+          "note": [
+            "Formatting instructions arrive during the edit. The write-up does not confirm each cell.",
+            "编辑过程中追加了格式要求，原文没有逐格确认。"
+          ],
+          "cue": 112,
+          "comparison": true
+        },
+        {
+          "id": "SD-1176",
+          "basis": "account",
+          "note": [
+            "A channel correction changes the search while it is underway. The later editing and reply approval are separate steps.",
+            "检索过程中改了频道，后续剪辑和批准回复另有步骤。"
+          ]
+        },
+        {
+          "id": "SD-1181",
+          "basis": "account",
+          "note": [
+            "The redirect is documented. Whether the first action was still running remains unclear.",
+            "作者记录了纠正要求，未说明当时原操作是否仍在进行。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1182",
+          "basis": "account",
+          "note": [
+            "A correction before the bulk action changes the method while preserving the goal. The button scope is the user’s account.",
+            "在批量操作前纠正，目标不变，方法改回逐条处理。按钮范围来自用户说法。"
+          ]
+        },
+        {
+          "id": "SD-1183",
+          "basis": "account",
+          "note": [
+            "The player gives a new objective while the quest is in progress. No input timing log is available.",
+            "任务进行中改了目标，原帖没有输入时序日志。"
+          ]
+        },
+        {
+          "id": "SD-1193",
+          "basis": "account",
+          "note": [
+            "The user reverses an edit. Both the restored content and the absence of a duplicate slide matter.",
+            "编辑中用户反悔。既要看原内容恢复没有，又要看是否留下多余页面。"
+          ],
+          "cue": 109
+        },
+        {
+          "id": "SD-1204",
+          "basis": "account",
+          "note": [
+            "The cue identifies a design in a moving list. The later editor shows the globe. The vendor edit provides no latency measurement.",
+            "指令在滚动列表里点名地球，后面的编辑器显示对应图案。厂商剪辑没有测响应耗时。"
+          ],
+          "cue": 9
         }
       ]
     },
@@ -2073,6 +2355,35 @@
             "第二局减少了指导，可以研究经验复用。仍有人提示，也没有测试长时间后无提醒触发。"
           ],
           "cue": 252,
+          "comparison": true
+        },
+        {
+          "id": "SD-1187",
+          "basis": "account",
+          "note": [
+            "The author recalls earlier instructions but supplies another prompt. The elapsed interval is missing.",
+            "作者提到先前的指令，又补了一句。没有给出间隔多久。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1190",
+          "basis": "account",
+          "note": [
+            "The session passed 30 minutes by the creator’s estimate. There is no distinct delayed cue tied to a rule set at the start.",
+            "作者估计总时长超过半小时，没有证据显示开头设定的条件在半小时后触发。"
+          ],
+          "cue": 44,
+          "comparison": true
+        },
+        {
+          "id": "SD-1194",
+          "basis": "account",
+          "note": [
+            "A window from a few minutes earlier is requested by name. There is no delayed autonomous trigger.",
+            "几分钟前的窗口由人点名叫回，没有延迟自主触发。"
+          ],
+          "cue": 259,
           "comparison": true
         }
       ]
@@ -2269,6 +2580,25 @@
             "The author reports an action starting mid-sentence. The visible sequence establishes when apps appeared. There is no aligned end-of-speech timestamp or moving target to intercept.",
             "作者说电脑抢在句子说完前就开始操作。录像可以对照应用何时出现。没有对齐说话结束的时刻，也没有需要预判位置的移动目标。"
           ]
+        },
+        {
+          "id": "SD-1164",
+          "basis": "account",
+          "note": [
+            "Attempt 22 runs from 2:52.7 to 3:54.4 on the study clock. Faster tapping leaves anticipation unproven. The X edit lasts 57 seconds.",
+            "研究计时中第 22 次从 2:52.7 到 3:54.4。加快按键不能证明提前移动。X 短片只有 57 秒。"
+          ],
+          "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1185",
+          "basis": "account",
+          "note": [
+            "The apparent dodge followed damage. There is no pointer trajectory preceding an incoming hit.",
+            "看起来像闪避的动作发生在受伤之后，缺少命中前的光标轨迹。"
+          ],
+          "comparison": true
         }
       ]
     },
@@ -2539,6 +2869,43 @@
           ],
           "cue": 270,
           "comparison": true
+        },
+        {
+          "id": "SD-1154",
+          "basis": "frames",
+          "note": [
+            "The question names the windows. The answer distinguishes the lower panes from the arches in the scene. The reference stays visible too.",
+            "问题只说窗户，回答区分了画里的下方窗格和上方拱顶。画面中也一直有参考图。"
+          ],
+          "cue": 13
+        },
+        {
+          "id": "SD-1157",
+          "basis": "account",
+          "note": [
+            "Two people discuss the game. The edit does not establish which requests were meant for the assistant.",
+            "两个人商量玩法，剪辑无法确认助手是否分清哪些话是说给它的。"
+          ],
+          "cue": 2,
+          "comparison": true
+        },
+        {
+          "id": "SD-1202",
+          "basis": "account",
+          "note": [
+            "The speaker changes addressee. The transcript cannot identify what signal the assistant used to distinguish the two.",
+            "同一人换了说话对象，字幕无法证明助手依据何种信号做区分。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1212",
+          "basis": "account",
+          "note": [
+            "A spoken instruction works over background music. That does not establish that the assistant used the music to make a decision.",
+            "背景有音乐时仍能执行口令，无法证明决策用到了音乐内容。"
+          ],
+          "comparison": true
         }
       ]
     },
@@ -2702,11 +3069,45 @@
             "The assistant raises the scope of disclosure before proceeding. The footage shows a request for permission. It does not establish that a person was about to make an error or that a disclosure was prevented.",
             "继续之前，助手先询问要展示的范围。画面能确认请求许可，没证据表明用户即将误操作，也无法确认阻止了一次泄露。"
           ]
+        },
+        {
+          "id": "SD-1175",
+          "basis": "account",
+          "note": [
+            "The assistant surfaced a discrepancy without a separate address request. The account does not show a human entering the wrong address.",
+            "作者没有另提核地址，助手主动提醒了差异。原文没有显示人已填错地址。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1199",
+          "basis": "account",
+          "note": [
+            "The reported mistake is the assistant’s own click. No preventive warning is documented.",
+            "误点来自助手，原帖没有记载点击前出现预警。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1203",
+          "basis": "account",
+          "note": [
+            "The user noticed the side effect later. The account provides no earlier warning from the assistant.",
+            "副作用由人事后发现，没有助手提前提醒的记录。"
+          ],
+          "comparison": true
         }
       ]
     }
   },
   "walkthroughs": [
+    {
+      "id": "SD-1162",
+      "lesson": [
+        "A new task can succeed even if an old action is still queued. Check the outbox after the chessboard opens and score cancellation separately.",
+        "新任务启动时，旧动作可能还在排队。打开棋盘后再核对发件记录，把取消是否成功单独计分。"
+      ]
+    },
     {
       "id": "SD-001",
       "lesson": [
@@ -2887,6 +3288,27 @@
       "lesson": [
         "Read the annotation again after the camera changes. A useful description can go stale even when it was right a moment ago. The sampled frames show the same note across shots. They cannot tell us how long it lasted or verify the play call.",
         "切镜头后再看一眼标注。上一幕说得再准，留到下一幕也可能误导人。抽样静帧能对上两处相同的说明，无法测出它保留了多久，也没核实战术判断。"
+      ]
+    },
+    {
+      "id": "SD-1154",
+      "lesson": [
+        "Hide the reference after the first instruction and ask about the windows again. This would test whether advice follows the changing canvas.",
+        "首轮讲解后遮住参考图，再问一次窗户怎么画，就能检验建议是否跟着画布变化。"
+      ]
+    },
+    {
+      "id": "SD-1189",
+      "lesson": [
+        "Replay the same request while the user rotates the car. Log the camera pose and selected part separately to detect lost input.",
+        "让用户在发出相同请求时继续旋转车身。分别记录视角与选中部件，检查有没有吞掉输入。"
+      ]
+    },
+    {
+      "id": "SD-1213",
+      "lesson": [
+        "For a repeatable test, mix glances with deliberate turns. Log the live output separately from the preview and count unwanted switches.",
+        "复测时把短暂瞥视和明确转头交错安排，分别记录预览和观众端，统计误切次数。"
       ]
     }
   ]
