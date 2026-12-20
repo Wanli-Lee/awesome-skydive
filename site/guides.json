@@ -654,5 +654,45 @@
       [50, "At 30:54 the right side leads 101 to 84.", "30:54，右侧以 101 比 84 领先。"],
       [71, "At 31:15 a goal appears with the score at 84–103.", "31:15 出现进球提示，比分 84 比 103。"]
     ]
+  },
+  "SD-1230": {
+    "title": ["Three clocks in a tower duel", "核对直播时间、倒计时和加时"],
+    "steps": [
+      [9517, "Eight seconds left. The right towers read 456 on the near side and 191 on the far side.", "倒数 8 秒，近侧右塔剩 456，远侧右塔剩 191。"],
+      [9528, "Overtime begins with 121 HP left on the far tower. Two seconds of video later a crown appears.", "加时画面里远侧右塔剩 121。录像再过两秒，出现皇冠。"],
+      [9552, "Back in the lobby, the count is 1,005. The match opened at 973.", "返回大厅时为 1,005 杯，开局为 973 杯。"]
+    ]
+  },
+  "SD-1231": {
+    "title": ["A long task or a delayed cue?", "持续完成目标，还是隔很久再次触发"],
+    "steps": [
+      [145, "The task is already to find a diamond.", "任务栏已经写着寻找钻石。"],
+      [2277, "The request to obtain a diamond remains on screen.", "屏幕仍显示取得钻石的要求。"],
+      [2410, "A diamond is now in the inventory.", "背包里已经有一颗钻石。"]
+    ]
+  },
+  "SD-1232": {
+    "title": ["Change the interface, keep the arm", "换界面，机械臂不变"],
+    "steps": [
+      [6, "The button panel reports four clicks in 4.4 s.", "按钮界面显示 4 次点击、4.4 秒。"],
+      [8, "A click now marks a location on a top-down diagram.", "改在俯视图上直接点目的地。"],
+      [11, "The two displays compare four clicks with one and 4.4 s with 0.7 s.", "两栏对照，4 次对 1 次，4.4 秒对 0.7 秒。"]
+    ]
+  },
+  "SD-1237": {
+    "title": ["Who touches the transport?", "谁在控制录音"],
+    "steps": [
+      [784, "The producer asks to arm the mic and record.", "制作人要求准备麦克风并开始录音。"],
+      [1045, "A message over the mixer says the mic is ready to record.", "混音台上提示麦克风已准备好录音。"],
+      [1073, "The producer asks to pause, then to remove the tail.", "制作人喊暂停，接着要求修剪尾部。"]
+    ]
+  },
+  "SD-835": {
+    "title": ["Read both clocks during a duel", "猜街景时看右边的棋钟"],
+    "steps": [
+      [146, "Street view is active beside the chessboard. The top clock reads 4:23.", "街景和棋盘同屏，上方棋钟显示 4:23。"],
+      [611, "A map near Ankara shows the round scores. The clocks read 3:58 and 3:07.", "安卡拉附近的地图显示本轮得分。棋钟显示 3:58 和 3:07。"],
+      [1222, "Another round ends as the black king is in check.", "又一轮猜街景进入结算，右侧黑王被将军。"]
+    ]
   }
 }

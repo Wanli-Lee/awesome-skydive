@@ -153,8 +153,8 @@ REALTIME = {
     "SD-001": (
         "🎙️ Catch “um”",
         "🎙️ 抓口头禅",
-        "The short jumps ahead 13 minutes. In the [full broadcast](https://x.com/altryne/status/2132546746479702266), the rule appears at 1:13:15 and the marker changes again at 1:45:59. A reminder in between is still possible.",
-        "短片跳过了 13 分钟。[整场直播](https://x.com/altryne/status/2132546746479702266)里，1:13:15 确认规则，1:45:59 标记又更新了。两处相隔 32 分 44 秒，尚未排除中途提醒。",
+        "The [full broadcast](https://x.com/altryne/status/2132546746479702266) shows the rule at 1:13:15 and a fresh marker at 1:46:06. The host explained the rule to viewers again around 1:42:16, less than four minutes earlier.",
+        "[整场直播](https://x.com/altryne/status/2132546746479702266)里，1:13:15 确认规则，1:46:06 再次出现标记。中间约 1:42:16，主播向观众重述过规则，离这次标记不到 4 分钟。",
     ),
     "SD-003": (
         "🎥 Live replies",

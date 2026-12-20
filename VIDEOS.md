@@ -2,9 +2,9 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**494 original videos** · [YouTube · 171](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 110](#short) · [Longer X clips · 133](#long) · [In posts · 30](#embedded)
+**503 original videos** · [YouTube · 171](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 111](#short) · [Longer X clips · 141](#long) · [In posts · 30](#embedded)
 
-[🤖 Robotics across platforms · 39](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
+[🤖 Robotics across platforms · 40](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
 YouTube and Bilibili links include chapter times where available. For X and embedded videos, open the original post and seek to the listed time. Durations cover the recording or the linked part of a series. Case IDs open the notes.
 
@@ -14,7 +14,7 @@ YouTube and Bilibili links include chapter times where available. For X and embe
 
 Counts show original videos. A video can span several tasks. Each section shows only relevant chapters.
 
-**Interaction**<br>[Live reactions 39](#watch-live) · [Dictation and translation 8](#watch-voice) · [Task switching 23](#watch-multitasking) · [On-screen help 21](#watch-guidance) · [Accessibility 5](#watch-accessibility)
+**Interaction**<br>[Live reactions 39](#watch-live) · [Dictation and translation 8](#watch-voice) · [Task switching 24](#watch-multitasking) · [On-screen help 21](#watch-guidance) · [Accessibility 5](#watch-accessibility)
 
 **Daily life**<br>[Travel 19](#watch-travel) · [Shopping 12](#watch-shopping) · [Food and dining 7](#watch-food) · [Tickets and support 3](#watch-services) · [Family and care 1](#watch-care) · [Public services 4](#watch-civic)
 
@@ -22,11 +22,11 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 **Learning and research**<br>[Education 6](#watch-education) · [Research 23](#watch-research) · [Visual search and review 11](#watch-visual) · [Data analysis 23](#watch-data)
 
-**Creative work**<br>[Drawing and design 59](#watch-design) · [Photo editing 10](#watch-photo) · [3D and animation 17](#watch-modeling) · [Video production 56](#watch-media) · [Music and audio 18](#watch-music) · [Streaming and podcasts 12](#watch-streaming)
+**Creative work**<br>[Drawing and design 59](#watch-design) · [Photo editing 10](#watch-photo) · [3D and animation 17](#watch-modeling) · [Video production 56](#watch-media) · [Music and audio 19](#watch-music) · [Streaming and podcasts 12](#watch-streaming)
 
-**Tech**<br>[Development 9](#watch-development) · [Testing and debugging 12](#watch-testing) · [AI collaboration 19](#watch-agents) · [Engineering and print 14](#watch-engineering) · [Desktop and IT 18](#watch-desktop) · [Connected devices 16](#watch-devices) · [Robotics & Embodied AI 39](#robotics)
+**Tech**<br>[Development 9](#watch-development) · [Testing and debugging 12](#watch-testing) · [AI collaboration 19](#watch-agents) · [Engineering and print 14](#watch-engineering) · [Desktop and IT 18](#watch-desktop) · [Connected devices 18](#watch-devices) · [Robotics & Embodied AI 40](#robotics)
 
-**Games and sport**<br>[Boards and puzzles 32](#watch-tabletop) · [Action and strategy 65](#watch-games) · [Sports and fitness 6](#watch-sports)
+**Games and sport**<br>[Boards and puzzles 32](#watch-tabletop) · [Action and strategy 69](#watch-games) · [Sports and fitness 6](#watch-sports)
 
 <a name="realtime"></a>
 
@@ -38,7 +38,7 @@ Counts show original videos. A video can span several tasks. Each section shows 
 |---|---|
 | **[✋ Bilibili by gesture](https://x.com/AlchainHust/status/2132725733269348396)**<br>X · 0:40 | At 0:15 the overlay lists four gestures, including how to enter and leave full screen. Watch the camera inset. An open palm pauses the scene at 0:29. After a fist, playback resumes by 0:32. |
 | **[🪶 Fold a crane](https://x.com/annietma/status/2132561445179314680)**<br>X · 1:53 | Red paper above, white paper below. OpenAI’s Annie Ma [confirms](https://x.com/annietma/status/2132596864444928159) Skydive paused the tutorial several times when she fell behind. Stay for the 8/10 verdict at 1:53. |
-| **[🎙️ Catch “um”](https://x.com/altryne/status/2132623111292145728)**<br>X · 0:45 | The short jumps ahead 13 minutes. In the [full broadcast](https://x.com/altryne/status/2132546746479702266), the rule appears at 1:13:15 and the marker changes again at 1:45:59. A reminder in between is still possible. |
+| **[🎙️ Catch “um”](https://x.com/altryne/status/2132623111292145728)**<br>X · 0:45 | The [full broadcast](https://x.com/altryne/status/2132546746479702266) shows the rule at 1:13:15 and a fresh marker at 1:46:06. The host explained the rule to viewers again around 1:42:16, less than four minutes earlier. |
 | **[🎥 Live replies](https://x.com/altryne/status/2132623132573958642)**<br>X · 0:35 | Peter asks for reactions to selected comments. A skeptical viewer’s message appears at 0:16. The reply at 0:19 uses ElevenLabs. |
 | **[💵 Count banknotes](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=385s)**<br>YT ↗ 6:25 | Watch the list beside Photo Booth. At 6:33 three notes total ₺80. Twenty seconds later the six entries add up to ₺350, the budget for the next grocery task. |
 | **[💬 Two speakers, two languages](https://x.com/mosesxu/status/2132764943862911130)**<br>X · 3:09 | At 0:52 the labels Sam and Han appear. Chinese text appears on the right at 1:16, then an English bubble about hot pot on the left at 1:52. Translation accuracy is unverified. |
@@ -84,14 +84,15 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 <a name="robotics"></a>
 
-## Robotics & Embodied AI · 39
+## Robotics & Embodied AI · 40
 
 [Real robots ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=robotics&env=hardware) · [Simulation ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=robotics&env=simulation) · [All robot cases and outcomes](README.md#robotics)
 
-### Real robots · 15
+### Real robots · 16
 
 | Length | Video and creator |
 |---:|---|
+| 0:17 | [▶ Reach the ball with arrow buttons or a tactical map](https://x.com/AngchenXie/status/2133955458192789746) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1232)<br>X · *AngchenXie* |
 | 1:19 | [▶ 0:10 Two arms play table football for an hour](https://x.com/AngchenXie/status/2133955457114947918) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1227)<br>X · *AngchenXie* |
 | 1:05 | [▶ 0:47 Write a greeting on a physical whiteboard](https://x.com/lucyjcai/status/2133300419321561531) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1192)<br>X · *lucyjcai* |
 | 1:32 | [▶ Steer Voxel toward waste bins using an office camera](https://x.com/make_robot_go/status/2133093693548539976) · 🟡 [Partial](data/CASES-0751-1000.md#sd-871)<br>X · *make\_robot\_go* |
@@ -1188,6 +1189,7 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 | 0:17 | [▶ Play Country Roads with ten simulated fingers](https://x.com/huxiao93612565/status/2132895861688488004)<br>*huxiao93612565* · [`SD-560`](data/CASES-0501-0750.md#sd-560) · [Robotics & Embodied AI](README.md#robotics) |
 | 0:17 | [▶ 0:01 Try to land safely as Minecraft slows down](https://x.com/RhysSullivan/status/2132680536753856548) · [`SD-1092`](data/CASES-1001-1250.md#sd-1092)<br>*RhysSullivan* · [Action and strategy](README.md#games) |
 | 0:17 | [▶ Race through seven clicks to cancel an oxygen subscription](https://x.com/karanb192/status/2133775379475333373) · [`SD-1156`](data/CASES-1001-1250.md#sd-1156)<br>*karanb192* · [Action and strategy](README.md#games) |
+| 0:17 | [▶ Reach the ball with arrow buttons or a tactical map](https://x.com/AngchenXie/status/2133955458192789746) · [`SD-1232`](data/CASES-1001-1250.md#sd-1232)<br>*AngchenXie* · [Robotics & Embodied AI](README.md#robotics) |
 | 0:19 | [▶ One verified file. Why does Export show zero?](https://x.com/coopernusbaum/status/2132695508145590569)<br>*coopernusbaum* · [`SD-054`](data/CASES-0001-0250.md#sd-054) · [Testing and debugging](README.md#testing) |
 | 0:20 | [▶ Try a 3D print through Dots](https://x.com/tomiyasu16/status/2133000147122712967)<br>*tomiyasu16* · [`SD-491`](data/CASES-0251-0500.md#sd-491) · [Engineering and print](README.md#engineering) |
 | 0:20 | [▶ Stop a pre-open routine after repeated window changes](https://x.com/manudotdev/status/2133053559004713165)<br>*manudotdev* · [`SD-1085`](data/CASES-1001-1250.md#sd-1085) · [Finance](README.md#finance) |
@@ -1248,7 +1250,7 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 | 0:42 | [▶ 0:10 Switch to a selfie inside the game](https://x.com/maneetks/status/2132885098320261517) · [`SD-1163`](data/CASES-1001-1250.md#sd-1163)<br>*maneetks* · [Action and strategy](README.md#games) |
 | 0:43 | [▶ 0:10 Click 30 targets in sequence at 607 ms each](https://x.com/takku_4331/status/2132872753405714756) · [`SD-1224`](data/CASES-1001-1250.md#sd-1224)<br>*takku\_4331* · [Action and strategy](README.md#games) |
 | 0:44 | [▶ Restart a puzzle and mark ruled-out cells](https://x.com/watakushi_ame/status/2132628930507280860)<br>*watakushi\_ame* · [`SD-124`](data/CASES-0001-0250.md#sd-124) · [Boards and puzzles](README.md#tabletop) |
-| 0:45 | [▶ A filler marker changes 32 minutes into the test](https://x.com/altryne/status/2132623111292145728)<br>*altryne* · [`SD-001`](data/CASES-0001-0250.md#sd-001) · [Live reactions](README.md#live) |
+| 0:45 | [▶ Filler markers follow a switch from GeoGuessr to Drawize](https://x.com/altryne/status/2132623111292145728)<br>*altryne* · [`SD-001`](data/CASES-0001-0250.md#sd-001) · [Live reactions](README.md#live) |
 | 0:45 | [▶ Turn near misses in a game into a highlight reel](https://x.com/jxnlco/status/2132916897314488359) · [`SD-532`](data/CASES-0501-0750.md#sd-532)<br>[▶ Reroute a moving jet before two paths cross in a game](https://x.com/jxnlco/status/2132916897314488359) · [`SD-1047`](data/CASES-1001-1250.md#sd-1047)<br>*jxnlco* · [Video production](README.md#media) · [Action and strategy](README.md#games) |
 | 0:45 | [▶ Widen a window and add a canopy to a FreeCAD house model](https://x.com/akionionio/status/2133023877047767311)<br>*akionionio* · [`SD-751`](data/CASES-0751-1000.md#sd-751) · [Property and construction](README.md#property) |
 | 0:46 | [▶ Revise a trip booklet on the fly](https://x.com/Yuka_23_www/status/2132740468375253465)<br>*Yuka\_23\_www* · [`SD-036`](data/CASES-0001-0250.md#sd-036) · [Travel](README.md#travel) |
@@ -1314,6 +1316,7 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 | 3:01 | [▶ Measure the Great Wall in chicken nuggets](https://x.com/gabrielchua/status/2132633890502447170)<br>*gabrielchua* · [`SD-246`](data/CASES-0001-0250.md#sd-246) |
 | 4:39 | [▶ 1:40 Try to run two JavaScript examples side by side](https://x.com/nick_realm_01/status/2132935555952644151) · [`SD-1103`](data/CASES-1001-1250.md#sd-1103)<br>*nick\_realm\_01* |
 | 4:59 | [▶ 1:16 Come back to two assistants after checking another app](https://x.com/fumanpnp/status/2132620358641713202) · [`SD-325`](data/CASES-0251-0500.md#sd-325)<br>[▶ 3:50 Point to the drop in a viewer retention curve](https://x.com/fumanpnp/status/2132620358641713202) · [`SD-326`](data/CASES-0251-0500.md#sd-326)<br>*fumanpnp* |
+| 40:46 | [▶ 2:26 Watch a GeoGuessr duel and a chess match on one screen](https://x.com/0interestrates/status/2132707572750954683) · [`SD-835`](data/CASES-0751-1000.md#sd-835)<br>*0interestrates* |
 
 ### [On-screen help](README.md#guidance)
 
@@ -1459,6 +1462,7 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 | 1:24 | [▶ Start a music track](https://x.com/davenotik/status/2132613836007981367)<br>*davenotik* · [`SD-026`](data/CASES-0001-0250.md#sd-026) |
 | 2:50 | [▶ Share a DJ set with Skydive](https://x.com/_julianschiavo/status/2132605618137727013)<br>*\_julianschiavo* · [`SD-127`](data/CASES-0001-0250.md#sd-127) |
 | 13:59 | [▶ Build a beat without touching the piano roll](https://x.com/jadenarthurgray/status/2132615112842436676)<br>*jadenarthurgray* · [`SD-136`](data/CASES-0001-0250.md#sd-136) |
+| 46:13 | [▶ 13:04 Record two vocal takes with a voice-controlled engineer](https://x.com/BusyWorksBeats/status/2133440201468821746) · [`SD-1237`](data/CASES-1001-1250.md#sd-1237)<br>[▶ 31:00 Change a hardware synth patch while the producer holds it up](https://x.com/BusyWorksBeats/status/2133440201468821746) · [`SD-1238`](data/CASES-1001-1250.md#sd-1238)<br>*BusyWorksBeats* |
 
 ### [Streaming and podcasts](README.md#streaming)
 
@@ -1509,7 +1513,9 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 | 2:16 | [▶ 1:07 Bring three phone screens into one desktop](https://x.com/joeblau/status/2133029213607493913) · [`SD-1159`](data/CASES-1001-1250.md#sd-1159)<br>*joeblau* |
 | 2:20 | [▶ 0:23 Ask a Mac to record its screen and open RoomPilot from an iPhone Duo](https://x.com/hm0429/status/2132891237904765297) · [`SD-804`](data/CASES-0751-1000.md#sd-804)<br>*hm0429* |
 | 2:37 | [▶ Talk to a Mac from an iPhone](https://x.com/rileybrown/status/2132711970751082558)<br>*rileybrown* · [`SD-139`](data/CASES-0001-0250.md#sd-139) |
+| 2:43 | [▶ 0:09 Decorate a room with a Christmas tree through an XR headset](https://x.com/rongxuanmu/status/2133637933861404699) · [`SD-1236`](data/CASES-1001-1250.md#sd-1236)<br>*rongxuanmu* |
 | 2:55 | [▶ 0:44 Talk to a Mac from an iPhone while modeling a phone stand](https://x.com/betomoedano/status/2132891557359440013) · [`SD-1095`](data/CASES-1001-1250.md#sd-1095)<br>*betomoedano* |
+| 3:02 | [▶ 0:45 Use a webcam gaze trace to refer to material on screen](https://x.com/maxjjiang/status/2133153008578122200) · [`SD-1235`](data/CASES-1001-1250.md#sd-1235)<br>*maxjjiang* |
 
 ### [Robotics & Embodied AI](README.md#robotics)
 
@@ -1550,6 +1556,8 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 | Length | Video and creator |
 |---:|---|
 | 1:00 | [▶ Adapt to a target outside reach](https://x.com/ValsAI/status/2132614118645612799)<br>*ValsAI* · [`SD-144`](data/CASES-0001-0250.md#sd-144) |
+| 1:02 | [▶ 0:26 Tennis across an iPhone and an Android phone](https://x.com/Rasul_/status/2134395573239496717) · [`SD-1234`](data/CASES-1001-1250.md#sd-1234)<br>*Rasul\_* |
+| 1:11 | [▶ 0:05 Call plays by voice during a live match](https://x.com/huddyliuuu/status/2133448695282532840) · [`SD-1233`](data/CASES-1001-1250.md#sd-1233)<br>*huddyliuuu* |
 | 1:15 | [▶ Cross a field of moving dots](https://x.com/sir_lemmings/status/2132713458151903379)<br>*sir\_lemmings* · [`SD-129`](data/CASES-0001-0250.md#sd-129) |
 | 1:30 | [▶ 0:44 Recover after leaving a simulated race track](https://x.com/LuckyAILabo/status/2134091611449520287) · [`SD-1229`](data/CASES-1001-1250.md#sd-1229)<br>*LuckyAILabo* |
 | 1:38 | [▶ 1:19 Finish seven simulated service requests in the first week](https://x.com/nemumusitocha/status/2132758265654296991) · [`SD-1109`](data/CASES-1001-1250.md#sd-1109)<br>*nemumusitocha* |
@@ -1564,7 +1572,9 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 | 7:17 | [▶ 0:26 Pause moving obstacles to plan the next move](https://x.com/sir_lemmings/status/2133235458645836033) · [`SD-1219`](data/CASES-1001-1250.md#sd-1219)<br>*sir\_lemmings* |
 | 7:37 | [▶ Retry a spike-lined room through Xbox Remote Play](https://x.com/n_mltiksu/status/2132759281040847146)<br>*n\_mltiksu* · [`SD-426`](data/CASES-0251-0500.md#sd-426) |
 | 15:34 | [▶ Survive a creeper blast and set a respawn point](https://x.com/MrTacticalX/status/2132605060572230111)<br>*MrTacticalX* · [`SD-458`](data/CASES-0251-0500.md#sd-458) |
+| 40:23 | [▶ 2:25 A diamond in the inventory after 40 minutes](https://x.com/hungtran/status/2132607789952561451) · [`SD-1231`](data/CASES-1001-1250.md#sd-1231)<br>*hungtran* |
 | 44:05 | [▶ Win as a team while the character is waiting to respawn](https://x.com/huntertcarver/status/2132628288170565943)<br>*huntertcarver* · [`SD-447`](data/CASES-0251-0500.md#sd-447) |
+| 2:40:20 | [▶ 2:35:47 Overtime in the match that crossed 1,000 trophies](https://x.com/nielsmdt99/status/2132686905636684181) · [`SD-1230`](data/CASES-1001-1250.md#sd-1230)<br>*nielsmdt99* |
 
 ### [Sports and fitness](README.md#sports)
 
@@ -1620,7 +1630,7 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 | 0:27 | [▶ Follow a playful request on a call](https://x.com/altryne/status/2132623147262472317) · 🟡 [Partial](data/CASES-0001-0250.md#sd-146)<br>X · *altryne* |
 | 14:18 | [▶ 7:44 Try a finger snap while sending mail](https://www.youtube.com/watch?v=2o0pDll1Z3U&t=464s) · 🟢 [Reported done](data/CASES-0001-0250.md#sd-119)<br>YouTube · *Copfy · Lucas Bernardes* |
 | 0:38 | [▶ Point along with a narration](https://x.com/altryne/status/2132623139884654826) · 🟢 [Reported done](data/CASES-0001-0250.md#sd-002)<br>X · *altryne* |
-| 0:45 | [▶ A filler marker changes 32 minutes into the test](https://x.com/altryne/status/2132623111292145728) · 🟡 [Partial](data/CASES-0001-0250.md#sd-001)<br>X · *altryne* |
+| 0:45 | [▶ Filler markers follow a switch from GeoGuessr to Drawize](https://x.com/altryne/status/2132623111292145728) · 🟡 [Partial](data/CASES-0001-0250.md#sd-001)<br>X · *altryne* |
 
 <a name="watch-voice"></a>
 
@@ -1641,7 +1651,7 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-multitasking"></a>
 
-## Task switching · 23
+## Task switching · 24
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=multitasking) · [All cases and outcomes](README.md#multitasking) · [↑ Watch by task](#topics)
 
@@ -1652,6 +1662,7 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 | 4:39 | [▶ 1:40 Try to run two JavaScript examples side by side](https://x.com/nick_realm_01/status/2132935555952644151) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1103)<br>X · *nick\_realm\_01* |
 | 2:47 | [▶ 0:38 Revise a video after a late brief change, then answer a second chat](https://github.com/octer-ai/skydive_worker) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1069)<br>GitHub · *Octer · skydive\_worker* |
 | 0:40 | [▶ Turn the application switches themselves into the example](https://www.xiaohongshu.com/explore/6b221df8000000001201d637) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1003)<br>Xiaohongshu · *赞赞在线接rpa开发* |
+| 40:46 | [▶ 2:26 Watch a GeoGuessr duel and a chess match on one screen](https://x.com/0interestrates/status/2132707572750954683) · 🟡 [Partial](data/CASES-0751-1000.md#sd-835)<br>X · *0interestrates* |
 | 25:09 | [▶ 4:19 Stop a detour before moving a card on a live Notion board](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=259s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-817)<br>[▶ 18:08 Catch the wrong window on stream and open the terminal by hand](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=1088s) · 🟡 [Partial](data/CASES-0751-1000.md#sd-823)<br>YouTube · *Theo - t3․gg* |
 | 34:31 | [▶ 7:26 A message starts in DMs and switches to the show channel](https://www.youtube.com/watch?v=hi9qzouwN4s&t=446s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-813)<br>YouTube · *Tom Merritt · Daily Tech News Show* |
 | 1:01 | [▶ Save the first highlight with its source and timestamp](https://www.bilibili.com/video/BV1qsU3zvE1L) · 🟢 [Reported done](data/CASES-0501-0750.md#sd-734)<br>Bilibili · *cubxxw* |
@@ -2241,12 +2252,13 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-music"></a>
 
-## Music and audio · 18
+## Music and audio · 19
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=music) · [All cases and outcomes](README.md#music) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 46:13 | [▶ 13:04 Record two vocal takes with a voice-controlled engineer](https://x.com/BusyWorksBeats/status/2133440201468821746) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1237)<br>[▶ 31:00 Change a hardware synth patch while the producer holds it up](https://x.com/BusyWorksBeats/status/2133440201468821746) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1238)<br>X · *BusyWorksBeats* |
 | 1:54:55 | [▶ 52:38 Call a halt when the piano uses autoplay](https://www.youtube.com/watch?v=9kn3bckgESI&t=3158s) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1166)<br>YouTube · *Alex Volkov from ThursdAI* |
 | 12:17 | [▶ 4:30 Sing a lead line and move it onto a synth track](https://www.youtube.com/watch?v=PFZY5MwMKgg&t=270s) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1145)<br>YouTube · *Dr. Josh C. Simmons* |
 | 15:22 | [▶ 1:22 Listen for the last piano note after saying stop](https://www.youtube.com/watch?v=c1da7WRqCKU&t=82s) · 🟢 [Reported done](data/CASES-0751-1000.md#sd-964)<br>YouTube · *Real IA* |
@@ -2406,12 +2418,14 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-devices"></a>
 
-## Connected devices · 16
+## Connected devices · 18
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=devices) · [All cases and outcomes](README.md#devices) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 2:43 | [▶ 0:09 Decorate a room with a Christmas tree through an XR headset](https://x.com/rongxuanmu/status/2133637933861404699) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1236)<br>X · *rongxuanmu* |
+| 3:02 | [▶ 0:45 Use a webcam gaze trace to refer to material on screen](https://x.com/maxjjiang/status/2133153008578122200) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1235)<br>X · *maxjjiang* |
 | 1:19 | [▶ 0:19 Operate a Mac from a walk outside](https://x.com/samraaj/status/2133274246801707243) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1205)<br>X · *samraaj* |
 | 1:19 | [▶ 0:58 Whisper a scroll request into a handheld controller](https://x.com/raymondzhu_x/status/2133562875000369632) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1161)<br>X · *raymondzhu\_x* |
 | 1:09 | [▶ 0:34 Open a drink page on an iPhone Duo](https://x.com/eiioth/status/2133697860952862933) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1160)<br>X · *eiioth* |
@@ -2472,12 +2486,16 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-games"></a>
 
-## Action and strategy · 65
+## Action and strategy · 69
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=games) · [All cases and outcomes](README.md#games) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 1:02 | [▶ 0:26 Tennis across an iPhone and an Android phone](https://x.com/Rasul_/status/2134395573239496717) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1234)<br>X · *Rasul\_* |
+| 1:11 | [▶ 0:05 Call plays by voice during a live match](https://x.com/huddyliuuu/status/2133448695282532840) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1233)<br>X · *huddyliuuu* |
+| 40:23 | [▶ 2:25 A diamond in the inventory after 40 minutes](https://x.com/hungtran/status/2132607789952561451) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1231)<br>X · *hungtran* |
+| 2:40:20 | [▶ 2:35:47 Overtime in the match that crossed 1,000 trophies](https://x.com/nielsmdt99/status/2132686905636684181) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1230)<br>X · *nielsmdt99* |
 | 1:30 | [▶ 0:44 Recover after leaving a simulated race track](https://x.com/LuckyAILabo/status/2134091611449520287) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1229)<br>X · *LuckyAILabo* |
 | 0:43 | [▶ 0:10 Click 30 targets in sequence at 607 ms each](https://x.com/takku_4331/status/2132872753405714756) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1224)<br>X · *takku\_4331* |
 | 7:17 | [▶ 0:26 Pause moving obstacles to plan the next move](https://x.com/sir_lemmings/status/2133235458645836033) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1219)<br>X · *sir\_lemmings* |

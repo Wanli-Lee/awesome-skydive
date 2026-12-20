@@ -1303,5 +1303,48 @@
     "cases": [
       "SD-1227"
     ]
+  },
+  {
+    "url": "https://mobilerun.ai/blog/posts/benchmarking-mobile-ai-agents-clash-royale",
+    "en": "Mobilerun’s account of the final match",
+    "zh": "Mobilerun 团队复盘最后一局",
+    "cases": [
+      "SD-1230"
+    ]
+  },
+  {
+    "url": "https://x.com/maxjjiang/status/2133370479188795591",
+    "en": "The author identifies the front camera",
+    "zh": "作者解释视线输入来自前置摄像头",
+    "cases": [
+      "SD-1235"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=xFTgOV1aXdw&t=784s",
+    "en": "Busy Works Beats on recording the first take",
+    "zh": "制作人给出的第一遍录音章节",
+    "cases": [
+      "SD-1237"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=xFTgOV1aXdw&t=1920s",
+    "en": "The same producer’s hardware demonstration",
+    "zh": "作者在 YouTube 发布的同场硬件演示",
+    "cases": [
+      "SD-1238"
+    ]
+  },
+  {
+    "url": "https://realtimeagents.org/blog/introducing-realtime-bench-1-5/#skydive",
+    "en": "How Realtime Agents judged the three trials per task",
+    "zh": "评测团队怎样判定每项任务的三次试验",
+    "cases": [
+      "SD-1240",
+      "SD-1241",
+      "SD-1242",
+      "SD-1243"
+    ]
   }
 ]

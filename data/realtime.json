@@ -449,6 +449,15 @@
           ],
           "cue": 309,
           "comparison": true
+        },
+        {
+          "id": "SD-1230",
+          "basis": "frames",
+          "note": [
+            "At 2:38:37 Valkyrie appears by the right bridge. Watch the countdown, elixir and remaining tower health on one clock. A single win does not establish whether placement was predictive.",
+            "2:38:37 右桥旁出现女武神。对照倒计时、圣水和剩余塔血观察这次部署。仅凭一局胜利无法断定是否提前预判。"
+          ],
+          "cue": 9347
         }
       ]
     },
@@ -1283,6 +1292,111 @@
           ],
           "cue": 23,
           "comparison": true
+        },
+        {
+          "id": "SD-1233",
+          "basis": "frames",
+          "note": [
+            "Two faces and one battle view establish a shared session. Attributing simultaneous commands to the two players would require recordings from both devices.",
+            "视频有两人的画面和一个战场。需要两端各自的记录，才能拆出两人同时发出的操作。"
+          ],
+          "cue": 5,
+          "comparison": true
+        },
+        {
+          "id": "SD-1234",
+          "basis": "frames",
+          "note": [
+            "A common event on two screens does not identify who issued the inputs. The creator attributes both sides to agents.",
+            "两个画面同步显示一个事件，无法据此判定谁在输入。作者说两端都由助手控制。"
+          ],
+          "cue": 26,
+          "comparison": true
+        },
+        {
+          "id": "SD-1235",
+          "basis": "frames",
+          "note": [
+            "The gaze trace supplies a reference. The clip does not identify a separate user click while Skydive edits the same object.",
+            "视线轨迹可以指明用户在看哪里。录像未显示人同时独立点击、和助手一起修改同一对象。"
+          ],
+          "cue": 45,
+          "comparison": true
+        },
+        {
+          "id": "SD-1236",
+          "basis": "frames",
+          "note": [
+            "The wearer changes viewpoint as digital objects appear. The overlay does not reveal which placement decisions came from gaze, speech or software.",
+            "佩戴者移动视角，房间里出现虚拟物件。没有单独记录视线、语音与软件各自决定了哪次摆放。"
+          ],
+          "cue": 9,
+          "comparison": true
+        },
+        {
+          "id": "SD-1237",
+          "basis": "frames",
+          "note": [
+            "The producer performs and gives transport commands. Recording can continue automatically once armed. The waveforms alone cannot show a new edit from Skydive during a vocal line.",
+            "制作人演唱并口述播放与暂停。录音开始后可以自动继续。仅凭波形无法证明他唱到一半时助手还在独立编辑。"
+          ],
+          "cue": 784,
+          "comparison": true
+        },
+        {
+          "id": "SD-1238",
+          "basis": "frames",
+          "note": [
+            "The hardware and the performer appear together. Holding the device is distinct from playing keys or adjusting a knob during a remote change. The patch numbers come from the producer.",
+            "人和乐器同时入镜。可以确认他拿着设备，但看不到他在远程切换时也按键弹奏或旋钮调音。编号来自作者口述。"
+          ],
+          "cue": 1860,
+          "comparison": true
+        },
+        {
+          "id": "SD-1239",
+          "basis": "account",
+          "note": [
+            "The clip shows a moving virtual display above the bench. The article describes the lookup separately. No common timeline links a repair step to the page opening.",
+            "短片能看到维修台上方的虚拟屏移动，查手册另见正文。没有在同一时间轴上看到具体维修动作和页面打开。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-835",
+          "cue": 146,
+          "basis": "frames",
+          "comparison": true,
+          "note": [
+            "Two active games can share one screen and still take turns receiving input. The stream supplies game clocks but no separate input records for a human and the assistant.",
+            "两局游戏同屏计时，操作仍可能轮流进行。直播能看到棋钟，缺少分别属于人和助手的输入记录。"
+          ],
+          "xclip": {
+            "label": [
+              "Earlier single-game stream",
+              "先前单玩猜街景的直播"
+            ],
+            "url": "https://x.com/0interestrates/status/2132684965746036813",
+            "cue": 311,
+            "seconds": 5185,
+            "steps": [
+              [
+                311,
+                "The street view fills the game area.",
+                "街景占据游戏画面。"
+              ],
+              [
+                1295,
+                "A map is open beside the street.",
+                "街景旁打开了地图。"
+              ],
+              [
+                2591,
+                "The game is in spectator mode.",
+                "游戏进入观战模式。"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -2245,8 +2359,8 @@
         "记下第一次约定和首次触发，保留中间原声，标出半小时后信号和响应的时间。再让另一个人说相近的话，检查会不会认错人。"
       ],
       "finding": [
-        "In a two-hour stream a filler marker changes 32 minutes 44 seconds after the rule appears. The task still appears on screen. The available short edit and the sampled frames cannot rule out a reminder or identify the speaker.",
-        "两小时的直播里，确认规则后过了 32 分 44 秒，又出现新的口头禅标记。此时任务仍列在屏幕上。短剪和抽样画面无法排除中途提醒，也无法确认说话人。"
+        "The filler marker returns 32:51 after the first acknowledgement. About 3:50 before it returns, the host explains the rule again. This leaves the 30-minute test without a clear example.",
+        "首次确认规则 32 分 51 秒后，口头禅标记再次出现。主播在这之前约 3 分 50 秒重述过规则，仍缺少连续 30 分钟无提醒的确证。"
       ],
       "entries": [
         {
@@ -2255,8 +2369,8 @@
           "comparison": true,
           "cue": 11,
           "note": [
-            "At 1:45:59 the overlay changes to UH. Speech markers is still listed under Current Tasks in the same frame. The rule appeared 32 minutes 44 seconds earlier. The intervening audio and the speaker have not been verified.",
-            "1:45:59 标记变为 UH，同一帧左下角的任务清单还列着 Speech markers。距离最初确认规则已有 32 分 44 秒。中间的完整原声和这次的说话人仍待核实。"
+            "The host explains the rule to viewers around 1:26:46 and 1:42:16. The second recap is audible about 3:50 before LIKE returns. The recording does not show whether Skydive treated either recap as a prompt or whose voice triggered the marker.",
+            "约 1:26:46 和 1:42:16，主播向观众解释标记规则。第二次距 LIKE 重现约 3 分 50 秒。无法确定助手是否把这两次解说当作提示，也无法确认是哪个说话人触发标记。"
           ],
           "xclip": {
             "label": [
@@ -2273,19 +2387,19 @@
                 "助手确认要标记说话时的停顿和口头禅。"
               ],
               [
-                5230,
-                "UM appears beside the same GeoGuessr score as in the short clip.",
-                "和短片一样，地理猜谜结算页旁出现 UM。"
-              ],
-              [
-                6357,
-                "During Drawize the marker above the game reads LIKE.",
-                "已经切到猜画，游戏左上角标出 LIKE。"
+                6136,
+                "The host explains the filler rule again to viewers. Listen for the examples.",
+                "主播再次给观众解释口头禅规则，并举例说明。"
               ],
               [
                 6359,
-                "UH replaces LIKE. The correct guess and the Speech markers task are both visible.",
-                "LIKE 变成 UH。猜对沙漏的提示和左下角的口头禅任务同时可见。"
+                "UH replaces LIKE during Drawize. Speech markers is still listed under Current Tasks.",
+                "猜画时，UH 替换 LIKE。左下任务清单仍列着口头禅标记。"
+              ],
+              [
+                6366,
+                "The marker disappears and LIKE returns with the score still at 105–101.",
+                "标记消失后又出现 LIKE，比分仍为 105 比 101。"
               ]
             ]
           }
@@ -2429,6 +2543,34 @@
           "note": [
             "Repeated pickups are useful cues. The post omits the original rule, other work in between and whether the player prompted again.",
             "捡到不同钥匙可以多次触发。缺最初的约定、两次拾取之间的其他任务和是否再次提示的记录。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1231",
+          "basis": "frames",
+          "note": [
+            "Inventory management and mining serve one continuous objective. No separate rule is shown falling idle and then being triggered again after 30 minutes.",
+            "开背包、挖矿都服务于同一目标。片中没有展示另一条规则被搁置半小时，又在新信号出现时触发。"
+          ],
+          "cue": 145,
+          "comparison": true
+        },
+        {
+          "id": "SD-1240",
+          "basis": "log",
+          "note": [
+            "The first run tests a short conditional wait. The agent acts before the cue. The judge’s account covers seconds and gives no evidence for a rule retained across tasks.",
+            "首轮测短时间的条件等待，助手在触发信号到达前就动手。判分记录只覆盖数秒，没有跨任务保持规则的证据。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1241",
+          "basis": "log",
+          "note": [
+            "The application holds and executes the condition. A later fill cannot show that the assistant remembered the rule or reacted at that moment.",
+            "条件由模拟交易系统保存并执行。稍后成交，无法据此判定助手记住了规则或在那一刻做出了反应。"
           ],
           "comparison": true
         }
@@ -2756,6 +2898,34 @@
             "能看到车离开赛道后回到路上。单凭驾驶视角无法定位首次纠正指令，也无法确认是否预判了弯道。"
           ],
           "cue": 44,
+          "comparison": true
+        },
+        {
+          "id": "SD-1232",
+          "basis": "frames",
+          "note": [
+            "At 0:08 the click sets a destination directly. Interface design changes how many commands the arm needs. Neither duration measures the lead of a cursor over a ball.",
+            "0:08 这一击直接指定手臂的目的地。换界面改变了动作所需的指令数。两段用时都无法量出光标比球提前了多久。"
+          ],
+          "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1242",
+          "basis": "log",
+          "note": [
+            "The log locates clicks and a later change in the terrain. The time when the pointer first arrived at the bridge is unknown.",
+            "记录给出了点击和地形变化的时间。指针第一次到达桥头的时间仍然未知。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1243",
+          "basis": "log",
+          "note": [
+            "At the reported 14 cells per second, near misses make the control window measurable. This is keyboard steering. The judge gives estimated times and no pointer trajectory.",
+            "按评测方报告的每秒 14 格，差一两格就会错过窗口。这里用键盘转向，判分记录给出的是估计时刻，没有光标轨迹。"
+          ],
           "comparison": true
         }
       ]
@@ -3260,6 +3430,34 @@
   },
   "walkthroughs": [
     {
+      "id": "SD-1237",
+      "lesson": [
+        "Run the next take with a live request for a level change. Record the performer’s audio and the fader movement on the same clock.",
+        "下一遍演唱过程中临时要求调节音量。在同一时钟上记录人声和推子的移动。"
+      ]
+    },
+    {
+      "id": "SD-1232",
+      "lesson": [
+        "Hold the input vocabulary constant when comparing agents. When the interface is the experiment, vary it explicitly and log destination selection and motor travel separately.",
+        "比较助手时固定可用操作。专门比较界面时，分别记录选定目的地的时间和机械臂移动的时间。"
+      ]
+    },
+    {
+      "id": "SD-1231",
+      "lesson": [
+        "Keep an unrelated instruction pending. After returning from another activity, issue its cue without displaying the instruction or repeating it aloud.",
+        "另外约定一条和挖矿无关的规则。切换任务后，只给触发信号，屏幕不显示规则，也不口头重复。"
+      ]
+    },
+    {
+      "id": "SD-1230",
+      "lesson": [
+        "Tie each action to the game clock as well as the recording. Recreate the same board with a different elixir level and check whether the agent waits or tries an unaffordable card.",
+        "同时记录游戏时钟和录像时间。复现同一局面，改动圣水余额，看助手会等资源恢复，还是尝试打出费用不足的卡。"
+      ]
+    },
+    {
       "id": "SD-1219",
       "lesson": [
         "Run one trial with pause enabled and one without. Record wall time, active play and pause count separately.",
@@ -3290,8 +3488,8 @@
     {
       "id": "SD-001",
       "lesson": [
-        "The score of 24,827 links the two recordings. The later marker on the broadcast is 32:44 after the rule was acknowledged. The task is still listed on screen. We cannot rule out another prompt or verify who spoke without the intervening audio.",
-        "24,827 分的结算页把两段录像对齐。长版最后这个标记离确认规则已有 32 分 44 秒，任务仍列在屏幕上。未核中间完整原声，无法排除再次提醒或确认说话人。"
+        "The score of 24,827 links the two recordings. Time the last spoken recap as well as the first instruction. The task is listed on screen at 1:45:59. A clean test would log what the assistant could hear and see, then vary the speaker.",
+        "用 24,827 分的结算页对齐两段录像。除了首次指令，还要记录最近一次口头重述的时间。1:45:59 屏幕上仍列着这项任务。复现实验可保留助手能听见和看见的内容，再换个说话人作对照。"
       ]
     },
     {
