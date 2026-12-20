@@ -458,6 +458,17 @@
         "The host reviewed his own year-end list. No independent check of tax treatment or delivery.",
         "主持人复核本人年终清单，未核税务处理或送达。"
       ]
+    },
+    "SD-1222": {
+      "role": [
+        "Video editor",
+        "视频剪辑师"
+      ],
+      "basis": "account",
+      "scope": [
+        "The editor reports completing a client revision and delivery. The customer response is his account. No work location is given.",
+        "剪辑师自述完成客户修改并交付。客户反馈来自本人转述，业务地点未披露。"
+      ]
     }
   },
   "sample": [
@@ -530,7 +541,9 @@
     "SD-1150",
     "SD-1204",
     "SD-1207",
-    "SD-1156"
+    "SD-1156",
+    "SD-1225",
+    "SD-1226"
   ],
   "hold": [
     "SD-004",

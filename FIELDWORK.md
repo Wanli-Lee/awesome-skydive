@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [简体中文](FIELDWORK.zh-CN.md) · [Filter fieldwork ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)
 
-41 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
+42 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
 
 ## Dictation and translation · 1
 
@@ -366,7 +366,17 @@ Griffin Thomas asks Skydive to inspect Search Console at 1:03. At 2:15 he discus
 
 **Firsthand report**　The owner describes reviewing traffic for his Dallas-area business. The two time windows and claimed turnaround come from his description. No independent report audit.
 
-## Video production · 1
+## Video production · 2
+
+<a name="sd-1222"></a>
+
+**[Handle four client revisions on a second Mac](https://x.com/rpnickson/status/2133652743952773570)** · Reported done
+
+Video editor · *X · rpnickson* · 2026-12-17 · [`SD-1222`](data/CASES-1001-1250.md#sd-1222) · [Nickson describes the two-computer setup](https://x.com/rpnickson/status/2133658072279302486)
+
+Roberto Nickson says Skydive read a client email on his second Mac mini, made the changes, exported the video and sent it back. He describes masking and keyframing small details and reports a satisfied client. No project file or receipt is public.
+
+**Firsthand report**　The editor reports completing a client revision and delivery. The customer response is his account. No work location is given.
 
 <a name="sd-285"></a>
 

@@ -1255,5 +1255,53 @@
     "cases": [
       "SD-1209"
     ]
+  },
+  {
+    "url": "https://x.com/sashimisoba/status/2134251564135338389",
+    "en": "The creator’s link to the multiplayer game",
+    "zh": "作者跟帖附多人版游戏入口",
+    "cases": [
+      "SD-1216"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=VY01vFvzZG8&t=18s",
+    "en": "The creator’s other upload of this chart",
+    "zh": "作者在 YouTube 发布的同一轮音游对比",
+    "cases": [
+      "SD-1217"
+    ]
+  },
+  {
+    "url": "https://x.com/sir_lemmings/status/2133235458645836033",
+    "en": "A new run with pauses reaches level 6 at 7:08",
+    "zh": "新一轮使用暂停，7:08 已到第 6 关",
+    "cases": [
+      "SD-129"
+    ]
+  },
+  {
+    "url": "https://x.com/rpnickson/status/2133658072279302486",
+    "en": "Nickson describes the two-computer setup",
+    "zh": "作者说明两台电脑怎样分工",
+    "cases": [
+      "SD-1222"
+    ]
+  },
+  {
+    "url": "https://github.com/lexmount/ostone-site/blob/aee4cf88876e49da63218a9fc2736b69f8679ad8/report.js#L795-L824",
+    "en": "How the report reads click time and coordinates",
+    "zh": "报告怎样读取点击时间和坐标",
+    "cases": [
+      "SD-1226"
+    ]
+  },
+  {
+    "url": "https://x.com/AngchenXie/status/2133955457718821203",
+    "en": "How three cameras, joint readings and clicks drive the arms",
+    "zh": "三台相机、关节读数和鼠标点击如何驱动机械臂",
+    "cases": [
+      "SD-1227"
+    ]
   }
 ]

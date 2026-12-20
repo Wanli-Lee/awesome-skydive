@@ -622,5 +622,37 @@
       [67, "The speaker calls off sending.", "用户明确说不要发送。"],
       [82, "A chessboard is visible.", "画面已经换成棋盘。"]
     ]
+  },
+  "SD-1216": {
+    "title": ["Who controls each avatar?", "先认清两个角色，再看谁在动"],
+    "steps": [
+      [21, "At 0:21.5 the lobby identifies two players. The local client is named Skydive.", "0:21.5 房间列出两名玩家，录制这一端的名字是 Skydive。"],
+      [34, "Watch 0:34.67–0:35.03. Both move left while the maze stays still.", "看 0:34.67 至 0:35.03。迷宫没动，两个角色都在向左走。"],
+      [44, "The result lists Skydive first and the host second.", "结算页显示 Skydive 第一，房主第二。"]
+    ]
+  },
+  "SD-1217": {
+    "title": ["Position and timing are separate", "把提前到位和按准节拍分开看"],
+    "steps": [
+      [9, "At 0:09.15 the cursor has switched lanes. The note crosses it and a red cross appears on the center key by 0:09.77.", "0:09.15 指针已换到中键。音符经过指针，0:09.77 中键出现红叉。"],
+      [22, "At 0:22.66 the cursor is on the left. At 0:22.74 it is on the right, below the pink note. By 0:22.91 the streak rises from 13 to 14.", "0:22.66 光标在左侧，0:22.74 已切到右侧粉色音符下方。0:22.91 连击从 13 升到 14。"],
+      [26, "Skydive has 11 perfect hits, 14 good hits and 24 misses. The lower panel records 5, 3 and 41.", "上方为 11 次完美、14 次良好、24 次漏拍。下方依次为 5、3、41。"]
+    ]
+  },
+  "SD-1219": {
+    "title": ["When the game clock can stop", "当游戏时钟可以暂停"],
+    "steps": [
+      [410, "The same level shows 11/11 and 73 failures.", "同一关显示 11/11，累计失败 73 次。"],
+      [428, "Level 6, paused at 09:37.448.", "第 6 关，暂停在 09:37.448。"],
+      [434, "Six seconds of video later the timer is unchanged.", "录像过去六秒，游戏计时没有变。"]
+    ]
+  },
+  "SD-1227": {
+    "title": ["A goal before the final score", "集锦中进球，整场怎么收尾"],
+    "steps": [
+      [10, "The match clock reads 02:47 and the score is 7–15.", "比赛时钟 02:47，比分 7 比 15。"],
+      [50, "At 30:54 the right side leads 101 to 84.", "30:54，右侧以 101 比 84 领先。"],
+      [71, "At 31:15 a goal appears with the score at 84–103.", "31:15 出现进球提示，比分 84 比 103。"]
+    ]
   }
 }

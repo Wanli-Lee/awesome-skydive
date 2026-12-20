@@ -1,6 +1,6 @@
 # When does timing matter?
 
-[中文](REALTIME.zh-CN.md) · [Catalog](README.md) · [Interactive guide ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en) · [Tasks with X video · 99](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&medium=x#inspect) · [Shared control, memory and prediction](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=focus#inspect) · [Fieldwork · 8](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&track=field&result=match#inspect)
+[中文](REALTIME.zh-CN.md) · [Catalog](README.md) · [Interactive guide ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en) · [Tasks with X video · 107](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&medium=x#inspect) · [Shared control, memory and prediction](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=focus#inspect) · [Fieldwork · 8](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&track=field&result=match#inspect)
 
 A moving target can vanish. An undo button can expire. A person can change the goal mid-action. For each task, find the new signal, what changed next and what a delay would cost.
 
@@ -17,6 +17,9 @@ Endless Frontier ran GPT-6.1 Terra once per interface on each task. These are in
 
 | Skill and clip | Moments in the source | What timing changes |
 |---|---|---|
+| [Predictive actions](#predict) · Comparison<br>[When the game clock can stop](https://x.com/sir_lemmings/status/2133235458645836033) · [`SD-1219`](data/CASES-1001-1250.md#sd-1219) | [6:50](https://x.com/sir_lemmings/status/2133235458645836033) The same level shows 11/11 and 73 failures. → [7:08](https://x.com/sir_lemmings/status/2133235458645836033) Level 6, paused at 09:37.448. → [7:14](https://x.com/sir_lemmings/status/2133235458645836033) Six seconds of video later the timer is unchanged. | Run one trial with pause enabled and one without. Record wall time, active play and pause count separately. |
+| [Predictive actions](#predict) · Match<br>[Position and timing are separate](https://x.com/masayan_ai_hack/status/2133472637607354796) · [`SD-1217`](data/CASES-1001-1250.md#sd-1217) | [0:09](https://x.com/masayan_ai_hack/status/2133472637607354796) At 0:09.15 the cursor has switched lanes. The note crosses it and a red cross appears on the center key by 0:09.77. → [0:22](https://x.com/masayan_ai_hack/status/2133472637607354796) At 0:22.66 the cursor is on the left. At 0:22.74 it is on the right, below the pink note. By 0:22.91 the streak rises from 13 to 14. → [0:26](https://x.com/masayan_ai_hack/status/2133472637607354796) Skydive has 11 perfect hits, 14 good hits and 24 misses. The lower panel records 5, 3 and 41. | Change one note’s speed or lane in a replay and measure when the pointer corrects. Record early taps separately from accurate hits. [The creator’s other upload of this chart ↗](https://www.youtube.com/watch?v=VY01vFvzZG8&t=18s) |
+| [Simultaneous control](#together) · Match<br>[Who controls each avatar?](https://x.com/sashimisoba/status/2134251288179437876) · [`SD-1216`](data/CASES-1001-1250.md#sd-1216) | [0:21](https://x.com/sashimisoba/status/2134251288179437876) At 0:21.5 the lobby identifies two players. The local client is named Skydive. → [0:34](https://x.com/sashimisoba/status/2134251288179437876) Watch 0:34.67–0:35.03. Both move left while the maze stays still. → [0:44](https://x.com/sashimisoba/status/2134251288179437876) The result lists Skydive first and the host second. | Log both clients. A held key, buffered movement and a fresh command can all produce a moving avatar. [The creator’s link to the multiplayer game ↗](https://x.com/sashimisoba/status/2134251564135338389) |
 | [Mid-task redirection](#change) · Comparison<br>[Cancel before sending](https://x.com/rubenhassid/status/2133895064565018896) · [`SD-1162`](data/CASES-1001-1250.md#sd-1162) | [1:02](https://x.com/rubenhassid/status/2133895064565018896) The caption asks for Mandarin. → [1:07](https://x.com/rubenhassid/status/2133895064565018896) The speaker calls off sending. → [1:22](https://x.com/rubenhassid/status/2133895064565018896) A chessboard is visible. | A new task can succeed even if an old action is still queued. Check the outbox after the chessboard opens and score cancellation separately. |
 | [Delayed conditions](#memory) · Comparison<br>[A cue after a game](https://x.com/altryne/status/2132623111292145728) · [`SD-001`](data/CASES-0001-0250.md#sd-001) | [0:11](https://x.com/altryne/status/2132623111292145728) The arrow points to the wrong participant. → [0:30](https://x.com/altryne/status/2132623111292145728) The short edit jumps ahead 13 minutes. → [0:39](https://x.com/altryne/status/2132623111292145728) UM appears over the score of 24,827.<br>**[Full broadcast · X](https://x.com/altryne/status/2132546746479702266)** 1:13:15 Skydive agrees to mark false starts and filler words. → 1:27:10 UM appears beside the same GeoGuessr score as in the short clip. → 1:45:57 During Drawize the marker above the game reads LIKE. → 1:45:59 UH replaces LIKE. The correct guess and the Speech markers task are both visible. | The score of 24,827 links the two recordings. The later marker on the broadcast is 32:44 after the rule was acknowledged. The task is still listed on screen. We cannot rule out another prompt or verify who spoke without the intervening audio. [Simultaneous transcription ↗](https://www.youtube.com/watch?v=Nhs6sTIxsb4&t=586s) |
 | [Simultaneous control](#together) · Comparison<br>[Quest + Mac · shared VR](https://x.com/h4nkdog/status/2132846356817485995) · [`SD-417`](data/CASES-0251-0500.md#sd-417) | [0:10](https://x.com/h4nkdog/status/2132846356817485995) A bubble celebrates the finished tower. → [0:11](https://x.com/h4nkdog/status/2132846356817485995) At 0:11.25 the tracked hand and scattered blocks share a frame. → [0:12](https://x.com/h4nkdog/status/2132846356817485995) A second bubble asks WHY five times. | At 0:10 the assistant is celebrating. When the view swings back, a second bubble asks why. That change is visible. Two independent hands moving blocks at the same instant would be stronger evidence of concurrent control. [Try the depth control ↗](https://skydive.h4nk.com/) |
@@ -50,9 +53,9 @@ Endless Frontier ran GPT-6.1 Terra once per interface on each task. These are in
 
 ## Eight questions
 
-**298 tasks reviewed · 128 matches · 170 comparisons.** One primary skill per task, across all domains. Matches include failures and firsthand accounts. Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.
+**312 tasks reviewed · 130 matches · 182 comparisons.** One primary skill per task, across all domains. Matches include failures and firsthand accounts. Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.
 
-Of 64 cases filed under [Live reactions](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live), 62 were reviewed here and 23 met a rule. Another 105 matches came from other domains. Across all matches, [37 have visual evidence](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&result=match&evidence=visual).
+Of 66 cases filed under [Live reactions](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live), 64 were reviewed here and 23 met a rule. Another 107 matches came from other domains. Across all matches, [39 have visual evidence](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&result=match&evidence=visual).
 
 The evidence column refers to timing. A recording can show the result while the author supplies the trigger. Times are positions in the source, including edited clips. They are unsuitable for measuring system latency.
 
@@ -60,10 +63,10 @@ The evidence column refers to timing. A recording can show the result while the 
 |---|---:|---:|---:|---:|
 | [Continuous perception](#monitor) | 21 | 15 | 0 | 19 |
 | [Event response](#event) | 21 | 5 | 0 | 20 |
-| [Simultaneous control](#together) | 2 | 0 | 0 | 34 |
+| [Simultaneous control](#together) | 3 | 1 | 0 | 37 |
 | [Mid-task redirection](#change) | 75 | 15 | 8 | 23 |
-| [Delayed conditions](#memory) | 0 | 0 | 0 | 15 |
-| [Predictive actions](#predict) | 0 | 0 | 0 | 20 |
+| [Delayed conditions](#memory) | 0 | 0 | 0 | 16 |
+| [Predictive actions](#predict) | 1 | 1 | 0 | 28 |
 | [Multimodal judgment](#fusion) | 8 | 2 | 0 | 22 |
 | [Proactive intervention](#intervene) | 1 | 0 | 0 | 17 |
 
@@ -196,7 +199,7 @@ Two simulated chats show a job joining a queue during an edit. A CAD user report
 
 ## Simultaneous control
 
-The closest shared scene lets a person push the cursor itself. In another clip the same chess move appears on a Mac and a Quest. Two reports describe moving a view or working on separate screens. No recording here identifies two simultaneous edits in one workspace.
+In Bomb Party the host and the player named Skydive move on different rows for 12 consecutive frames. One view shows shared play. We still lack synchronized inputs from both players or two independent edits in a shared document.
 
 **What counts**　The person must still be operating a device while the assistant does something observable. Record which inputs each used. Separate displays and a shared cursor pose different tests.
 
@@ -204,14 +207,15 @@ The closest shared scene lets a person push the cursor itself. In another clip t
 
 [Filter this skill ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=together)
 
-### Matches · 2
+### Matches · 3
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
+| [Two players move through the same maze](https://x.com/sashimisoba/status/2134251288179437876) · X · sashimisoba · [`SD-1216`](data/CASES-1001-1250.md#sd-1216) · [The creator’s link to the multiplayer game](https://x.com/sashimisoba/status/2134251564135338389) | Sampled frames · [0:21](https://x.com/sashimisoba/status/2134251288179437876) | Across 12 consecutive frames scaled to 820 × 540, the fox moves from x=370 to 315 and the penguin from 559 to 504. The game lists WASD or arrows for movement. The clip shows one client and neither keyboard. |
 | [Describe a repair while navigating a Blender mesh](https://x.com/emmanuel_2m/status/2132853217385955786) · X · emmanuel\_2m · [`SD-486`](data/CASES-0251-0500.md#sd-486) | Described by author | The designer navigates a mesh and speaks while the assistant takes screenshots along the way. The overlap is navigation and capture. The reported repair follows afterward. |
 | [Work on a second display remotely](https://x.com/DiamondEyesFox/status/2132740048349225122) · X · DiamondEyesFox · [`SD-063`](data/CASES-0001-0250.md#sd-063) | Described by author | The author kept using the primary display while the assistant worked through a stream of a virtual second display. This is a separate-input setup, with no evidence of two independent pointers in one window. |
 
-### Comparisons · 34
+### Comparisons · 37
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -249,6 +253,9 @@ The closest shared scene lets a person push the cursor itself. In another clip t
 | [Move from the suspension to the battery in a 3D car](https://x.com/shw1nm/status/2133342448428716198) · X · shw1nm · [`SD-1189`](data/CASES-1001-1250.md#sd-1189) | Sampled frames · [0:13](https://x.com/shw1nm/status/2133342448428716198) | A separate hand tracker and a spoken part request share a scene. The recording does not isolate simultaneous commands from both controllers. |
 | [Lose full-screen playback to another task](https://machinegods.fm/transcripts/17/) · Machine Gods · Casey Newton · [`SD-1197`](data/CASES-1001-1250.md#sd-1197) | Described by author | The foreground changes away from the viewer. Watching a video supplies no independent pointer trace. |
 | [Operate a Mac from a walk outside](https://x.com/samraaj/status/2133274246801707243) · X · samraaj · [`SD-1205`](data/CASES-1001-1250.md#sd-1205) | Sampled frames · [0:19](https://x.com/samraaj/status/2133274246801707243) | The phone carries the operator’s instructions to the Mac. The recording gives no second independent control stream. |
+| [Handle four client revisions on a second Mac](https://x.com/rpnickson/status/2133652743952773570) · X · rpnickson · [`SD-1222`](data/CASES-1001-1250.md#sd-1222) · [Nickson describes the two-computer setup](https://x.com/rpnickson/status/2133658072279302486) | Described by author · Fieldwork | In a reply Nickson describes using Universal Control across the two computers to keep his main workflow clear. He gives no intervals of overlapping input. |
+| [Mark a bingo card while a company call continues](https://www.reddit.com/r/OpenAI/comments/1yl9yx5/comment/19u86b5b4dj0g/) · Reddit · u/lawrence\_n · [`SD-1223`](data/CASES-1001-1250.md#sd-1223) | Described by author | The player describes two tasks in parallel. The post leaves the devices and the overlap of individual actions unspecified. |
+| [Read a bullet-hell replay and comment on play](https://x.com/onaka_yuruyuri/status/2134227058540867859) · X · onaka\_yuruyuri · [`SD-1228`](data/CASES-1001-1250.md#sd-1228) | Sampled frames · [0:23](https://x.com/onaka_yuruyuri/status/2134227058540867859) | A replay can test recognition of changing events. It gives no evidence of two simultaneous live inputs to the game. |
 
 <a name="change"></a>
 
@@ -386,7 +393,7 @@ In a two-hour stream a filler marker changes 32 minutes 44 seconds after the rul
 
 No entries in this review.
 
-### Comparisons · 15
+### Comparisons · 16
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -405,12 +412,13 @@ No entries in this review.
 | [Prompt a stalled second training run](https://gall.dcinside.com/mgallery/board/view/?id=tracenacademy&no=431960) · DC Inside · 보쿠 · [`SD-1187`](data/CASES-1001-1250.md#sd-1187) | Described by author | The author recalls earlier instructions but supplies another prompt. The elapsed interval is missing. |
 | [Put Du Fu on a motorcycle in Paint](https://x.com/UFO2002616/status/2134230355200881091) · X · UFO2002616 · [`SD-1190`](data/CASES-1001-1250.md#sd-1190) | Described by author · [0:44](https://x.com/UFO2002616/status/2134230355200881091) | The session passed 30 minutes by the creator’s estimate. There is no distinct delayed cue tied to a rule set at the start. |
 | [Bring the earlier spreadsheet back beside the deck](https://www.youtube.com/watch?v=35ARnBYN8Y4) · YouTube · esor huang · [`SD-1194`](data/CASES-1001-1250.md#sd-1194) | Described by author · [4:19](https://www.youtube.com/watch?v=35ARnBYN8Y4&t=259s) | A window from a few minutes earlier is requested by name. There is no delayed autonomous trigger. |
+| [Identify each key as it enters the inventory](https://x.com/kappysaiko/status/2134088073277534383) · X · kappysaiko · [`SD-1220`](data/CASES-1001-1250.md#sd-1220) | Described by author | Repeated pickups are useful cues. The post omits the original rule, other work in between and whether the player prompted again. |
 
 <a name="predict"></a>
 
 ## Predictive actions
 
-The arcade runner jumps before the phone arrives and loses points. In the flying-bird test the human suggests a lead. We still need a recording of the pointer arriving at the same location before the moving target.
+In the rhythm game the cursor reaches the center key before a falling note crosses it, yet that beat is missed. The lanes are fixed. We still need a free-moving target that can change course and a synchronized pointer trace.
 
 **What counts**　For a strict test, the cursor must move toward a future position while the target is still in motion. Look for arrival before the target. A hit or a short delay alone leaves prediction unresolved.
 
@@ -418,11 +426,13 @@ The arcade runner jumps before the phone arrives and loses points. In the flying
 
 [Filter this skill ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=predict)
 
-### Matches · 0
+### Matches · 1
 
-No entries in this review.
+| Task and source | Timing evidence | What changed and what is still open |
+|---|---|
+| [Reach the key before the note and still miss](https://x.com/masayan_ai_hack/status/2133472637607354796) · X · masayan\_ai\_hack · [`SD-1217`](data/CASES-1001-1250.md#sd-1217) · [The creator’s other upload of this chart](https://www.youtube.com/watch?v=VY01vFvzZG8&t=18s) | Sampled frames · [0:08](https://x.com/masayan_ai_hack/status/2133472637607354796) | At 0:09.12 the pointer is still on the right. By 0:09.15 it is on the middle key. The lower edge of the falling note reaches the pointer row around 0:09.32. This shows early positioning on a fixed lane. The click time and strategy are unknown. |
 
-### Comparisons · 20
+### Comparisons · 28
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -433,7 +443,7 @@ No entries in this review.
 | [Compare rapid clicks, then try moving targets](https://www.youtube.com/watch?v=yNlvLy2K76o) · YouTube · Alex Grankin · [`SD-679`](data/CASES-0501-0750.md#sd-679) | Described by author · [4:45](https://www.youtube.com/watch?v=yNlvLy2K76o&t=285s) | The presenter reports beating his score on moving targets. The chapter gives no continuous cursor trace to distinguish following from leading. |
 | [Remember the first conveyor item and grab its match on the next pass](https://by-luckk.github.io/skydive-robot-harness/#match_and_pick_from_conveyor) · GitHub Pages · by-luckk · [`SD-873`](data/CASES-0751-1000.md#sd-873) · [Selected runs and scores at review time](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv) | Task log · [1:28](https://by-luckk.github.io/skydive-robot-harness/#match_and_pick_from_conveyor) | The simulation pauses between commands. Proposed grasp locations can change before the arm moves. Success on step 329 cannot show that the arm waited ahead of a moving item. |
 | [Keep a bike moving in GTA until a spoken stop](https://x.com/TheArthiAI/status/2133217730220167487) · X · TheArthiAI · [`SD-1081`](data/CASES-1001-1250.md#sd-1081) · [The full video linked by the creator](https://www.youtube.com/watch?v=wJPhHkJB2ZM) | On screen · [0:07](https://x.com/TheArthiAI/status/2133217730220167487) | The rider is told to continue until stopped. The route drifts toward the edge. The edit ends before any final stop can be checked. |
-| [Cross a field of moving dots](https://x.com/sir_lemmings/status/2132713458151903379) · X · sir\_lemmings · [`SD-129`](data/CASES-0001-0250.md#sd-129) | On screen · [1:06](https://x.com/sir_lemmings/status/2132713458151903379) | The obstacle game keeps moving and the failure counter reaches five. The outcome demonstrates the difficulty. It does not reveal the intended crossing point. |
+| [Cross a field of moving dots](https://x.com/sir_lemmings/status/2132713458151903379) · X · sir\_lemmings · [`SD-129`](data/CASES-0001-0250.md#sd-129) · [A new run with pauses reaches level 6 at 7:08](https://x.com/sir_lemmings/status/2133235458645836033) | On screen · [1:06](https://x.com/sir_lemmings/status/2132713458151903379) | The obstacle game keeps moving and the failure counter reaches five. The outcome demonstrates the difficulty. It does not reveal the intended crossing point. |
 | [Try six mini-games and compare the scores](https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1611717) · DC Inside · ㅇㅇ · [`SD-460`](data/CASES-0251-0500.md#sd-460) | Described by author | The scorecard reports 34 ms of rhythm error. Without beat and keypress timestamps, even the sign of that error is unclear. |
 | [Start a Tetris move before the last syllable](https://hk.v2ex.com/t/1265008#r_18393434) · V2EX · AweWing · [`SD-1060`](data/CASES-1001-1250.md#sd-1060) | Described by author | The Tetris player reports movement before finishing the phrase. They had already said “left”. Starting early in speech does not establish anticipation of a moving object. |
 | [Say which app first or risk a draft in the wrong window](https://substack.com/@danielsemperepico/note/c-413506002) · Substack · Daniel Sempere Pico · [`SD-450`](data/CASES-0251-0500.md#sd-450) | Described by author | Gmail sometimes gets a draft before the speaker names Typefully. The workaround is to name the app first. This is an early guess about intent and it can be wrong. |
@@ -446,6 +456,14 @@ No entries in this review.
 | [Open X and turn a search about Muse into a five-point graphic](https://x.com/ai_300/status/2132973990931304580) · X · ai\_300 · [`SD-1128`](data/CASES-1001-1250.md#sd-1128) | Described by author · [0:02](https://x.com/ai_300/status/2132973990931304580) | The author reports an action starting mid-sentence. The visible sequence establishes when apps appeared. There is no aligned end-of-speech timestamp or moving target to intercept. |
 | [Retry the rhythm change at tile 69](https://x.com/RuiYang70669025/status/2134376197521883335) · X · RuiYang70669025 · [`SD-1164`](data/CASES-1001-1250.md#sd-1164) · [PlayerBench trials and full runs](https://game2player.github.io/skydives.html) | Described by author · [0:00](https://x.com/RuiYang70669025/status/2134376197521883335) | Attempt 22 runs from 2:52.7 to 3:54.4 on the study clock. Faster tapping leaves anticipation unproven. The X edit lasts 57 seconds. |
 | [Watch the agent stall after two deaths](https://gall.dcinside.com/mgallery/board/view/?id=noita&no=20081) · DC Inside · ㅇㅇ · [`SD-1185`](data/CASES-1001-1250.md#sd-1185) | Described by author | The apparent dodge followed damage. There is no pointer trajectory preceding an incoming hit. |
+| [Clear drones in a side-by-side shooting test](https://x.com/masayan_ai_hack/status/2133429950594318410) · X · masayan\_ai\_hack · [`SD-1218`](data/CASES-1001-1250.md#sd-1218) | Sampled frames · [0:00](https://x.com/masayan_ai_hack/status/2133429950594318410) | Check whether a cursor stops at a point before a drone reaches it. Bursts show where shots connected but do not expose the preceding aim path. |
+| [Pause moving obstacles to plan the next move](https://x.com/sir_lemmings/status/2133235458645836033) · X · sir\_lemmings · [`SD-1219`](data/CASES-1001-1250.md#sd-1219) | Sampled frames · [0:26](https://x.com/sir_lemmings/status/2133235458645836033) | The footage at 7:08 and 7:14 shows the same paused level 6 timer, 09:37.448. A plan made while obstacles are frozen cannot establish real-time interception. |
+| [Time two clicks to within 15 ms of a requested interval](https://x.com/VIDEdegi/status/2134304491575165091) · X · VIDEdegi · [`SD-1221`](data/CASES-1001-1250.md#sd-1221) | Described by author | The wait was specified up front. Move the target time after the first click to test whether a pending action can be revised. |
+| [Click 30 targets in sequence at 607 ms each](https://x.com/takku_4331/status/2132872753405714756) · X · takku\_4331 · [`SD-1224`](data/CASES-1001-1250.md#sd-1224) | Sampled frames · [0:10](https://x.com/takku_4331/status/2132872753405714756) | This measures how quickly a new target can be acquired. Each dot stays in place, so the score cannot test interception. |
+| [Where did the 18 missed clicks land?](https://github.com/kkkk12233123/skydive-benchmark/blob/02b67ca0434cff25ea1f6167cf15d420e6b2c4fe/RESULTS.md#shooter-tasks) · GitHub · kkkk12233123 · [`SD-1225`](data/CASES-1001-1250.md#sd-1225) | Described by author · Test data | The closest earlier target center was a median 497 ms before each click. That retrospective offset does not isolate inference delay. Only aggregate results are published. |
+| [Nine clicks on moving circles, with timestamps](https://github.com/lexmount/ostone-site/blob/aee4cf88876e49da63218a9fc2736b69f8679ad8/results/study.json) · GitHub · Lexmount · [`SD-1226`](data/CASES-1001-1250.md#sd-1226) · [How the report reads click time and coordinates](https://github.com/lexmount/ostone-site/blob/aee4cf88876e49da63218a9fc2736b69f8679ad8/report.js#L795-L824) | Task log · Test data | The log has click times and positions. Reconstructing a lead also requires simultaneous target centers and the path of the pointer between clicks. |
+| [Two arms play table football for an hour](https://x.com/AngchenXie/status/2133955457114947918) · X · AngchenXie · [`SD-1227`](data/CASES-1001-1250.md#sd-1227) · [How three cameras, joint readings and clicks drive the arms](https://x.com/AngchenXie/status/2133955457718821203) | Sampled frames · [0:10](https://x.com/AngchenXie/status/2133955457114947918) · [One hour at 60× · X 0:15](https://x.com/AngchenXie/status/2133955459694403615) | Compare 0:50 and 1:11. The match clock advances from 30:54 to 31:15. A long rally alone cannot tell us whether the pointer reached the ball’s future position. A separate controller moves the arm. |
+| [Recover after leaving a simulated race track](https://x.com/LuckyAILabo/status/2134091611449520287) · X · LuckyAILabo · [`SD-1229`](data/CASES-1001-1250.md#sd-1229) | Sampled frames · [0:44](https://x.com/LuckyAILabo/status/2134091611449520287) | The car recovers after leaving the road. The driving view alone cannot identify the first corrective command or a turn anticipated by the controller. |
 
 <a name="fusion"></a>
 

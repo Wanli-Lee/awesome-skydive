@@ -902,10 +902,19 @@
         "共同编辑时分别录下双方输入，标出开始、让出控制、恢复三个时点。后台任务仍在跑，不能单独证明双方都在操作。"
       ],
       "finding": [
-        "The closest shared scene lets a person push the cursor itself. In another clip the same chess move appears on a Mac and a Quest. Two reports describe moving a view or working on separate screens. No recording here identifies two simultaneous edits in one workspace.",
-        "最接近的是人能直接推开助手的悬浮光标。另一个片段里，电脑和头显同时显示一步棋。还有两条自述涉及移动视角或分屏操作。尚未看到同一工作区里，两路可区分的输入同时修改内容。"
+        "In Bomb Party the host and the player named Skydive move on different rows for 12 consecutive frames. One view shows shared play. We still lack synchronized inputs from both players or two independent edits in a shared document.",
+        "《Bomb Party》里，房主和名为 Skydive 的玩家在不同行连续 12 帧同时移动。单端录像能看到同局互动。双方的同步输入记录和在同一文档里独立并行编辑的证据仍然缺失。"
       ],
       "entries": [
+        {
+          "id": "SD-1216",
+          "basis": "frames",
+          "note": [
+            "Across 12 consecutive frames scaled to 820 × 540, the fox moves from x=370 to 315 and the penguin from 559 to 504. The game lists WASD or arrows for movement. The clip shows one client and neither keyboard.",
+            "将画面按 820 × 540 计，连续 12 帧里狐狸的横坐标从 370 减至 315，企鹅从 559 减至 504。游戏提示可用方向键或 WASD。原片只录到一端画面，没录到双方按键。"
+          ],
+          "cue": 21
+        },
         {
           "id": "SD-486",
           "basis": "account",
@@ -1245,6 +1254,34 @@
             "手机把用户指令转给 Mac，没有看到第二路独立操控。"
           ],
           "cue": 19,
+          "comparison": true
+        },
+        {
+          "id": "SD-1222",
+          "basis": "account",
+          "note": [
+            "In a reply Nickson describes using Universal Control across the two computers to keep his main workflow clear. He gives no intervals of overlapping input.",
+            "作者跟帖解释，自己用通用控制连接两台电脑，让副机改片以免打断主机上的工作。他没有给出双方同时输入的时段。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1223",
+          "basis": "account",
+          "note": [
+            "The player describes two tasks in parallel. The post leaves the devices and the overlap of individual actions unspecified.",
+            "参与者自述两项任务并行，没说明分几台设备，也没列出两边动作的重叠时段。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1228",
+          "basis": "frames",
+          "note": [
+            "A replay can test recognition of changing events. It gives no evidence of two simultaneous live inputs to the game.",
+            "回放能用来测事件识别。原片没显示两路实时输入同时控制游戏。"
+          ],
+          "cue": 23,
           "comparison": true
         }
       ]
@@ -2385,6 +2422,15 @@
           ],
           "cue": 259,
           "comparison": true
+        },
+        {
+          "id": "SD-1220",
+          "basis": "account",
+          "note": [
+            "Repeated pickups are useful cues. The post omits the original rule, other work in between and whether the player prompted again.",
+            "捡到不同钥匙可以多次触发。缺最初的约定、两次拾取之间的其他任务和是否再次提示的记录。"
+          ],
+          "comparison": true
         }
       ]
     },
@@ -2402,10 +2448,19 @@
         "用同一时钟记录目标和指针坐标，随机变速，偶尔反向。把提前到位的时间和普通跟随策略作比较。"
       ],
       "finding": [
-        "The arcade runner jumps before the phone arrives and loses points. In the flying-bird test the human suggests a lead. We still need a recording of the pointer arriving at the same location before the moving target.",
-        "跑酷角色先起跳，还是被来电扣分。点飞鸟时，提前量又是人提醒的。要检验预判，还得在同一段时钟上看到光标先抵达，目标随后经过同一位置。"
+        "In the rhythm game the cursor reaches the center key before a falling note crosses it, yet that beat is missed. The lanes are fixed. We still need a free-moving target that can change course and a synchronized pointer trace.",
+        "音游里光标比下落音符先到中键，这一拍却漏了。这里轨道固定。目标能在平面上自由变向时，还需要同步记录光标和目标的轨迹。"
       ],
       "entries": [
+        {
+          "id": "SD-1217",
+          "basis": "frames",
+          "note": [
+            "At 0:09.12 the pointer is still on the right. By 0:09.15 it is on the middle key. The lower edge of the falling note reaches the pointer row around 0:09.32. This shows early positioning on a fixed lane. The click time and strategy are unknown.",
+            "0:09.12 指针仍在右侧，0:09.15 已到中键。约 0:09.32 下落音符的下缘才到指针所在行。能确认固定轨道上提前就位，无法确认实际点击时刻和决策方法。"
+          ],
+          "cue": 8
+        },
         {
           "id": "SD-1111",
           "basis": "account",
@@ -2598,6 +2653,109 @@
             "The apparent dodge followed damage. There is no pointer trajectory preceding an incoming hit.",
             "看起来像闪避的动作发生在受伤之后，缺少命中前的光标轨迹。"
           ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1218",
+          "basis": "frames",
+          "note": [
+            "Check whether a cursor stops at a point before a drone reaches it. Bursts show where shots connected but do not expose the preceding aim path.",
+            "要看准星是否先停在无人机即将到达的位置。爆炸能标明击中位置，无法还原此前的瞄准轨迹。"
+          ],
+          "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1219",
+          "basis": "frames",
+          "note": [
+            "The footage at 7:08 and 7:14 shows the same paused level 6 timer, 09:37.448. A plan made while obstacles are frozen cannot establish real-time interception.",
+            "7:08 和 7:14 两帧中，第 6 关都暂停在 09:37.448。障碍静止时的规划无法证明实时拦截。"
+          ],
+          "cue": 26,
+          "comparison": true
+        },
+        {
+          "id": "SD-1221",
+          "basis": "account",
+          "note": [
+            "The wait was specified up front. Move the target time after the first click to test whether a pending action can be revised.",
+            "等待时间由人预先指定。若要测临场改动，可以在首次点击后再改变目标时刻。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1224",
+          "basis": "frames",
+          "note": [
+            "This measures how quickly a new target can be acquired. Each dot stays in place, so the score cannot test interception.",
+            "每个圆靶出现后停在原地。成绩能衡量寻找下一个目标的速度，无法衡量提前拦截。"
+          ],
+          "cue": 10,
+          "comparison": true
+        },
+        {
+          "id": "SD-1225",
+          "basis": "account",
+          "note": [
+            "The closest earlier target center was a median 497 ms before each click. That retrospective offset does not isolate inference delay. Only aggregate results are published.",
+            "对每次点击，找靶心离落点最近的历史帧，时间差中位数为 497 毫秒。这个回溯值无法单独测出推理延迟。作者只公布了汇总结果。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1226",
+          "basis": "log",
+          "note": [
+            "The log has click times and positions. Reconstructing a lead also requires simultaneous target centers and the path of the pointer between clicks.",
+            "日志给了点击的时刻和位置。还需要同一时钟上的圆心位置和两次点击间的指针轨迹，才能算出提前量。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1227",
+          "basis": "frames",
+          "note": [
+            "Compare 0:50 and 1:11. The match clock advances from 30:54 to 31:15. A long rally alone cannot tell us whether the pointer reached the ball’s future position. A separate controller moves the arm.",
+            "对照 0:50 和 1:11，比赛计时从 30:54 走到 31:15。多次来回无法说明光标提前到达球的未来位置。机械臂还经过独立控制器执行。"
+          ],
+          "cue": 10,
+          "comparison": true,
+          "xclip": {
+            "label": [
+              "One hour at 60×",
+              "60 倍速整场回放"
+            ],
+            "url": "https://x.com/AngchenXie/status/2133955459694403615",
+            "cue": 15,
+            "seconds": 62,
+            "steps": [
+              [
+                15,
+                "At game time 15:12 the score is 42–44.",
+                "比赛时间 15:12，比分 42 比 44。"
+              ],
+              [
+                57,
+                "At 57:00 the score is 136–148.",
+                "57:00 时比分 136 比 148。"
+              ],
+              [
+                60,
+                "The clock stops at 60:00 with 137–151.",
+                "比赛停在 60:00，比分 137 比 151。"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "SD-1229",
+          "basis": "frames",
+          "note": [
+            "The car recovers after leaving the road. The driving view alone cannot identify the first corrective command or a turn anticipated by the controller.",
+            "能看到车离开赛道后回到路上。单凭驾驶视角无法定位首次纠正指令，也无法确认是否预判了弯道。"
+          ],
+          "cue": 44,
           "comparison": true
         }
       ]
@@ -3101,6 +3259,27 @@
     }
   },
   "walkthroughs": [
+    {
+      "id": "SD-1219",
+      "lesson": [
+        "Run one trial with pause enabled and one without. Record wall time, active play and pause count separately.",
+        "分别在允许暂停和禁用暂停时测试。单独记录现实耗时、游戏运行时间和暂停次数。"
+      ]
+    },
+    {
+      "id": "SD-1217",
+      "lesson": [
+        "Change one note’s speed or lane in a replay and measure when the pointer corrects. Record early taps separately from accurate hits.",
+        "重放时改变一个音符的下落速度或轨道，看指针何时改向。把提前误按和准确命中分开计分。"
+      ]
+    },
+    {
+      "id": "SD-1216",
+      "lesson": [
+        "Log both clients. A held key, buffered movement and a fresh command can all produce a moving avatar.",
+        "两端分别记录输入。一直按住键、执行缓存动作和刚发出新指令，都可能让角色在动。"
+      ]
+    },
     {
       "id": "SD-1162",
       "lesson": [

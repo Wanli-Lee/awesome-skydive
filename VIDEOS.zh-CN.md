@@ -2,9 +2,9 @@
 
 **[▶ 打开视频筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**486 条原片** · [YouTube · 171](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 105](#short) · [X 长视频 · 130](#long) · [文内录屏 · 30](#embedded)
+**494 条原片** · [YouTube · 171](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 110](#short) · [X 长视频 · 133](#long) · [文内录屏 · 30](#embedded)
 
-[🤖 跨平台机器人演示 · 38](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
+[🤖 跨平台机器人演示 · 39](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
 
 YouTube 和 B 站链接有章节时可直达对应操作。X 和文内录屏请打开原帖，按标注时间手动定位。时长为整段原片或所链接分集的长度。点案例编号可读实测结果。
 
@@ -14,7 +14,7 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 和文内录屏请�
 
 数字为原片数。同一原片可以跨场景，每个场景只列相关片段，总数按原片去重。
 
-**人机互动**<br>[实时响应 38](#watch-live) · [听写与翻译 8](#watch-voice) · [多任务与接管 23](#watch-multitasking) · [指点与教学 21](#watch-guidance) · [辅助功能 5](#watch-accessibility)
+**人机互动**<br>[实时响应 39](#watch-live) · [听写与翻译 8](#watch-voice) · [多任务与接管 23](#watch-multitasking) · [指点与教学 21](#watch-guidance) · [辅助功能 5](#watch-accessibility)
 
 **生活服务**<br>[差旅出行 19](#watch-travel) · [购物与退换 12](#watch-shopping) · [餐饮与食谱 7](#watch-food) · [票务与客服 3](#watch-services) · [家庭与照护 1](#watch-care) · [政务与公共服务 4](#watch-civic)
 
@@ -24,9 +24,9 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 和文内录屏请�
 
 **内容创作**<br>[绘图与设计 59](#watch-design) · [照片处理 10](#watch-photo) · [三维与动画 17](#watch-modeling) · [视频制作 56](#watch-media) · [音乐与音频 18](#watch-music) · [直播与播客 12](#watch-streaming)
 
-**技术与设备**<br>[软件开发 9](#watch-development) · [测试与排错 12](#watch-testing) · [多助手协作 19](#watch-agents) · [工程设计与印前 14](#watch-engineering) · [桌面与运维 18](#watch-desktop) · [跨设备与智能家居 16](#watch-devices) · [机器人与具身智能 38](#robotics)
+**技术与设备**<br>[软件开发 9](#watch-development) · [测试与排错 12](#watch-testing) · [多助手协作 19](#watch-agents) · [工程设计与印前 14](#watch-engineering) · [桌面与运维 18](#watch-desktop) · [跨设备与智能家居 16](#watch-devices) · [机器人与具身智能 39](#robotics)
 
-**游戏与运动**<br>[棋牌与解谜 32](#watch-tabletop) · [动作与策略游戏 59](#watch-games) · [运动与健身 6](#watch-sports)
+**游戏与运动**<br>[棋牌与解谜 32](#watch-tabletop) · [动作与策略游戏 65](#watch-games) · [运动与健身 6](#watch-sports)
 
 <a name="realtime"></a>
 
@@ -84,14 +84,15 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 和文内录屏请�
 
 <a name="robotics"></a>
 
-## 机器人与具身智能 · 38
+## 机器人与具身智能 · 39
 
 [真机 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=robotics&env=hardware) · [仿真 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=robotics&env=simulation) · [查看机器人案例与结果](README.zh-CN.md#robotics)
 
-### 真机 · 14
+### 真机 · 15
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 1:19 | [▶ 0:10 两台机械臂踢了一小时桌上足球](https://x.com/AngchenXie/status/2133955457114947918) · 🟢 [自述完成](data/CASES-1001-1250.zh-CN.md#sd-1227)<br>X · *AngchenXie* |
 | 1:05 | [▶ 0:47 让机械臂在白板上写问候语](https://x.com/lucyjcai/status/2133300419321561531) · 🟢 [自述完成](data/CASES-1001-1250.zh-CN.md#sd-1192)<br>X · *lucyjcai* |
 | 1:32 | [▶ 从办公室监控和腕部画面指挥 Voxel 分拣垃圾](https://x.com/make_robot_go/status/2133093693548539976) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-871)<br>X · *make\_robot\_go* |
 | 0:53 | [▶ 通过浏览器把桌上的记号笔放进杯子](https://x.com/coksi_pella/status/2133070779948700012) · 🟢 [自述完成](data/CASES-0751-1000.zh-CN.md#sd-870)<br>X · *coksi\_pella* |
@@ -1201,6 +1202,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 0:26 | [▶ 点中一个再找下一个，平均每个 526 毫秒](https://x.com/jke_kang/status/2133056143916138883)<br>*jke\_kang* · [`SD-1046`](data/CASES-1001-1250.zh-CN.md#sd-1046) · [实时响应](README.zh-CN.md#live) |
 | 0:27 | [▶ 在视频通话中点名，再追问原因](https://x.com/altryne/status/2132623147262472317)<br>*altryne* · [`SD-146`](data/CASES-0001-0250.zh-CN.md#sd-146) · [实时响应](README.zh-CN.md#live) |
 | 0:27 | [▶ 20 秒倒计时内能点中多少个圆](https://x.com/tdinh_me/status/2133048263934894470)<br>*tdinh\_me* · [`SD-1078`](data/CASES-1001-1250.zh-CN.md#sd-1078) · [实时响应](README.zh-CN.md#live) |
+| 0:27 | [▶ 0:08 光标先到，音符后到，这一拍却漏了](https://x.com/masayan_ai_hack/status/2133472637607354796) · [`SD-1217`](data/CASES-1001-1250.zh-CN.md#sd-1217)<br>*masayan\_ai\_hack* · [动作与策略游戏](README.zh-CN.md#games) |
 | 0:28 | [▶ 它是怎么解数独的](https://x.com/a_uselis/status/2132728311348330811)<br>*a\_uselis* · [`SD-137`](data/CASES-0001-0250.zh-CN.md#sd-137) · [棋牌与解谜](README.zh-CN.md#tabletop) |
 | 0:28 | [▶ 听孩子唱歌，找出并播放那首歌](https://x.com/labelmake/status/2132978616900411566)<br>*labelmake* · [`SD-770`](data/CASES-0751-1000.zh-CN.md#sd-770) · [家庭与照护](README.zh-CN.md#care) |
 | 0:28 | [▶ 让游戏里的车一直骑到喊停，中途又得提醒别偏离道路](https://x.com/TheArthiAI/status/2133217730220167487)<br>*TheArthiAI* · [`SD-1081`](data/CASES-1001-1250.zh-CN.md#sd-1081) · [动作与策略游戏](README.zh-CN.md#games) |
@@ -1222,6 +1224,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 0:33 | [▶ 配合无声输入下棋](https://x.com/ashayathalye/status/2132665799538299304)<br>*ashayathalye* · [`SD-257`](data/CASES-0251-0500.zh-CN.md#sd-257) · [辅助功能](README.zh-CN.md#accessibility) |
 | 0:33 | [▶ 让 Skydive 通过 Gemini 查自己能连续用多久](https://x.com/akira_papa_IT/status/2132959554229117106)<br>*akira\_papa\_IT* · [`SD-728`](data/CASES-0501-0750.zh-CN.md#sd-728) · [检索与核实](README.zh-CN.md#research) |
 | 0:33 | [▶ 0:16 悬浮卡片冒出来，黑框跟上了吗](https://x.com/Amit_0717/status/2132892191164899370) · [`SD-1105`](data/CASES-1001-1250.zh-CN.md#sd-1105)<br>*Amit\_0717* · [指点与教学](README.zh-CN.md#guidance) |
+| 0:33 | [▶ 上下两栏同时打无人机](https://x.com/masayan_ai_hack/status/2133429950594318410) · [`SD-1218`](data/CASES-1001-1250.zh-CN.md#sd-1218)<br>*masayan\_ai\_hack* · [动作与策略游戏](README.zh-CN.md#games) |
 | 0:34 | [▶ 文件名里没有猫头鹰，能从 18 张缩略图里找到它吗？](https://x.com/shunchi_uu/status/2132685267614204087)<br>*shunchi\_uu* · [`SD-422`](data/CASES-0251-0500.zh-CN.md#sd-422) · [查图与审片](README.zh-CN.md#visual) |
 | 0:35 | [▶ 读到质疑它的弹幕，用语音回应](https://x.com/altryne/status/2132623132573958642)<br>*altryne* · [`SD-003`](data/CASES-0001-0250.zh-CN.md#sd-003) · [直播与播客](README.zh-CN.md#streaming) |
 | 0:35 | [▶ 弹到一半临时加速](https://x.com/altryne/status/2132623118292443409)<br>*altryne* · [`SD-027`](data/CASES-0001-0250.zh-CN.md#sd-027) · [音乐与音频](README.zh-CN.md#music) |
@@ -1243,11 +1246,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 0:42 | [▶ 从实体桌面切入仿真，把橙子移到盘子上方](https://x.com/ARXrobotics/status/2132931639974273124)<br>*ARXrobotics* · [`SD-872`](data/CASES-0751-1000.zh-CN.md#sd-872) · [机器人与具身智能](README.zh-CN.md#robotics) |
 | 0:42 | [▶ 0:30 投影上的像素猫，举起手里的小屏也能看到](https://x.com/hawkymisc/status/2133177550348181676) · [`SD-1123`](data/CASES-1001-1250.zh-CN.md#sd-1123)<br>*hawkymisc* · [绘图与设计](README.zh-CN.md#design) |
 | 0:42 | [▶ 0:10 在游戏里调出手机自拍](https://x.com/maneetks/status/2132885098320261517) · [`SD-1163`](data/CASES-1001-1250.zh-CN.md#sd-1163)<br>*maneetks* · [动作与策略游戏](README.zh-CN.md#games) |
+| 0:43 | [▶ 0:10 依次点完 30 个靶，平均每个 607 毫秒](https://x.com/takku_4331/status/2132872753405714756) · [`SD-1224`](data/CASES-1001-1250.zh-CN.md#sd-1224)<br>*takku\_4331* · [动作与策略游戏](README.zh-CN.md#games) |
 | 0:44 | [▶ 看提示后换题并给排除格打叉](https://x.com/watakushi_ame/status/2132628930507280860)<br>*watakushi\_ame* · [`SD-124`](data/CASES-0001-0250.zh-CN.md#sd-124) · [棋牌与解谜](README.zh-CN.md#tabletop) |
 | 0:45 | [▶ 换了个游戏，32 分钟后又标出口头禅](https://x.com/altryne/status/2132623111292145728)<br>*altryne* · [`SD-001`](data/CASES-0001-0250.zh-CN.md#sd-001) · [实时响应](README.zh-CN.md#live) |
 | 0:45 | [▶ 在游戏录像中找出险些失误的瞬间，剪成集锦](https://x.com/jxnlco/status/2132916897314488359) · [`SD-532`](data/CASES-0501-0750.zh-CN.md#sd-532)<br>[▶ 两条航线快要相交，在空管游戏里给红飞机改道](https://x.com/jxnlco/status/2132916897314488359) · [`SD-1047`](data/CASES-1001-1250.zh-CN.md#sd-1047)<br>*jxnlco* · [视频制作](README.zh-CN.md#media) · [动作与策略游戏](README.zh-CN.md#games) |
 | 0:45 | [▶ 用 Mac 合成语音改住宅模型，重开文件再量尺寸](https://x.com/akionionio/status/2133023877047767311)<br>*akionionio* · [`SD-751`](data/CASES-0751-1000.zh-CN.md#sd-751) · [房产与建筑](README.zh-CN.md#property) |
 | 0:46 | [▶ 口述制作长崎行程单](https://x.com/Yuka_23_www/status/2132740468375253465)<br>*Yuka\_23\_www* · [`SD-036`](data/CASES-0001-0250.zh-CN.md#sd-036) · [差旅出行](README.zh-CN.md#travel) |
+| 0:46 | [▶ 0:21 作者和 Skydive 在同一张迷宫里对战](https://x.com/sashimisoba/status/2134251288179437876) · [`SD-1216`](data/CASES-1001-1250.zh-CN.md#sd-1216)<br>*sashimisoba* · [动作与策略游戏](README.zh-CN.md#games) |
 | 0:47 | [▶ 从 Shopify 帽子商品页取图，做到 Meta 广告设置](https://x.com/kevinzwong/status/2133014986662486040)<br>*kevinzwong* · [`SD-1017`](data/CASES-1001-1250.zh-CN.md#sd-1017) · [销售、广告与招聘](README.zh-CN.md#business) |
 | 0:48 | [▶ 会议纪要转邮件草稿和日程](https://x.com/shota7180/status/2132650935478628674)<br>*shota7180* · [`SD-029`](data/CASES-0001-0250.zh-CN.md#sd-029) · [沟通与日程](README.zh-CN.md#office) |
 | 0:48 | [▶ 让助手同时听到直播和自己说话](https://x.com/OnlyTerp/status/2132732334587662343)<br>*OnlyTerp* · [`SD-131`](data/CASES-0001-0250.zh-CN.md#sd-131) · [直播与播客](README.zh-CN.md#streaming) |
@@ -1267,6 +1272,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 0:54 | [▶ 0:06 助手在客厅搭虚拟积木，人伸手把塔推倒](https://x.com/h4nkdog/status/2132846356817485995) · [`SD-417`](data/CASES-0251-0500.zh-CN.md#sd-417)<br>[▶ 0:22 同一盘棋，人戴头显捏棋子，助手在 Mac 上点格子](https://x.com/h4nkdog/status/2132846356817485995) · [`SD-418`](data/CASES-0251-0500.zh-CN.md#sd-418)<br>[▶ 0:35 人伸手推开助手的悬浮光标](https://x.com/h4nkdog/status/2132846356817485995) · [`SD-1129`](data/CASES-1001-1250.zh-CN.md#sd-1129)<br>[▶ 0:39 把二维点击变成客厅圣诞树上的虚拟挂饰](https://x.com/h4nkdog/status/2132846356817485995) · [`SD-419`](data/CASES-0251-0500.zh-CN.md#sd-419)<br>[▶ 0:44 在客厅里用虚拟积木变魔术](https://x.com/h4nkdog/status/2132846356817485995) · [`SD-485`](data/CASES-0251-0500.zh-CN.md#sd-485)<br>*h4nkdog* · [实时响应](README.zh-CN.md#live) · [棋牌与解谜](README.zh-CN.md#tabletop) |
 | 0:54 | [▶ 照着第二块屏幕上的讲解稿演练 SharePoint 操作](https://x.com/spencerscreens/status/2132932904552472891)<br>*spencerscreens* · [`SD-995`](data/CASES-0751-1000.zh-CN.md#sd-995) · [桌面与运维](README.zh-CN.md#desktop) |
 | 0:54 | [▶ 同一条轨迹追 12 个移动光点，晚 624 毫秒就点空了](https://x.com/frontieradvance/status/2132921635447697756)<br>*frontieradvance* · [`SD-1041`](data/CASES-1001-1250.zh-CN.md#sd-1041) · [实时响应](README.zh-CN.md#live) |
+| 0:54 | [▶ 0:23 给弹幕游戏回放配现场解说](https://x.com/onaka_yuruyuri/status/2134227058540867859) · [`SD-1228`](data/CASES-1001-1250.zh-CN.md#sd-1228)<br>*onaka\_yuruyuri* · [实时响应](README.zh-CN.md#live) |
 | 0:55 | [▶ 从单据录入费用](https://x.com/posi_posi8/status/2132684845482655897)<br>*posi\_posi8* · [`SD-035`](data/CASES-0001-0250.zh-CN.md#sd-035) · [财务与行情](README.zh-CN.md#finance) |
 | 0:57 | [▶ 0:17 本来要剪片却打开了幻灯片，临时叫它改用 Final Cut Pro](https://x.com/KitatakuJP/status/2133224191013056650) · [`SD-1097`](data/CASES-1001-1250.zh-CN.md#sd-1097)<br>*KitatakuJP* · [视频制作](README.zh-CN.md#media) |
 | 0:57 | [▶ 同一处变速，第 4 次失败，第 22 次过关](https://x.com/RuiYang70669025/status/2134376197521883335) · [`SD-1164`](data/CASES-1001-1250.zh-CN.md#sd-1164)<br>*RuiYang70669025* · [动作与策略游戏](README.zh-CN.md#games) |
@@ -1516,6 +1522,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 1:07 | [▶ 三路相机都开着，右手还是没能抓起黄方块](https://x.com/HaoZhe1451/status/2132894316800647406)<br>*HaoZhe1451* · [`SD-561`](data/CASES-0501-0750.zh-CN.md#sd-561) |
 | 1:10 | [▶ 把绿块叠在红块上](https://x.com/PLUS_W8VE/status/2132810554477867477)<br>*PLUS\_W8VE* · 第 1 段 · [`SD-231`](data/CASES-0001-0250.zh-CN.md#sd-231) |
 | 1:11 | [▶ 把桌上的笔竖着插进笔筒，机械臂再归位](https://x.com/zhoudaquan21/status/2133024259069083917)<br>*zhoudaquan21* · [`SD-558`](data/CASES-0501-0750.zh-CN.md#sd-558) |
+| 1:19 | [▶ 0:10 两台机械臂踢了一小时桌上足球](https://x.com/AngchenXie/status/2133955457114947918) · [`SD-1227`](data/CASES-1001-1250.zh-CN.md#sd-1227)<br>*AngchenXie* |
 | 1:28 | [▶ 把杯子放在杯垫中央](https://x.com/PLUS_W8VE/status/2132810554477867477)<br>*PLUS\_W8VE* · 第 2 段 · [`SD-232`](data/CASES-0001-0250.zh-CN.md#sd-232) |
 | 1:32 | [▶ 从办公室监控和腕部画面指挥 Voxel 分拣垃圾](https://x.com/make_robot_go/status/2133093693548539976)<br>*make\_robot\_go* · [`SD-871`](data/CASES-0751-1000.zh-CN.md#sd-871) |
 | 1:40 | [▶ 模拟遥控车先开到红球旁，再圈出远处的书架](https://x.com/hm0429/status/2132888993708818762)<br>*hm0429* · [`SD-803`](data/CASES-0751-1000.zh-CN.md#sd-803) |
@@ -1544,6 +1551,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 |---:|---|
 | 1:00 | [▶ 够不着铁傀儡时，临时翻背包](https://x.com/ValsAI/status/2132614118645612799)<br>*ValsAI* · [`SD-144`](data/CASES-0001-0250.zh-CN.md#sd-144) |
 | 1:15 | [▶ 穿过移动的蓝点阵](https://x.com/sir_lemmings/status/2132713458151903379)<br>*sir\_lemmings* · [`SD-129`](data/CASES-0001-0250.zh-CN.md#sd-129) |
+| 1:30 | [▶ 0:44 赛车冲出赛道后重新回到路面](https://x.com/LuckyAILabo/status/2134091611449520287) · [`SD-1229`](data/CASES-1001-1250.zh-CN.md#sd-1229)<br>*LuckyAILabo* |
 | 1:38 | [▶ 1:19 在模拟运维游戏中完成第一周七件工单](https://x.com/nemumusitocha/status/2132758265654296991) · [`SD-1109`](data/CASES-1001-1250.zh-CN.md#sd-1109)<br>*nemumusitocha* |
 | 1:46 | [▶ 0:06 先调其他部队，再让它绕路](https://x.com/VNallatamby/status/2133649465357803991) · [`SD-1158`](data/CASES-1001-1250.zh-CN.md#sd-1158)<br>*VNallatamby* |
 | 2:04 | [▶ 魔兽世界里连续移动视角，追踪场上变化](https://x.com/janicduplessis/status/2132917180841017719)<br>*janicduplessis* · [`SD-1079`](data/CASES-1001-1250.zh-CN.md#sd-1079) |
@@ -1553,6 +1561,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 4:48 | [▶ 2:23 出牌前读卡牌说明，再打精英怪](https://x.com/caomaowang1/status/2134293073702314209) · [`SD-1191`](data/CASES-1001-1250.zh-CN.md#sd-1191)<br>*caomaowang1* |
 | 6:18 | [▶ 5:51 仿真路口停车，灰车从右侧横穿](https://x.com/MFrancis107/status/2132910988781367302) · [`SD-1106`](data/CASES-1001-1250.zh-CN.md#sd-1106)<br>*MFrancis107* |
 | 6:40 | [▶ 0:24 带着玩过练习局，再让助手独自挑战高难度](https://x.com/hpp_ricecake/status/2133212474547777765) · [`SD-1125`](data/CASES-1001-1250.zh-CN.md#sd-1125)<br>*hpp\_ricecake* |
+| 7:17 | [▶ 0:26 让障碍先停下，再想下一步](https://x.com/sir_lemmings/status/2133235458645836033) · [`SD-1219`](data/CASES-1001-1250.zh-CN.md#sd-1219)<br>*sir\_lemmings* |
 | 7:37 | [▶ 隔着 Xbox 远程画面，重试几分钟才翻过尖刺房间](https://x.com/n_mltiksu/status/2132759281040847146)<br>*n\_mltiksu* · [`SD-426`](data/CASES-0251-0500.zh-CN.md#sd-426) |
 | 15:34 | [▶ 苦力怕突然爆炸，残血时先放床设重生点](https://x.com/MrTacticalX/status/2132605060572230111)<br>*MrTacticalX* · [`SD-458`](data/CASES-0251-0500.zh-CN.md#sd-458) |
 | 44:05 | [▶ 角色还在等复活，团队已经赢了](https://x.com/huntertcarver/status/2132628288170565943)<br>*huntertcarver* · [`SD-447`](data/CASES-0251-0500.zh-CN.md#sd-447) |
@@ -1567,12 +1576,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-live"></a>
 
-## 实时响应 · 38
+## 实时响应 · 39
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=live) · [本类全部案例和结果](README.zh-CN.md#live) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 0:54 | [▶ 0:23 给弹幕游戏回放配现场解说](https://x.com/onaka_yuruyuri/status/2134227058540867859) · 🟢 [自述完成](data/CASES-1001-1250.zh-CN.md#sd-1228)<br>X · *onaka\_yuruyuri* |
 | 1:54:55 | [▶ 51:11 直播中连测两次变色点击](https://www.youtube.com/watch?v=9kn3bckgESI&t=3071s) · 🟢 [自述完成](data/CASES-1001-1250.zh-CN.md#sd-1165)<br>YouTube · *Alex Volkov from ThursdAI* |
 | 4:21 | [▶ 0:13 教堂画到一半，窗户该怎么上色](https://x.com/covacut/status/2133382277115900379) · 🟢 [自述完成](data/CASES-1001-1250.zh-CN.md#sd-1154)<br>X · *covacut* |
 | 6:24 | [▶ 让机甲一直转，听到停才停](https://www.youtube.com/watch?v=gRuWbVwvkHs) · 🟢 [自述完成](data/CASES-1001-1250.zh-CN.md#sd-1141)<br>[▶ 2:42 两只手猜拳，连做两轮十局测试](https://www.youtube.com/watch?v=gRuWbVwvkHs&t=162s) · 🟡 [部分完成](data/CASES-1001-1250.zh-CN.md#sd-1143)<br>YouTube · *与 AI 共进化* |
@@ -2462,12 +2472,18 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-games"></a>
 
-## 动作与策略游戏 · 59
+## 动作与策略游戏 · 65
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=games) · [本类全部案例和结果](README.zh-CN.md#games) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 1:30 | [▶ 0:44 赛车冲出赛道后重新回到路面](https://x.com/LuckyAILabo/status/2134091611449520287) · 🟡 [部分完成](data/CASES-1001-1250.zh-CN.md#sd-1229)<br>X · *LuckyAILabo* |
+| 0:43 | [▶ 0:10 依次点完 30 个靶，平均每个 607 毫秒](https://x.com/takku_4331/status/2132872753405714756) · 🟢 [自述完成](data/CASES-1001-1250.zh-CN.md#sd-1224)<br>X · *takku\_4331* |
+| 7:17 | [▶ 0:26 让障碍先停下，再想下一步](https://x.com/sir_lemmings/status/2133235458645836033) · 🟡 [部分完成](data/CASES-1001-1250.zh-CN.md#sd-1219)<br>X · *sir\_lemmings* |
+| 0:33 | [▶ 上下两栏同时打无人机](https://x.com/masayan_ai_hack/status/2133429950594318410) · 🟢 [自述完成](data/CASES-1001-1250.zh-CN.md#sd-1218)<br>X · *masayan\_ai\_hack* |
+| 0:27 | [▶ 0:08 光标先到，音符后到，这一拍却漏了](https://x.com/masayan_ai_hack/status/2133472637607354796) · 🟡 [部分完成](data/CASES-1001-1250.zh-CN.md#sd-1217)<br>X · *masayan\_ai\_hack* |
+| 0:46 | [▶ 0:21 作者和 Skydive 在同一张迷宫里对战](https://x.com/sashimisoba/status/2134251288179437876) · 🟢 [自述完成](data/CASES-1001-1250.zh-CN.md#sd-1216)<br>X · *sashimisoba* |
 | 11:44 | [▶ 4:01 广告点偏，角色又走进死路](https://www.youtube.com/watch?v=6_TItMnmCGs&t=241s) · 🔴 [遇阻](data/CASES-1001-1250.zh-CN.md#sd-1209)<br>YouTube · *馬遊記不是麻油雞* |
 | 0:38 | [▶ 0:02 在 Minecraft 里搭金门大桥](https://x.com/lucyjcai/status/2133633917706232150) · 🟢 [自述完成](data/CASES-1001-1250.zh-CN.md#sd-1208)<br>X · *lucyjcai* |
 | 4:48 | [▶ 2:23 出牌前读卡牌说明，再打精英怪](https://x.com/caomaowang1/status/2134293073702314209) · 🟢 [自述完成](data/CASES-1001-1250.zh-CN.md#sd-1191)<br>X · *caomaowang1* |
