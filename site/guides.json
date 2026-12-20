@@ -694,5 +694,37 @@
       [611, "A map near Ankara shows the round scores. The clocks read 3:58 and 3:07.", "安卡拉附近的地图显示本轮得分。棋钟显示 3:58 和 3:07。"],
       [1222, "Another round ends as the black king is in check.", "又一轮猜街景进入结算，右侧黑王被将军。"]
     ]
+  },
+  "SD-1244": {
+    "title": ["Check the older tasks in the list", "把回顾清单和前面的实际画面对照"],
+    "steps": [
+      [4395, "The host starts asking for the day’s requests over a poker result.", "牌局结算时，主播开口要求回顾当天的请求。"],
+      [4425, "Two columns of earlier requests cover the table. The last line is still being filled.", "两列旧任务覆盖在牌桌上，最后一行还在更新。"],
+      [4444, "The list has 20 entries. A separate note says editing was partial and Codex was still working.", "列表共 20 项。下面另有说明，剪辑只做了部分，Codex 还在工作。"]
+    ]
+  },
+  "SD-1245": {
+    "title": ["Watch all three positions on the return", "对照球、指针和近端球拍"],
+    "steps": [
+      [9, "The near player has scored once and still trails by five.", "近端已拿到一分，仍落后五分。"],
+      [14, "Watch the move to the left, then the return from the right.", "先看球拍向左移动，再看球从右侧折返。"],
+      [18, "The result reads 1–7.", "结算比分为 1 比 7。"]
+    ]
+  },
+  "SD-1252": {
+    "title": ["The requested interval and the two reported alerts", "分开核对约定的间隔和实际的两次提示"],
+    "steps": [
+      [452, "Listen for the four-hour instruction. The show displays a list of domains.", "听他描述每四小时查一次的要求，画面展示域名清单。"],
+      [488, "He describes choosing an audio clip he could recognize away from the desk.", "他说明为何要选一段离开电脑也能认出的声音。"],
+      [503, "He recounts returning twice. No timestamps for the two searches appear.", "他回忆自己两次回到电脑前。节目没有给出两次检索的时间。"]
+    ]
+  },
+  "SD-1253": {
+    "title": ["Three questions after a reconnect", "重连后分开问三件事"],
+    "steps": [
+      [6779, "The host proposes a reconnect. The task list vanishes a few seconds later.", "主持人提议重连，几秒后原任务列表消失。"],
+      [6803, "An overlay says the assistant lacks the immediate context.", "屏幕提示没跟上刚才的话。"],
+      [6843, "The text to be spoken names three earlier activities.", "待朗读文字里出现先前的三项活动。"]
+    ]
   }
 }

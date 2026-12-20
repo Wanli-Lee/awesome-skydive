@@ -1346,5 +1346,46 @@
       "SD-1242",
       "SD-1243"
     ]
+  },
+  {
+    "url": "https://x.com/nateherk/status/2132853399028691339",
+    "en": "The author describes restarting after 20 minutes of multitasking",
+    "zh": "作者补充多任务执行二十多分钟后重启的体验",
+    "cases": [
+      "SD-512"
+    ]
+  },
+  {
+    "url": "https://x.com/msyn_ai/status/2133544753702809775",
+    "en": "Same two runs in a horizontal layout, results at 0:30",
+    "zh": "作者换了左右布局的同两局对比，0:30 显示结果",
+    "cases": [
+      "SD-1218"
+    ]
+  },
+  {
+    "url": "https://vibegamer.io/ja/game/nayuda",
+    "en": "Why any key can count in this game",
+    "zh": "游戏说明解释了为什么按任意键都能计分",
+    "cases": [
+      "SD-1248"
+    ]
+  },
+  {
+    "url": "https://twit.tv/posts/transcripts/macbreak-weekly-1055-transcript",
+    "en": "Episode transcript at 38:58–39:56",
+    "zh": "节目逐字稿 38:58 到 39:56",
+    "cases": [
+      "SD-1250"
+    ]
+  },
+  {
+    "url": "https://podcasts.whipscribe.com/this-week-in-startups/software-will-be-built-for-agents-not-people-e2376",
+    "en": "Episode transcript, opening discussion through 9:03",
+    "zh": "节目开场至 9:03 的逐字稿",
+    "cases": [
+      "SD-1251",
+      "SD-1252"
+    ]
   }
 ]

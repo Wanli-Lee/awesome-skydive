@@ -2,7 +2,7 @@
 
 [← 案例库](README.zh-CN.md) · [English](FIELDWORK.md) · [筛选实测 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)
 
-42 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
+44 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
 
 ## 听写与翻译 · 1
 
@@ -342,7 +342,17 @@ TORA 用已有课件做内部培训视频。助手没听完旁白就要导出，
 
 **本人自述**　讲师自述亲手改正姓名后让助手发出课程资料。插图用样例数据重制，未核收件。
 
-## 检索与核实 · 1
+## 检索与核实 · 2
+
+<a name="sd-1252"></a>
+
+**[▶ 跨账号找域名，听到约定的声音再回到电脑前](https://x.com/thisweekinvc/status/2133362987478163480)** · 自述完成
+
+为创业项目筛选域名的投资人 · *X · thisweekinvc* · 2026-12-17 · [`SD-1252`](data/CASES-1251-1500.zh-CN.md#sd-1252) · [节目开场至 9:03 的逐字稿](https://podcasts.whipscribe.com/this-week-in-startups/software-will-be-built-for-agents-not-people-e2376)
+
+约 7:32，Jason Calacanis 说他要求每四小时跨账号查域名，发现合适的就播放一段指定音频。约 8:23，他回忆先后两次听到声音，回到电脑前决定是否购买。节目展示了域名列表，未展示两次执行的实际时间。
+
+**本人自述**　Calacanis 讲述本人找域名的流程，并自述有购买。定时执行与交易结果未独立核实。
 
 <a name="sd-880"></a>
 
@@ -388,7 +398,17 @@ Roberto Nickson 称，助手在第二台 Mac mini 上读客户邮件、改片、
 
 **本人自述**　编辑自述带着助手走过一轮每周剪辑与封面流程。助手说可以记住，未验证下一周能否独立完成，也未核实发布。
 
-## 直播与播客 · 1
+## 直播与播客 · 2
+
+<a name="sd-1251"></a>
+
+**[▶ 录节目时收到了实时提词，嘉宾觉得不像自己会说的话](https://x.com/thisweekinvc/status/2133362987478163480)** · 部分完成
+
+参与节目录制的投资人 · *X · thisweekinvc* · 2026-12-17 · [`SD-1251`](data/CASES-1251-1500.zh-CN.md#sd-1251) · [节目开场至 9:03 的逐字稿](https://podcasts.whipscribe.com/this-week-in-startups/software-will-be-built-for-agents-not-people-e2376)
+
+约 1:55，Sheel Mohnot 说自己正在用 Skydive，随后解释它在读节目提纲。约 2:18，他说屏幕上出现了建议，但那些话不像自己会说的。节目画面里是讨论嘉宾，看不到他收到的提词。
+
+**本人自述**　Mohnot 在录制时说自己收到了建议，也解释了为何不采用。提词原文没有出现在画面里。
 
 <a name="sd-814"></a>
 

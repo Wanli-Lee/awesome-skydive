@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [简体中文](FIELDWORK.zh-CN.md) · [Filter fieldwork ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)
 
-42 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
+44 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
 
 ## Dictation and translation · 1
 
@@ -342,7 +342,17 @@ The trainer says Skydive inspected a ZIP of course materials, attached it in Dis
 
 **Firsthand report**　The trainer says he sent the course archive after fixing the name himself. Screenshots use substitute data. Receipt is unconfirmed.
 
-## Research · 1
+## Research · 2
+
+<a name="sd-1252"></a>
+
+**[▶ Play a sound when a promising domain turns up](https://x.com/thisweekinvc/status/2133362987478163480)** · Reported done
+
+Investor sourcing startup domains · *X · thisweekinvc* · 2026-12-17 · [`SD-1252`](data/CASES-1251-1500.md#sd-1252) · [Episode transcript, opening discussion through 9:03](https://podcasts.whipscribe.com/this-week-in-startups/software-will-be-built-for-agents-not-people-e2376)
+
+At 7:32 Jason Calacanis describes asking for a domain search every four hours and an audio cue for promising finds. Around 8:23 he recounts twice returning to his computer and making a purchase decision. The show displays a list of domains. It does not show two timed executions.
+
+**Firsthand report**　Calacanis describes his own workflow and says he bought a domain. The schedule and transaction were not independently verified.
 
 <a name="sd-880"></a>
 
@@ -388,7 +398,17 @@ A church video editor walked Skydive through a weekly edit and thumbnail design.
 
 **Firsthand report**　The editor reports walking Skydive through a weekly edit and thumbnail. It acknowledged the routine, but no independent repeat the following week or public release is confirmed.
 
-## Streaming and podcasts · 1
+## Streaming and podcasts · 2
+
+<a name="sd-1251"></a>
+
+**[▶ Get talking points during a live panel and decline them](https://x.com/thisweekinvc/status/2133362987478163480)** · Partial
+
+Venture investor on a recorded panel · *X · thisweekinvc* · 2026-12-17 · [`SD-1251`](data/CASES-1251-1500.md#sd-1251) · [Episode transcript, opening discussion through 9:03](https://podcasts.whipscribe.com/this-week-in-startups/software-will-be-built-for-agents-not-people-e2376)
+
+Around 1:55 Sheel Mohnot says he has started Skydive on the show agenda. By 2:18 he describes seeing proposed lines on screen. He says they do not sound like him. The recording shows a panel discussion. His prompt window is not visible.
+
+**Firsthand report**　Mohnot reports live suggestions and explains why he would not use them. Their wording is off screen.
 
 <a name="sd-814"></a>
 

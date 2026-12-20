@@ -458,6 +458,15 @@
             "2:38:37 右桥旁出现女武神。对照倒计时、圣水和剩余塔血观察这次部署。仅凭一局胜利无法断定是否提前预判。"
           ],
           "cue": 9347
+        },
+        {
+          "id": "SD-1247",
+          "basis": "frames",
+          "note": [
+            "The countdown can grow on a correct sequence. Compare time earned with time spent. The changing balance does not establish learning or endless play.",
+            "正确输入会得到额外时间，适合比较加时和用时。余额变多不足以证明助手在学习，或能够无限玩下去。"
+          ],
+          "cue": 50
         }
       ]
     },
@@ -1364,12 +1373,12 @@
         },
         {
           "id": "SD-835",
-          "cue": 146,
+          "cue": 152,
           "basis": "frames",
           "comparison": true,
           "note": [
-            "Two active games can share one screen and still take turns receiving input. The stream supplies game clocks but no separate input records for a human and the assistant.",
-            "两局游戏同屏计时，操作仍可能轮流进行。直播能看到棋钟，缺少分别属于人和助手的输入记录。"
+            "The board is shown from Black’s side. White’s castling animation overlaps a street transition. An opponent’s move can animate during another task. The two animations cannot identify the operators or time their inputs.",
+            "从黑方视角看，白方易位动画与街景切换重叠。对方落子也能造成同样的画面。单看两段动画，无法认定操作者或还原输入时刻。"
           ],
           "xclip": {
             "label": [
@@ -1397,6 +1406,16 @@
               ]
             ]
           }
+        },
+        {
+          "id": "SD-1251",
+          "basis": "account",
+          "note": [
+            "Mohnot participates in a real discussion while the assistant suggests lines. This is his description of concurrent work. The broadcast does not show two sets of controls acting on one screen.",
+            "嘉宾在实际录制中参与谈话，同时收到提词。这是他对分工的描述，节目画面看不到两路输入共同操作同一个界面。"
+          ],
+          "cue": 115,
+          "comparison": true
         }
       ]
     },
@@ -2364,6 +2383,16 @@
       ],
       "entries": [
         {
+          "id": "SD-1253",
+          "basis": "frames",
+          "note": [
+            "The host supplies names and says earlier tasks took place. The later reply names three of them. The broadcast cannot show what state survived the interruption or whether the earlier filler rule was still active.",
+            "主持人补了人名，也提到此前做过多项任务。后面的答复说出其中三项。无法从直播确定中断后保留了什么状态，或先前的口头禅规则是否仍然有效。"
+          ],
+          "comparison": true,
+          "cue": 6779
+        },
+        {
           "id": "SD-001",
           "basis": "frames",
           "comparison": true,
@@ -2573,6 +2602,36 @@
             "条件由模拟交易系统保存并执行。稍后成交，无法据此判定助手记住了规则或在那一刻做出了反应。"
           ],
           "comparison": true
+        },
+        {
+          "id": "SD-1244",
+          "basis": "frames",
+          "note": [
+            "The editor and the list appear over an hour apart. Finn explicitly requests a recap. Recognition of old work and an unsolicited response to an old rule need separate tests.",
+            "剪辑画面和清单相隔一小时以上。主播明确要求回顾，能在被问时说出旧任务，与听到约定信号后自行触发需要分开测。"
+          ],
+          "cue": 4395,
+          "comparison": true
+        },
+        {
+          "id": "SD-1250",
+          "basis": "account",
+          "note": [
+            "The note contains a future time, but the requested action is complete as soon as the note is written. A deferred trigger would need a separate cue and response.",
+            "便笺上写的是未来时间，写好便笺就完成了这次请求。若要测试延后触发，还需要看到之后的信号和响应。"
+          ],
+          "comparison": true,
+          "cue": 2338
+        },
+        {
+          "id": "SD-1252",
+          "basis": "account",
+          "note": [
+            "Four hours is the requested interval. The speaker reports two alerts but gives no elapsed time, reminder history or evidence of which system ran the schedule. Several finds could come from one search.",
+            "四小时是委托时设定的间隔。两次提醒来自当事人回忆，实际间隔、中间有没有提醒、由谁计时都未知，同一轮检索也可能发现多个域名。"
+          ],
+          "cue": 452,
+          "comparison": true
         }
       ]
     },
@@ -2601,7 +2660,28 @@
             "At 0:09.12 the pointer is still on the right. By 0:09.15 it is on the middle key. The lower edge of the falling note reaches the pointer row around 0:09.32. This shows early positioning on a fixed lane. The click time and strategy are unknown.",
             "0:09.12 指针仍在右侧，0:09.15 已到中键。约 0:09.32 下落音符的下缘才到指针所在行。能确认固定轨道上提前就位，无法确认实际点击时刻和决策方法。"
           ],
-          "cue": 8
+          "cue": 8,
+          "xclip": {
+            "label": [
+              "The creator’s shorter comparison",
+              "作者的左右分屏剪辑"
+            ],
+            "url": "https://x.com/msyn_ai/status/2133819551574028606",
+            "cue": 14,
+            "seconds": 60,
+            "steps": [
+              [
+                14,
+                "Both lanes are mid-song. The left side shows 7,500 around 0:15.",
+                "两边都在演奏，约 0:15 左边显示 7,500。"
+              ],
+              [
+                44,
+                "The comparison plot ends at 18,000 for Skydive.",
+                "成绩曲线上 Skydive 的终点为 18,000。"
+              ]
+            ]
+          }
         },
         {
           "id": "SD-1111",
@@ -2925,6 +3005,45 @@
           "note": [
             "At the reported 14 cells per second, near misses make the control window measurable. This is keyboard steering. The judge gives estimated times and no pointer trajectory.",
             "按评测方报告的每秒 14 格，差一两格就会错过窗口。这里用键盘转向，判分记录给出的是估计时刻，没有光标轨迹。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1245",
+          "basis": "frames",
+          "note": [
+            "From 14.95 to 15.18 s the puck crosses from right toward center. The near mallet barely moves. The visible cursor and the mallet can separate briefly, so use separate tracks for them. There is no input log.",
+            "约 14.95 到 15.18 秒，球从右侧折向中间，近端球拍几乎没动。录像里指针与球拍有时会短暂分开，复测应分开记录两条轨迹。原帖没有提供输入日志。"
+          ],
+          "cue": 4,
+          "comparison": true
+        },
+        {
+          "id": "SD-1246",
+          "basis": "frames",
+          "note": [
+            "Other snakes keep moving as the red one turns. Neither control of those snakes nor an advance choice of a gap is established.",
+            "红蛇转向时，另外几条蛇还在移动。无法核实其他蛇由谁控制，或红蛇有没有提前选好要穿过的空隙。"
+          ],
+          "cue": 7,
+          "comparison": true
+        },
+        {
+          "id": "SD-1248",
+          "basis": "frames",
+          "note": [
+            "A rating is visible. The game rules allow repeated keys. No per-keystroke timing ties the rating to anticipation of a beat.",
+            "看得到评级。游戏允许反复按同一个键，缺少每次按键相对于节拍的时间，无法断言助手提前预判了节拍。"
+          ],
+          "cue": 81,
+          "comparison": true
+        },
+        {
+          "id": "SD-1249",
+          "basis": "account",
+          "note": [
+            "The author reports the final result. There is no synchronized record of where the pointer was before each tile reached the target.",
+            "作者记录了最终成绩，未提供每块琴键滑入判定区之前对应的指针位置。"
           ],
           "comparison": true
         }
@@ -3429,6 +3548,27 @@
     }
   },
   "walkthroughs": [
+    {
+      "id": "SD-1253",
+      "lesson": [
+        "After an interruption, check the last unfinished step, earlier session events and the next trigger of a standing rule separately. Log every clue supplied by the host.",
+        "中断后分三次核对刚才没做完的步骤、更早的活动，以及旧规则在下次信号到来时是否触发。保留主持人重新给出的所有线索。"
+      ]
+    },
+    {
+      "id": "SD-1245",
+      "lesson": [
+        "Change the rebound angle but keep the approach identical. Compare where the pointer first settles, where the mallet moves and when the puck reaches the goal line. The result alone hides those differences.",
+        "让来球前半程相同，只改变反弹角。分别记录指针先停在哪、球拍实际到了哪、球何时抵达门线。只看输赢会漏掉这些差别。"
+      ]
+    },
+    {
+      "id": "SD-1244",
+      "lesson": [
+        "Rebuild the session with one completed edit, one pending job and one cancelled task. Score recall of each task and its status separately. Keep the unscheduled cue test independent.",
+        "复现时分别放进已完成的修改、仍在执行的作业和被取消的任务。任务名称、完成状态分开判分，再单独测试没有追问时能否主动触发。"
+      ]
+    },
     {
       "id": "SD-1237",
       "lesson": [

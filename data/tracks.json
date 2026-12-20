@@ -469,6 +469,28 @@
         "The editor reports completing a client revision and delivery. The customer response is his account. No work location is given.",
         "剪辑师自述完成客户修改并交付。客户反馈来自本人转述，业务地点未披露。"
       ]
+    },
+    "SD-1251": {
+      "role": [
+        "Venture investor on a recorded panel",
+        "参与节目录制的投资人"
+      ],
+      "basis": "account",
+      "scope": [
+        "Mohnot reports live suggestions and explains why he would not use them. Their wording is off screen.",
+        "Mohnot 在录制时说自己收到了建议，也解释了为何不采用。提词原文没有出现在画面里。"
+      ]
+    },
+    "SD-1252": {
+      "role": [
+        "Investor sourcing startup domains",
+        "为创业项目筛选域名的投资人"
+      ],
+      "basis": "account",
+      "scope": [
+        "Calacanis describes his own workflow and says he bought a domain. The schedule and transaction were not independently verified.",
+        "Calacanis 讲述本人找域名的流程，并自述有购买。定时执行与交易结果未独立核实。"
+      ]
     }
   },
   "sample": [

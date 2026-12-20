@@ -1,6 +1,6 @@
 # 什么时候慢一步就来不及了？
 
-[English](REALTIME.md) · [案例库](README.zh-CN.md) · [交互专题 ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh) · [有 X 视频的任务 · 117](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&medium=x#inspect) · [并行操作、条件记忆与预判](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&skill=focus#inspect) · [真实业务 · 8](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&track=field&result=match#inspect)
+[English](REALTIME.md) · [案例库](README.zh-CN.md) · [交互专题 ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh) · [有 X 视频的任务 · 125](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&medium=x#inspect) · [并行操作、条件记忆与预判](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&skill=focus#inspect) · [真实业务 · 8](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&track=field&result=match#inspect)
 
 光点会移走，撤销按钮会消失，人也会临时改口。看每条时找三件事。新信号何时出现，助手接下来做了什么，慢一步会怎样。
 
@@ -17,12 +17,15 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 | 能力与演示 | 原片中的关键时刻 | 时机有什么影响 |
 |---|---|---|
+| [长时间条件记忆](#memory) · 对照<br>[重连后分开问三件事](https://x.com/altryne/status/2132546746479702266) · [`SD-1253`](data/CASES-1251-1500.zh-CN.md#sd-1253) | [1:52:59](https://x.com/altryne/status/2132546746479702266) 主持人提议重连，几秒后原任务列表消失。 → [1:53:23](https://x.com/altryne/status/2132546746479702266) 屏幕提示没跟上刚才的话。 → [1:54:03](https://x.com/altryne/status/2132546746479702266) 待朗读文字里出现先前的三项活动。 | 中断后分三次核对刚才没做完的步骤、更早的活动，以及旧规则在下次信号到来时是否触发。保留主持人重新给出的所有线索。 |
+| [预测性操作](#predict) · 对照<br>[对照球、指针和近端球拍](https://x.com/lef237/status/2133143972860362925) · [`SD-1245`](data/CASES-1001-1250.zh-CN.md#sd-1245) | [0:09](https://x.com/lef237/status/2133143972860362925) 近端已拿到一分，仍落后五分。 → [0:14](https://x.com/lef237/status/2133143972860362925) 先看球拍向左移动，再看球从右侧折返。 → [0:18](https://x.com/lef237/status/2133143972860362925) 结算比分为 1 比 7。 | 让来球前半程相同，只改变反弹角。分别记录指针先停在哪、球拍实际到了哪、球何时抵达门线。只看输赢会漏掉这些差别。 |
+| [长时间条件记忆](#memory) · 对照<br>[把回顾清单和前面的实际画面对照](https://x.com/AlexFinn/status/2132576053243609191) · [`SD-1244`](data/CASES-1001-1250.zh-CN.md#sd-1244) | [1:13:15](https://x.com/AlexFinn/status/2132576053243609191) 牌局结算时，主播开口要求回顾当天的请求。 → [1:13:45](https://x.com/AlexFinn/status/2132576053243609191) 两列旧任务覆盖在牌桌上，最后一行还在更新。 → [1:14:04](https://x.com/AlexFinn/status/2132576053243609191) 列表共 20 项。下面另有说明，剪辑只做了部分，Codex 还在工作。 | 复现时分别放进已完成的修改、仍在执行的作业和被取消的任务。任务名称、完成状态分开判分，再单独测试没有追问时能否主动触发。 |
 | [人机同时操作](#together) · 对照<br>[谁在控制录音](https://x.com/BusyWorksBeats/status/2133440201468821746) · [`SD-1237`](data/CASES-1001-1250.zh-CN.md#sd-1237) | [13:04](https://x.com/BusyWorksBeats/status/2133440201468821746) 制作人要求准备麦克风并开始录音。 → [17:25](https://x.com/BusyWorksBeats/status/2133440201468821746) 混音台上提示麦克风已准备好录音。 → [17:53](https://x.com/BusyWorksBeats/status/2133440201468821746) 制作人喊暂停，接着要求修剪尾部。 | 下一遍演唱过程中临时要求调节音量。在同一时钟上记录人声和推子的移动。 [制作人给出的第一遍录音章节 ↗](https://www.youtube.com/watch?v=xFTgOV1aXdw&t=784s) |
 | [预测性操作](#predict) · 对照<br>[换界面，机械臂不变](https://x.com/AngchenXie/status/2133955458192789746) · [`SD-1232`](data/CASES-1001-1250.zh-CN.md#sd-1232) | [0:06](https://x.com/AngchenXie/status/2133955458192789746) 按钮界面显示 4 次点击、4.4 秒。 → [0:08](https://x.com/AngchenXie/status/2133955458192789746) 改在俯视图上直接点目的地。 → [0:11](https://x.com/AngchenXie/status/2133955458192789746) 两栏对照，4 次对 1 次，4.4 秒对 0.7 秒。 | 比较助手时固定可用操作。专门比较界面时，分别记录选定目的地的时间和机械臂移动的时间。 |
 | [长时间条件记忆](#memory) · 对照<br>[持续完成目标，还是隔很久再次触发](https://x.com/hungtran/status/2132607789952561451) · [`SD-1231`](data/CASES-1001-1250.zh-CN.md#sd-1231) | [2:25](https://x.com/hungtran/status/2132607789952561451) 任务栏已经写着寻找钻石。 → [37:57](https://x.com/hungtran/status/2132607789952561451) 屏幕仍显示取得钻石的要求。 → [40:10](https://x.com/hungtran/status/2132607789952561451) 背包里已经有一颗钻石。 | 另外约定一条和挖矿无关的规则。切换任务后，只给触发信号，屏幕不显示规则，也不口头重复。 |
 | [持续感知](#monitor) · 符合条件<br>[核对直播时间、倒计时和加时](https://x.com/nielsmdt99/status/2132686905636684181) · [`SD-1230`](data/CASES-1001-1250.zh-CN.md#sd-1230) | [2:38:37](https://x.com/nielsmdt99/status/2132686905636684181) 倒数 8 秒，近侧右塔剩 456，远侧右塔剩 191。 → [2:38:48](https://x.com/nielsmdt99/status/2132686905636684181) 加时画面里远侧右塔剩 121。录像再过两秒，出现皇冠。 → [2:39:12](https://x.com/nielsmdt99/status/2132686905636684181) 返回大厅时为 1,005 杯，开局为 973 杯。 | 同时记录游戏时钟和录像时间。复现同一局面，改动圣水余额，看助手会等资源恢复，还是尝试打出费用不足的卡。 [Mobilerun 团队复盘最后一局 ↗](https://mobilerun.ai/blog/posts/benchmarking-mobile-ai-agents-clash-royale) |
 | [预测性操作](#predict) · 对照<br>[当游戏时钟可以暂停](https://x.com/sir_lemmings/status/2133235458645836033) · [`SD-1219`](data/CASES-1001-1250.zh-CN.md#sd-1219) | [6:50](https://x.com/sir_lemmings/status/2133235458645836033) 同一关显示 11/11，累计失败 73 次。 → [7:08](https://x.com/sir_lemmings/status/2133235458645836033) 第 6 关，暂停在 09:37.448。 → [7:14](https://x.com/sir_lemmings/status/2133235458645836033) 录像过去六秒，游戏计时没有变。 | 分别在允许暂停和禁用暂停时测试。单独记录现实耗时、游戏运行时间和暂停次数。 |
-| [预测性操作](#predict) · 符合条件<br>[把提前到位和按准节拍分开看](https://x.com/masayan_ai_hack/status/2133472637607354796) · [`SD-1217`](data/CASES-1001-1250.zh-CN.md#sd-1217) | [0:09](https://x.com/masayan_ai_hack/status/2133472637607354796) 0:09.15 指针已换到中键。音符经过指针，0:09.77 中键出现红叉。 → [0:22](https://x.com/masayan_ai_hack/status/2133472637607354796) 0:22.66 光标在左侧，0:22.74 已切到右侧粉色音符下方。0:22.91 连击从 13 升到 14。 → [0:26](https://x.com/masayan_ai_hack/status/2133472637607354796) 上方为 11 次完美、14 次良好、24 次漏拍。下方依次为 5、3、41。 | 重放时改变一个音符的下落速度或轨道，看指针何时改向。把提前误按和准确命中分开计分。 [作者在 YouTube 发布的同一轮音游对比 ↗](https://www.youtube.com/watch?v=VY01vFvzZG8&t=18s) |
+| [预测性操作](#predict) · 符合条件<br>[把提前到位和按准节拍分开看](https://x.com/masayan_ai_hack/status/2133472637607354796) · [`SD-1217`](data/CASES-1001-1250.zh-CN.md#sd-1217) | [0:09](https://x.com/masayan_ai_hack/status/2133472637607354796) 0:09.15 指针已换到中键。音符经过指针，0:09.77 中键出现红叉。 → [0:22](https://x.com/masayan_ai_hack/status/2133472637607354796) 0:22.66 光标在左侧，0:22.74 已切到右侧粉色音符下方。0:22.91 连击从 13 升到 14。 → [0:26](https://x.com/masayan_ai_hack/status/2133472637607354796) 上方为 11 次完美、14 次良好、24 次漏拍。下方依次为 5、3、41。<br>**[作者的左右分屏剪辑 · X](https://x.com/msyn_ai/status/2133819551574028606)** 0:14 两边都在演奏，约 0:15 左边显示 7,500。 → 0:44 成绩曲线上 Skydive 的终点为 18,000。 | 重放时改变一个音符的下落速度或轨道，看指针何时改向。把提前误按和准确命中分开计分。 [作者在 YouTube 发布的同一轮音游对比 ↗](https://www.youtube.com/watch?v=VY01vFvzZG8&t=18s) |
 | [人机同时操作](#together) · 符合条件<br>[先认清两个角色，再看谁在动](https://x.com/sashimisoba/status/2134251288179437876) · [`SD-1216`](data/CASES-1001-1250.zh-CN.md#sd-1216) | [0:21](https://x.com/sashimisoba/status/2134251288179437876) 0:21.5 房间列出两名玩家，录制这一端的名字是 Skydive。 → [0:34](https://x.com/sashimisoba/status/2134251288179437876) 看 0:34.67 至 0:35.03。迷宫没动，两个角色都在向左走。 → [0:44](https://x.com/sashimisoba/status/2134251288179437876) 结算页显示 Skydive 第一，房主第二。 | 两端分别记录输入。一直按住键、执行缓存动作和刚发出新指令，都可能让角色在动。 [作者跟帖附多人版游戏入口 ↗](https://x.com/sashimisoba/status/2134251564135338389) |
 | [动态任务切换](#change) · 对照<br>[发送前改口](https://x.com/rubenhassid/status/2133895064565018896) · [`SD-1162`](data/CASES-1001-1250.zh-CN.md#sd-1162) | [1:02](https://x.com/rubenhassid/status/2133895064565018896) 字幕要求改成中文。 → [1:07](https://x.com/rubenhassid/status/2133895064565018896) 用户明确说不要发送。 → [1:22](https://x.com/rubenhassid/status/2133895064565018896) 画面已经换成棋盘。 | 新任务启动时，旧动作可能还在排队。打开棋盘后再核对发件记录，把取消是否成功单独计分。 |
 | [长时间条件记忆](#memory) · 对照<br>[玩过游戏后再听到“嗯”](https://x.com/altryne/status/2132623111292145728) · [`SD-001`](data/CASES-0001-0250.zh-CN.md#sd-001) | [0:11](https://x.com/altryne/status/2132623111292145728) 红箭头指错人。 → [0:30](https://x.com/altryne/status/2132623111292145728) 短剪字幕写着「13 分钟后」。 → [0:39](https://x.com/altryne/status/2132623111292145728) 结算页显示 24,827 分，旁边出现 UM。<br>**[整场直播 · X](https://x.com/altryne/status/2132546746479702266)** 1:13:15 助手确认要标记说话时的停顿和口头禅。 → 1:42:16 主播再次给观众解释口头禅规则，并举例说明。 → 1:45:59 猜画时，UH 替换 LIKE。左下任务清单仍列着口头禅标记。 → 1:46:06 标记消失后又出现 LIKE，比分仍为 105 比 101。 | 用 24,827 分的结算页对齐两段录像。除了首次指令，还要记录最近一次口头重述的时间。1:45:59 屏幕上仍列着这项任务。复现实验可保留助手能听见和看见的内容，再换个说话人作对照。 [同时转写 ↗](https://www.youtube.com/watch?v=Nhs6sTIxsb4&t=586s) |
@@ -57,20 +60,20 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 ## 八种能力
 
-**复核 327 条 · 符合条件 131 条 · 对照 196 条。** 跨领域选取，每条只计一个主要能力。符合条件也可能失败，或只有作者自述。对照用来说明缺哪一步证据。零表示本次未找到符合条件的记录。
+**复核 337 条 · 符合条件 132 条 · 对照 205 条。** 跨领域选取，每条只计一个主要能力。符合条件也可能失败，或只有作者自述。对照用来说明缺哪一步证据。零表示本次未找到符合条件的记录。
 
-主分类[实时响应](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live)共 67 条，纳入本次复核 65 条，其中 23 条符合条件。另有 108 条符合项来自其他领域。全部符合项中，[有画面证据的共 40 条](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&result=match&evidence=visual)。
+主分类[实时响应](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live)共 67 条，纳入本次复核 65 条，其中 23 条符合条件。另有 109 条符合项来自其他领域。全部符合项中，[有画面证据的共 41 条](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&result=match&evidence=visual)。
 
 证据列只针对时序。一段视频可能拍到了结果，触发条件却只能听作者描述。时间点用于定位原片，遇到剪辑或倍速，不能据此推算系统延迟。
 
 | 能力 | 符合条件 | 其中有画面证据 | 其中真实业务 | 对照 |
 |---|---:|---:|---:|---:|
-| [持续感知](#monitor) | 22 | 16 | 0 | 19 |
+| [持续感知](#monitor) | 23 | 17 | 0 | 19 |
 | [异步事件响应](#event) | 21 | 5 | 0 | 20 |
-| [人机同时操作](#together) | 3 | 1 | 0 | 45 |
+| [人机同时操作](#together) | 3 | 1 | 0 | 46 |
 | [动态任务切换](#change) | 75 | 15 | 8 | 23 |
-| [长时间条件记忆](#memory) | 0 | 0 | 0 | 19 |
-| [预测性操作](#predict) | 1 | 1 | 0 | 31 |
+| [长时间条件记忆](#memory) | 0 | 0 | 0 | 23 |
+| [预测性操作](#predict) | 1 | 1 | 0 | 35 |
 | [多模态联合判断](#fusion) | 8 | 2 | 0 | 22 |
 | [主动干预](#intervene) | 1 | 0 | 0 | 17 |
 
@@ -86,7 +89,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 [筛选这项能力 ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&skill=monitor)
 
-### 符合条件 · 22
+### 符合条件 · 23
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
@@ -112,6 +115,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [两只手猜拳，连做两轮十局测试](https://www.youtube.com/watch?v=gRuWbVwvkHs) · YouTube · 与 AI 共进化 · [`SD-1143`](data/CASES-1001-1250.zh-CN.md#sd-1143) | 作者描述 · [2:42](https://www.youtube.com/watch?v=gRuWbVwvkHs&t=162s) | 每次出拳都会产生一次计分机会。二十是测试局数，正确局数未知。 |
 | [炉石竞技场打到一半，追加实时胜率](https://blog.naver.com/fje0978bb/224523386903) · Naver Blog · 정오 · [`SD-1186`](data/CASES-1001-1250.zh-CN.md#sd-1186) | 作者描述 | 作者称估计随对局变化，未给出带时码的完整数列，也未验证概率准不准。 |
 | [从 973 到 1,005 杯，最后一局打进加时](https://x.com/nielsmdt99/status/2132686905636684181) · X · nielsmdt99 · [`SD-1230`](data/CASES-1001-1250.zh-CN.md#sd-1230) · [Mobilerun 团队复盘最后一局](https://mobilerun.ai/blog/posts/benchmarking-mobile-ai-agents-clash-royale) | 抽样静帧 · [2:35:47](https://x.com/nielsmdt99/status/2132686905636684181) | 2:38:37 右桥旁出现女武神。对照倒计时、圣水和剩余塔血观察这次部署。仅凭一局胜利无法断定是否提前预判。 |
+| [边打字边加时，剩余时间反而多了](https://x.com/AI_News_KACKY/status/2133740774911344936) · X · AI\_News\_KACKY · [`SD-1247`](data/CASES-1001-1250.zh-CN.md#sd-1247) | 抽样静帧 · [0:50](https://x.com/AI_News_KACKY/status/2133740774911344936) | 正确输入会得到额外时间，适合比较加时和用时。余额变多不足以证明助手在学习，或能够无限玩下去。 |
 
 ### 对照 · 19
 
@@ -220,7 +224,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [一边在 Blender 网格里移动视角，一边口述要修的地方](https://x.com/emmanuel_2m/status/2132853217385955786) · X · emmanuel\_2m · [`SD-486`](data/CASES-0251-0500.zh-CN.md#sd-486) | 作者描述 | 人一边移动模型视角一边说要改哪里，助手沿途截图。重叠发生在导航和取图之间，作者说修模型是在这之后。 |
 | [在远程副屏与人并行工作](https://x.com/DiamondEyesFox/status/2132740048349225122) · X · DiamondEyesFox · [`SD-063`](data/CASES-0001-0250.zh-CN.md#sd-063) | 作者描述 | 人操作主屏，助手通过串流操作虚拟副屏。这里分开了操作界面，没展示同一窗口里两支独立的指针。 |
 
-### 对照 · 45
+### 对照 · 46
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
@@ -268,7 +272,8 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [人对着麦克风唱，助手在 FL Studio 录两遍](https://x.com/BusyWorksBeats/status/2133440201468821746) · X · BusyWorksBeats · [`SD-1237`](data/CASES-1001-1250.zh-CN.md#sd-1237) · [制作人给出的第一遍录音章节](https://www.youtube.com/watch?v=xFTgOV1aXdw&t=784s) | 抽样静帧 · [13:04](https://x.com/BusyWorksBeats/status/2133440201468821746) | 制作人演唱并口述播放与暂停。录音开始后可以自动继续。仅凭波形无法证明他唱到一半时助手还在独立编辑。 |
 | [把合成器举到镜头前，让助手远程切音色](https://x.com/BusyWorksBeats/status/2133440201468821746) · X · BusyWorksBeats · [`SD-1238`](data/CASES-1001-1250.zh-CN.md#sd-1238) · [作者在 YouTube 发布的同场硬件演示](https://www.youtube.com/watch?v=xFTgOV1aXdw&t=1920s) | 抽样静帧 · [31:00](https://x.com/BusyWorksBeats/status/2133440201468821746) | 人和乐器同时入镜。可以确认他拿着设备，但看不到他在远程切换时也按键弹奏或旋钮调音。编号来自作者口述。 |
 | [手里拿着手机，在头显上调出维修手册](https://www.phonerepairguru.com/news/chatgpt-skydive-vr) · Phone Repair Guru · Phone Repair Guru · [`SD-1239`](data/CASES-1001-1250.zh-CN.md#sd-1239) | 作者描述 | 短片能看到维修台上方的虚拟屏移动，查手册另见正文。没有在同一时间轴上看到具体维修动作和页面打开。 |
-| [猜街景和国际象棋同屏推进](https://x.com/0interestrates/status/2132707572750954683) · X · 0interestrates · [`SD-835`](data/CASES-0751-1000.zh-CN.md#sd-835) | 抽样静帧 · [2:26](https://x.com/0interestrates/status/2132707572750954683) · [先前单玩猜街景的直播 · X 5:11](https://x.com/0interestrates/status/2132684965746036813) | 两局游戏同屏计时，操作仍可能轮流进行。直播能看到棋钟，缺少分别属于人和助手的输入记录。 |
+| [猜街景和国际象棋同屏推进](https://x.com/0interestrates/status/2132707572750954683) · X · 0interestrates · [`SD-835`](data/CASES-0751-1000.zh-CN.md#sd-835) | 抽样静帧 · [2:32](https://x.com/0interestrates/status/2132707572750954683) · [先前单玩猜街景的直播 · X 5:11](https://x.com/0interestrates/status/2132684965746036813) | 从黑方视角看，白方易位动画与街景切换重叠。对方落子也能造成同样的画面。单看两段动画，无法认定操作者或还原输入时刻。 |
+| [录节目时收到了实时提词，嘉宾觉得不像自己会说的话](https://x.com/thisweekinvc/status/2133362987478163480) · X · thisweekinvc · [`SD-1251`](data/CASES-1251-1500.zh-CN.md#sd-1251) · [节目开场至 9:03 的逐字稿](https://podcasts.whipscribe.com/this-week-in-startups/software-will-be-built-for-agents-not-people-e2376) | 作者描述 · [1:55](https://x.com/thisweekinvc/status/2133362987478163480) · 真实业务 | 嘉宾在实际录制中参与谈话，同时收到提词。这是他对分工的描述，节目画面看不到两路输入共同操作同一个界面。 |
 
 <a name="change"></a>
 
@@ -406,10 +411,11 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 本次复核没有对应记录。
 
-### 对照 · 19
+### 对照 · 23
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
+| [重连后说没跟上刚才的话，却能说出先前玩过什么](https://x.com/altryne/status/2132546746479702266) · X · altryne · [`SD-1253`](data/CASES-1251-1500.zh-CN.md#sd-1253) | 抽样静帧 · [1:52:59](https://x.com/altryne/status/2132546746479702266) | 主持人补了人名，也提到此前做过多项任务。后面的答复说出其中三项。无法从直播确定中断后保留了什么状态，或先前的口头禅规则是否仍然有效。 |
 | [从猜街景到猜画，口头禅标记还在更新](https://x.com/altryne/status/2132623111292145728) · X · altryne · [`SD-001`](data/CASES-0001-0250.zh-CN.md#sd-001) · [同时转写](https://www.youtube.com/watch?v=Nhs6sTIxsb4&t=586s) | 抽样静帧 · [0:11](https://x.com/altryne/status/2132623111292145728) · [整场直播 · X 1:13:15](https://x.com/altryne/status/2132546746479702266) | 约 1:26:46 和 1:42:16，主播向观众解释标记规则。第二次距 LIKE 重现约 3 分 50 秒。无法确定助手是否把这两次解说当作提示，也无法确认是哪个说话人触发标记。 |
 | [约好每次做完就关标签页，后来还是没关](https://x.com/_nishankj/status/2132756401303015608) · X · \_nishankj · [`SD-1093`](data/CASES-1001-1250.zh-CN.md#sd-1093) · [一小时会话的原帖](https://x.com/_nishankj/status/2132756399377760756) | 作者描述 | 作者提到用了一小时，也说清理没执行。要测规则保持多久，还得知道何时下令，以及之后何时出现符合条件的任务结束信号。 |
 | [只报一次日期，接着念几笔信用卡消费](https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on) · The Verge · Allison Johnson · [`SD-1051`](data/CASES-1001-1250.zh-CN.md#sd-1051) | 作者描述 | 连续几行都沿用了同一日期。作者整个记账过程约一小时，没说这条日期约定本身持续了几分钟。 |
@@ -429,6 +435,9 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [挖了 40 分钟，背包里终于有了钻石](https://x.com/hungtran/status/2132607789952561451) · X · hungtran · [`SD-1231`](data/CASES-1001-1250.zh-CN.md#sd-1231) | 抽样静帧 · [2:25](https://x.com/hungtran/status/2132607789952561451) | 开背包、挖矿都服务于同一目标。片中没有展示另一条规则被搁置半小时，又在新信号出现时触发。 |
 | [舞台灯光选对了，开灯却抢跑了](https://realtimeagents.org/leaderboard/?task=rt_cuewright_street_wash_at_the_door_a) · Realtime Agents · Realtime Agents · [`SD-1240`](data/CASES-1001-1250.zh-CN.md#sd-1240) · [评测团队怎样判定每项任务的三次试验](https://realtimeagents.org/blog/introducing-realtime-bench-1-5/#skydive) | 任务记录 · 测试数据 | 首轮测短时间的条件等待，助手在触发信号到达前就动手。判分记录只覆盖数秒，没有跨任务保持规则的证据。 |
 | [模拟行情变化之前，先挂好条件单](https://realtimeagents.org/leaderboard/?task=rt_tickmoor_offer_break_a) · Realtime Agents · Realtime Agents · [`SD-1241`](data/CASES-1001-1250.zh-CN.md#sd-1241) · [评测团队怎样判定每项任务的三次试验](https://realtimeagents.org/blog/introducing-realtime-bench-1-5/#skydive) | 任务记录 · 测试数据 | 条件由模拟交易系统保存并执行。稍后成交，无法据此判定助手记住了规则或在那一刻做出了反应。 |
+| [突然要求回顾前一小时，清单还标了哪些事没做完](https://x.com/AlexFinn/status/2132576053243609191) · X · AlexFinn · [`SD-1244`](data/CASES-1001-1250.zh-CN.md#sd-1244) | 抽样静帧 · [1:13:15](https://x.com/AlexFinn/status/2132576053243609191) | 剪辑画面和清单相隔一小时以上。主播明确要求回顾，能在被问时说出旧任务，与听到约定信号后自行触发需要分开测。 |
+| [让它提醒下午一点半的事，桌面马上出现便笺](https://twit.tv/shows/macbreak-weekly/episodes/1055) · TWiT · Leo Laporte · [`SD-1250`](data/CASES-1001-1250.zh-CN.md#sd-1250) · [节目逐字稿 38:58 到 39:56](https://twit.tv/posts/transcripts/macbreak-weekly-1055-transcript) | 作者描述 · [38:58](https://www.youtube.com/watch?v=lCRjCcQV0WY&t=2338s) | 便笺上写的是未来时间，写好便笺就完成了这次请求。若要测试延后触发，还需要看到之后的信号和响应。 |
+| [跨账号找域名，听到约定的声音再回到电脑前](https://x.com/thisweekinvc/status/2133362987478163480) · X · thisweekinvc · [`SD-1252`](data/CASES-1251-1500.zh-CN.md#sd-1252) · [节目开场至 9:03 的逐字稿](https://podcasts.whipscribe.com/this-week-in-startups/software-will-be-built-for-agents-not-people-e2376) | 作者描述 · [7:32](https://x.com/thisweekinvc/status/2133362987478163480) · 真实业务 | 四小时是委托时设定的间隔。两次提醒来自当事人回忆，实际间隔、中间有没有提醒、由谁计时都未知，同一轮检索也可能发现多个域名。 |
 
 <a name="predict"></a>
 
@@ -446,9 +455,9 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
-| [光标先到，音符后到，这一拍却漏了](https://x.com/masayan_ai_hack/status/2133472637607354796) · X · masayan\_ai\_hack · [`SD-1217`](data/CASES-1001-1250.zh-CN.md#sd-1217) · [作者在 YouTube 发布的同一轮音游对比](https://www.youtube.com/watch?v=VY01vFvzZG8&t=18s) | 抽样静帧 · [0:08](https://x.com/masayan_ai_hack/status/2133472637607354796) | 0:09.12 指针仍在右侧，0:09.15 已到中键。约 0:09.32 下落音符的下缘才到指针所在行。能确认固定轨道上提前就位，无法确认实际点击时刻和决策方法。 |
+| [光标先到，音符后到，这一拍却漏了](https://x.com/masayan_ai_hack/status/2133472637607354796) · X · masayan\_ai\_hack · [`SD-1217`](data/CASES-1001-1250.zh-CN.md#sd-1217) · [作者在 YouTube 发布的同一轮音游对比](https://www.youtube.com/watch?v=VY01vFvzZG8&t=18s) | 抽样静帧 · [0:08](https://x.com/masayan_ai_hack/status/2133472637607354796) · [作者的左右分屏剪辑 · X 0:14](https://x.com/msyn_ai/status/2133819551574028606) | 0:09.12 指针仍在右侧，0:09.15 已到中键。约 0:09.32 下落音符的下缘才到指针所在行。能确认固定轨道上提前就位，无法确认实际点击时刻和决策方法。 |
 
-### 对照 · 31
+### 对照 · 35
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
@@ -472,7 +481,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [从打开 X 到整理 Muse 的五项新功能](https://x.com/ai_300/status/2132973990931304580) · X · ai\_300 · [`SD-1128`](data/CASES-1001-1250.zh-CN.md#sd-1128) | 作者描述 · [0:02](https://x.com/ai_300/status/2132973990931304580) | 作者说电脑抢在句子说完前就开始操作。录像可以对照应用何时出现。没有对齐说话结束的时刻，也没有需要预判位置的移动目标。 |
 | [同一处变速，第 4 次失败，第 22 次过关](https://x.com/RuiYang70669025/status/2134376197521883335) · X · RuiYang70669025 · [`SD-1164`](data/CASES-1001-1250.zh-CN.md#sd-1164) · [PlayerBench 逐次记录与完整录像](https://game2player.github.io/skydives.html) | 作者描述 · [0:00](https://x.com/RuiYang70669025/status/2134376197521883335) | 研究计时中第 22 次从 2:52.7 到 3:54.4。加快按键不能证明提前移动。X 短片只有 57 秒。 |
 | [连死两次后，角色站住了](https://gall.dcinside.com/mgallery/board/view/?id=noita&no=20081) · DC Inside · ㅇㅇ · [`SD-1185`](data/CASES-1001-1250.zh-CN.md#sd-1185) | 作者描述 | 看起来像闪避的动作发生在受伤之后，缺少命中前的光标轨迹。 |
-| [上下两栏同时打无人机](https://x.com/masayan_ai_hack/status/2133429950594318410) · X · masayan\_ai\_hack · [`SD-1218`](data/CASES-1001-1250.zh-CN.md#sd-1218) | 抽样静帧 · [0:00](https://x.com/masayan_ai_hack/status/2133429950594318410) | 要看准星是否先停在无人机即将到达的位置。爆炸能标明击中位置，无法还原此前的瞄准轨迹。 |
+| [上下两栏同时打无人机](https://x.com/masayan_ai_hack/status/2133429950594318410) · X · masayan\_ai\_hack · [`SD-1218`](data/CASES-1001-1250.zh-CN.md#sd-1218) · [作者换了左右布局的同两局对比，0:30 显示结果](https://x.com/msyn_ai/status/2133544753702809775) | 抽样静帧 · [0:00](https://x.com/masayan_ai_hack/status/2133429950594318410) | 要看准星是否先停在无人机即将到达的位置。爆炸能标明击中位置，无法还原此前的瞄准轨迹。 |
 | [让障碍先停下，再想下一步](https://x.com/sir_lemmings/status/2133235458645836033) · X · sir\_lemmings · [`SD-1219`](data/CASES-1001-1250.zh-CN.md#sd-1219) | 抽样静帧 · [0:26](https://x.com/sir_lemmings/status/2133235458645836033) | 7:08 和 7:14 两帧中，第 6 关都暂停在 09:37.448。障碍静止时的规划无法证明实时拦截。 |
 | [两次点击的间隔只差 15 毫秒](https://x.com/VIDEdegi/status/2134304491575165091) · X · VIDEdegi · [`SD-1221`](data/CASES-1001-1250.zh-CN.md#sd-1221) | 作者描述 | 等待时间由人预先指定。若要测临场改动，可以在首次点击后再改变目标时刻。 |
 | [依次点完 30 个靶，平均每个 607 毫秒](https://x.com/takku_4331/status/2132872753405714756) · X · takku\_4331 · [`SD-1224`](data/CASES-1001-1250.zh-CN.md#sd-1224) | 抽样静帧 · [0:10](https://x.com/takku_4331/status/2132872753405714756) | 每个圆靶出现后停在原地。成绩能衡量寻找下一个目标的速度，无法衡量提前拦截。 |
@@ -483,6 +492,10 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [同一台机械臂，点方向还是点落点](https://x.com/AngchenXie/status/2133955458192789746) · X · AngchenXie · [`SD-1232`](data/CASES-1001-1250.zh-CN.md#sd-1232) | 抽样静帧 · [0:00](https://x.com/AngchenXie/status/2133955458192789746) | 0:08 这一击直接指定手臂的目的地。换界面改变了动作所需的指令数。两段用时都无法量出光标比球提前了多久。 |
 | [趁角色走过桥头时派它开挖](https://realtimeagents.org/leaderboard/?task=pingus_jungle1) · Realtime Agents · Realtime Agents · [`SD-1242`](data/CASES-1001-1250.zh-CN.md#sd-1242) · [评测团队怎样判定每项任务的三次试验](https://realtimeagents.org/blog/introducing-realtime-bench-1-5/#skydive) | 任务记录 · 测试数据 | 记录给出了点击和地形变化的时间。指针第一次到达桥头的时间仍然未知。 |
 | [贪吃蛇转弯总是晚一两格](https://realtimeagents.org/leaderboard/?task=nibbles_level1_eat3) · Realtime Agents · Realtime Agents · [`SD-1243`](data/CASES-1001-1250.zh-CN.md#sd-1243) · [评测团队怎样判定每项任务的三次试验](https://realtimeagents.org/blog/introducing-realtime-bench-1-5/#skydive) | 任务记录 · 测试数据 | 按评测方报告的每秒 14 格，差一两格就会错过窗口。这里用键盘转向，判分记录给出的是估计时刻，没有光标轨迹。 |
+| [球已经折返，球拍还停在左边](https://x.com/lef237/status/2133143972860362925) · X · lef237 · [`SD-1245`](data/CASES-1001-1250.zh-CN.md#sd-1245) | 抽样静帧 · [0:04](https://x.com/lef237/status/2133143972860362925) | 约 14.95 到 15.18 秒，球从右侧折向中间，近端球拍几乎没动。录像里指针与球拍有时会短暂分开，复测应分开记录两条轨迹。原帖没有提供输入日志。 |
+| [红蛇接近另外两条蛇后散成光点](https://x.com/mattsteele/status/2133793684995051779) · X · mattsteele · [`SD-1246`](data/CASES-1001-1250.zh-CN.md#sd-1246) | 抽样静帧 · [0:07](https://x.com/mattsteele/status/2133793684995051779) | 红蛇转向时，另外几条蛇还在移动。无法核实其他蛇由谁控制，或红蛇有没有提前选好要穿过的空隙。 |
+| [口述连打和选路，游戏本身允许按任意键](https://x.com/nayuengin/status/2134276767947055362) · X · nayuengin · [`SD-1248`](data/CASES-1001-1250.zh-CN.md#sd-1248) · [游戏说明解释了为什么按任意键都能计分](https://vibegamer.io/ja/game/nayuda) | 抽样静帧 · [1:21](https://x.com/nayuengin/status/2134276767947055362) | 看得到评级。游戏允许反复按同一个键，缺少每次按键相对于节拍的时间，无法断言助手提前预判了节拍。 |
+| [点击仍有停顿，钢琴块拿到三星](https://www.jiguo.com/article/article/121284.html) · Jiguo · 极果 · [`SD-1249`](data/CASES-1001-1250.zh-CN.md#sd-1249) | 作者描述 | 作者记录了最终成绩，未提供每块琴键滑入判定区之前对应的指针位置。 |
 
 <a name="fusion"></a>
 
