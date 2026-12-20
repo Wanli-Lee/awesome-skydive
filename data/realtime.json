@@ -403,6 +403,15 @@
             "The frame remains fixed while the annotation is refined. With no new play to keep up with, this is a useful comparison to the moving soccer segment just before it.",
             "解释在补充，球场画面却停在同一处。它可以和前一段边播边更新的足球解说对照。"
           ]
+        },
+        {
+          "id": "SD-1143",
+          "basis": "account",
+          "note": [
+            "Each throw creates another scoring event. Twenty rounds is the number attempted, not the number correct.",
+            "每次出拳都会产生一次计分机会。二十是测试局数，正确局数未知。"
+          ],
+          "cue": 162
         }
       ]
     },
@@ -721,6 +730,54 @@
             "The game confirms completion. The clip does not isolate an incoming ticket arriving during another job and the first response to that arrival.",
             "能确认游戏结算，但还没定位到上一件任务未结束时来了新单，以及助手第一次回应新单的时刻。"
           ]
+        },
+        {
+          "id": "SD-1130",
+          "basis": "account",
+          "note": [
+            "A command appears mid-sentence. The author reports a switch. Repeating the phrase as a quotation would test false starts.",
+            "讲解中突然出现操作指令，作者说窗口切了过去。可以再让讲者以转述口吻念同一句，检查误触发。"
+          ],
+          "cue": 295
+        },
+        {
+          "id": "SD-1131",
+          "basis": "account",
+          "note": [
+            "A useful negative control for the channel request. Continuing through chatter alone does not prove the assistant recognized who was being addressed.",
+            "适合和讲解中夹带频道指令的片段对照。聊天没有打断任务，仍无法判断它怎样识别说话对象。"
+          ],
+          "cue": 181,
+          "comparison": true
+        },
+        {
+          "id": "SD-1138",
+          "basis": "account",
+          "note": [
+            "The clap is the proposed cue. Separate a pause following the sound from one following an extra spoken prompt.",
+            "拍手是约定的触发信号。还需要核对声音与暂停之间有没有补充口令。"
+          ],
+          "cue": 398,
+          "comparison": true
+        },
+        {
+          "id": "SD-1141",
+          "basis": "account",
+          "note": [
+            "The cue should terminate an ongoing action. The edited footage cannot establish how long input continued after the cue.",
+            "口令要终止持续动作。成片无法测出喊停后旧操作又持续了多久。"
+          ],
+          "cue": 0
+        },
+        {
+          "id": "SD-1151",
+          "basis": "account",
+          "note": [
+            "A repeated prompt is evidence of friction. It does not establish whether an approval gate or a missed instruction caused the wait.",
+            "重复指令说明操作有停顿，无法确认是在等待授权还是漏听了口令。"
+          ],
+          "cue": 118,
+          "comparison": true
         }
       ]
     },
@@ -1015,6 +1072,35 @@
             "The side-by-side video on the author’s page shows a selection reflected on both boards at 0:06. The Mac then changes the side to move. Two synchronized views of a single turn do not establish overlapping inputs.",
             "作者页双视角短片 0:06，两块棋盘同时显示选中状态，接着电脑提示轮到对方。能对齐同一步棋的两个视角，无法证实双方同时输入。"
           ]
+        },
+        {
+          "id": "SD-1132",
+          "basis": "account",
+          "note": [
+            "The reported overlap is speech and window opening. Two windows alone do not establish simultaneous editing.",
+            "据作者描述，发言与开窗重叠。两个窗口不能证明人和助手同时编辑。"
+          ],
+          "cue": 385,
+          "comparison": true
+        },
+        {
+          "id": "SD-1133",
+          "basis": "account",
+          "note": [
+            "The chapters put play and work in the same interval. Independent simultaneous edits in one workspace remain unverified.",
+            "两个章节把游戏和工作放在同一段时间内。没有同一工作区里两路输入同时生效的记录。"
+          ],
+          "cue": 1068,
+          "comparison": true
+        },
+        {
+          "id": "SD-1137",
+          "basis": "account",
+          "note": [
+            "A reported takeover warning without deliberate human input. The report has no device event log or repeat trials.",
+            "作者说没有主动操作就被判接手。缺少设备事件日志和重复试验。"
+          ],
+          "comparison": true
         }
       ]
     },
@@ -1769,6 +1855,60 @@
             "cue": 29,
             "seconds": 115
           }
+        },
+        {
+          "id": "SD-1134",
+          "basis": "account",
+          "note": [
+            "Watch for the last stroke of the tiger after 4:23. The chapter confirms a change of request but gives no count of stale strokes.",
+            "4:23 改口后，值得看它是否还在补老虎的笔画。章节能定位改口，无法统计旧动作继续了几笔。"
+          ],
+          "cue": 263
+        },
+        {
+          "id": "SD-1135",
+          "basis": "account",
+          "note": [
+            "Two checks surround the spreadsheet handoff. The second check is a revisit. There is no evidence of autonomous monitoring between checks.",
+            "两次查看之间发生了表格交接。作者标注了再次查看，无法推出期间一直在自动监控。"
+          ],
+          "cue": 326
+        },
+        {
+          "id": "SD-1139",
+          "basis": "account",
+          "note": [
+            "The second instruction depends on the first model. The chapter identifies the revision, not its geometric accuracy.",
+            "有了第一版模型，讲者才提出头身比例的新要求。章节可定位改稿，不能核实尺寸。"
+          ],
+          "cue": 848
+        },
+        {
+          "id": "SD-1140",
+          "basis": "account",
+          "note": [
+            "A corrected appointment should replace the earlier slot. Check for both the new time and a leftover duplicate.",
+            "改约既要核对新时段，也要查旧时段有没有多留一条。"
+          ],
+          "cue": 976
+        },
+        {
+          "id": "SD-1142",
+          "basis": "account",
+          "note": [
+            "The two color requests conflict. Do not align timing from the first run with the rerecorded screen.",
+            "两次颜色要求相互冲突。首次测试的用时不能和重录画面对齐。"
+          ],
+          "cue": 78
+        },
+        {
+          "id": "SD-1144",
+          "basis": "account",
+          "note": [
+            "The target part stays fixed while the requested color changes. Verify adjacent parts separately.",
+            "要改的部件不变，颜色要求变了。验收时还应检查相邻部件。"
+          ],
+          "cue": 316
         }
       ]
     },
@@ -1924,6 +2064,16 @@
             "The answer of 424 million appears at 2:05 and again on another page at 2:38. This is a follow-up after tens of seconds, with visible context and a new question. There is no delayed conditional trigger.",
             "2:05 的 4.24 亿到 2:38 换页后又用上了。两次只隔几十秒，屏幕上有上下文，人也在追问。没看到预设条件在长时间后自行触发。"
           ]
+        },
+        {
+          "id": "SD-1136",
+          "basis": "account",
+          "note": [
+            "Fewer prompts in the second raid make this a useful transfer example. No unprompted long-delay trigger was tested.",
+            "第二局减少了指导，可以研究经验复用。仍有人提示，也没有测试长时间后无提醒触发。"
+          ],
+          "cue": 252,
+          "comparison": true
         }
       ]
     },
@@ -2379,6 +2529,16 @@
             "The overlay connects an ambiguous reply to the visible MIDI setting. The final permission state and the actual speaker are unverified. The choice to ask again is visible.",
             "浮层把一句含义不清的回答和当前可见的 MIDI 设置联系起来。能核实助手又问了一遍，但没有确认是谁说的，或最后选了什么。"
           ]
+        },
+        {
+          "id": "SD-1145",
+          "basis": "account",
+          "note": [
+            "The recorded melody supplies musical content. A conversion inside Ableton would not establish that the model itself transcribed the notes live.",
+            "人声提供旋律素材。软件内完成转换，无法证明模型自己实时听写了每个音符。"
+          ],
+          "cue": 270,
+          "comparison": true
         }
       ]
     },
