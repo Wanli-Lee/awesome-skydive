@@ -4,9 +4,9 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 1275](#topics)** · **[视频 524](VIDEOS.zh-CN.md)** · **[文章 41](READING.zh-CN.md)** · [遇阻 63](#blocked) · [最新收录](data/CASES-1251-1500.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 1288](#topics)** · **[视频 534](VIDEOS.zh-CN.md)** · **[文章 41](READING.zh-CN.md)** · [遇阻 63](#blocked) · [最新收录](data/CASES-1251-1500.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
-**[公开 Demo · 1129](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 46](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 100](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
+**[公开 Demo · 1142](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 46](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 100](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
 
 公开 Demo 收录可照着尝试的操作，允许测试数据。业务实测要求本人经办、任务真实、结果明确。每项任务只计一次，证据不足的记录保留在待核区。
 
@@ -57,7 +57,7 @@ X · <code>0:37</code>
 
 数字为案例数，每条按主要目标归入一个场景。点标题看原帖，点编号看结果。
 
-**人机互动**<br>[实时响应 68](#live) · [听写与翻译 21](#voice) · [多任务与接管 50](#multitasking) · [指点与教学 39](#guidance) · [辅助功能 12](#accessibility)
+**人机互动**<br>[实时响应 69](#live) · [听写与翻译 21](#voice) · [多任务与接管 52](#multitasking) · [指点与教学 39](#guidance) · [辅助功能 12](#accessibility)
 
 **生活服务**<br>[差旅出行 26](#travel) · [购物与退换 23](#shopping) · [餐饮与食谱 13](#food) · [票务与客服 14](#services) · [家庭与照护 5](#care) · [政务与公共服务 6](#civic)
 
@@ -65,11 +65,11 @@ X · <code>0:37</code>
 
 **学习与研究**<br>[教育学习 11](#education) · [检索与核实 46](#research) · [查图与审片 16](#visual) · [数据分析 35](#data)
 
-**内容创作**<br>[绘图与设计 86](#design) · [照片处理 19](#photo) · [三维与动画 27](#modeling) · [视频制作 79](#media) · [音乐与音频 27](#music) · [直播与播客 18](#streaming)
+**内容创作**<br>[绘图与设计 87](#design) · [照片处理 19](#photo) · [三维与动画 27](#modeling) · [视频制作 79](#media) · [音乐与音频 29](#music) · [直播与播客 18](#streaming)
 
-**技术与设备**<br>[软件开发 17](#development) · [测试与排错 26](#testing) · [多助手协作 31](#agents) · [工程设计与印前 22](#engineering) · [桌面与运维 67](#desktop) · [跨设备与智能家居 35](#devices) · [机器人与具身智能 52](#robotics)
+**技术与设备**<br>[软件开发 17](#development) · [测试与排错 26](#testing) · [多助手协作 32](#agents) · [工程设计与印前 22](#engineering) · [桌面与运维 67](#desktop) · [跨设备与智能家居 38](#devices) · [机器人与具身智能 52](#robotics)
 
-**游戏与运动**<br>[棋牌与解谜 49](#tabletop) · [动作与策略游戏 121](#games) · [运动与健身 9](#sports)
+**游戏与运动**<br>[棋牌与解谜 49](#tabletop) · [动作与策略游戏 124](#games) · [运动与健身 9](#sports)
 
 <a name="work"></a>
 
@@ -275,17 +275,18 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="live"></a>
 
-## 实时响应 · 68
+## 实时响应 · 69
 
-[▶ 看本类的 39 条原片](VIDEOS.zh-CN.md#watch-live) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live) · [返回分类](#topics)
+[▶ 看本类的 40 条原片](VIDEOS.zh-CN.md#watch-live) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live) · [返回分类](#topics)
 
 - **[▶ 人没折完，教程先停下来等她](https://x.com/annietma/status/2132561445179314680)** · 🟢 自述完成<br>Annie Ma 在下方折白鹤，上面是红鹤教程。0:17 和 0:28，教程停在不同进度，0:56 已在播放。她说跟不上时助手多次主动暂停。片尾成品得 8 分，片中有两倍速。<br>YouTube + Camera · *X · annietma* · [`SD-268`](data/CASES-0251-0500.zh-CN.md#sd-268) · [Annie Ma 说明暂停时机](https://x.com/annietma/status/2132596864444928159)
 - **[▶ 两位主持人还在商量，助手已经开始找照片](https://www.youtube.com/watch?v=j7pXJoDDG88&t=116s)** · 🟢 自述完成<br>Nil 提议修一张 Tofi 的照片，Tarık 表示同意。两人说，他们还在彼此商量时，Skydive 已经在 Mac 上开始找这张照片。3:24 两人又聊到了助手听见这段对话的事。<br>Skydive + macOS · *YouTube · Nil Arkan & Tarık Gandur* · [`SD-844`](data/CASES-0751-1000.zh-CN.md#sd-844)
 - **[▶ 用四种手势控制 B 站播放器](https://x.com/AlchainHust/status/2132725733269348396)** · 🟢 自述完成<br>0:15 屏幕列出四种手势。双指张开进入全屏，捏合退出。0:29 作者张掌，夜景停住。握拳后，0:32 画面继续播放。0:34 已回到窗口，约 0:38 又回到全屏。作者说略有延迟。<br>Webcam + Bilibili · *X · AlchainHust* · [`SD-547`](data/CASES-0501-0750.zh-CN.md#sd-547)
 
 <details>
-<summary><strong>声音触发与误听 · 另 29 条</strong></summary>
+<summary><strong>声音触发与误听 · 另 30 条</strong></summary>
 
+- **[▶ 给观众讲开播经过，却被当成又要开播](https://x.com/AlexFinn/status/2132576053243609191)** · 🟡 部分完成 · *X · AlexFinn* · [`SD-1286`](data/CASES-1251-1500.zh-CN.md#sd-1286)
 - **[只在需要人确认时才响铃](https://x.com/DaichiBeatboxer/status/2134187206881530315)** · 🟢 自述完成 · *X · DaichiBeatboxer* · [`SD-1265`](data/CASES-1251-1500.zh-CN.md#sd-1265)
 - **[舞台灯光选对了，开灯却抢跑了](https://realtimeagents.org/leaderboard/?task=rt_cuewright_street_wash_at_the_door_a)** · 🔴 遇阻 · *Realtime Agents · Realtime Agents* · [`SD-1240`](data/CASES-1001-1250.zh-CN.md#sd-1240)
 - **[▶ 直播中连测两次变色点击](https://www.youtube.com/watch?v=9kn3bckgESI&t=3071s)** · 🟢 自述完成 · *YouTube · Alex Volkov from ThursdAI* · [`SD-1165`](data/CASES-1001-1250.zh-CN.md#sd-1165)
@@ -412,7 +413,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="multitasking"></a>
 
-## 多任务与接管 · 50
+## 多任务与接管 · 52
 
 [▶ 看本类的 26 条原片](VIDEOS.zh-CN.md#watch-multitasking) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=multitasking) · [返回分类](#topics)
 
@@ -421,8 +422,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 多任务跑了二十多分钟，变慢后重启会话](https://www.youtube.com/watch?v=eDxivJuAP6k&t=1092s)** · 🟢 自述完成<br>Herk 说，连续处理多项任务二十多分钟后，Skydive 开始变慢、混淆任务。他重启了会话，感觉响应速度马上恢复了。<br>Skydive · *YouTube · Nate Herk* · [`SD-512`](data/CASES-0501-0750.zh-CN.md#sd-512) · [作者补充多任务执行二十多分钟后重启的体验](https://x.com/nateherk/status/2132853399028691339)
 
 <details>
-<summary><strong>多窗口与后台跟进 · 另 20 条</strong></summary>
+<summary><strong>多窗口与后台跟进 · 另 21 条</strong></summary>
 
+- **[天文照片还在处理，先看低清预览给反馈](https://www.reddit.com/r/OpenAI/comments/1yp5gdm/comment/19ueaxzly6ypw/)** · 🟢 自述完成 · *Reddit · captcanuk* · [`SD-1288`](data/CASES-1251-1500.zh-CN.md#sd-1288)
 - **[人在 iMac 工作，另一台 Mac 完工后出声](https://pt.linkedin.com/pulse/do-monitor-colorido-ao-skydive-os-meus-wows-com-flavio-pripas-zofrc)** · 🟢 自述完成 · *LinkedIn · Flavio Pripas* · [`SD-1201`](data/CASES-1001-1250.zh-CN.md#sd-1201)
 - **[想边看全屏视频边等助手，前台被抢走](https://machinegods.fm/transcripts/17/)** · 🔴 遇阻 · *Machine Gods · Casey Newton* · [`SD-1197`](data/CASES-1001-1250.zh-CN.md#sd-1197)
 - **[电脑录入草稿，人同时用手机](https://note.com/design_oyaji/n/n009e2d41ca27)** · 🟢 自述完成 · *note · デザインおやじ* · [`SD-1179`](data/CASES-1001-1250.zh-CN.md#sd-1179)
@@ -447,8 +449,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>插话、暂停与接手 · 另 27 条</strong></summary>
+<summary><strong>插话、暂停与接手 · 另 28 条</strong></summary>
 
+- **[第二天只说照昨天那样做，流程就又跑了起来](https://www.reddit.com/r/OpenAI/comments/1yp5gdm/comment/19ue5tmz2ussl/)** · 🟢 自述完成 · *Reddit · chears500* · [`SD-1287`](data/CASES-1251-1500.zh-CN.md#sd-1287)
 - **[刚发任务就取消，再看下一单还能否接上](https://github.com/junhyeongkim2/skydive-tandem/blob/be001cec93ca6aea5f445ef32a912ca6f1b8029b/docs/results.md#when-things-break)** · 🟢 自述完成 · *GitHub · junhyeongkim2* · [`SD-1273`](data/CASES-1251-1500.zh-CN.md#sd-1273)
 - **[外部计时器重启，还能按原计划唤醒吗？](https://github.com/sayinkoAI/Tandem/blob/v0.1/docs/development.md#live-verification)** · 🟢 自述完成 · *GitHub · sayinkoAI* · [`SD-1272`](data/CASES-1251-1500.zh-CN.md#sd-1272)
 - **[▶ 打完一段卡牌游戏，回去改开场便签](https://x.com/gavinpurcell/status/2132678760218710195)** · 🟢 自述完成 · *X · gavinpurcell* · [`SD-1261`](data/CASES-1251-1500.zh-CN.md#sd-1261)
@@ -1354,9 +1357,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="design"></a>
 
-## 绘图与设计 · 86
+## 绘图与设计 · 87
 
-[▶ 看本类的 60 条原片](VIDEOS.zh-CN.md#watch-design) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=design) · [返回分类](#topics)
+[▶ 看本类的 61 条原片](VIDEOS.zh-CN.md#watch-design) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=design) · [返回分类](#topics)
 
 - **[▶ 让它照着画一遍，怎么两张照片一模一样？](https://x.com/maddiedreese/status/2132590953244627331)** · 🟡 部分完成<br>作者要求原样重画。1:10 出现调整尺寸的窗口，1:32 作者追问，1:40 屏幕回复承认复制了原图。右边虽然出现一样的人像，却没有按作者期待重新绘制。<br>Image editor · *X · maddiedreese* · [`SD-454`](data/CASES-0251-0500.zh-CN.md#sd-454)
 - **[▶ 嫌第一版不像，重新指定封面的参考图和字体](https://www.youtube.com/watch?v=ufDPeZyYPAo&t=713s)** · 🟡 部分完成<br>作者要求用刚下载的照片做封面。13:32 否定初稿，13:46 起改指另一张参考图，点名要看字体和配色。14:46 他读出改过的标题，未确认导出。<br>Canva · *YouTube · Ishan Sharma* · [`SD-385`](data/CASES-0251-0500.zh-CN.md#sd-385)
@@ -1410,8 +1413,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>图解与白板 · 另 15 条</strong></summary>
+<summary><strong>图解与白板 · 另 16 条</strong></summary>
 
+- **[▶ 旁白不停，漫画从水鼠画到鸭妈妈](https://x.com/pradeepXkapoor/status/2132918639523496145)** · 🟢 自述完成 · *X · pradeepXkapoor* · [`SD-1284`](data/CASES-1251-1500.zh-CN.md#sd-1284)
 - **[▶ 一边讲解，一边把销售流程和成本画到白板上](https://x.com/danielfazio/status/2134326302358290785)** · 🟢 自述完成 · *X · danielfazio* · [`SD-1260`](data/CASES-1251-1500.zh-CN.md#sd-1260)
 - **[▶ 读完旁边的文章，画出两行电脑操作流程](https://www.youtube.com/watch?v=1tGUSXRge2k&t=430s)** · 🟢 自述完成 · *YouTube · Melvynx* · [`SD-979`](data/CASES-0751-1000.zh-CN.md#sd-979)
 - **[▶ 把 Glaido 注册流程画成分支图，标出入口改进建议](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=241s)** · 🟢 自述完成 · *YouTube · Jack Roberts* · [`SD-960`](data/CASES-0751-1000.zh-CN.md#sd-960)
@@ -1679,16 +1683,17 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="music"></a>
 
-## 音乐与音频 · 27
+## 音乐与音频 · 29
 
-[▶ 看本类的 19 条原片](VIDEOS.zh-CN.md#watch-music) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=music) · [返回分类](#topics)
+[▶ 看本类的 21 条原片](VIDEOS.zh-CN.md#watch-music) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=music) · [返回分类](#topics)
 
 - **[▶ 和 Skydive 一起打碟](https://x.com/_julianschiavo/status/2132605618137727013)** · 🟢 自述完成<br>0:54 自动字幕提到给 B 盘准备下一首。1:00 右盘封面已换，速度是 125 BPM。1:10 两边都显示 130 BPM。从 1:10 到 1:18，右盘剩余时间停在 3:57.913，左盘继续倒计时。不能据此认定节拍已经对齐。<br>DJ decks · *X · \_julianschiavo* · [`SD-127`](data/CASES-0001-0250.zh-CN.md#sd-127)
 - **[▶ 把摇摆节奏唱给助手，让它编成 MIDI 鼓轨](https://www.youtube.com/watch?v=DwIkADNk6Uo&t=221s)** · 🟢 自述完成<br>Maines 说自己唱了一段带摇摆感的节奏，接着看 Skydive 在 REAPER 里编成鼓轨。作者把人声示范标在 3:41，MIDI 鼓轨标在 3:55。没有逐音核对两者是否一致。<br>REAPER + MIDI · *YouTube · Tim Maines* · [`SD-529`](data/CASES-0501-0750.zh-CN.md#sd-529)
 
 <details>
-<summary><strong>演奏与打碟 · 另 7 条</strong></summary>
+<summary><strong>演奏与打碟 · 另 8 条</strong></summary>
 
+- **[▶ 虚拟钢琴弹错了，边听边纠正](https://x.com/dansemperepico/status/2133247573913993325)** · 🟢 自述完成 · *X · dansemperepico* · [`SD-1285`](data/CASES-1251-1500.zh-CN.md#sd-1285)
 - **[▶ 人对着麦克风唱，助手在 FL Studio 录两遍](https://x.com/BusyWorksBeats/status/2133440201468821746)** · 🟢 自述完成 · *X · BusyWorksBeats* · [`SD-1237`](data/CASES-1001-1250.zh-CN.md#sd-1237)
 - **[▶ 发现钢琴在自动播放，当场喊停](https://www.youtube.com/watch?v=9kn3bckgESI&t=3158s)** · 🟡 部分完成 · *YouTube · Alex Volkov from ThursdAI* · [`SD-1166`](data/CASES-1001-1250.zh-CN.md#sd-1166)
 - **[▶ 在 Logic Pro 喊停后，约七秒才响起最后一个新音](https://www.youtube.com/watch?v=c1da7WRqCKU&t=82s)** · 🟢 自述完成 · *YouTube · Real IA* · [`SD-964`](data/CASES-0751-1000.zh-CN.md#sd-964)
@@ -1716,8 +1721,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>录音、播放与混音 · 另 8 条</strong></summary>
+<summary><strong>录音、播放与混音 · 另 9 条</strong></summary>
 
+- **[▶ 想复用上次的混音链，中途又纠正了插件名](https://x.com/BusyWorksBeats/status/2133394354186146150)** · 🟢 自述完成 · *X · BusyWorksBeats* · [`SD-1276`](data/CASES-1251-1500.zh-CN.md#sd-1276)
 - **[▶ 把合成器举到镜头前，让助手远程切音色](https://x.com/BusyWorksBeats/status/2133440201468821746)** · 🟢 自述完成 · *X · BusyWorksBeats* · [`SD-1238`](data/CASES-1001-1250.zh-CN.md#sd-1238)
 - **[▶ 录长号、改耳机路由，再试现场循环](https://www.youtube.com/watch?v=DwIkADNk6Uo&t=285s)** · 🟡 部分完成 · *YouTube · Tim Maines* · [`SD-530`](data/CASES-0501-0750.zh-CN.md#sd-530)
 - **[▶ 用语音逐个配置母带处理器](https://www.youtube.com/watch?v=QycO3W4Vlto&t=1253s)** · 🟢 自述完成 · *YouTube · Busy Works Beats* · [`SD-528`](data/CASES-0501-0750.zh-CN.md#sd-528)
@@ -1857,16 +1863,17 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="agents"></a>
 
-## 多助手协作 · 31
+## 多助手协作 · 32
 
-[▶ 看本类的 19 条原片](VIDEOS.zh-CN.md#watch-agents) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=agents) · [返回分类](#topics)
+[▶ 看本类的 20 条原片](VIDEOS.zh-CN.md#watch-agents) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=agents) · [返回分类](#topics)
 
 - **[▶ 用群聊给四个助手分工，做一条一分钟的短片](https://www.youtube.com/watch?v=LG134x00LiI)** · 🟢 自述完成<br>AgentMsgr 团队演示了如何让 Skydive 协调四个助手。Grok Bot 去 X 找开场白，两个 Muse 分头调研案例和发布视频，Duet 写脚本。作者在 0:38 标出排好的时间线，0:51 展示结果。<br>AgentMsgr + Grok Bot + Muse + Duet · *YouTube · AgentMsgr* · [`SD-477`](data/CASES-0251-0500.zh-CN.md#sd-477)
 - **[把不同研究材料分给六条会话，发现排版错了再重发](https://x.com/ansoku_labo/status/2132852951819681934)** · 🟢 自述完成<br>研究者说，助手按不同要求把材料分给五个 AI 的六条会话，其中 Claude 项目和普通会话各收一套。它发现材料显示异常，修好后重发，再把回复和附件陆续交给 ChatGPT 汇总。研究内容未公开，作者没有附视频。<br>ChatGPT + Claude + Other AI chats · *X · ansoku\_labo* · [`SD-759`](data/CASES-0751-1000.zh-CN.md#sd-759) · [作者复盘](https://x.com/ansoku_labo/status/2132978431889748005)
 
 <details>
-<summary><strong>交给另一位助手 · 另 23 条</strong></summary>
+<summary><strong>交给另一位助手 · 另 24 条</strong></summary>
 
+- **[▶ 在眼镜上从操作电脑切换到语音问答](https://x.com/TheCreatorAbove/status/2133646104268865712)** · 🟡 部分完成 · *X · TheCreatorAbove* · [`SD-1279`](data/CASES-1251-1500.zh-CN.md#sd-1279)
 - **[▶ 家人还在聊玩法，Codex 里已有需求](https://x.com/AarthiShankaran/status/2133230674102640651)** · 🟢 自述完成 · *X · AarthiShankaran* · [`SD-1157`](data/CASES-1001-1250.zh-CN.md#sd-1157)
 - **[▶ 把任务交给另一个助手，运行还得再催一次](https://www.youtube.com/watch?v=vSDk16iSMPc&t=118s)** · 🟡 部分完成 · *YouTube · Mule Ace Academy* · [`SD-1151`](data/CASES-1001-1250.zh-CN.md#sd-1151)
 - **[口头修正 Claude Code 的工作，等负责人点头再交给团队](https://www.linkedin.com/posts/asif2bd_chatgpt-openai-aiagents-activity-7538565896437587968-ztyD)** · 🟢 自述完成 · *LinkedIn · M Asif Rahman* · [`SD-1019`](data/CASES-1001-1250.zh-CN.md#sd-1019)
@@ -2058,17 +2065,18 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="devices"></a>
 
-## 跨设备与智能家居 · 35
+## 跨设备与智能家居 · 38
 
-[▶ 看本类的 18 条原片](VIDEOS.zh-CN.md#watch-devices) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=devices) · [返回分类](#topics)
+[▶ 看本类的 21 条原片](VIDEOS.zh-CN.md#watch-devices) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=devices) · [返回分类](#topics)
 
 - **[▶ 按住智能戒指说话，让 Mac 从 Spotify 切到 X](https://x.com/oasisdevices/status/2132872044274389009)** · 🟢 自述完成<br>OASIS 厂商把 OASIS 1 戒指接到 Skydive，采用按住说话的方式。0:14，Mac 显示 Spotify 的 Bob Dylan 页面。0:27，演示者把戒指举到嘴边，要求打开 X。0:35，屏幕已切换到 X 时间线。<br>OASIS 1 + Spotify + X · *X · oasisdevices* · [`SD-806`](data/CASES-0751-1000.zh-CN.md#sd-806)
 - **[让智能灯跟着实物变色，再用照片给电视点播](https://x.com/petec_19/status/2132854054636122260)** · 🟡 部分完成<br>Pete Carter 给助手看彩色物件，让智能灯匹配颜色，又拿 YouTube 创作者的照片让电视播放其视频。他说一开始很顺，约一小时后助手开始混淆指令，有些要求还不肯执行。<br>Smart lights + TV · *X · petec\_19* · [`SD-476`](data/CASES-0251-0500.zh-CN.md#sd-476)
 - **[▶ 隔着 iPhone 镜像，把五个通信应用归进同一文件夹](https://x.com/heystefan_/status/2132701670610215242)** · 🟢 自述完成<br>0:13 在镜像主屏长按 Viber，0:20 拖动 Slack。0:25 打开的文件夹里能看到 WhatsApp、Viber、Messenger、Slack 和信息共五个图标。<br>iPhone Mirroring · *X · heystefan\_* · [`SD-355`](data/CASES-0251-0500.zh-CN.md#sd-355)
 
 <details>
-<summary><strong>手机镜像 · 另 9 条</strong></summary>
+<summary><strong>手机镜像 · 另 10 条</strong></summary>
 
+- **[▶ 戴着眼镜在户外找 Mac 浏览器里的图](https://x.com/TheCreatorAbove/status/2133545701795848597)** · 🟡 部分完成 · *X · TheCreatorAbove* · [`SD-1278`](data/CASES-1251-1500.zh-CN.md#sd-1278)
 - **[▶ 在 iPhone Duo 上打开饮品页](https://x.com/eiioth/status/2133697860952862933)** · 🟡 部分完成 · *X · eiioth* · [`SD-1160`](data/CASES-1001-1250.zh-CN.md#sd-1160)
 - **[▶ 在桌面同时打开三块手机屏幕](https://x.com/joeblau/status/2133029213607493913)** · 🟡 部分完成 · *X · joeblau* · [`SD-1159`](data/CASES-1001-1250.zh-CN.md#sd-1159)
 - **[▶ 在一组手机上切换服装购物应用](https://x.com/nielsmdt99/status/2132671132281303453)** · 🟡 部分完成 · *X · nielsmdt99* · [`SD-794`](data/CASES-0751-1000.zh-CN.md#sd-794)
@@ -2082,8 +2090,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>远程桌面与遥控 · 另 13 条</strong></summary>
+<summary><strong>远程桌面与遥控 · 另 14 条</strong></summary>
 
+- **[▶ 从手机大小的登录画面切到远端游戏库](https://x.com/irushi/status/2132679083008155985)** · 🟡 部分完成 · *X · irushi* · [`SD-1280`](data/CASES-1251-1500.zh-CN.md#sd-1280)
 - **[▶ 出门散步时用手机遥控 Mac](https://x.com/samraaj/status/2133274246801707243)** · 🟢 自述完成 · *X · samraaj* · [`SD-1205`](data/CASES-1001-1250.zh-CN.md#sd-1205)
 - **[▶ 人在别处，用 iPhone 指挥 Mac 建手机支架模型](https://x.com/betomoedano/status/2132891557359440013)** · 🟢 自述完成 · *X · betomoedano* · [`SD-1095`](data/CASES-1001-1250.zh-CN.md#sd-1095)
 - **[▶ 通过 Discord 通话远程指挥 Figma 设计](https://x.com/jorgcimperman/status/2132812987589066817)** · 🟢 自述完成 · *X · jorgcimperman* · [`SD-1094`](data/CASES-1001-1250.zh-CN.md#sd-1094)
@@ -2101,8 +2110,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>外设与语音控制 · 另 9 条</strong></summary>
+<summary><strong>外设与语音控制 · 另 10 条</strong></summary>
 
+- **[▶ 隔空看数据，再用语音改演示稿的受众](https://x.com/did0br/status/2133708570550268264)** · 🟢 自述完成 · *X · did0br* · [`SD-1277`](data/CASES-1251-1500.zh-CN.md#sd-1277)
 - **[手里拿着手机，在头显上调出维修手册](https://www.phonerepairguru.com/news/chatgpt-skydive-vr)** · 🟡 部分完成 · *Phone Repair Guru · Phone Repair Guru* · [`SD-1239`](data/CASES-1001-1250.zh-CN.md#sd-1239)
 - **[▶ 戴上头显，给房间摆上圣诞树](https://x.com/rongxuanmu/status/2133637933861404699)** · 🟢 自述完成 · *X · rongxuanmu* · [`SD-1236`](data/CASES-1001-1250.zh-CN.md#sd-1236)
 - **[▶ 用眼神指向屏幕里的内容](https://x.com/maxjjiang/status/2133153008578122200)** · 🟡 部分完成 · *X · maxjjiang* · [`SD-1235`](data/CASES-1001-1250.zh-CN.md#sd-1235)
@@ -2324,17 +2334,18 @@ X · <code>1:00</code><br>仿真
 
 <a name="games"></a>
 
-## 动作与策略游戏 · 121
+## 动作与策略游戏 · 124
 
-[▶ 看本类的 76 条原片](VIDEOS.zh-CN.md#watch-games) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=games) · [返回分类](#topics)
+[▶ 看本类的 79 条原片](VIDEOS.zh-CN.md#watch-games) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=games) · [返回分类](#topics)
 
 - **[▶ 只剩两颗心，切水桶灭火](https://x.com/ValsAI/status/2132620448202637597)** · 🟢 自述完成<br>0:04 画面已起火，0:05 快捷栏切到水桶。还没到 0:06 水就铺开，火消失时只剩两颗心。0:09 血量开始恢复。这是片内时间，不能当作模型延迟。<br>Minecraft · *X · ValsAI* · [`SD-448`](data/CASES-0251-0500.zh-CN.md#sd-448)
 - **[星际争霸 II，简单和困难难度表现如何](https://x.com/petergyang/status/2132709803478905193)** · [▶ 视频](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · 🟡 部分完成<br>Peter Yang 的视频从 0:40 开始演示《星际争霸 II》。他在后续对局后发帖说，Skydive 能赢简单难度的电脑，打不过困难难度，弱点是单个单位的微操。<br>StarCraft II · *X · petergyang* · [`SD-074`](data/CASES-0001-0250.zh-CN.md#sd-074)
 - **[▶ 穿过移动的蓝点阵](https://x.com/sir_lemmings/status/2132713458151903379)** · 🔴 遇阻<br>要把红色方块送到另一端。约 1:06，失败次数已到五次。作者说这次一直没过第一关。<br>The World’s Hardest Game · *X · sir\_lemmings* · [`SD-129`](data/CASES-0001-0250.zh-CN.md#sd-129) · [新一轮使用暂停，7:08 已到第 6 关](https://x.com/sir_lemmings/status/2133235458645836033)
 
 <details>
-<summary><strong>策略与团队对局 · 另 29 条</strong></summary>
+<summary><strong>策略与团队对局 · 另 30 条</strong></summary>
 
+- **[▶ 一边探路找食物，一边补村民](https://x.com/kleffew94/status/2133678785706770609)** · 🟡 部分完成 · *X · kleffew94* · [`SD-1282`](data/CASES-1251-1500.zh-CN.md#sd-1282)
 - **[▶ 两人语音指挥，镜像手机上实时出牌](https://x.com/huddyliuuu/status/2133448695282532840)** · 🟢 自述完成 · *X · huddyliuuu* · [`SD-1233`](data/CASES-1001-1250.zh-CN.md#sd-1233)
 - **[▶ 从 973 到 1,005 杯，最后一局打进加时](https://x.com/nielsmdt99/status/2132686905636684181)** · 🟢 自述完成 · *X · nielsmdt99* · [`SD-1230`](data/CASES-1001-1250.zh-CN.md#sd-1230)
 - **[▶ 出牌前读卡牌说明，再打精英怪](https://x.com/caomaowang1/status/2134293073702314209)** · 🟢 自述完成 · *X · caomaowang1* · [`SD-1191`](data/CASES-1001-1250.zh-CN.md#sd-1191)
@@ -2368,8 +2379,9 @@ X · <code>1:00</code><br>仿真
 </details>
 
 <details>
-<summary><strong>探索与生存 · 另 35 条</strong></summary>
+<summary><strong>探索与生存 · 另 36 条</strong></summary>
 
+- **[▶ 进乌尔村找免费床位，玩家一路开麦带路](https://x.com/masafumi/status/2134162392959651946)** · 🟢 自述完成 · *X · masafumi* · [`SD-1281`](data/CASES-1251-1500.zh-CN.md#sd-1281)
 - **[▶ 从躲障碍切到文字终端，一局游戏两种节奏](https://x.com/banteg/status/2132602994558386243)** · 🟢 自述完成 · *X · banteg* · [`SD-1275`](data/CASES-1251-1500.zh-CN.md#sd-1275)
 - **[▶ 一人一端压下拉杆，再分头找保险丝](https://x.com/Xianbao_QIAN/status/2133350254737277430)** · 🟢 自述完成 · *X · Xianbao\_QIAN* · [`SD-1266`](data/CASES-1251-1500.zh-CN.md#sd-1266)
 - **[▶ 挖了 40 分钟，背包里终于有了钻石](https://x.com/hungtran/status/2132607789952561451)** · 🟢 自述完成 · *X · hungtran* · [`SD-1231`](data/CASES-1001-1250.zh-CN.md#sd-1231)
@@ -2409,8 +2421,9 @@ X · <code>1:00</code><br>仿真
 </details>
 
 <details>
-<summary><strong>时机与精细操控 · 另 54 条</strong></summary>
+<summary><strong>时机与精细操控 · 另 55 条</strong></summary>
 
+- **[▶ 练枪命中 75 次，靶子在动还是视角在变？](https://x.com/thexpin/status/2132720315579134371)** · 🟢 自述完成 · *X · thexpin* · [`SD-1283`](data/CASES-1251-1500.zh-CN.md#sd-1283)
 - **[▶ 让对方看准自己起跳的时机出拳](https://x.com/mihilopps/status/2132864954340716834)** · 🟢 自述完成 · *X · mihilopps* · [`SD-1267`](data/CASES-1251-1500.zh-CN.md#sd-1267)
 - **[操纵弹球清掉全部 40 块砖](https://github.com/game2player/game2player.github.io/blob/91818f98a89e1a22cfedd2939fbb6b34c497e94f/assets/skydives/data.js)** · 🟢 自述完成 · *GitHub · Game2Player* · [`SD-1264`](data/CASES-1251-1500.zh-CN.md#sd-1264)
 - **[让五个下落的蛋黄都落进移动的锅](https://github.com/game2player/game2player.github.io/blob/91818f98a89e1a22cfedd2939fbb6b34c497e94f/assets/skydives/data.js)** · 🟢 自述完成 · *GitHub · Game2Player* · [`SD-1263`](data/CASES-1251-1500.zh-CN.md#sd-1263)

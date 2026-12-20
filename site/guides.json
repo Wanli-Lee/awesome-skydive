@@ -814,5 +814,53 @@
       [834, "The input has switched to a text terminal.", "输入方式换成了终端命令。"],
       [904, "The end screen lists the devices and the total.", "结算页列出设备与总数。"]
     ]
+  },
+  "SD-1276": {
+    "title": ["Separate a recalled setting from a spoken correction", "把回忆旧设置和口头纠正分开"],
+    "steps": [
+      [1179, "He asks about an earlier chain and names one processor.", "要求复用旧链，自己也说出一个处理器。"],
+      [1232, "He revises the name to Fruity Limiter.", "制作人把名称纠正为 Fruity Limiter。"],
+      [1258, "He says the settings match the first video.", "他说认出了第一段录像的配置。"]
+    ]
+  },
+  "SD-1277": {
+    "title": ["Check which input is controlling the screen", "看清哪一种输入在控制屏幕"],
+    "steps": [
+      [10, "An open palm moves the pointer over a chart.", "张开的手掌让指针在图表上移动。"],
+      [15, "The creator demonstrates scrolling with a closed hand.", "作者示范握拳滚动。"],
+      [23, "The edit cuts to the new title slide.", "剪辑跳到新的标题页。"]
+    ]
+  },
+  "SD-1282": {
+    "title": ["Track the repeated production request", "追踪反复出现的生产要求"],
+    "steps": [
+      [83, "The player asks the scout to explore.", "玩家要求侦察兵探索地图。"],
+      [117, "He repeats the request for more villagers.", "又一次提醒要补村民。"],
+      [125, "The town center shows an active queue.", "城镇中心可见生产队列。"]
+    ]
+  },
+  "SD-1283": {
+    "title": ["Separate a view change from a moving target", "分开看视角转动和靶子移动"],
+    "steps": [
+      [43, "Compare the centers against the wall and the fixed reticle.", "同时看靶心、墙面和固定准星。"],
+      [91, "The timer reaches zero. The score reads 20,536.", "倒计时归零，分数显示 20,536。"],
+      [94, "Read the settled score and shot count on the results page.", "等结算数字稳定后读取分数、命中数和总发数。"]
+    ]
+  },
+  "SD-1284": {
+    "title": ["Compare the panels against the ongoing narration", "对着旁白检查漫画进度"],
+    "steps": [
+      [17, "A second panel introduces ducklings.", "第二格已经画出小鸭。"],
+      [52, "A fifth panel appears alongside the previous one.", "第四格旁已经出现第五格。"],
+      [66, "An on-screen table compares three words in the last panels with the narration.", "表格对照最后两格的三个词与旁白的时间差。"]
+    ]
+  },
+  "SD-1286": {
+    "title": ["Who was being addressed?", "这句话说给谁听？"],
+    "steps": [
+      [1535, "The host tells the audience why he started streaming.", "主播给观众解释开播的原因。"],
+      [1568, "He announces that he is bringing chat back.", "他自己先说要打开聊天。"],
+      [1571, "He describes an unintended interpretation of his earlier remark.", "他接着说，先前的话被误当作了指令。"]
+    ]
   }
 }

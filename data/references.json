@@ -1501,5 +1501,45 @@
     "cases": [
       "SD-1221"
     ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=QycO3W4Vlto&t=1253s",
+    "en": "Earlier mastering walkthrough by the producer",
+    "zh": "同一制作人更早的母带处理演示",
+    "cases": [
+      "SD-1276"
+    ]
+  },
+  {
+    "url": "https://x.com/TheCreatorAbove/status/2133545703888560557",
+    "en": "How the headset microphone reaches the Mac",
+    "zh": "作者解释眼镜麦克风如何接到 Mac",
+    "cases": [
+      "SD-1278"
+    ]
+  },
+  {
+    "url": "https://x.com/irushi/status/2132709433822134317",
+    "en": "The author reuses the Windows launch in a longer edit",
+    "zh": "同一作者在综合演示里再次展示 Windows 启动过程",
+    "cases": [
+      "SD-1280"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=AgwgjDmPB4c&t=773s",
+    "en": "The author’s longer edit, chapter on finding the inn",
+    "zh": "同一作者长版中找旅店的章节",
+    "cases": [
+      "SD-1281"
+    ]
+  },
+  {
+    "url": "https://chaen.ai/journal/2026-12-17-skydive-sushida-typing-test-281815/",
+    "en": "The author describes touching the mouse during the run",
+    "zh": "作者补充操作中碰到鼠标的情况",
+    "cases": [
+      "SD-1110"
+    ]
   }
 ]

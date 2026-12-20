@@ -207,8 +207,8 @@
           "id": "SD-1110",
           "basis": "account",
           "note": [
-            "A word scrolls away if typing is too slow. The creator reports both throughput and errors. The sped-up clip is unsuitable for measuring real-time reaction.",
-            "单词会随寿司移走，打慢就错过。作者同时报告了速度和错误数，不能拿加速影片测真实反应。"
+            "The creator noticed input drifting after touching the mouse and also reports network trouble. The accelerated recording cannot establish which issue caused mistakes or the real reaction time.",
+            "作者在操作中碰到鼠标后发现输入有些偏移，同时还遇到网络波动。录像经过加速，无法判断失误的原因或真实反应时间。"
           ]
         },
         {
@@ -467,6 +467,15 @@
             "正确输入会得到额外时间，适合比较加时和用时。余额变多不足以证明助手在学习，或能够无限玩下去。"
           ],
           "cue": 50
+        },
+        {
+          "id": "SD-1284",
+          "basis": "frames",
+          "note": [
+            "The author describes normal playback. The three offsets are estimates printed in the video for words in the comic. They do not time the drawing strokes. A familiar phrase could help complete a line.",
+            "作者说播放没有加速。时差来自片内对漫画文字的估计，不能当作落笔时间。仅凭最后一个词略早出现，排除不了根据熟悉的句子补全。"
+          ],
+          "cue": 17
         }
       ]
     },
@@ -922,6 +931,16 @@
             "恢复由桥接工具处理。原文把真机取消和另外 3,000 次模拟检查分开写。未给出下一项完成所需时间。"
           ],
           "comparison": true
+        },
+        {
+          "id": "SD-1286",
+          "basis": "account",
+          "note": [
+            "The false start is the host’s account. A chart stays visible through the samples at 25:26–26:05. The switch after his own request is ambiguous. There is no evidence of a second broadcast.",
+            "误触来自主播自述。25:26 到 26:05 抽看的画面仍是图表，之后切换控制台也可能是主播自己操作的。没有证据显示第二场直播已开启。"
+          ],
+          "comparison": true,
+          "cue": 1535
         }
       ]
     },
@@ -1523,6 +1542,55 @@
             "双方改变同一棋盘，但轮流落子。对手身份和输入设备未知。"
           ],
           "cue": 70,
+          "comparison": true
+        },
+        {
+          "id": "SD-1277",
+          "basis": "frames",
+          "note": [
+            "Staxel supplies the gesture pointer. Several cuts separate the hand actions from the voice request. There is no common clock for independent pointer events.",
+            "手势指针来自 Staxel。手势操作与口头请求之间有剪切，缺少同一时钟下两条独立的指针输入。"
+          ],
+          "cue": 10,
+          "comparison": true
+        },
+        {
+          "id": "SD-1278",
+          "basis": "frames",
+          "note": [
+            "The outdoor view changes as the desktop responds. Voice steering and head movement are visible in the same recording. There is no evidence that the wearer separately manipulates the document.",
+            "户外视野在变化，桌面也在响应语音。画面里看不到佩戴者通过另一套输入修改同一份文档。"
+          ],
+          "cue": 16,
+          "comparison": true
+        },
+        {
+          "id": "SD-1280",
+          "basis": "frames",
+          "note": [
+            "These are sequential interface changes. The link to each device comes from the author. The footage does not demonstrate independent inputs or a completed sign-in.",
+            "画面能看见先后切换，设备连接方式来自作者说明。看不到两路独立输入，也不能确认登录完成。"
+          ],
+          "cue": 1,
+          "comparison": true
+        },
+        {
+          "id": "SD-1281",
+          "basis": "frames",
+          "note": [
+            "The route and the bed are visible. The participant reports giving directions. There is no separate human movement trace or unattended search for the bed.",
+            "画面能对上路线和床位。玩家自述一直给方向提示，缺少人类独立控制移动的轨迹，也不能当作助手独自找到床。"
+          ],
+          "cue": 6,
+          "comparison": true
+        },
+        {
+          "id": "SD-1288",
+          "basis": "account",
+          "note": [
+            "Background processing overlaps with a preview task. The account gives no simultaneous manual editing events, final print or duration.",
+            "能核对作者描述的后台处理和预览任务有重叠。未提供人和助手同时编辑的事件记录、最终印刷结果或用时。"
+          ],
           "comparison": true
         }
       ]
@@ -2495,6 +2563,16 @@
             "指令在滚动列表里点名地球，后面的编辑器显示对应图案。厂商剪辑没有测响应耗时。"
           ],
           "cue": 9
+        },
+        {
+          "id": "SD-1279",
+          "basis": "frames",
+          "note": [
+            "The answer is visible. The clip does not establish which component produced it, whether the preceding coding request finished or how long a Skydive action took.",
+            "能核对回答出现在屏幕上。无法核实由哪个组件作答、此前的编程请求是否完成，或 Skydive 单独花了多少时间。"
+          ],
+          "cue": 28,
+          "comparison": true
         }
       ]
     },
@@ -2812,6 +2890,35 @@
           "note": [
             "Tandem saves the instruction, waits and sends it back after reopening Skydive. The author tested a one-minute timer. Thirty minutes is an available setting. Restoring a watched window was not tested.",
             "保存指令、等待和重新打开 Skydive 后回填都由外部的 Tandem 负责。实测为一分钟，三十分钟只在可选档位里。这轮也没有测试恢复所监看的窗口。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1276",
+          "basis": "frames",
+          "note": [
+            "The producer supplies names and directs the recall. The 22-minute clip shows no unattended trigger or independent check of all earlier parameter values. A previously open project could supply context.",
+            "制作人主动要求回忆并给了插件名。这段 22 分钟的录像没有无提醒触发，未逐项比对上次的参数，也无法排除工程文件本身保留了信息。"
+          ],
+          "cue": 1179,
+          "comparison": true
+        },
+        {
+          "id": "SD-1282",
+          "basis": "frames",
+          "note": [
+            "The player restates the production goal during the opening. Villagers and scouts can continue moving after a command. The short excerpt shows no response to a half-hour-old rule.",
+            "玩家在开局阶段就再次提醒要补村民。单位接到指令后能自行移动，短片里看不到半小时前的规则再次触发。"
+          ],
+          "cue": 83,
+          "comparison": true
+        },
+        {
+          "id": "SD-1287",
+          "basis": "account",
+          "note": [
+            "The request on day two is a fresh cue. The report gives no recurring condition and does not distinguish retained context from an existing project, a saved workflow or a new session.",
+            "次日又主动要求重做。原帖没有设置一条日后自动触发的条件，也无法区分项目状态、已保存流程、对话上下文或新会话的作用。"
           ],
           "comparison": true
         }
@@ -3283,6 +3390,26 @@
             "同一局里的任务形态发生变化。另发的终端短片按同一次演示处理。无法从录像复原按键与移动障碍的精确先后。"
           ],
           "cue": 676,
+          "comparison": true
+        },
+        {
+          "id": "SD-1283",
+          "basis": "frames",
+          "note": [
+            "In frames scaled to 640 × 360, all three centers rise by roughly 89–92 pixels together between 43.5 and 43.6 seconds. The scene shifts with them. The score establishes accuracy, with no independent moving-target or pointer trace.",
+            "把画面缩放到 640 × 360 后，43.5 到 43.6 秒三个靶心都上移了约 89 至 92 像素，背景也一起移动。分数能核对命中率，不能据此推出靶子独立运动或指针提前落位。"
+          ],
+          "cue": 43,
+          "comparison": true
+        },
+        {
+          "id": "SD-1285",
+          "basis": "frames",
+          "note": [
+            "The visible keyboard feedback and the player’s verdict do not give the target onset of each note. No input log settles whether a key was selected before the beat or whether the full performance was in time.",
+            "能对上琴键反馈与用户评价，缺少每个音符的目标时刻和实际按键时间，无法判断有没有提前选键或整首都踩准节拍。"
+          ],
+          "cue": 74,
           "comparison": true
         }
       ]
@@ -3786,6 +3913,13 @@
     }
   },
   "walkthroughs": [
+    {
+      "id": "SD-1284",
+      "lesson": [
+        "Record the narration, first ink and completed word separately. Replay a story with an unexpected last word and a pause to check premature completions.",
+        "把旁白、落笔和完整文字出现的时刻分别记录。再把结尾换成意料外的词，中间加入停顿，检查提前补错的情况。"
+      ]
+    },
     {
       "id": "SD-1266",
       "lesson": [

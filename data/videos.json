@@ -3210,6 +3210,7 @@
   "SD-1244": {
     "seconds": 9718,
     "chapters": {
+      "SD-1286": 1535,
       "SD-1244": 4395
     }
   },
@@ -3357,5 +3358,75 @@
       "SD-1275": 676
     },
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132601902311297024/img/8e1J7JsYj79E4Ywp.jpg"
+  },
+  "SD-1276": {
+    "seconds": 1333,
+    "chapters": {
+      "SD-1276": 1179
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2133390566431850496/img/oAG3iYIG0EmBy8Qu.jpg"
+  },
+  "SD-1277": {
+    "seconds": 30,
+    "chapters": {
+      "SD-1277": 10
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2133708483707228160/img/OpGlo6oUdnVwDV3n.jpg"
+  },
+  "SD-1278": {
+    "seconds": 53,
+    "chapters": {
+      "SD-1278": 16
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2133502929944358912/img/bV32RhhVAaRY0uCP.jpg"
+  },
+  "SD-1279": {
+    "seconds": 57,
+    "chapters": {
+      "SD-1279": 28
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2133646027676618752/img/0aT9-Nktfjxpxdz7.jpg"
+  },
+  "SD-1280": {
+    "seconds": 15,
+    "chapters": {
+      "SD-1280": 1
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132679013147811840/img/AJvgu-Aj4DiLiQLP.jpg"
+  },
+  "SD-1281": {
+    "seconds": 109,
+    "chapters": {
+      "SD-1281": 6
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2134161350842892288/img/c-4AXFxjHV51_PX-.jpg"
+  },
+  "SD-1282": {
+    "seconds": 144,
+    "chapters": {
+      "SD-1282": 83
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2133678168573612032/img/J_mMEVq4g5zjEgln.jpg"
+  },
+  "SD-1283": {
+    "seconds": 99,
+    "chapters": {
+      "SD-1283": 43
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132720284184809474/img/POWlz88Aq_ikY4yy.jpg"
+  },
+  "SD-1284": {
+    "seconds": 72,
+    "chapters": {
+      "SD-1284": 17
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2132918502675873792/img/qlpdrrYGSXNed6HV.jpg"
+  },
+  "SD-1285": {
+    "seconds": 116,
+    "chapters": {
+      "SD-1285": 74
+    },
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2133247323929272320/img/MByXxK5hiPgrsuht.jpg"
   }
 }
