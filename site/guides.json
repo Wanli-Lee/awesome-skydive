@@ -782,5 +782,37 @@
       [365, "Two cost boxes sit above one example.", "两个成本框下有一行示例。"],
       [410, "Two further ranges and a question have appeared.", "又添了两个区间和一个问题。"]
     ]
+  },
+  "SD-1266": {
+    "title": ["Watch for shared state before the replay", "先看两个角色怎样改变同一处机关"],
+    "steps": [
+      [7, "The human waits on the left of the bar and the assistant joins on the right.", "人类在左端等待，助手控制的角色随后挂上右端。"],
+      [14, "A voice caption asks for the fuse. Compare the indicator lights at 0:15 and 0:19.", "字幕要求装入保险丝。对比 0:15 和 0:19 的指示灯。"],
+      [43, "Cody falls. The player calls for a double jump. Cody reaches the top at 0:52.", "科迪落地，玩家提醒二段跳。0:52 科迪登顶。"]
+    ]
+  },
+  "SD-1267": {
+    "title": ["Compare two jumps before reading the score", "对照两次起跳和分数变化"],
+    "steps": [
+      [62, "The host asks for a response to their jump.", "玩家要求对方配合自己的跳跃出招。"],
+      [68, "The two fighters rise well apart.", "两人先在相隔较远时腾空。"],
+      [71, "The red fighter punches upward. Player two gains 300 points.", "红衣角色向上出拳，二号玩家加了 300 分。"]
+    ]
+  },
+  "SD-1270": {
+    "title": ["Read the counter and the remaining time", "同时读命中次数和倒计时"],
+    "steps": [
+      [1, "The first target is visible with a zero count.", "第一枚靶点已经可见，命中数为零。"],
+      [10, "The display shows ten hits.", "画面显示已命中十次。"],
+      [21, "Twenty hits are visible with time still on the clock.", "显示二十次命中，倒计时仍在继续。"]
+    ]
+  },
+  "SD-1275": {
+    "title": ["Compare the time pressure across stages", "看同一局里不同阶段的时间压力"],
+    "steps": [
+      [677, "The character faces ladders and moving hazards.", "角色面前有梯子和移动障碍。"],
+      [834, "The input has switched to a text terminal.", "输入方式换成了终端命令。"],
+      [904, "The end screen lists the devices and the total.", "结算页列出设备与总数。"]
+    ]
   }
 }

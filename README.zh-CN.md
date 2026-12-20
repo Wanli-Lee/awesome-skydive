@@ -4,9 +4,9 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 1265](#topics)** · **[视频 517](VIDEOS.zh-CN.md)** · **[文章 41](READING.zh-CN.md)** · [遇阻 63](#blocked) · [最新收录](data/CASES-1251-1500.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 1275](#topics)** · **[视频 524](VIDEOS.zh-CN.md)** · **[文章 41](READING.zh-CN.md)** · [遇阻 63](#blocked) · [最新收录](data/CASES-1251-1500.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
-**[公开 Demo · 1119](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 46](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 100](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
+**[公开 Demo · 1129](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 46](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 100](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
 
 公开 Demo 收录可照着尝试的操作，允许测试数据。业务实测要求本人经办、任务真实、结果明确。每项任务只计一次，证据不足的记录保留在待核区。
 
@@ -57,7 +57,7 @@ X · <code>0:37</code>
 
 数字为案例数，每条按主要目标归入一个场景。点标题看原帖，点编号看结果。
 
-**人机互动**<br>[实时响应 68](#live) · [听写与翻译 21](#voice) · [多任务与接管 48](#multitasking) · [指点与教学 39](#guidance) · [辅助功能 12](#accessibility)
+**人机互动**<br>[实时响应 68](#live) · [听写与翻译 21](#voice) · [多任务与接管 50](#multitasking) · [指点与教学 39](#guidance) · [辅助功能 12](#accessibility)
 
 **生活服务**<br>[差旅出行 26](#travel) · [购物与退换 23](#shopping) · [餐饮与食谱 13](#food) · [票务与客服 14](#services) · [家庭与照护 5](#care) · [政务与公共服务 6](#civic)
 
@@ -67,9 +67,9 @@ X · <code>0:37</code>
 
 **内容创作**<br>[绘图与设计 86](#design) · [照片处理 19](#photo) · [三维与动画 27](#modeling) · [视频制作 79](#media) · [音乐与音频 27](#music) · [直播与播客 18](#streaming)
 
-**技术与设备**<br>[软件开发 17](#development) · [测试与排错 24](#testing) · [多助手协作 31](#agents) · [工程设计与印前 22](#engineering) · [桌面与运维 67](#desktop) · [跨设备与智能家居 35](#devices) · [机器人与具身智能 52](#robotics)
+**技术与设备**<br>[软件开发 17](#development) · [测试与排错 26](#testing) · [多助手协作 31](#agents) · [工程设计与印前 22](#engineering) · [桌面与运维 67](#desktop) · [跨设备与智能家居 35](#devices) · [机器人与具身智能 52](#robotics)
 
-**游戏与运动**<br>[棋牌与解谜 46](#tabletop) · [动作与策略游戏 118](#games) · [运动与健身 9](#sports)
+**游戏与运动**<br>[棋牌与解谜 49](#tabletop) · [动作与策略游戏 121](#games) · [运动与健身 9](#sports)
 
 <a name="work"></a>
 
@@ -412,7 +412,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="multitasking"></a>
 
-## 多任务与接管 · 48
+## 多任务与接管 · 50
 
 [▶ 看本类的 26 条原片](VIDEOS.zh-CN.md#watch-multitasking) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=multitasking) · [返回分类](#topics)
 
@@ -447,8 +447,10 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>插话、暂停与接手 · 另 25 条</strong></summary>
+<summary><strong>插话、暂停与接手 · 另 27 条</strong></summary>
 
+- **[刚发任务就取消，再看下一单还能否接上](https://github.com/junhyeongkim2/skydive-tandem/blob/be001cec93ca6aea5f445ef32a912ca6f1b8029b/docs/results.md#when-things-break)** · 🟢 自述完成 · *GitHub · junhyeongkim2* · [`SD-1273`](data/CASES-1251-1500.zh-CN.md#sd-1273)
+- **[外部计时器重启，还能按原计划唤醒吗？](https://github.com/sayinkoAI/Tandem/blob/v0.1/docs/development.md#live-verification)** · 🟢 自述完成 · *GitHub · sayinkoAI* · [`SD-1272`](data/CASES-1251-1500.zh-CN.md#sd-1272)
 - **[▶ 打完一段卡牌游戏，回去改开场便签](https://x.com/gavinpurcell/status/2132678760218710195)** · 🟢 自述完成 · *X · gavinpurcell* · [`SD-1261`](data/CASES-1251-1500.zh-CN.md#sd-1261)
 - **[▶ 重连后说没跟上刚才的话，却能说出先前玩过什么](https://x.com/altryne/status/2132546746479702266)** · 🟡 部分完成 · *X · altryne* · [`SD-1253`](data/CASES-1251-1500.zh-CN.md#sd-1253)
 - **[改订阅到付款处暂停，口头同意后继续](https://note.com/porin140/n/nf36f16e51d93)** · 🟡 部分完成 · *note · ポリん* · [`SD-1180`](data/CASES-1001-1250.zh-CN.md#sd-1180)
@@ -1808,16 +1810,18 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="testing"></a>
 
-## 测试与排错 · 24
+## 测试与排错 · 26
 
-[▶ 看本类的 12 条原片](VIDEOS.zh-CN.md#watch-testing) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=testing) · [返回分类](#topics)
+[▶ 看本类的 13 条原片](VIDEOS.zh-CN.md#watch-testing) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=testing) · [返回分类](#topics)
 
 - **[▶ 41 个单测都过了，倒计时响了却找不到停止键](https://x.com/VaibhavSisinty/status/2132872081692098583)** · 🟢 自述完成<br>Claude Code 报告 41 个单测通过。Skydive 试了十秒倒计时，响铃后只见黑条，按 Esc 也没用。0:28 它把问题反馈给 Claude Code。0:39 复测时出现重复和停止按钮，0:40 弹窗消失。片子有加速，未核实铃声是否停止。<br>Claude Code + Clock Replica · *X · VaibhavSisinty* · [`SD-420`](data/CASES-0251-0500.zh-CN.md#sd-420)
 - **[▶ 切换设置分类，怎么还停在上一页的滚动位置？](https://x.com/shinshin86/status/2132667225958158672)** · 🟢 自述完成<br>0:53 四组界面建议分列在虚拟主播两边。1:50 浮层指出切换设置类别会保留旧的滚动位置，新页面标题可能已经滑到屏幕外。演示没有测试实际发送或对外连接。<br>AITuber OnAir + Chrome · *X · shinshin86* · [`SD-402`](data/CASES-0251-0500.zh-CN.md#sd-402)
 
 <details>
-<summary><strong>易用性与功能检查 · 另 14 条</strong></summary>
+<summary><strong>易用性与功能检查 · 另 16 条</strong></summary>
 
+- **[▶ 60 秒测试还没结束，先核对 20 次命中的读数](https://x.com/Vincent_AINotes/status/2133074954057068798)** · 🟢 自述完成 · *X · Vincent\_AINotes* · [`SD-1270`](data/CASES-1251-1500.zh-CN.md#sd-1270)
+- **[十次命中，为什么只有九段间隔？](https://github.com/voice-cursor/open-voice-cursor/blob/6f55d467a421d04ded34d3349d9009d9ce38d51b/docs/arena-race.json#L27-L43)** · 🟢 自述完成 · *GitHub · Voice Cursor team* · [`SD-1269`](data/CASES-1251-1500.zh-CN.md#sd-1269)
 - **[面板展开有动画，文字和语音两轮都多点一次](https://github.com/lexmount/ostone-site/blob/aee4cf88876e49da63218a9fc2736b69f8679ad8/results/spoken.json#L692-L741)** · 🟢 自述完成 · *GitHub · Lexmount* · [`SD-1262`](data/CASES-1251-1500.zh-CN.md#sd-1262)
 - **[在预发布页面逐项看改动，边看边口述返工意见](https://www.reddit.com/r/OpenAI/comments/1ym6vbf/i_was_skeptical_about_how_useful_skydive_would_be/)** · 🟢 自述完成 · *Reddit · TheBBBfromB* · [`SD-1030`](data/CASES-1001-1250.zh-CN.md#sd-1030)
 - **[▶ 先等口头确认，再运行 Salesforce 测试工单](https://www.linkedin.com/posts/krrish-joshi-b145b1197_salesforce-salesforceflow-openai-activity-7538808411371503616-wxT0)** · 🟢 自述完成 · *LinkedIn · Krrish Joshi* · [`SD-993`](data/CASES-0751-1000.zh-CN.md#sd-993)
@@ -2250,16 +2254,17 @@ X · <code>1:00</code><br>仿真
 
 <a name="tabletop"></a>
 
-## 棋牌与解谜 · 46
+## 棋牌与解谜 · 49
 
-[▶ 看本类的 33 条原片](VIDEOS.zh-CN.md#watch-tabletop) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=tabletop) · [返回分类](#topics)
+[▶ 看本类的 36 条原片](VIDEOS.zh-CN.md#watch-tabletop) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=tabletop) · [返回分类](#topics)
 
 - **[▶ 随画面逐步成形修正猜测](https://x.com/altryne/status/2132623125582164135)** · 🟢 自述完成<br>0:08 输入的是酒杯。两秒后，画面多了几笔，答案改成沙漏。0:12 游戏显示答对。<br>Drawize · *X · altryne* · [`SD-073`](data/CASES-0001-0250.zh-CN.md#sd-073)
 - **[▶ 最后一处藏在哪？人给提示才找齐](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248167)** · 第 2 段 · 🟡 部分完成<br>看原帖第二段。0:45 第五关找到 12 处，误点出现红叉。第六关 1:18 和 1:24 都是 14/15，1:28 达到 15/15。作者说切成全屏后仍给了最后一两处提示，无法逐项判断是谁找的。<br>Spot the Diff · Dream Style · *DC Inside · Beatz* · [`SD-455`](data/CASES-0251-0500.zh-CN.md#sd-455)
 
 <details>
-<summary><strong>棋类与卡牌 · 另 20 条</strong></summary>
+<summary><strong>棋类与卡牌 · 另 21 条</strong></summary>
 
+- **[▶ 在线井字棋，先看空盘再数到胜局](https://x.com/yousefrol/status/2132909858995237058)** · 🟢 自述完成 · *X · yousefrol* · [`SD-1274`](data/CASES-1251-1500.zh-CN.md#sd-1274)
 - **[▶ 一分钟超快棋，谁的时钟在走？](https://x.com/junkim_100/status/2134484545705795698)** · 🟢 自述完成 · *X · junkim\_100* · [`SD-1258`](data/CASES-1251-1500.zh-CN.md#sd-1258)
 - **[炉石竞技场打到一半，追加实时胜率](https://blog.naver.com/fje0978bb/224523386903)** · 🟢 自述完成 · *Naver Blog · 정오* · [`SD-1186`](data/CASES-1001-1250.zh-CN.md#sd-1186)
 - **[▶ 一分钟快棋，白方超时，黑方还剩 27 秒](https://x.com/altryne/status/2132546746479702266)** · 🔴 遇阻 · *X · altryne* · [`SD-1118`](data/CASES-1001-1250.zh-CN.md#sd-1118)
@@ -2284,8 +2289,10 @@ X · <code>1:00</code><br>仿真
 </details>
 
 <details>
-<summary><strong>解谜与看图 · 另 24 条</strong></summary>
+<summary><strong>解谜与看图 · 另 26 条</strong></summary>
 
+- **[▶ 从同一个开局分别合出 256](https://x.com/andrewchli/status/2133596835805864275)** · 🟢 自述完成 · *X · andrewchli* · [`SD-1271`](data/CASES-1251-1500.zh-CN.md#sd-1271)
+- **[▶ 结算页已是第一，排行榜还显示第四](https://x.com/Av1dlive/status/2133318962842829116)** · 🟢 自述完成 · *X · Av1dlive* · [`SD-1268`](data/CASES-1251-1500.zh-CN.md#sd-1268)
 - **[▶ 限时画花，下一题又变成画护照](https://x.com/altryne/status/2132546746479702266)** · 🟡 部分完成 · *X · altryne* · [`SD-1117`](data/CASES-1001-1250.zh-CN.md#sd-1117)
 - **[▶ 两局 2048，比谁先合出 64](https://x.com/Denker_AI/status/2133216848384495937)** · 🟢 自述完成 · *X · Denker\_AI* · [`SD-1113`](data/CASES-1001-1250.zh-CN.md#sd-1113)
 - **[▶ 一边把日语译成英文字幕，一边从听口令改为自己玩 2048](https://x.com/marulimoai/status/2133150078185705534)** · 🟢 自述完成 · *X · marulimoai* · [`SD-1089`](data/CASES-1001-1250.zh-CN.md#sd-1089)
@@ -2317,9 +2324,9 @@ X · <code>1:00</code><br>仿真
 
 <a name="games"></a>
 
-## 动作与策略游戏 · 118
+## 动作与策略游戏 · 121
 
-[▶ 看本类的 73 条原片](VIDEOS.zh-CN.md#watch-games) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=games) · [返回分类](#topics)
+[▶ 看本类的 76 条原片](VIDEOS.zh-CN.md#watch-games) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=games) · [返回分类](#topics)
 
 - **[▶ 只剩两颗心，切水桶灭火](https://x.com/ValsAI/status/2132620448202637597)** · 🟢 自述完成<br>0:04 画面已起火，0:05 快捷栏切到水桶。还没到 0:06 水就铺开，火消失时只剩两颗心。0:09 血量开始恢复。这是片内时间，不能当作模型延迟。<br>Minecraft · *X · ValsAI* · [`SD-448`](data/CASES-0251-0500.zh-CN.md#sd-448)
 - **[星际争霸 II，简单和困难难度表现如何](https://x.com/petergyang/status/2132709803478905193)** · [▶ 视频](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · 🟡 部分完成<br>Peter Yang 的视频从 0:40 开始演示《星际争霸 II》。他在后续对局后发帖说，Skydive 能赢简单难度的电脑，打不过困难难度，弱点是单个单位的微操。<br>StarCraft II · *X · petergyang* · [`SD-074`](data/CASES-0001-0250.zh-CN.md#sd-074)
@@ -2361,8 +2368,10 @@ X · <code>1:00</code><br>仿真
 </details>
 
 <details>
-<summary><strong>探索与生存 · 另 33 条</strong></summary>
+<summary><strong>探索与生存 · 另 35 条</strong></summary>
 
+- **[▶ 从躲障碍切到文字终端，一局游戏两种节奏](https://x.com/banteg/status/2132602994558386243)** · 🟢 自述完成 · *X · banteg* · [`SD-1275`](data/CASES-1251-1500.zh-CN.md#sd-1275)
+- **[▶ 一人一端压下拉杆，再分头找保险丝](https://x.com/Xianbao_QIAN/status/2133350254737277430)** · 🟢 自述完成 · *X · Xianbao\_QIAN* · [`SD-1266`](data/CASES-1251-1500.zh-CN.md#sd-1266)
 - **[▶ 挖了 40 分钟，背包里终于有了钻石](https://x.com/hungtran/status/2132607789952561451)** · 🟢 自述完成 · *X · hungtran* · [`SD-1231`](data/CASES-1001-1250.zh-CN.md#sd-1231)
 - **[每次捡到钥匙，提醒能开哪扇门](https://x.com/kappysaiko/status/2134088073277534383)** · 🟢 自述完成 · *X · kappysaiko* · [`SD-1220`](data/CASES-1001-1250.zh-CN.md#sd-1220)
 - **[▶ 广告点偏，角色又走进死路](https://www.youtube.com/watch?v=6_TItMnmCGs&t=241s)** · 🔴 遇阻 · *YouTube · 馬遊記不是麻油雞* · [`SD-1209`](data/CASES-1001-1250.zh-CN.md#sd-1209)
@@ -2400,8 +2409,9 @@ X · <code>1:00</code><br>仿真
 </details>
 
 <details>
-<summary><strong>时机与精细操控 · 另 53 条</strong></summary>
+<summary><strong>时机与精细操控 · 另 54 条</strong></summary>
 
+- **[▶ 让对方看准自己起跳的时机出拳](https://x.com/mihilopps/status/2132864954340716834)** · 🟢 自述完成 · *X · mihilopps* · [`SD-1267`](data/CASES-1251-1500.zh-CN.md#sd-1267)
 - **[操纵弹球清掉全部 40 块砖](https://github.com/game2player/game2player.github.io/blob/91818f98a89e1a22cfedd2939fbb6b34c497e94f/assets/skydives/data.js)** · 🟢 自述完成 · *GitHub · Game2Player* · [`SD-1264`](data/CASES-1251-1500.zh-CN.md#sd-1264)
 - **[让五个下落的蛋黄都落进移动的锅](https://github.com/game2player/game2player.github.io/blob/91818f98a89e1a22cfedd2939fbb6b34c497e94f/assets/skydives/data.js)** · 🟢 自述完成 · *GitHub · Game2Player* · [`SD-1263`](data/CASES-1251-1500.zh-CN.md#sd-1263)
 - **[点击仍有停顿，钢琴块拿到三星](https://www.jiguo.com/article/article/121284.html)** · 🟢 自述完成 · *Jiguo · 极果* · [`SD-1249`](data/CASES-1001-1250.zh-CN.md#sd-1249)

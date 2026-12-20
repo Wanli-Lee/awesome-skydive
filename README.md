@@ -4,9 +4,9 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[1265 cases](#topics)** · **[517 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [63 failures](#blocked) · [Latest](data/CASES-1251-1500.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[1275 cases](#topics)** · **[524 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [63 failures](#blocked) · [Latest](data/CASES-1251-1500.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
-**[Public demos · 1119](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 46](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 100](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
+**[Public demos · 1129](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 46](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 100](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
 
 Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
 
@@ -57,7 +57,7 @@ X · <code>0:37</code>
 
 Counts show cases by main goal. Open a title for the source or a case ID for the outcome.
 
-**Interaction**<br>[Live reactions 68](#live) · [Dictation and translation 21](#voice) · [Task switching 48](#multitasking) · [On-screen help 39](#guidance) · [Accessibility 12](#accessibility)
+**Interaction**<br>[Live reactions 68](#live) · [Dictation and translation 21](#voice) · [Task switching 50](#multitasking) · [On-screen help 39](#guidance) · [Accessibility 12](#accessibility)
 
 **Daily life**<br>[Travel 26](#travel) · [Shopping 23](#shopping) · [Food and dining 13](#food) · [Tickets and support 14](#services) · [Family and care 5](#care) · [Public services 6](#civic)
 
@@ -67,9 +67,9 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Creative work**<br>[Drawing and design 86](#design) · [Photo editing 19](#photo) · [3D and animation 27](#modeling) · [Video production 79](#media) · [Music and audio 27](#music) · [Streaming and podcasts 18](#streaming)
 
-**Tech**<br>[Development 17](#development) · [Testing and debugging 24](#testing) · [AI collaboration 31](#agents) · [Engineering and print 22](#engineering) · [Desktop and IT 67](#desktop) · [Connected devices 35](#devices) · [Robotics & Embodied AI 52](#robotics)
+**Tech**<br>[Development 17](#development) · [Testing and debugging 26](#testing) · [AI collaboration 31](#agents) · [Engineering and print 22](#engineering) · [Desktop and IT 67](#desktop) · [Connected devices 35](#devices) · [Robotics & Embodied AI 52](#robotics)
 
-**Games and sport**<br>[Boards and puzzles 46](#tabletop) · [Action and strategy 118](#games) · [Sports and fitness 9](#sports)
+**Games and sport**<br>[Boards and puzzles 49](#tabletop) · [Action and strategy 121](#games) · [Sports and fitness 9](#sports)
 
 <a name="work"></a>
 
@@ -412,7 +412,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="multitasking"></a>
 
-## Task switching · 48
+## Task switching · 50
 
 [▶ Watch 26 videos](VIDEOS.md#watch-multitasking) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=multitasking) · [All categories](#topics)
 
@@ -447,8 +447,10 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Interruption and handoff · 25 more</strong></summary>
+<summary><strong>Interruption and handoff · 27 more</strong></summary>
 
+- **[Cancel near the send and check the very next job](https://github.com/junhyeongkim2/skydive-tandem/blob/be001cec93ca6aea5f445ef32a912ca6f1b8029b/docs/results.md#when-things-break)** · 🟢 Reported done · *GitHub · junhyeongkim2* · [`SD-1273`](data/CASES-1251-1500.md#sd-1273)
+- **[Restart an external timer before it wakes Skydive](https://github.com/sayinkoAI/Tandem/blob/v0.1/docs/development.md#live-verification)** · 🟢 Reported done · *GitHub · sayinkoAI* · [`SD-1272`](data/CASES-1251-1500.md#sd-1272)
 - **[▶ Return to the opening note after playing a card game](https://x.com/gavinpurcell/status/2132678760218710195)** · 🟢 Reported done · *X · gavinpurcell* · [`SD-1261`](data/CASES-1251-1500.md#sd-1261)
 - **[▶ Lose the thread after a reconnect but name earlier games](https://x.com/altryne/status/2132546746479702266)** · 🟡 Partial · *X · altryne* · [`SD-1253`](data/CASES-1251-1500.md#sd-1253)
 - **[Resume a subscription change after spoken approval](https://note.com/porin140/n/nf36f16e51d93)** · 🟡 Partial · *note · ポリん* · [`SD-1180`](data/CASES-1001-1250.md#sd-1180)
@@ -1808,16 +1810,18 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="testing"></a>
 
-## Testing and debugging · 24
+## Testing and debugging · 26
 
-[▶ Watch 12 videos](VIDEOS.md#watch-testing) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=testing) · [All categories](#topics)
+[▶ Watch 13 videos](VIDEOS.md#watch-testing) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=testing) · [All categories](#topics)
 
 - **[▶ All 41 unit tests passed. Where is the Stop button?](https://x.com/VaibhavSisinty/status/2132872081692098583)** · 🟢 Reported done<br>Claude Code reports 41 passing tests. When a ten-second timer rings, Skydive sees a dark strip and reports that Esc does nothing. At 0:28 it asks for a fix. Repeat and Stop appear at 0:39. At 0:40 the dialog is gone. The sped-up clip does not verify that the sound stopped.<br>Claude Code + Clock Replica · *X · VaibhavSisinty* · [`SD-420`](data/CASES-0251-0500.md#sd-420)
 - **[▶ Notice the old scroll position after switching settings](https://x.com/shinshin86/status/2132667225958158672)** · 🟢 Reported done<br>At 0:53 four groups of UI notes flank the virtual presenter. At 1:50 an overlay flags that changing categories can leave the new page scrolled past its heading. The walkthrough does not test sending messages or connecting to a live service.<br>AITuber OnAir + Chrome · *X · shinshin86* · [`SD-402`](data/CASES-0251-0500.md#sd-402)
 
 <details>
-<summary><strong>Usability and app checks · 14 more</strong></summary>
+<summary><strong>Usability and app checks · 16 more</strong></summary>
 
+- **[▶ Read the hit counter before the 60-second test ends](https://x.com/Vincent_AINotes/status/2133074954057068798)** · 🟢 Reported done · *X · Vincent\_AINotes* · [`SD-1270`](data/CASES-1251-1500.md#sd-1270)
+- **[Time the nine intervals between ten hits](https://github.com/voice-cursor/open-voice-cursor/blob/6f55d467a421d04ded34d3349d9009d9ce38d51b/docs/arena-race.json#L27-L43)** · 🟢 Reported done · *GitHub · Voice Cursor team* · [`SD-1269`](data/CASES-1251-1500.md#sd-1269)
 - **[One extra click when the panel opens with an animation](https://github.com/lexmount/ostone-site/blob/aee4cf88876e49da63218a9fc2736b69f8679ad8/results/spoken.json#L692-L741)** · 🟢 Reported done · *GitHub · Lexmount* · [`SD-1262`](data/CASES-1251-1500.md#sd-1262)
 - **[Review a staging build with an on-screen checklist, then dictate revisions](https://www.reddit.com/r/OpenAI/comments/1ym6vbf/i_was_skeptical_about_how_useful_skydive_would_be/)** · 🟢 Reported done · *Reddit · TheBBBfromB* · [`SD-1030`](data/CASES-1001-1250.md#sd-1030)
 - **[▶ Pause a Salesforce flow and run a test case on approval](https://www.linkedin.com/posts/krrish-joshi-b145b1197_salesforce-salesforceflow-openai-activity-7538808411371503616-wxT0)** · 🟢 Reported done · *LinkedIn · Krrish Joshi* · [`SD-993`](data/CASES-0751-1000.md#sd-993)
@@ -2250,16 +2254,17 @@ X · <code>1:00</code><br>Simulation
 
 <a name="tabletop"></a>
 
-## Boards and puzzles · 46
+## Boards and puzzles · 49
 
-[▶ Watch 33 videos](VIDEOS.md#watch-tabletop) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=tabletop) · [All categories](#topics)
+[▶ Watch 36 videos](VIDEOS.md#watch-tabletop) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=tabletop) · [All categories](#topics)
 
 - **[▶ Guess as a sketch develops](https://x.com/altryne/status/2132623125582164135)** · 🟢 Reported done<br>At 0:08 the typed guess is a wine glass. Two seconds later the extra strokes suggest an hourglass, and the guess changes. By 0:12 the game accepts it.<br>Drawize · *X · altryne* · [`SD-073`](data/CASES-0001-0250.md#sd-073)
 - **[▶ Find the last difference with help from the player](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248167)** · Clip 2 · 🟡 Partial<br>In the second recording, Level 5 shows 12 of 13 and a red cross at 0:45. Level 6 stays at 14 of 15 from 1:18 to 1:24 and reaches 15 at 1:28. The author says they switched to full screen and gave hints for the last few differences. The footage does not establish who found each one.<br>Spot the Diff · Dream Style · *DC Inside · Beatz* · [`SD-455`](data/CASES-0251-0500.md#sd-455)
 
 <details>
-<summary><strong>Board games and cards · 20 more</strong></summary>
+<summary><strong>Board games and cards · 21 more</strong></summary>
 
+- **[▶ Count the moves in an online tic-tac-toe win](https://x.com/yousefrol/status/2132909858995237058)** · 🟢 Reported done · *X · yousefrol* · [`SD-1274`](data/CASES-1251-1500.md#sd-1274)
 - **[▶ Watch which clock runs in one-minute chess](https://x.com/junkim_100/status/2134484545705795698)** · 🟢 Reported done · *X · junkim\_100* · [`SD-1258`](data/CASES-1251-1500.md#sd-1258)
 - **[Add live win estimates during an Arena run](https://blog.naver.com/fje0978bb/224523386903)** · 🟢 Reported done · *Naver Blog · 정오* · [`SD-1186`](data/CASES-1001-1250.md#sd-1186)
 - **[▶ Watch the clock expire in a one-minute game](https://x.com/altryne/status/2132546746479702266)** · 🔴 Blocked · *X · altryne* · [`SD-1118`](data/CASES-1001-1250.md#sd-1118)
@@ -2284,8 +2289,10 @@ X · <code>1:00</code><br>Simulation
 </details>
 
 <details>
-<summary><strong>Puzzles and visual clues · 24 more</strong></summary>
+<summary><strong>Puzzles and visual clues · 26 more</strong></summary>
 
+- **[▶ Reach 256 from the same opening board](https://x.com/andrewchli/status/2133596835805864275)** · 🟢 Reported done · *X · andrewchli* · [`SD-1271`](data/CASES-1251-1500.md#sd-1271)
+- **[▶ The new score appears before the leaderboard catches up](https://x.com/Av1dlive/status/2133318962842829116)** · 🟢 Reported done · *X · Av1dlive* · [`SD-1268`](data/CASES-1251-1500.md#sd-1268)
 - **[▶ Switch from a flower to a passport before the drawing timer ends](https://x.com/altryne/status/2132546746479702266)** · 🟡 Partial · *X · altryne* · [`SD-1117`](data/CASES-1001-1250.md#sd-1117)
 - **[▶ Race to a 64 tile on two 2048 boards](https://x.com/Denker_AI/status/2133216848384495937)** · 🟢 Reported done · *X · Denker\_AI* · [`SD-1113`](data/CASES-1001-1250.md#sd-1113)
 - **[▶ Give directions in Japanese, then let 2048 run under English captions](https://x.com/marulimoai/status/2133150078185705534)** · 🟢 Reported done · *X · marulimoai* · [`SD-1089`](data/CASES-1001-1250.md#sd-1089)
@@ -2317,9 +2324,9 @@ X · <code>1:00</code><br>Simulation
 
 <a name="games"></a>
 
-## Action and strategy · 118
+## Action and strategy · 121
 
-[▶ Watch 73 videos](VIDEOS.md#watch-games) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=games) · [All categories](#topics)
+[▶ Watch 76 videos](VIDEOS.md#watch-games) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=games) · [All categories](#topics)
 
 - **[▶ Put out a lava fire with two hearts left](https://x.com/ValsAI/status/2132620448202637597)** · 🟢 Reported done<br>The screen is on fire by 0:04. At 0:05 the selected slot switches to a water bucket. Before 0:06 water spreads and the flames disappear with two hearts left. Health begins recovering by 0:09. These are timestamps in a clip, not a response-time measurement.<br>Minecraft · *X · ValsAI* · [`SD-448`](data/CASES-0251-0500.md#sd-448)
 - **[Play StarCraft II against the computer](https://x.com/petergyang/status/2132709803478905193)** · [▶ Watch](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · 🟡 Partial<br>Peter Yang’s StarCraft II chapter starts at 0:40. He reports beating Easy opponents and losing on Hard, where controlling individual units was a struggle. His comparison comes from follow-up matches.<br>StarCraft II · *X · petergyang* · [`SD-074`](data/CASES-0001-0250.md#sd-074)
@@ -2361,8 +2368,10 @@ X · <code>1:00</code><br>Simulation
 </details>
 
 <details>
-<summary><strong>Exploration and survival · 33 more</strong></summary>
+<summary><strong>Exploration and survival · 35 more</strong></summary>
 
+- **[▶ Switch from dodging obstacles to a text terminal](https://x.com/banteg/status/2132602994558386243)** · 🟢 Reported done · *X · banteg* · [`SD-1275`](data/CASES-1251-1500.md#sd-1275)
+- **[▶ Two players pull one lever, then split up for a fuse](https://x.com/Xianbao_QIAN/status/2133350254737277430)** · 🟢 Reported done · *X · Xianbao\_QIAN* · [`SD-1266`](data/CASES-1251-1500.md#sd-1266)
 - **[▶ A diamond in the inventory after 40 minutes](https://x.com/hungtran/status/2132607789952561451)** · 🟢 Reported done · *X · hungtran* · [`SD-1231`](data/CASES-1001-1250.md#sd-1231)
 - **[Identify each key as it enters the inventory](https://x.com/kappysaiko/status/2134088073277534383)** · 🟢 Reported done · *X · kappysaiko* · [`SD-1220`](data/CASES-1001-1250.md#sd-1220)
 - **[▶ Miss an ad and walk into a dead end](https://www.youtube.com/watch?v=6_TItMnmCGs&t=241s)** · 🔴 Blocked · *YouTube · 馬遊記不是麻油雞* · [`SD-1209`](data/CASES-1001-1250.md#sd-1209)
@@ -2400,8 +2409,9 @@ X · <code>1:00</code><br>Simulation
 </details>
 
 <details>
-<summary><strong>Timing and precision · 53 more</strong></summary>
+<summary><strong>Timing and precision · 54 more</strong></summary>
 
+- **[▶ Ask for a counter timed to the player’s jump](https://x.com/mihilopps/status/2132864954340716834)** · 🟢 Reported done · *X · mihilopps* · [`SD-1267`](data/CASES-1251-1500.md#sd-1267)
 - **[Steer the bouncing ball until all 40 bricks break](https://github.com/game2player/game2player.github.io/blob/91818f98a89e1a22cfedd2939fbb6b34c497e94f/assets/skydives/data.js)** · 🟢 Reported done · *GitHub · Game2Player* · [`SD-1264`](data/CASES-1251-1500.md#sd-1264)
 - **[Time five falling yolks into a moving pan](https://github.com/game2player/game2player.github.io/blob/91818f98a89e1a22cfedd2939fbb6b34c497e94f/assets/skydives/data.js)** · 🟢 Reported done · *GitHub · Game2Player* · [`SD-1263`](data/CASES-1251-1500.md#sd-1263)
 - **[Three stars with pauses between taps](https://www.jiguo.com/article/article/121284.html)** · 🟢 Reported done · *Jiguo · 极果* · [`SD-1249`](data/CASES-1001-1250.md#sd-1249)

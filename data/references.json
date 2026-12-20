@@ -1445,5 +1445,61 @@
       "SD-1263",
       "SD-1264"
     ]
+  },
+  {
+    "url": "https://github.com/voice-cursor/open-voice-cursor/blob/6f55d467a421d04ded34d3349d9009d9ce38d51b/docs/arena.md#skydive-reference-run",
+    "en": "Trial conditions and timer definition",
+    "zh": "实测条件和计时口径",
+    "cases": [
+      "SD-1269"
+    ]
+  },
+  {
+    "url": "https://github.com/voice-cursor/open-voice-cursor/blob/6f55d467a421d04ded34d3349d9009d9ce38d51b/docs/arena.md#2048-next-to-skydive",
+    "en": "Team’s timing and network caveats",
+    "zh": "团队说明的计时和网络条件",
+    "cases": [
+      "SD-1271"
+    ]
+  },
+  {
+    "url": "https://github.com/sayinkoAI/Tandem/blob/v0.1/docs/how-it-works.md",
+    "en": "Which application waits and sends the message",
+    "zh": "等待和回填消息的具体分工",
+    "cases": [
+      "SD-1272"
+    ]
+  },
+  {
+    "url": "https://github.com/junhyeongkim2/skydive-tandem",
+    "en": "Project and handoff overview",
+    "zh": "项目和任务交接方式",
+    "cases": [
+      "SD-1273"
+    ]
+  },
+  {
+    "url": "https://x.com/yousefrol/status/2132919619115516042",
+    "en": "The author identifies the game as XO",
+    "zh": "作者在回复中确认是井字棋",
+    "cases": [
+      "SD-1274"
+    ]
+  },
+  {
+    "url": "https://x.com/banteg/status/2132603222481309978",
+    "en": "Terminal excerpt shared by the game’s creator",
+    "zh": "游戏作者单发的终端片段",
+    "cases": [
+      "SD-1275"
+    ]
+  },
+  {
+    "url": "https://x.com/VIDEdegi/status/2134304975052550388",
+    "en": "The author reports another interval and clarifies the hidden timer",
+    "zh": "作者补充另一次间隔测试和计时显示设置",
+    "cases": [
+      "SD-1221"
+    ]
   }
 ]

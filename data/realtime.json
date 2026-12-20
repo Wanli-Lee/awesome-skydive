@@ -903,6 +903,25 @@
             "The author describes a nonverbal cue after the rule was set. Response time and false triggers were not tested.",
             "作者先约定规则，再发出非语言信号。未测反应时间或误触发。"
           ]
+        },
+        {
+          "id": "SD-1268",
+          "basis": "frames",
+          "note": [
+            "The display changes twice after the game. The recording does not show whether the assistant read either rank. A timed recheck could distinguish a stale row from a failed save.",
+            "结束后画面又更新了两次。录像没有显示助手读到了哪个名次。复测时可以考察能否通过稍后复查，区分旧数据和保存失败。"
+          ],
+          "cue": 12,
+          "comparison": true
+        },
+        {
+          "id": "SD-1273",
+          "basis": "account",
+          "note": [
+            "The bridge performs the recovery. The report distinguishes real cancellation tests from 3,000 simulated checks. No completion time for the next task is given.",
+            "恢复由桥接工具处理。原文把真机取消和另外 3,000 次模拟检查分开写。未给出下一项完成所需时间。"
+          ],
+          "comparison": true
         }
       ]
     },
@@ -920,10 +939,19 @@
         "共同编辑时分别录下双方输入，标出开始、让出控制、恢复三个时点。后台任务仍在跑，不能单独证明双方都在操作。"
       ],
       "finding": [
-        "In Bomb Party the host and the player named Skydive move on different rows for 12 consecutive frames. One view shows shared play. We still lack synchronized inputs from both players or two independent edits in a shared document.",
-        "《Bomb Party》里，房主和名为 Skydive 的玩家在不同行连续 12 帧同时移动。单端录像能看到同局互动。双方的同步输入记录和在同一文档里独立并行编辑的证据仍然缺失。"
+        "In It Takes Two the two labeled players hang on the same lever. In Bomb Party the two characters move on separate rows for 12 frames. The recordings show overlapping game states. Neither includes synchronized hardware events.",
+        "《双人成行》里，标明分工的两名玩家同时挂住一根拉杆。《Bomb Party》里，两名角色在不同行连续 12 帧一起移动。能核对游戏状态的重叠，两段都没有同步的设备输入记录。"
       ],
       "entries": [
+        {
+          "id": "SD-1266",
+          "basis": "frames",
+          "note": [
+            "At 0:07 May is attached to the left end and Cody is below the other end. At 0:08.7 both are attached. The split at 0:54 instead compares two attempts by Cody. The labels establish roles in the edit. The controllers and their timestamps are absent.",
+            "0:07 小梅已经挂住左端，科迪还在右端下方。0:08.7 两人都挂在杆上。0:54 起的分屏是科迪两次尝试的回放。角色归属取自视频标注，未展示两套设备和按键时刻。"
+          ],
+          "cue": 7
+        },
         {
           "id": "SD-1216",
           "basis": "frames",
@@ -1466,6 +1494,36 @@
           ],
           "cue": 203,
           "comparison": true
+        },
+        {
+          "id": "SD-1267",
+          "basis": "frames",
+          "note": [
+            "The host says they are playing with ChatGPT. The jump request suggests who is controlling each side. Unlike the split-screen co-op clip, the game labels only player numbers. It provides no separate input traces.",
+            "作者说自己和 ChatGPT 对打。可以从呼叫跳跃和出拳的关系推测分工，但画面只标了 1P、2P。没有各自的输入记录。"
+          ],
+          "cue": 62,
+          "comparison": true
+        },
+        {
+          "id": "SD-1271",
+          "basis": "frames",
+          "note": [
+            "The two playbacks are aligned in the edit. Runs were recorded about two hours apart with the same initial board. Later tiles are random and the Skydive side reports a slow connection.",
+            "分屏并排的是两次录像，实际录制相隔约两小时。只有初始棋盘相同，后续方块随机，Skydive 一侧还有慢连接提示。"
+          ],
+          "cue": 7,
+          "comparison": true
+        },
+        {
+          "id": "SD-1274",
+          "basis": "frames",
+          "note": [
+            "Both sides change one board, one turn at a time. The opponent’s identity and input device are unknown.",
+            "双方改变同一棋盘，但轮流落子。对手身份和输入设备未知。"
+          ],
+          "cue": 70,
+          "comparison": true
         }
       ]
     },
@@ -1895,12 +1953,38 @@
         },
         {
           "id": "SD-538",
-          "basis": "account",
+          "basis": "frames",
           "note": [
-            "With a Japanese conversation already being translated, Finn asks for a word count per speaker at 5:29. At 5:59 he says translation and counts are both updating. Neither was checked for accuracy.",
-            "日语对话已经在翻译，5:29 Finn 要求再给两人分别计词。5:59 他说翻译和计数都在更新。两项准确度都未核验。"
+            "The short edit adds counts to translation. In the long X version at 1:24:55 he adds body language as well. All three are visible at 1:26:02, with a warning that the counts are partial. Accuracy remains unverified.",
+            "短片里先有翻译，再加计词。X 长版 1:24:55 又要求标注肢体动作。1:26:02 三类标注同屏，右侧也提示计数有漏词。准确度未核验。"
           ],
-          "cue": 329
+          "cue": 329,
+          "xclip": {
+            "label": [
+              "Keep two overlays and add a third",
+              "保留译文和词数，再加动作分析"
+            ],
+            "url": "https://x.com/AlexFinn/status/2132576053243609191",
+            "cue": 5095,
+            "seconds": 9718,
+            "steps": [
+              [
+                5095,
+                "Finn asks for body-language notes too. The two estimated counts are 101 and 115.",
+                "Finn 要求再加肢体动作分析。两人的估算词数分别为 101 和 115。"
+              ],
+              [
+                5115,
+                "Posture labels appear next to the two speakers. The estimates are now 118 and 123.",
+                "两人身边出现姿态标签，估算词数变成 118 和 123。"
+              ],
+              [
+                5162,
+                "Translations, gesture notes and approximate counts of 143 and 144 share the screen.",
+                "译文、手势说明和约 143、144 的计数同时可见。"
+              ]
+            ]
+          }
         },
         {
           "id": "SD-587",
@@ -2707,8 +2791,8 @@
           "id": "SD-1261",
           "basis": "frames",
           "note": [
-            "The author connects two edits across an intervening game. The clip lasts under three minutes and supplies no thirty-minute interval or uninterrupted instruction track.",
-            "按作者说法，中间插入游戏，前后两次编辑同一份便签。短片不到三分钟，未给出半小时的连续指令记录。"
+            "The recording shows the first note and game. The author describes returning to the note. The 157-second edit does not establish a later conditional response.",
+            "画面能核对最初便签和游戏，回去改便签来自作者描述。157 秒的剪辑无法核实延迟条件触发。"
           ],
           "cue": 9,
           "comparison": true
@@ -2719,6 +2803,15 @@
           "note": [
             "A condition and a response are reported. To test retention, record the rule, a decoy event that needs no approval and the first real approval request after unrelated work.",
             "作者描述了条件和反应。复测可记录规则，插入不需要确认的相似事件，穿插其他工作，再记录第一次真正需要人工确认的时刻。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1272",
+          "basis": "account",
+          "note": [
+            "Tandem saves the instruction, waits and sends it back after reopening Skydive. The author tested a one-minute timer. Thirty minutes is an available setting. Restoring a watched window was not tested.",
+            "保存指令、等待和重新打开 Skydive 后回填都由外部的 Tandem 负责。实测为一分钟，三十分钟只在可选档位里。这轮也没有测试恢复所监看的窗口。"
           ],
           "comparison": true
         }
@@ -3161,6 +3254,35 @@
             "A long completion time does not locate the errors. A replay would need the ball path, brick contacts and left or right key intervals against the same clock.",
             "完成时间长，无法据此定位哪一步失误。复测时可将球的轨迹、碰砖时刻及左右键按住区间放在同一条时间线上。"
           ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1269",
+          "basis": "log",
+          "note": [
+            "The sequence is reproducible from seed 3141. The replay draws markers from hit times. It lacks continuous pointer positions and a measurement from prompt to first click.",
+            "可按种子 3141 重建出靶顺序。回放根据命中时刻画标记，没有连续指针位置，也不含从下指令到首次点击的用时。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1270",
+          "basis": "frames",
+          "note": [
+            "A cyan dot appears in a new place after a hit. It stays in one area until it changes. The display reports response times for this setup. No advance positioning or isolated model latency is shown.",
+            "青色靶点在一次命中后换位置，下一次变化前基本停在原处。计分栏显示的是本次测试读数，不能证明指针提前落位或单独测出模型延迟。"
+          ],
+          "cue": 1,
+          "comparison": true
+        },
+        {
+          "id": "SD-1275",
+          "basis": "frames",
+          "note": [
+            "The game changes the task while keeping a single run. The terminal excerpt is from the same game. The footage lacks keypress times relative to the moving obstacles.",
+            "同一局里的任务形态发生变化。另发的终端短片按同一次演示处理。无法从录像复原按键与移动障碍的精确先后。"
+          ],
+          "cue": 676,
           "comparison": true
         }
       ]
@@ -3664,6 +3786,13 @@
     }
   },
   "walkthroughs": [
+    {
+      "id": "SD-1266",
+      "lesson": [
+        "Randomize when the other player takes hold and when they let go. Measure the overlap required to activate the switch. Replay the climb with the hint, without it and with a late correction.",
+        "随机改变队友握住和放开拉杆的时机，记录机关生效前两人共同抓握的时间。再分别测试有提示、无提示和延迟纠正时能否登顶。"
+      ]
+    },
     {
       "id": "SD-1253",
       "lesson": [
