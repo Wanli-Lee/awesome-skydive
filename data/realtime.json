@@ -59,6 +59,15 @@
       ],
       "entries": [
         {
+          "id": "SD-1363",
+          "basis": "frames",
+          "note": [
+            "At 14:00 the count is four. At 16:00 it is eight and the list of causes has grown. The edit verifies distinct states without proving every intervening event was counted.",
+            "14:00 是 4 次，16:00 变成 8 次，死因也增加。剪辑能证实两个状态，不能核实中间每次都记到了。"
+          ],
+          "cue": 840
+        },
+        {
           "id": "SD-1324",
           "basis": "frames",
           "note": [
@@ -525,6 +534,25 @@
             "The growth milestones and final catch show the changing game state. They do not establish when Skydive recognized that the former threat had become a target.",
             "成长节点和最后的捕获能核对局面发生了变化。助手何时意识到天敌已变成猎物，记录里看不出来。"
           ]
+        },
+        {
+          "id": "SD-1368",
+          "basis": "frames",
+          "note": [
+            "The active board disappears in the middle of a round. A return to the join page is visible. There is no confirmed recovery or explanation from the game.",
+            "对局中棋盘消失，能确认回到了加入页。没有确认恢复，也没有可核实的官方原因。"
+          ],
+          "cue": 4474
+        },
+        {
+          "id": "SD-1375",
+          "basis": "account",
+          "note": [
+            "Feeding continues to matter while the text rules change. The host’s explanation of the loss is not an action trace.",
+            "改格式时还得兼顾喂食。主播对失败原因的追问无法代替逐步记录。"
+          ],
+          "cue": 1191,
+          "comparison": true
         }
       ]
     },
@@ -546,6 +574,16 @@
         "模拟会话里，剪辑进行到一半有新请求排进待办。另有 CAD 用户说每次崩溃都能自行重开。还缺真实客户新订单到达后，无需催促就接单的记录。"
       ],
       "entries": [
+        {
+          "id": "SD-1364",
+          "basis": "frames",
+          "note": [
+            "The picture changes, but listen at 18:31. The host brings up updating it for the chapel. This clip alone cannot establish an unprompted update.",
+            "图确实换了，注意 18:31 主播也提到了教堂和更新画面。不能从这次重画断定无人提醒时自动触发。"
+          ],
+          "cue": 1111,
+          "comparison": true
+        },
         {
           "id": "SD-1301",
           "basis": "log",
@@ -1015,6 +1053,34 @@
             "同一个信号要根据当前窗口状态执行不同操作。打开和最小化发生在短片段内，跨过其他任务后是否仍有效还不知道。"
           ],
           "cue": 617
+        },
+        {
+          "id": "SD-1361",
+          "basis": "frames",
+          "note": [
+            "The spoken answer is the stop condition. A partial guess comes first. The edited reveal and score are visible, but they do not time the decision.",
+            "完整答案是停笔条件，前面有只猜到部分物体的干扰。能核对揭晓和得分，不能从剪辑推算判定耗时。"
+          ],
+          "cue": 496
+        },
+        {
+          "id": "SD-1369",
+          "basis": "account",
+          "note": [
+            "The host states the general rule and immediately points to a specific sign. This cannot separate detecting a new sign from following a direct cue.",
+            "主播刚说见字就放大，紧接着便指出招牌的位置，无法区分自主触发和按提示操作。"
+          ],
+          "cue": 8430,
+          "comparison": true
+        },
+        {
+          "id": "SD-1373",
+          "basis": "frames",
+          "note": [
+            "The result page measures this run of the browser task. It cannot be equated with an internal video-to-action latency measurement.",
+            "页面数字属于这次网页测试，不能直接换算成模型内部从采集到动作的时延。"
+          ],
+          "cue": 865
         }
       ]
     },
@@ -1702,6 +1768,26 @@
             "Speech continues during the graphic replacement. There is no account of the presenter making a separate device input at that moment.",
             "换角标时人还在讲话。原文没说他同时还用另一套输入操作画面。"
           ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1357",
+          "basis": "frames",
+          "note": [
+            "The game and stream settings appear in sequence. The presenter says at 18:51 that he did not play either game himself.",
+            "游戏和直播设置先后出现。主播在 18:51 明说这场两款游戏都没亲自上手。"
+          ],
+          "cue": 135,
+          "comparison": true
+        },
+        {
+          "id": "SD-1367",
+          "basis": "frames",
+          "note": [
+            "The host proposes switching mice and asks Skydive to watch. There are no synchronized input records showing two independent controls moving the hammer.",
+            "主播提出换鼠标，让助手看自己的操作。没有能归属到两套设备的同步输入记录。"
+          ],
+          "cue": 2892,
           "comparison": true
         }
       ]
@@ -2783,6 +2869,24 @@
             "16:15 人主动缩小了操作范围。作者确认整理了图标、关了窗口，无法据此判断每个文件的状态或是否险些误删。"
           ],
           "cue": 975
+        },
+        {
+          "id": "SD-1355",
+          "basis": "account",
+          "note": [
+            "The host explicitly rejects the live result and acknowledges the replacement. The interval between lines of speech is not a measured system delay.",
+            "主播说不要直播，随后口头确认已经切换。两句话的间隔不能当作系统延迟。"
+          ],
+          "cue": 38
+        },
+        {
+          "id": "SD-1370",
+          "basis": "frames",
+          "note": [
+            "Listen at 2:31:29 for the switch of tools, then compare the narrower request with the render at 2:36:30.",
+            "2:31:29 改用另一款软件，随后只要一枚棋子。2:36:30 可以对照结果。"
+          ],
+          "cue": 9089
         }
       ]
     },
@@ -3150,6 +3254,36 @@
             "The request on day two is a fresh cue. The report gives no recurring condition and does not distinguish retained context from an existing project, a saved workflow or a new session.",
             "次日又主动要求重做。原帖没有设置一条日后自动触发的条件，也无法区分项目状态、已保存流程、对话上下文或新会话的作用。"
           ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1360",
+          "basis": "account",
+          "note": [
+            "The 358-hour save is mentioned at the opening. The host repeats the protection request at 7:25. The five-hour stream is condensed into 19 minutes.",
+            "片头提到 358 小时存档，7:25 本人又提醒检查。五小时直播被剪成 19 分钟，不能据此认定长期记忆。"
+          ],
+          "cue": 445,
+          "comparison": true
+        },
+        {
+          "id": "SD-1365",
+          "basis": "account",
+          "note": [
+            "Sky recurs at 38:19 and 1:21:58, but it is also used repeatedly in between. There is no quiet half hour followed by an isolated test of the rule.",
+            "38:19 和 1:21:58 仍能听到 Sky，但中间也在反复叫。没有隔半小时不提规则再单独测试的过程。"
+          ],
+          "cue": 241,
+          "comparison": true
+        },
+        {
+          "id": "SD-1374",
+          "basis": "frames",
+          "note": [
+            "The digits must be retained within a short round. The number of squares is visible, but there is no delayed instruction spanning another task.",
+            "题内要短暂记住数字。画面可见格子数，没有跨任务延后触发的条件。"
+          ],
+          "cue": 960,
           "comparison": true
         }
       ]
@@ -3731,6 +3865,26 @@
           ],
           "cue": 1835,
           "comparison": true
+        },
+        {
+          "id": "SD-1358",
+          "basis": "account",
+          "note": [
+            "At 4:04 the player points out the obstruction in front of a mob. Tracking a moving enemy through cover does not establish an early aim point.",
+            "4:04 主播指出怪物前有遮挡。片段没给出光标是否在移动目标之前到达。"
+          ],
+          "cue": 244,
+          "comparison": true
+        },
+        {
+          "id": "SD-1376",
+          "basis": "frames",
+          "note": [
+            "The instruction explicitly asks for early input. Only the run and score can be checked. No pointer trajectory or pre-feedback key timing is available.",
+            "明确要求提前输入，能核到的是动作结果和成绩，没有光标轨迹或先于画面反馈的按键时间。"
+          ],
+          "cue": 1896,
+          "comparison": true
         }
       ]
     },
@@ -4055,6 +4209,16 @@
             "用户先关麦，再对另一台设备说话。这个办法避开了听者判别，不能证明助手会自行区分两类指令。"
           ],
           "comparison": true
+        },
+        {
+          "id": "SD-1356",
+          "basis": "account",
+          "note": [
+            "This is a single speaker switching addressees. The speaker himself mentions a cadence change at 1:17. No independent visual cue or controlled distractor test is documented.",
+            "同一个人中途换了说话对象。1:17 他承认改过语调，未证明还用到视觉信号，也没有对照试验。"
+          ],
+          "cue": 50,
+          "comparison": true
         }
       ]
     },
@@ -4253,6 +4417,16 @@
             "The user noticed the side effect later. The account provides no earlier warning from the assistant.",
             "副作用由人事后发现，没有助手提前提醒的记录。"
           ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1371",
+          "basis": "frames",
+          "note": [
+            "A refusal appears while the task is underway. This is a response to what the streamer said. It does not establish that a real transaction was detected or stopped.",
+            "拼图途中出现拒绝提示。它回应的是口头语境，没有证据表明识别或拦下了实际交易。"
+          ],
+          "cue": 549,
           "comparison": true
         }
       ]

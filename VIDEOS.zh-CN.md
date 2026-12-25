@@ -2,7 +2,7 @@
 
 **[▶ 打开视频筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**542 条原片** · [YouTube · 183](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 121](#short) · [X 长视频 · 158](#long) · [文内录屏 · 30](#embedded)
+**545 条原片** · [YouTube · 186](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 121](#short) · [X 长视频 · 158](#long) · [文内录屏 · 30](#embedded)
 
 [🤖 跨平台机器人演示 · 40](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
 
@@ -14,19 +14,19 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 和文内录屏请�
 
 数字为原片数。同一原片可以跨场景，每个场景只列相关片段，总数按原片去重。
 
-**人机互动**<br>[实时响应 42](#watch-live) · [听写与翻译 8](#watch-voice) · [多任务与接管 28](#watch-multitasking) · [指点与教学 21](#watch-guidance) · [辅助功能 5](#watch-accessibility)
+**人机互动**<br>[实时响应 44](#watch-live) · [听写与翻译 8](#watch-voice) · [多任务与接管 28](#watch-multitasking) · [指点与教学 21](#watch-guidance) · [辅助功能 6](#watch-accessibility)
 
 **生活服务**<br>[差旅出行 19](#watch-travel) · [购物与退换 14](#watch-shopping) · [餐饮与食谱 7](#watch-food) · [票务与客服 3](#watch-services) · [家庭与照护 1](#watch-care) · [政务与公共服务 4](#watch-civic)
 
 **办公与经营**<br>[沟通与日程 22](#watch-office) · [文档与表单 18](#watch-documents) · [财务与行情 21](#watch-finance) · [销售、广告与招聘 14](#watch-business) · [编辑与发布 14](#watch-publishing) · [房产与建筑 6](#watch-property)
 
-**学习与研究**<br>[教育学习 6](#watch-education) · [检索与核实 24](#watch-research) · [查图与审片 11](#watch-visual) · [数据分析 24](#watch-data)
+**学习与研究**<br>[教育学习 6](#watch-education) · [检索与核实 25](#watch-research) · [查图与审片 11](#watch-visual) · [数据分析 24](#watch-data)
 
-**内容创作**<br>[绘图与设计 61](#watch-design) · [照片处理 10](#watch-photo) · [三维与动画 18](#watch-modeling) · [视频制作 59](#watch-media) · [音乐与音频 22](#watch-music) · [直播与播客 15](#watch-streaming)
+**内容创作**<br>[绘图与设计 61](#watch-design) · [照片处理 10](#watch-photo) · [三维与动画 19](#watch-modeling) · [视频制作 59](#watch-media) · [音乐与音频 22](#watch-music) · [直播与播客 16](#watch-streaming)
 
-**技术与设备**<br>[软件开发 9](#watch-development) · [测试与排错 13](#watch-testing) · [多助手协作 20](#watch-agents) · [工程设计与印前 15](#watch-engineering) · [桌面与运维 19](#watch-desktop) · [跨设备与智能家居 22](#watch-devices) · [机器人与具身智能 40](#robotics)
+**技术与设备**<br>[软件开发 9](#watch-development) · [测试与排错 13](#watch-testing) · [多助手协作 20](#watch-agents) · [工程设计与印前 15](#watch-engineering) · [桌面与运维 20](#watch-desktop) · [跨设备与智能家居 22](#watch-devices) · [机器人与具身智能 40](#robotics)
 
-**游戏与运动**<br>[棋牌与解谜 36](#watch-tabletop) · [动作与策略游戏 83](#watch-games) · [运动与健身 6](#watch-sports)
+**游戏与运动**<br>[棋牌与解谜 39](#watch-tabletop) · [动作与策略游戏 86](#watch-games) · [运动与健身 6](#watch-sports)
 
 <a name="realtime"></a>
 
@@ -195,6 +195,19 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 21:42　在 Twitch 后台先提编辑权限，再补充首席版主](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=1302s) · Twitch · ⚪ 结果未明 · [`SD-831`](data/CASES-0751-1000.zh-CN.md#sd-831)
 - [▶ 23:02　搭房子时提醒别进信息窗口，再教数字键选物品](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=1382s) · Minecraft Classic + Messages · 🟡 部分完成 · [`SD-825`](data/CASES-0751-1000.zh-CN.md#sd-825)
 
+### [Amplified](https://www.youtube.com/watch?v=j2lRc-CI130) · 19:08
+
+- [▶ 0:28　把搜到的直播改成最近一条已上传视频](https://www.youtube.com/watch?v=j2lRc-CI130&t=28s) · YouTube · 🟢 自述完成 · [`SD-1355`](data/CASES-1251-1500.zh-CN.md#sd-1355)
+- [▶ 0:50　跟观众闲聊时，夹进一句查询指令](https://www.youtube.com/watch?v=j2lRc-CI130&t=50s) · Google Search + Microphone · 🟢 自述完成 · [`SD-1356`](data/CASES-1251-1500.zh-CN.md#sd-1356)
+- [▶ 2:01　游戏中途切去改 Twitch 分类，再回到游戏](https://www.youtube.com/watch?v=j2lRc-CI130&t=121s) · Twitch + Minecraft · 🟢 自述完成 · [`SD-1357`](data/CASES-1251-1500.zh-CN.md#sd-1357)
+- [▶ 2:26　速通采石之后，被挡在怪物前的藤蔓难住](https://www.youtube.com/watch?v=j2lRc-CI130&t=146s) · Minecraft · 🟡 部分完成 · [`SD-1358`](data/CASES-1251-1500.zh-CN.md#sd-1358)
+- [▶ 4:33　显示器黑屏，从直播预览指挥游戏改用窗口模式](https://www.youtube.com/watch?v=j2lRc-CI130&t=273s) · Elden Ring + Steam · 🟢 自述完成 · [`SD-1359`](data/CASES-1251-1500.zh-CN.md#sd-1359)
+- [▶ 6:57　读档卡死，重装游戏前先查云存档](https://www.youtube.com/watch?v=j2lRc-CI130&t=417s) · Elden Ring + Steam · 🟢 自述完成 · [`SD-1360`](data/CASES-1251-1500.zh-CN.md#sd-1360)
+- [▶ 7:29　猜错继续画，猜对再停笔打分](https://www.youtube.com/watch?v=j2lRc-CI130&t=449s) · On-screen drawing + Microphone · 🟢 自述完成 · [`SD-1361`](data/CASES-1251-1500.zh-CN.md#sd-1361)
+- [▶ 8:45　主播暂时离开，助手继续向首个主线首领推进](https://www.youtube.com/watch?v=j2lRc-CI130&t=525s) · Elden Ring · 🟡 部分完成 · [`SD-1362`](data/CASES-1251-1500.zh-CN.md#sd-1362)
+- [▶ 11:35　边玩边更新死亡计数，还要按死因拆开](https://www.youtube.com/watch?v=j2lRc-CI130&t=695s) · Elden Ring + Screen overlays · 🟢 自述完成 · [`SD-1363`](data/CASES-1251-1500.zh-CN.md#sd-1363)
+- [▶ 16:04　上一回是坠崖，这一回改画鼠群夹击](https://www.youtube.com/watch?v=j2lRc-CI130&t=964s) · Elden Ring + On-screen drawing · 🟢 自述完成 · [`SD-1364`](data/CASES-1251-1500.zh-CN.md#sd-1364)
+
 ### [Muratcan Safyürek](https://www.youtube.com/watch?v=iwrjSkTQ2-w) · 19:42
 
 - [▶ 1:12　先查资料，再写 YouTube 评论回复](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=72s) · YouTube · 🟢 自述完成 · [`SD-623`](data/CASES-0501-0750.zh-CN.md#sd-623)
@@ -298,6 +311,24 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 9:44　中途停下后重申要求，照旧模型重画边几](https://www.youtube.com/watch?v=Yy6e5E5hGIA&t=584s) · SketchUp · 🟡 部分完成 · [`SD-1332`](data/CASES-1251-1500.zh-CN.md#sd-1332)
 - [▶ 12:28　试算表算到一半切去聊天，回来继续算](https://www.youtube.com/watch?v=Yy6e5E5hGIA&t=748s) · Google Sheets + LINE · 🟢 自述完成 · [`SD-1333`](data/CASES-1251-1500.zh-CN.md#sd-1333)
 - [▶ 16:05　把清理桌面收窄成排图标和关窗口](https://www.youtube.com/watch?v=Yy6e5E5hGIA&t=965s) · Windows + OBS · 🟢 自述完成 · [`SD-1334`](data/CASES-1251-1500.zh-CN.md#sd-1334)
+
+### [xQc Gaming](https://www.youtube.com/watch?v=s8nr9KEwslo) · 1:36:03
+
+- [▶ 7:30　拼图途中提到打赌，助手暂停操作](https://www.youtube.com/watch?v=s8nr9KEwslo&t=450s) · Jigsaw puzzle · 🟡 部分完成 · [`SD-1371`](data/CASES-1251-1500.zh-CN.md#sd-1371)
+- [▶ 13:18　把形状依次拖到对应的凹槽](https://www.youtube.com/watch?v=s8nr9KEwslo&t=798s) · Shape sorting · 🟡 部分完成 · [`SD-1372`](data/CASES-1251-1500.zh-CN.md#sd-1372)
+- [▶ 13:59　看到面板变绿才点击](https://www.youtube.com/watch?v=s8nr9KEwslo&t=839s) · Human Benchmark · 🟢 自述完成 · [`SD-1373`](data/CASES-1251-1500.zh-CN.md#sd-1373)
+- [▶ 14:59　叫回刚才的数字记忆题，要求继续加难度](https://www.youtube.com/watch?v=s8nr9KEwslo&t=899s) · Human Benchmark · 🟢 自述完成 · [`SD-1374`](data/CASES-1251-1500.zh-CN.md#sd-1374)
+- [▶ 17:53　边改文字格式，边照看游戏里的宠物](https://www.youtube.com/watch?v=s8nr9KEwslo&t=1073s) · The Password Game · 🟡 部分完成 · [`SD-1375`](data/CASES-1251-1500.zh-CN.md#sd-1375)
+- [▶ 27:23　跑步屡次摔倒，改口要求重开后别等画面再动](https://www.youtube.com/watch?v=s8nr9KEwslo&t=1643s) · QWOP · 🟡 部分完成 · [`SD-1376`](data/CASES-1251-1500.zh-CN.md#sd-1376)
+
+### [xQc Gaming](https://www.youtube.com/watch?v=ZH6XdXoZdec) · 2:40:22
+
+- [▶ 3:39　给助手起名，试图区分指令和对观众说的话](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=219s) · Microphone + Live chat · 🟡 部分完成 · [`SD-1365`](data/CASES-1251-1500.zh-CN.md#sd-1365)
+- [▶ 24:54　一句问候被读成一串字母，最后要求停用朗读](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=1494s) · Speech output · 🟡 部分完成 · [`SD-1366`](data/CASES-1251-1500.zh-CN.md#sd-1366)
+- [▶ 46:00　锤子控制失灵，主播改用自己的鼠标示范](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=2760s) · Getting Over It + Steam · 🔴 遇阻 · [`SD-1367`](data/CASES-1251-1500.zh-CN.md#sd-1367)
+- [▶ 51:41　落块对战还在继续，突然退回加入页](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=3101s) · TETR.IO · 🟡 部分完成 · [`SD-1368`](data/CASES-1251-1500.zh-CN.md#sd-1368)
+- [▶ 2:11:58　街景猜地点途中，临时要求见字就放大](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=7918s) · GeoGuessr · 🟡 部分完成 · [`SD-1369`](data/CASES-1251-1500.zh-CN.md#sd-1369)
+- [▶ 2:23:12　从画整张棋盘改成只建一枚木质马](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=8592s) · Microsoft Paint + Blender · 🟢 自述完成 · [`SD-1370`](data/CASES-1251-1500.zh-CN.md#sd-1370)
 
 ### [Paul J Lipsky](https://www.youtube.com/watch?v=LWGo6K3vrM0) · 17:12 · 约略时间来自[带时码的文字稿](https://moderncreator.app/2026-12-15-paul-j-lipsky-chatgpt-skydive-is-truly-insane-how-i-m-using-it)
 
@@ -1676,12 +1707,14 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-live"></a>
 
-## 实时响应 · 42
+## 实时响应 · 44
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=live) · [本类全部案例和结果](README.zh-CN.md#live) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 2:40:22 | [▶ 3:39 给助手起名，试图区分指令和对观众说的话](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=219s) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1365)<br>YouTube · *xQc Gaming* |
+| 19:08 | [▶ 0:50 跟观众闲聊时，夹进一句查询指令](https://www.youtube.com/watch?v=j2lRc-CI130&t=50s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1356)<br>YouTube · *Amplified* |
 | 24:55 | [▶ 10:00 连续打响指，让 Chrome 打开再最小化](https://www.youtube.com/watch?v=LMPo_oh-T1U&t=600s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1326)<br>YouTube · *Matt Wolfe* |
 | 2:53 | [▶ 1:10 双手打手语，镜头里的字幕跟着更新](https://www.youtube.com/watch?v=OA4coY6IbQ4&t=70s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1324)<br>YouTube · *OpenAI* |
 | 2:41:58 | [▶ 25:35 给观众讲开播经过，却被当成又要开播](https://x.com/AlexFinn/status/2132576053243609191) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1286)<br>X · *AlexFinn* |
@@ -1811,12 +1844,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-accessibility"></a>
 
-## 辅助功能 · 5
+## 辅助功能 · 6
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=accessibility) · [本类全部案例和结果](README.zh-CN.md#accessibility) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 2:40:22 | [▶ 24:54 一句问候被读成一串字母，最后要求停用朗读](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=1494s) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1366)<br>YouTube · *xQc Gaming* |
 | 1:01 | [▶ 用无声输入列完年末清单，再开始订机票](https://x.com/TacitAI/status/2132642356461756795) · 🟡 [部分完成](data/CASES-0501-0750.zh-CN.md#sd-629)<br>X · *TacitAI* |
 | 0:31 | [▶ 把助手的文字回复送进 macOS 实时语音面板](https://x.com/_simonsmith/status/2132816781387653522) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-356)<br>X · *\_simonsmith* |
 | 0:33 | [▶ 配合无声输入下棋](https://x.com/ashayathalye/status/2132665799538299304) · 🟢 [自述完成](data/CASES-0251-0500.zh-CN.md#sd-257)<br>X · *ashayathalye* |
@@ -2091,12 +2125,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-research"></a>
 
-## 检索与核实 · 24
+## 检索与核实 · 25
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=research) · [本类全部案例和结果](README.zh-CN.md#research) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 19:08 | [▶ 0:28 把搜到的直播改成最近一条已上传视频](https://www.youtube.com/watch?v=j2lRc-CI130&t=28s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1355)<br>YouTube · *Amplified* |
 | 1:29:21 | [▶ 7:32 跨账号找域名，听到约定的声音再回到电脑前](https://x.com/thisweekinvc/status/2133362987478163480) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1252)<br>X · *thisweekinvc* |
 | 3:51 | [▶ 0:02 从打开 X 到整理 Muse 的五项新功能](https://x.com/ai_300/status/2132973990931304580) · 🟢 [自述完成](data/CASES-1001-1250.zh-CN.md#sd-1128)<br>X · *ai\_300* |
 | 2:06 | [▶ 口述六座城市，把五天天气整理进备忘录](https://www.linkedin.com/posts/lionelshen_i-gave-chatgpt-control-of-my-macbook-for-activity-7538438479849050112-18Z9) · 🟢 [自述完成](data/CASES-1001-1250.zh-CN.md#sd-1015)<br>LinkedIn · *Lionel Sim* |
@@ -2266,12 +2301,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-modeling"></a>
 
-## 三维与动画 · 18
+## 三维与动画 · 19
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=modeling) · [本类全部案例和结果](README.zh-CN.md#modeling) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 2:40:22 | [▶ 2:23:12 从画整张棋盘改成只建一枚木质马](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=8592s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1370)<br>YouTube · *xQc Gaming* |
 | 19:09 | [▶ 9:44 中途停下后重申要求，照旧模型重画边几](https://www.youtube.com/watch?v=Yy6e5E5hGIA&t=584s) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1332)<br>YouTube · *小賴我想想* |
 | 0:28 | [▶ 0:13 用手拆看汽车模型，再开口切到电池](https://x.com/shw1nm/status/2133342448428716198) · 🟢 [自述完成](data/CASES-1001-1250.zh-CN.md#sd-1189)<br>X · *shw1nm* |
 | 6:57 | [▶ 5:16 给机器人外壳换色，做到一半改变主意](https://www.youtube.com/watch?v=ylvc4N-ixEw&t=316s) · 🟡 [部分完成](data/CASES-1001-1250.zh-CN.md#sd-1144)<br>YouTube · *The AI Test Run* |
@@ -2392,12 +2428,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-streaming"></a>
 
-## 直播与播客 · 15
+## 直播与播客 · 16
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=streaming) · [本类全部案例和结果](README.zh-CN.md#streaming) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 19:08 | [▶ 2:01 游戏中途切去改 Twitch 分类，再回到游戏](https://www.youtube.com/watch?v=j2lRc-CI130&t=121s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1357)<br>[▶ 11:35 边玩边更新死亡计数，还要按死因拆开](https://www.youtube.com/watch?v=j2lRc-CI130&t=695s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1363)<br>[▶ 16:04 上一回是坠崖，这一回改画鼠群夹击](https://www.youtube.com/watch?v=j2lRc-CI130&t=964s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1364)<br>YouTube · *Amplified* |
 | 39:00 | [▶ 17:28 主播离开桌前后，把直播切到手机机位](https://www.youtube.com/watch?v=H1mSIVUsCJ8&t=1048s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1318)<br>[▶ 18:38 嫌初稿尴尬，改让助手从弹幕里挑文案](https://www.youtube.com/watch?v=H1mSIVUsCJ8&t=1118s) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1319)<br>[▶ 20:38 弹幕称能送额度，助手提醒先核实再给邮箱](https://www.youtube.com/watch?v=H1mSIVUsCJ8&t=1238s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1320)<br>[▶ 25:02 直播中改口，把黑白画面换成倒置](https://www.youtube.com/watch?v=H1mSIVUsCJ8&t=1502s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1321)<br>[▶ 26:07 直播请假条从一行改成三行，随后撤回](https://www.youtube.com/watch?v=H1mSIVUsCJ8&t=1567s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1322)<br>YouTube · *Lacy* |
 | 1:29:21 | [▶ 1:55 录节目时收到了实时提词，嘉宾觉得不像自己会说的话](https://x.com/thisweekinvc/status/2133362987478163480) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1251)<br>X · *thisweekinvc* |
 | 2:41:58 | [▶ 1:13:15 突然要求回顾前一小时，清单还标了哪些事没做完](https://x.com/AlexFinn/status/2132576053243609191) · 🟡 [部分完成](data/CASES-1001-1250.zh-CN.md#sd-1244)<br>X · *AlexFinn* |
@@ -2509,12 +2546,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-desktop"></a>
 
-## 桌面与运维 · 19
+## 桌面与运维 · 20
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=desktop) · [本类全部案例和结果](README.zh-CN.md#desktop) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 19:08 | [▶ 4:33 显示器黑屏，从直播预览指挥游戏改用窗口模式](https://www.youtube.com/watch?v=j2lRc-CI130&t=273s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1359)<br>[▶ 6:57 读档卡死，重装游戏前先查云存档](https://www.youtube.com/watch?v=j2lRc-CI130&t=417s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1360)<br>YouTube · *Amplified* |
 | 19:09 | [▶ 16:05 把清理桌面收窄成排图标和关窗口](https://www.youtube.com/watch?v=Yy6e5E5hGIA&t=965s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1334)<br>YouTube · *小賴我想想* |
 | 7:03 | [▶ 4:19 叫回先前的表格，与简报并排](https://www.youtube.com/watch?v=35ARnBYN8Y4&t=259s) · 🟢 [自述完成](data/CASES-1001-1250.zh-CN.md#sd-1194)<br>YouTube · *esor huang* |
 | 8:43 | [▶ 把 OBS 窗口挪到另一块屏幕](https://www.youtube.com/watch?v=4HJ6O2AlQVA) · 🟡 [部分完成](data/CASES-1001-1250.zh-CN.md#sd-1173)<br>YouTube · *Código ÁdrIA* |
@@ -2568,12 +2606,15 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-tabletop"></a>
 
-## 棋牌与解谜 · 36
+## 棋牌与解谜 · 39
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=tabletop) · [本类全部案例和结果](README.zh-CN.md#tabletop) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 1:36:03 | [▶ 7:30 拼图途中提到打赌，助手暂停操作](https://www.youtube.com/watch?v=s8nr9KEwslo&t=450s) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1371)<br>[▶ 13:18 把形状依次拖到对应的凹槽](https://www.youtube.com/watch?v=s8nr9KEwslo&t=798s) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1372)<br>[▶ 14:59 叫回刚才的数字记忆题，要求继续加难度](https://www.youtube.com/watch?v=s8nr9KEwslo&t=899s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1374)<br>[▶ 17:53 边改文字格式，边照看游戏里的宠物](https://www.youtube.com/watch?v=s8nr9KEwslo&t=1073s) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1375)<br>YouTube · *xQc Gaming* |
+| 2:40:22 | [▶ 2:11:58 街景猜地点途中，临时要求见字就放大](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=7918s) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1369)<br>YouTube · *xQc Gaming* |
+| 19:08 | [▶ 7:29 猜错继续画，猜对再停笔打分](https://www.youtube.com/watch?v=j2lRc-CI130&t=449s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1361)<br>YouTube · *Amplified* |
 | 2:55 | [▶ 1:10 在线井字棋，先看空盘再数到胜局](https://x.com/yousefrol/status/2132909858995237058) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1274)<br>X · *yousefrol* |
 | 0:16 | [▶ 0:07 从同一个开局分别合出 256](https://x.com/andrewchli/status/2133596835805864275) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1271)<br>X · *andrewchli* |
 | 0:14 | [▶ 0:12 结算页已是第一，排行榜还显示第四](https://x.com/Av1dlive/status/2133318962842829116) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1268)<br>X · *Av1dlive* |
@@ -2613,12 +2654,15 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-games"></a>
 
-## 动作与策略游戏 · 83
+## 动作与策略游戏 · 86
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=games) · [本类全部案例和结果](README.zh-CN.md#games) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 1:36:03 | [▶ 13:59 看到面板变绿才点击](https://www.youtube.com/watch?v=s8nr9KEwslo&t=839s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1373)<br>[▶ 27:23 跑步屡次摔倒，改口要求重开后别等画面再动](https://www.youtube.com/watch?v=s8nr9KEwslo&t=1643s) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1376)<br>YouTube · *xQc Gaming* |
+| 2:40:22 | [▶ 46:00 锤子控制失灵，主播改用自己的鼠标示范](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=2760s) · 🔴 [遇阻](data/CASES-1251-1500.zh-CN.md#sd-1367)<br>[▶ 51:41 落块对战还在继续，突然退回加入页](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=3101s) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1368)<br>YouTube · *xQc Gaming* |
+| 19:08 | [▶ 2:26 速通采石之后，被挡在怪物前的藤蔓难住](https://www.youtube.com/watch?v=j2lRc-CI130&t=146s) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1358)<br>[▶ 8:45 主播暂时离开，助手继续向首个主线首领推进](https://www.youtube.com/watch?v=j2lRc-CI130&t=525s) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1362)<br>YouTube · *Amplified* |
 | 58:32 | [▶ 30:15 从口头喊跳改成先看地图，再试一次](https://www.youtube.com/watch?v=QYKU8IJTwz8&t=1815s) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1336)<br>YouTube · *Manny Codes* |
 | 19:09 | [▶ 1:22 角色买不起药，玩家提醒后回头改离线存档](https://www.youtube.com/watch?v=Yy6e5E5hGIA&t=82s) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1329)<br>YouTube · *小賴我想想* |
 | 7:40 | [▶ 0:15 骑车坠崖后传送回去，换路探索](https://www.youtube.com/watch?v=d4UTo9SIm1w&t=15s) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1290)<br>YouTube · *taeyg* |

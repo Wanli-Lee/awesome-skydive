@@ -2,7 +2,7 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**542 original videos** · [YouTube · 183](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 121](#short) · [Longer X clips · 158](#long) · [In posts · 30](#embedded)
+**545 original videos** · [YouTube · 186](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 121](#short) · [Longer X clips · 158](#long) · [In posts · 30](#embedded)
 
 [🤖 Robotics across platforms · 40](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -14,19 +14,19 @@ YouTube and Bilibili links include chapter times where available. For X and embe
 
 Counts show original videos. A video can span several tasks. Each section shows only relevant chapters.
 
-**Interaction**<br>[Live reactions 42](#watch-live) · [Dictation and translation 8](#watch-voice) · [Task switching 28](#watch-multitasking) · [On-screen help 21](#watch-guidance) · [Accessibility 5](#watch-accessibility)
+**Interaction**<br>[Live reactions 44](#watch-live) · [Dictation and translation 8](#watch-voice) · [Task switching 28](#watch-multitasking) · [On-screen help 21](#watch-guidance) · [Accessibility 6](#watch-accessibility)
 
 **Daily life**<br>[Travel 19](#watch-travel) · [Shopping 14](#watch-shopping) · [Food and dining 7](#watch-food) · [Tickets and support 3](#watch-services) · [Family and care 1](#watch-care) · [Public services 4](#watch-civic)
 
 **Work**<br>[Mail and meetings 22](#watch-office) · [Documents and forms 18](#watch-documents) · [Finance 21](#watch-finance) · [Sales, ads and hiring 14](#watch-business) · [Writing and publishing 14](#watch-publishing) · [Property and construction 6](#watch-property)
 
-**Learning and research**<br>[Education 6](#watch-education) · [Research 24](#watch-research) · [Visual search and review 11](#watch-visual) · [Data analysis 24](#watch-data)
+**Learning and research**<br>[Education 6](#watch-education) · [Research 25](#watch-research) · [Visual search and review 11](#watch-visual) · [Data analysis 24](#watch-data)
 
-**Creative work**<br>[Drawing and design 61](#watch-design) · [Photo editing 10](#watch-photo) · [3D and animation 18](#watch-modeling) · [Video production 59](#watch-media) · [Music and audio 22](#watch-music) · [Streaming and podcasts 15](#watch-streaming)
+**Creative work**<br>[Drawing and design 61](#watch-design) · [Photo editing 10](#watch-photo) · [3D and animation 19](#watch-modeling) · [Video production 59](#watch-media) · [Music and audio 22](#watch-music) · [Streaming and podcasts 16](#watch-streaming)
 
-**Tech**<br>[Development 9](#watch-development) · [Testing and debugging 13](#watch-testing) · [AI collaboration 20](#watch-agents) · [Engineering and print 15](#watch-engineering) · [Desktop and IT 19](#watch-desktop) · [Connected devices 22](#watch-devices) · [Robotics & Embodied AI 40](#robotics)
+**Tech**<br>[Development 9](#watch-development) · [Testing and debugging 13](#watch-testing) · [AI collaboration 20](#watch-agents) · [Engineering and print 15](#watch-engineering) · [Desktop and IT 20](#watch-desktop) · [Connected devices 22](#watch-devices) · [Robotics & Embodied AI 40](#robotics)
 
-**Games and sport**<br>[Boards and puzzles 36](#watch-tabletop) · [Action and strategy 83](#watch-games) · [Sports and fitness 6](#watch-sports)
+**Games and sport**<br>[Boards and puzzles 39](#watch-tabletop) · [Action and strategy 86](#watch-games) · [Sports and fitness 6](#watch-sports)
 
 <a name="realtime"></a>
 
@@ -195,6 +195,19 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 - [▶ 21:42　Ask for two Twitch roles, then return to the stream dashboard](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=1302s) · Twitch · ⚪ Unclear · [`SD-831`](data/CASES-0751-1000.md#sd-831)
 - [▶ 23:02　Steer away from Messages during a Minecraft house build](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=1382s) · Minecraft Classic + Messages · 🟡 Partial · [`SD-825`](data/CASES-0751-1000.md#sd-825)
 
+### [Amplified](https://www.youtube.com/watch?v=j2lRc-CI130) · 19:08
+
+- [▶ 0:28　Correct a search that picked the live feed instead of the latest upload](https://www.youtube.com/watch?v=j2lRc-CI130&t=28s) · YouTube · 🟢 Reported done · [`SD-1355`](data/CASES-1251-1500.md#sd-1355)
+- [▶ 0:50　Slip one search request into a conversation with viewers](https://www.youtube.com/watch?v=j2lRc-CI130&t=50s) · Google Search + Microphone · 🟢 Reported done · [`SD-1356`](data/CASES-1251-1500.md#sd-1356)
+- [▶ 2:01　Switch the Twitch category mid-game and return to play](https://www.youtube.com/watch?v=j2lRc-CI130&t=121s) · Twitch + Minecraft · 🟢 Reported done · [`SD-1357`](data/CASES-1251-1500.md#sd-1357)
+- [▶ 2:26　Try a hands-free speedrun when vines block the target](https://www.youtube.com/watch?v=j2lRc-CI130&t=146s) · Minecraft · 🟡 Partial · [`SD-1358`](data/CASES-1251-1500.md#sd-1358)
+- [▶ 4:33　Recover from a blank monitor by changing how a game launches](https://www.youtube.com/watch?v=j2lRc-CI130&t=273s) · Elden Ring + Steam · 🟢 Reported done · [`SD-1359`](data/CASES-1251-1500.md#sd-1359)
+- [▶ 6:57　Check cloud saves before reinstalling a frozen game](https://www.youtube.com/watch?v=j2lRc-CI130&t=417s) · Elden Ring + Steam · 🟢 Reported done · [`SD-1360`](data/CASES-1251-1500.md#sd-1360)
+- [▶ 7:29　Keep drawing through wrong guesses and score the right answer](https://www.youtube.com/watch?v=j2lRc-CI130&t=449s) · On-screen drawing + Microphone · 🟢 Reported done · [`SD-1361`](data/CASES-1251-1500.md#sd-1361)
+- [▶ 8:45　Try to reach the first major boss while the host steps away](https://www.youtube.com/watch?v=j2lRc-CI130&t=525s) · Elden Ring · 🟡 Partial · [`SD-1362`](data/CASES-1251-1500.md#sd-1362)
+- [▶ 11:35　Update a live death tally by cause while the game continues](https://www.youtube.com/watch?v=j2lRc-CI130&t=695s) · Elden Ring + Screen overlays · 🟢 Reported done · [`SD-1363`](data/CASES-1251-1500.md#sd-1363)
+- [▶ 16:04　Redraw the last death as a sketch when the cause changes](https://www.youtube.com/watch?v=j2lRc-CI130&t=964s) · Elden Ring + On-screen drawing · 🟢 Reported done · [`SD-1364`](data/CASES-1251-1500.md#sd-1364)
+
 ### [Muratcan Safyürek](https://www.youtube.com/watch?v=iwrjSkTQ2-w) · 19:42
 
 - [▶ 1:12　Look up an answer for a YouTube comment](https://www.youtube.com/watch?v=iwrjSkTQ2-w&t=72s) · YouTube · 🟢 Reported done · [`SD-623`](data/CASES-0501-0750.md#sd-623)
@@ -298,6 +311,24 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 - [▶ 9:44　Rebuild an old side table from a reference after a pause](https://www.youtube.com/watch?v=Yy6e5E5hGIA&t=584s) · SketchUp · 🟡 Partial · [`SD-1332`](data/CASES-1251-1500.md#sd-1332)
 - [▶ 12:28　Interrupt a spreadsheet model for a chat, then return to the calculation](https://www.youtube.com/watch?v=Yy6e5E5hGIA&t=748s) · Google Sheets + LINE · 🟢 Reported done · [`SD-1333`](data/CASES-1251-1500.md#sd-1333)
 - [▶ 16:05　Narrow desktop cleanup to icons and windows](https://www.youtube.com/watch?v=Yy6e5E5hGIA&t=965s) · Windows + OBS · 🟢 Reported done · [`SD-1334`](data/CASES-1251-1500.md#sd-1334)
+
+### [xQc Gaming](https://www.youtube.com/watch?v=s8nr9KEwslo) · 1:36:03
+
+- [▶ 7:30　A spoken aside about a bet interrupts a jigsaw attempt](https://www.youtube.com/watch?v=s8nr9KEwslo&t=450s) · Jigsaw puzzle · 🟡 Partial · [`SD-1371`](data/CASES-1251-1500.md#sd-1371)
+- [▶ 13:18　Drag each shape into its matching cutout](https://www.youtube.com/watch?v=s8nr9KEwslo&t=798s) · Shape sorting · 🟡 Partial · [`SD-1372`](data/CASES-1251-1500.md#sd-1372)
+- [▶ 13:59　Click when the test panel turns green](https://www.youtube.com/watch?v=s8nr9KEwslo&t=839s) · Human Benchmark · 🟢 Reported done · [`SD-1373`](data/CASES-1251-1500.md#sd-1373)
+- [▶ 14:59　Return to the hidden-number board and keep going](https://www.youtube.com/watch?v=s8nr9KEwslo&t=899s) · Human Benchmark · 🟢 Reported done · [`SD-1374`](data/CASES-1251-1500.md#sd-1374)
+- [▶ 17:53　Keep an in-game pet alive while satisfying formatting rules](https://www.youtube.com/watch?v=s8nr9KEwslo&t=1073s) · The Password Game · 🟡 Partial · [`SD-1375`](data/CASES-1251-1500.md#sd-1375)
+- [▶ 27:23　Try starting the runner before waiting for visual feedback](https://www.youtube.com/watch?v=s8nr9KEwslo&t=1643s) · QWOP · 🟡 Partial · [`SD-1376`](data/CASES-1251-1500.md#sd-1376)
+
+### [xQc Gaming](https://www.youtube.com/watch?v=ZH6XdXoZdec) · 2:40:22
+
+- [▶ 3:39　Choose a name to separate commands from stream commentary](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=219s) · Microphone + Live chat · 🟡 Partial · [`SD-1365`](data/CASES-1251-1500.md#sd-1365)
+- [▶ 24:54　Disable a speech reader after a greeting comes out as repeated letters](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=1494s) · Speech output · 🟡 Partial · [`SD-1366`](data/CASES-1251-1500.md#sd-1366)
+- [▶ 46:00　Hand the mouse back when the hammer will not move reliably](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=2760s) · Getting Over It + Steam · 🔴 Blocked · [`SD-1367`](data/CASES-1251-1500.md#sd-1367)
+- [▶ 51:41　A live block match cuts back to the join screen](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=3101s) · TETR.IO · 🟡 Partial · [`SD-1368`](data/CASES-1251-1500.md#sd-1368)
+- [▶ 2:11:58　Switch from scanning streets to zooming in on lettering](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=7918s) · GeoGuessr · 🟡 Partial · [`SD-1369`](data/CASES-1251-1500.md#sd-1369)
+- [▶ 2:23:12　Replace a painted chessboard with a single modeled wooden knight](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=8592s) · Microsoft Paint + Blender · 🟢 Reported done · [`SD-1370`](data/CASES-1251-1500.md#sd-1370)
 
 ### [Paul J Lipsky](https://www.youtube.com/watch?v=LWGo6K3vrM0) · 17:12 · approximate times from [Time-coded transcript](https://moderncreator.app/2026-12-15-paul-j-lipsky-chatgpt-skydive-is-truly-insane-how-i-m-using-it)
 
@@ -1676,12 +1707,14 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-live"></a>
 
-## Live reactions · 42
+## Live reactions · 44
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=live) · [All cases and outcomes](README.md#live) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 2:40:22 | [▶ 3:39 Choose a name to separate commands from stream commentary](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=219s) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1365)<br>YouTube · *xQc Gaming* |
+| 19:08 | [▶ 0:50 Slip one search request into a conversation with viewers](https://www.youtube.com/watch?v=j2lRc-CI130&t=50s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1356)<br>YouTube · *Amplified* |
 | 24:55 | [▶ 10:00 Use successive snaps to toggle Chrome](https://www.youtube.com/watch?v=LMPo_oh-T1U&t=600s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1326)<br>YouTube · *Matt Wolfe* |
 | 2:53 | [▶ 1:10 Update captions while the presenter signs with both hands](https://www.youtube.com/watch?v=OA4coY6IbQ4&t=70s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1324)<br>YouTube · *OpenAI* |
 | 2:41:58 | [▶ 25:35 Tell viewers how the stream started and report an unintended command](https://x.com/AlexFinn/status/2132576053243609191) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1286)<br>X · *AlexFinn* |
@@ -1811,12 +1844,13 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-accessibility"></a>
 
-## Accessibility · 5
+## Accessibility · 6
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=accessibility) · [All cases and outcomes](README.md#accessibility) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 2:40:22 | [▶ 24:54 Disable a speech reader after a greeting comes out as repeated letters](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=1494s) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1366)<br>YouTube · *xQc Gaming* |
 | 1:01 | [▶ Go from a year-end list to a flight search without speaking aloud](https://x.com/TacitAI/status/2132642356461756795) · 🟡 [Partial](data/CASES-0501-0750.md#sd-629)<br>X · *TacitAI* |
 | 0:31 | [▶ Send a reply through the Mac’s Live Speech panel](https://x.com/_simonsmith/status/2132816781387653522) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-356)<br>X · *\_simonsmith* |
 | 0:33 | [▶ Play chess with silent speech input](https://x.com/ashayathalye/status/2132665799538299304) · 🟢 [Reported done](data/CASES-0251-0500.md#sd-257)<br>X · *ashayathalye* |
@@ -2091,12 +2125,13 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-research"></a>
 
-## Research · 24
+## Research · 25
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=research) · [All cases and outcomes](README.md#research) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 19:08 | [▶ 0:28 Correct a search that picked the live feed instead of the latest upload](https://www.youtube.com/watch?v=j2lRc-CI130&t=28s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1355)<br>YouTube · *Amplified* |
 | 1:29:21 | [▶ 7:32 Play a sound when a promising domain turns up](https://x.com/thisweekinvc/status/2133362987478163480) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1252)<br>X · *thisweekinvc* |
 | 3:51 | [▶ 0:02 Open X and turn a search about Muse into a five-point graphic](https://x.com/ai_300/status/2132973990931304580) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1128)<br>X · *ai\_300* |
 | 2:06 | [▶ Turn a spoken request for six city forecasts into a note](https://www.linkedin.com/posts/lionelshen_i-gave-chatgpt-control-of-my-macbook-for-activity-7538438479849050112-18Z9) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1015)<br>LinkedIn · *Lionel Sim* |
@@ -2266,12 +2301,13 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-modeling"></a>
 
-## 3D and animation · 18
+## 3D and animation · 19
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=modeling) · [All cases and outcomes](README.md#modeling) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 2:40:22 | [▶ 2:23:12 Replace a painted chessboard with a single modeled wooden knight](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=8592s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1370)<br>YouTube · *xQc Gaming* |
 | 19:09 | [▶ 9:44 Rebuild an old side table from a reference after a pause](https://www.youtube.com/watch?v=Yy6e5E5hGIA&t=584s) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1332)<br>YouTube · *小賴我想想* |
 | 0:28 | [▶ 0:13 Move from the suspension to the battery in a 3D car](https://x.com/shw1nm/status/2133342448428716198) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1189)<br>X · *shw1nm* |
 | 6:57 | [▶ 5:16 Revise a robot shell color request during the edit](https://www.youtube.com/watch?v=ylvc4N-ixEw&t=316s) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1144)<br>YouTube · *The AI Test Run* |
@@ -2392,12 +2428,13 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-streaming"></a>
 
-## Streaming and podcasts · 15
+## Streaming and podcasts · 16
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=streaming) · [All cases and outcomes](README.md#streaming) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 19:08 | [▶ 2:01 Switch the Twitch category mid-game and return to play](https://www.youtube.com/watch?v=j2lRc-CI130&t=121s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1357)<br>[▶ 11:35 Update a live death tally by cause while the game continues](https://www.youtube.com/watch?v=j2lRc-CI130&t=695s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1363)<br>[▶ 16:04 Redraw the last death as a sketch when the cause changes](https://www.youtube.com/watch?v=j2lRc-CI130&t=964s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1364)<br>YouTube · *Amplified* |
 | 39:00 | [▶ 17:28 Switch the live feed after the host leaves the desk](https://www.youtube.com/watch?v=H1mSIVUsCJ8&t=1048s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1318)<br>[▶ 18:38 Reject a draft and ask the assistant to use a viewer’s suggestion](https://www.youtube.com/watch?v=H1mSIVUsCJ8&t=1118s) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1319)<br>[▶ 20:38 Flag a request for the host’s email during a livestream](https://www.youtube.com/watch?v=H1mSIVUsCJ8&t=1238s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1320)<br>[▶ 25:02 Change a live camera from monochrome to upside down](https://www.youtube.com/watch?v=H1mSIVUsCJ8&t=1502s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1321)<br>[▶ 26:07 Reflow a live break notice and then roll back the scene](https://www.youtube.com/watch?v=H1mSIVUsCJ8&t=1567s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1322)<br>YouTube · *Lacy* |
 | 1:29:21 | [▶ 1:55 Get talking points during a live panel and decline them](https://x.com/thisweekinvc/status/2133362987478163480) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1251)<br>X · *thisweekinvc* |
 | 2:41:58 | [▶ 1:13:15 Ask for an hour of activity and see what is still unfinished](https://x.com/AlexFinn/status/2132576053243609191) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1244)<br>X · *AlexFinn* |
@@ -2509,12 +2546,13 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-desktop"></a>
 
-## Desktop and IT · 19
+## Desktop and IT · 20
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=desktop) · [All cases and outcomes](README.md#desktop) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 19:08 | [▶ 4:33 Recover from a blank monitor by changing how a game launches](https://www.youtube.com/watch?v=j2lRc-CI130&t=273s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1359)<br>[▶ 6:57 Check cloud saves before reinstalling a frozen game](https://www.youtube.com/watch?v=j2lRc-CI130&t=417s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1360)<br>YouTube · *Amplified* |
 | 19:09 | [▶ 16:05 Narrow desktop cleanup to icons and windows](https://www.youtube.com/watch?v=Yy6e5E5hGIA&t=965s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1334)<br>YouTube · *小賴我想想* |
 | 7:03 | [▶ 4:19 Bring the earlier spreadsheet back beside the deck](https://www.youtube.com/watch?v=35ARnBYN8Y4&t=259s) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1194)<br>YouTube · *esor huang* |
 | 8:43 | [▶ Move OBS across two displays](https://www.youtube.com/watch?v=4HJ6O2AlQVA) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1173)<br>YouTube · *Código ÁdrIA* |
@@ -2568,12 +2606,15 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-tabletop"></a>
 
-## Boards and puzzles · 36
+## Boards and puzzles · 39
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=tabletop) · [All cases and outcomes](README.md#tabletop) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 1:36:03 | [▶ 7:30 A spoken aside about a bet interrupts a jigsaw attempt](https://www.youtube.com/watch?v=s8nr9KEwslo&t=450s) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1371)<br>[▶ 13:18 Drag each shape into its matching cutout](https://www.youtube.com/watch?v=s8nr9KEwslo&t=798s) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1372)<br>[▶ 14:59 Return to the hidden-number board and keep going](https://www.youtube.com/watch?v=s8nr9KEwslo&t=899s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1374)<br>[▶ 17:53 Keep an in-game pet alive while satisfying formatting rules](https://www.youtube.com/watch?v=s8nr9KEwslo&t=1073s) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1375)<br>YouTube · *xQc Gaming* |
+| 2:40:22 | [▶ 2:11:58 Switch from scanning streets to zooming in on lettering](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=7918s) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1369)<br>YouTube · *xQc Gaming* |
+| 19:08 | [▶ 7:29 Keep drawing through wrong guesses and score the right answer](https://www.youtube.com/watch?v=j2lRc-CI130&t=449s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1361)<br>YouTube · *Amplified* |
 | 2:55 | [▶ 1:10 Count the moves in an online tic-tac-toe win](https://x.com/yousefrol/status/2132909858995237058) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1274)<br>X · *yousefrol* |
 | 0:16 | [▶ 0:07 Reach 256 from the same opening board](https://x.com/andrewchli/status/2133596835805864275) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1271)<br>X · *andrewchli* |
 | 0:14 | [▶ 0:12 The new score appears before the leaderboard catches up](https://x.com/Av1dlive/status/2133318962842829116) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1268)<br>X · *Av1dlive* |
@@ -2613,12 +2654,15 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-games"></a>
 
-## Action and strategy · 83
+## Action and strategy · 86
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=games) · [All cases and outcomes](README.md#games) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 1:36:03 | [▶ 13:59 Click when the test panel turns green](https://www.youtube.com/watch?v=s8nr9KEwslo&t=839s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1373)<br>[▶ 27:23 Try starting the runner before waiting for visual feedback](https://www.youtube.com/watch?v=s8nr9KEwslo&t=1643s) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1376)<br>YouTube · *xQc Gaming* |
+| 2:40:22 | [▶ 46:00 Hand the mouse back when the hammer will not move reliably](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=2760s) · 🔴 [Blocked](data/CASES-1251-1500.md#sd-1367)<br>[▶ 51:41 A live block match cuts back to the join screen](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=3101s) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1368)<br>YouTube · *xQc Gaming* |
+| 19:08 | [▶ 2:26 Try a hands-free speedrun when vines block the target](https://www.youtube.com/watch?v=j2lRc-CI130&t=146s) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1358)<br>[▶ 8:45 Try to reach the first major boss while the host steps away](https://www.youtube.com/watch?v=j2lRc-CI130&t=525s) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1362)<br>YouTube · *Amplified* |
 | 58:32 | [▶ 30:15 Switch from spoken jump cues to a map of the level](https://www.youtube.com/watch?v=QYKU8IJTwz8&t=1815s) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1336)<br>YouTube · *Manny Codes* |
 | 19:09 | [▶ 1:22 Get a potion budget after a failed attempt in a harder area](https://www.youtube.com/watch?v=Yy6e5E5hGIA&t=82s) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1329)<br>YouTube · *小賴我想想* |
 | 7:40 | [▶ 0:15 Try another route after riding off a cliff](https://www.youtube.com/watch?v=d4UTo9SIm1w&t=15s) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1290)<br>YouTube · *taeyg* |

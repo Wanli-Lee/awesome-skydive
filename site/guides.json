@@ -949,5 +949,68 @@
       [147, "Go back to the previous Short and add a related video.", "临时回上一条，加关联视频。"],
       [243, "Switch the player used to pick the long video.", "换一个球员，按新主角挑长视频。"]
     ]
+  },
+  "SD-1357": {
+    "title": ["Out to Twitch and back", "切出游戏再回来"],
+    "steps": [
+      [130, "The category request is overlaid on the game.", "游戏上叠着改分类的要求。"],
+      [135, "The stream information update is acknowledged.", "出现直播信息已更新的提示。"],
+      [139, "The game view returns.", "游戏画面恢复。"]
+    ]
+  },
+  "SD-1361": {
+    "title": ["Listen for the first correct guess", "听哪一次才答对"],
+    "steps": [
+      [475, "The host first guesses a burrito bowl.", "主播先猜是墨西哥卷饼碗。"],
+      [496, "He guesses the whole scene.", "他说出完整画面。"],
+      [513, "The scoring graphic shows about 38 seconds.", "计分画面给出约 38 秒。"]
+    ]
+  },
+  "SD-1363": {
+    "title": ["Compare the same corner twice", "两次看右上角"],
+    "steps": [
+      [695, "Ask for a total and the current enemy.", "要求显示总次数与当前敌人。"],
+      [840, "Four deaths, one attributed to the bridge patrol.", "4 次死亡，其中 1 次归因于桥上巡逻敌人。"],
+      [960, "The total is eight and a cliff fall appears.", "总数变成 8，列表出现坠崖。"]
+    ]
+  },
+  "SD-1364": {
+    "title": ["How the death sketch changes", "看死因图如何变化"],
+    "steps": [
+      [987, "A rider and a downward arrow depict the fall.", "骑手和向下的箭头表示坠崖。"],
+      [991, "The host asks for a fresh sketch after each death.", "主播追加每次死亡都要重画的规则。"],
+      [1127, "Two rats flank a figure in the next sketch.", "新图里两只老鼠夹着一个人物。"]
+    ]
+  },
+  "SD-1368": {
+    "title": ["What ended the round?", "对局怎么结束的"],
+    "steps": [
+      [4474, "A piece is still falling.", "方块还在下落。"],
+      [4477, "The site is back at the join page.", "网站已经退回加入页。"],
+      [4483, "The streamer attributes the interruption to a ban.", "主播将中断归因于封禁。"]
+    ]
+  },
+  "SD-1370": {
+    "title": ["A new tool and a smaller target", "换软件，也缩小目标"],
+    "steps": [
+      [8593, "Start with a board and pieces in Paint.", "先让画图软件画棋盘和棋子。"],
+      [9117, "Ask for a single wooden knight in Blender.", "改为在 Blender 里做一枚木质马。"],
+      [9390, "Inspect the visible render.", "对照画面里出现的渲染结果。"]
+    ]
+  },
+  "SD-1373": {
+    "title": ["Read the result on the page", "直接读结果页"],
+    "steps": [
+      [839, "The host explains the color cue.", "主播说明颜色触发条件。"],
+      [865, "The result is 2,355 ms.", "页面结果为 2,355 毫秒。"]
+    ]
+  },
+  "SD-1376": {
+    "title": ["Does starting early help?", "提前起跑有用吗"],
+    "steps": [
+      [1896, "Ask to start without waiting for the picture.", "要求别等画面反馈就起跑。"],
+      [1909, "The next attempt is underway.", "屏幕上已有新尝试。"],
+      [1929, "Best distance still shows 2.8 m.", "最佳距离仍显示 2.8 米。"]
+    ]
   }
 }
