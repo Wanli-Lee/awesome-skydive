@@ -2,7 +2,7 @@
 
 [← 案例库](README.zh-CN.md) · [English](FIELDWORK.md) · [筛选实测 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)
 
-46 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
+50 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
 
 ## 听写与翻译 · 1
 
@@ -40,7 +40,17 @@ Gencay 要在合伙人开会前检查两份 PDF。文章里的 10 秒片段在 0
 
 **本人自述**　作者自述将出差收据转交行政。照片支持订票环节，未见行政签收或报销凭据。
 
-## 沟通与日程 · 4
+## 沟通与日程 · 5
+
+<a name="sd-1342"></a>
+
+**[先从日历找空档，再找适合工作坊的采光场地](https://www.debszabo.com/blog/chatgpt-skydive)** · 自述完成
+
+工作坊组织者 · *Blog · Deb Szabo* · 2026-12-15 · [`SD-1342`](data/CASES-1251-1500.zh-CN.md#sd-1342)
+
+Szabo 要找能住宿、自然采光好且能办沉浸式工作坊的地方。她说助手从日历找出空档，一起核对场地选项。未见预订记录。
+
+**本人自述**　作者讲述自己筹办工作坊的过程，只确认有日期与候选场地，未核实签约。
 
 <a name="sd-1176"></a>
 
@@ -396,7 +406,27 @@ Griffin Thomas 在 1:03 要求检查 Search Console。2:15 讲到两个 28 天�
 
 **本人自述**　业主用达拉斯地区自家公司的真实流量做排查。两个统计周期和耗时来自本人说明，未独立核验报告。
 
-## 视频制作 · 2
+## 视频制作 · 4
+
+<a name="sd-1339"></a>
+
+**[口述切换远近景，再把刚加的配乐调轻](https://www.mediapost.com/publications/article/420237/hello-hal-weve-been-expecting-you.html)** · 自述完成
+
+视频剪辑师 · *MediaPost · Steven Rosenbaum* · 2026-12-21 · [`SD-1339`](data/CASES-1251-1500.zh-CN.md#sd-1339) · [作者在 Medium 的自述](https://stevenrosenbaum.medium.com/hello-hal-weve-been-expecting-you-3265fd571b7a)
+
+Rosenbaum 剪辑 Sustainable Media Center 的节目时，口述调素材、叠画面、交替切远景和特写，加完配乐再要求调轻。他说全程没碰键盘。
+
+**本人自述**　作者交代了所剪的 Substack Live 节目。没有录屏或成片可对照，也不能据此认定在直播中实时切台。
+
+<a name="sd-1338"></a>
+
+**[把排错频道的 14 条短片迁回个人频道](https://dylan-haugen.com/chatgpt-skydive-demo/)** · 自述完成
+
+频道运营者 · *Blog · Dylan Haugen* · 2026-12-17 · [`SD-1338`](data/CASES-1251-1500.zh-CN.md#sd-1338)
+
+录完演示后，Haugen 自述共排期 44 条。他把其中 14 条从团队频道迁回个人频道，逐项重建并核对标题、裁剪、链接、合作关系和时间，再删旧排期。部分操作反复要求授权。
+
+**本人自述**　本人记录了频道排期纠错。文内视频在迁移前已结束，未核实最终公开发布。
 
 <a name="sd-1222"></a>
 
@@ -418,7 +448,17 @@ Roberto Nickson 称，助手在第二台 Mac mini 上读客户邮件、改片、
 
 **本人自述**　编辑自述带着助手走过一轮每周剪辑与封面流程。助手说可以记住，未验证下一周能否独立完成，也未核实发布。
 
-## 直播与播客 · 2
+## 直播与播客 · 3
+
+<a name="sd-1344"></a>
+
+**[在 Zoom 转播到会员群时，画箭头交给本人操作](https://www.debszabo.com/blog/chatgpt-skydive)** · 部分完成
+
+会员社群运营者 · *Blog · Deb Szabo* · 2026-12-15 · [`SD-1344`](data/CASES-1251-1500.zh-CN.md#sd-1344)
+
+Szabo 想把 Zoom 会议转播到 Facebook 会员群。她说助手用箭头引导她点击，创建直播活动前还停下来要确认。未核实最终开播。
+
+**本人自述**　社群负责人讲述给自己会员准备直播的操作，能核到的结果是屏幕引导与交接。
 
 <a name="sd-1251"></a>
 

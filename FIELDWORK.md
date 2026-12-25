@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [简体中文](FIELDWORK.zh-CN.md) · [Filter fieldwork ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)
 
-46 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
+50 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
 
 ## Dictation and translation · 1
 
@@ -40,7 +40,17 @@ The company director reports booking transport, lodging and a rental car for a w
 
 **Firsthand report**　The author reports forwarding work travel receipts to administration. A booking photo supports the trip, with no confirmation of receipt or reimbursement.
 
-## Mail and meetings · 4
+## Mail and meetings · 5
+
+<a name="sd-1342"></a>
+
+**[Pair an open workshop date with a naturally lit venue](https://www.debszabo.com/blog/chatgpt-skydive)** · Reported done
+
+Workshop organizer · *Blog · Deb Szabo* · 2026-12-15 · [`SD-1342`](data/CASES-1251-1500.md#sd-1342)
+
+Szabo asked for accommodation with natural light and space for an immersive workshop. She reports that Skydive found a calendar opening and reviewed venue options with her. No reservation is documented.
+
+**Firsthand report**　Szabo describes planning her workshop in her own business. The reported result is a date and options, not a venue contract.
 
 <a name="sd-1176"></a>
 
@@ -396,7 +406,27 @@ Griffin Thomas asks Skydive to inspect Search Console at 1:03. At 2:15 he discus
 
 **Firsthand report**　The owner describes reviewing traffic for his Dallas-area business. The two time windows and claimed turnaround come from his description. No independent report audit.
 
-## Video production · 2
+## Video production · 4
+
+<a name="sd-1339"></a>
+
+**[Intercut two camera angles and turn the new music down by voice](https://www.mediapost.com/publications/article/420237/hello-hal-weve-been-expecting-you.html)** · Reported done
+
+Video editor · *MediaPost · Steven Rosenbaum* · 2026-12-21 · [`SD-1339`](data/CASES-1251-1500.md#sd-1339) · [Author’s account on Medium](https://stevenrosenbaum.medium.com/hello-hal-weve-been-expecting-you-3265fd571b7a)
+
+Editing a Sustainable Media Center program, Rosenbaum describes requesting files, layering video, cutting between wide shots and close-ups and lowering the music after adding it. He says he never used the keyboard.
+
+**Firsthand report**　Rosenbaum names the Substack Live program he was editing. No screen recording, final export or live switching is established.
+
+<a name="sd-1338"></a>
+
+**[Move 14 scheduled Shorts to another channel without losing their settings](https://dylan-haugen.com/chatgpt-skydive-demo/)** · Reported done
+
+Channel operator · *Blog · Dylan Haugen* · 2026-12-17 · [`SD-1338`](data/CASES-1251-1500.md#sd-1338)
+
+After filming the demo, Haugen says he changed channels for 14 of 44 scheduled Shorts. Skydive helped copy them, rebuild titles, trims, links, collaborations and times, check them, then delete the old entries. Several steps needed fresh approval.
+
+**Firsthand report**　The operator describes his own scheduling correction in the follow-up article. The embedded video ends before the migration. Publication was not verified.
 
 <a name="sd-1222"></a>
 
@@ -418,7 +448,17 @@ A church video editor walked Skydive through a weekly edit and thumbnail design.
 
 **Firsthand report**　The editor reports walking Skydive through a weekly edit and thumbnail. It acknowledged the routine, but no independent repeat the following week or public release is confirmed.
 
-## Streaming and podcasts · 2
+## Streaming and podcasts · 3
+
+<a name="sd-1344"></a>
+
+**[Point out the next click for a members-only broadcast](https://www.debszabo.com/blog/chatgpt-skydive)** · Partial
+
+Membership community operator · *Blog · Deb Szabo* · 2026-12-15 · [`SD-1344`](data/CASES-1251-1500.md#sd-1344)
+
+Szabo wanted to stream a Zoom session to her Facebook group. She says Skydive indicated where to click and stopped for approval before event creation. The account does not establish that the broadcast started.
+
+**Firsthand report**　The organizer describes a handoff during setup for her own members. The result is on-screen guidance only.
 
 <a name="sd-1251"></a>
 

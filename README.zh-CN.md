@@ -4,9 +4,9 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 1336](#topics)** · **[视频 541](VIDEOS.zh-CN.md)** · **[文章 41](READING.zh-CN.md)** · [遇阻 64](#blocked) · [最新收录](data/CASES-1251-1500.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 1354](#topics)** · **[视频 542](VIDEOS.zh-CN.md)** · **[文章 41](READING.zh-CN.md)** · [遇阻 64](#blocked) · [最新收录](data/CASES-1251-1500.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
-**[公开 Demo · 1190](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 46](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 100](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
+**[公开 Demo · 1204](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 50](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 100](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
 
 公开 Demo 收录可照着尝试的操作，允许测试数据。业务实测要求本人经办、任务真实、结果明确。每项任务只计一次，证据不足的记录保留在待核区。
 
@@ -57,17 +57,17 @@ X · <code>0:37</code>
 
 数字为案例数，每条按主要目标归入一个场景。点标题看原帖，点编号看结果。
 
-**人机互动**<br>[实时响应 71](#live) · [听写与翻译 21](#voice) · [多任务与接管 54](#multitasking) · [指点与教学 39](#guidance) · [辅助功能 12](#accessibility)
+**人机互动**<br>[实时响应 71](#live) · [听写与翻译 21](#voice) · [多任务与接管 54](#multitasking) · [指点与教学 41](#guidance) · [辅助功能 12](#accessibility)
 
-**生活服务**<br>[差旅出行 26](#travel) · [购物与退换 24](#shopping) · [餐饮与食谱 13](#food) · [票务与客服 14](#services) · [家庭与照护 5](#care) · [政务与公共服务 6](#civic)
+**生活服务**<br>[差旅出行 27](#travel) · [购物与退换 24](#shopping) · [餐饮与食谱 13](#food) · [票务与客服 15](#services) · [家庭与照护 5](#care) · [政务与公共服务 6](#civic)
 
-**办公与经营**<br>[沟通与日程 57](#office) · [文档与表单 35](#documents) · [财务与行情 40](#finance) · [销售、广告与招聘 20](#business) · [编辑与发布 42](#publishing) · [房产与建筑 11](#property)
+**办公与经营**<br>[沟通与日程 59](#office) · [文档与表单 35](#documents) · [财务与行情 40](#finance) · [销售、广告与招聘 20](#business) · [编辑与发布 42](#publishing) · [房产与建筑 11](#property)
 
 **学习与研究**<br>[教育学习 11](#education) · [检索与核实 46](#research) · [查图与审片 16](#visual) · [数据分析 35](#data)
 
-**内容创作**<br>[绘图与设计 87](#design) · [照片处理 19](#photo) · [三维与动画 28](#modeling) · [视频制作 80](#media) · [音乐与音频 30](#music) · [直播与播客 23](#streaming)
+**内容创作**<br>[绘图与设计 88](#design) · [照片处理 19](#photo) · [三维与动画 28](#modeling) · [视频制作 84](#media) · [音乐与音频 30](#music) · [直播与播客 25](#streaming)
 
-**技术与设备**<br>[软件开发 17](#development) · [测试与排错 26](#testing) · [多助手协作 33](#agents) · [工程设计与印前 23](#engineering) · [桌面与运维 68](#desktop) · [跨设备与智能家居 39](#devices) · [机器人与具身智能 52](#robotics)
+**技术与设备**<br>[软件开发 17](#development) · [测试与排错 26](#testing) · [多助手协作 34](#agents) · [工程设计与印前 23](#engineering) · [桌面与运维 71](#desktop) · [跨设备与智能家居 40](#devices) · [机器人与具身智能 52](#robotics)
 
 **游戏与运动**<br>[棋牌与解谜 52](#tabletop) · [动作与策略游戏 152](#games) · [运动与健身 9](#sports)
 
@@ -491,7 +491,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="guidance"></a>
 
-## 指点与教学 · 39
+## 指点与教学 · 41
 
 [▶ 看本类的 21 条原片](VIDEOS.zh-CN.md#watch-guidance) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=guidance) · [返回分类](#topics)
 
@@ -520,8 +520,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>分步教学 · 另 13 条</strong></summary>
+<summary><strong>分步教学 · 另 14 条</strong></summary>
 
+- **[库存系统两个视图讲混了，重看一遍再讲](https://de.linkedin.com/posts/marcel-quoos-3bb89b13_skydive-ist-gerade-neu-ich-wollte-wissen-activity-7538665867824349184-TVSd)** · 🟢 自述完成 · *LinkedIn · Marcel Quoos* · [`SD-1353`](data/CASES-1251-1500.zh-CN.md#sd-1353)
 - **[先指导接屏，再部署树莓派应用](https://x.com/sammymanss/status/2133719383382098181)** · 🟢 自述完成 · *X · sammymanss* · [`SD-1211`](data/CASES-1001-1250.zh-CN.md#sd-1211)
 - **[▶ 拆开旧手机，边修边给助手看](https://x.com/madvortex_/status/2133235298083700878)** · 🟡 部分完成 · *X · madvortex\_* · [`SD-1206`](data/CASES-1001-1250.zh-CN.md#sd-1206)
 - **[▶ 人接手操作笔记，让助手观察写教程](https://www.youtube.com/watch?v=35ARnBYN8Y4&t=309s)** · 🟡 部分完成 · *YouTube · esor huang* · [`SD-1195`](data/CASES-1001-1250.zh-CN.md#sd-1195)
@@ -539,8 +540,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>画线与图解 · 另 9 条</strong></summary>
+<summary><strong>画线与图解 · 另 10 条</strong></summary>
 
+- **[在大屏上圈出观众能看见的范围](https://limitededitionjonathan.substack.com/p/skydive-openai-has-solved-ai-for)** · 🟢 自述完成 · *Substack · Limited Edition Jonathan* · [`SD-1340`](data/CASES-1251-1500.zh-CN.md#sd-1340)
 - **[▶ 悬浮卡片冒出来，黑框跟上了吗](https://x.com/Amit_0717/status/2132892191164899370)** · 🟡 部分完成 · *X · Amit\_0717* · [`SD-1105`](data/CASES-1001-1250.zh-CN.md#sd-1105)
 - **[▶ 在论文第二页划出原句，把中文标到页边](https://www.xiaohongshu.com/explore/6b20ed6b000000002a00c856)** · 🟢 自述完成 · *Xiaohongshu · 辰曦reunion* · [`SD-1001`](data/CASES-1001-1250.zh-CN.md#sd-1001)
 - **[▶ 边看演讲课，边标出镜头切换、布光和手势](https://www.youtube.com/watch?v=AxQf3-gJwRY&t=503s)** · 🟢 自述完成 · *YouTube · Jack Roberts* · [`SD-961`](data/CASES-0751-1000.zh-CN.md#sd-961)
@@ -590,7 +592,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="travel"></a>
 
-## 差旅出行 · 26
+## 差旅出行 · 27
 
 [▶ 看本类的 19 条原片](VIDEOS.zh-CN.md#watch-travel) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=travel) · [返回分类](#topics)
 
@@ -621,8 +623,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>交通查询与预订 · 另 13 条</strong></summary>
+<summary><strong>交通查询与预订 · 另 14 条</strong></summary>
 
+- **[搜到三次中转的低价票，临时改成最多转一次](https://de.linkedin.com/posts/erik-lorenscheit_openai-skydive-chatgpt-activity-7538608105035694081-yD2N)** · 🟢 自述完成 · *LinkedIn · Erik Lorenscheit* · [`SD-1352`](data/CASES-1251-1500.zh-CN.md#sd-1352)
 - **[▶ 搜成单程后改回往返，在乘客信息页叫停](https://www.youtube.com/watch?v=foXNiJt5I9U&t=176s)** · 🟢 自述完成 · *YouTube · Luke Builds AI* · [`SD-1048`](data/CASES-1001-1250.zh-CN.md#sd-1048)
 - **[忙的时候，让助手买一张去名古屋的车票](https://x.com/yoshiokasaeko/status/2133158188191293895)** · 🟢 自述完成 · *X · yoshiokasaeko* · [`SD-1037`](data/CASES-1001-1250.zh-CN.md#sd-1037)
 - **[用 Eki-net 订新干线车票](https://x.com/satococoa/status/2132757934803468428)** · 🟢 自述完成 · *X · satococoa* · [`SD-771`](data/CASES-0751-1000.zh-CN.md#sd-771)
@@ -728,7 +731,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="services"></a>
 
-## 票务与客服 · 14
+## 票务与客服 · 15
 
 [▶ 看本类的 3 条原片](VIDEOS.zh-CN.md#watch-services) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=services) · [返回分类](#topics)
 
@@ -745,8 +748,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>订阅、账户与客服 · 另 9 条</strong></summary>
+<summary><strong>订阅、账户与客服 · 另 10 条</strong></summary>
 
+- **[没收到授权码，附上收据开客服工单](https://nz365guy.com/blog/first-24-hours-with-skydive)** · 🟢 自述完成 · *Blog · Mark Smith* · [`SD-1350`](data/CASES-1251-1500.zh-CN.md#sd-1350)
 - **[邮件列表修到域名需人工确认，转去联系网站客服](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u6vv6p81tz7/)** · 🟡 部分完成 · *Reddit · FirebotYT* · [`SD-1034`](data/CASES-1001-1250.zh-CN.md#sd-1034)
 - **[把佐证照片整理成 PDF，填好账单调整申请后交还本人](https://www.linkedin.com/posts/valerii-yanchuk-7a36b168_openai-chatgpt-skydive-activity-7538720900922159104-e2Fk)** · 🟡 部分完成 · *LinkedIn · Valerii Yanchuk* · [`SD-997`](data/CASES-0751-1000.zh-CN.md#sd-997)
 - **[找齐家人的航班资料，准备附截图的里程补登申请](https://x.com/DanielZambrini/status/2132973983293194585)** · 🟢 自述完成 · *X · DanielZambrini* · [`SD-962`](data/CASES-0751-1000.zh-CN.md#sd-962)
@@ -804,7 +808,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="office"></a>
 
-## 沟通与日程 · 57
+## 沟通与日程 · 59
 
 [▶ 看本类的 22 条原片](VIDEOS.zh-CN.md#watch-office) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=office) · [返回分类](#topics)
 
@@ -812,8 +816,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[按主题找邮件，把候选日期先占到日历里](https://shift-ai.co.jp/blog/77918/)** · 🟢 自述完成<br>Suzuki 说助手按主题在 Gmail 找到邮件，把里面的候选时间暂记到 Google 日历。没有确认对外发出邀请。<br>Gmail + Google Calendar · *Blog · Chie Suzuki · SHIFT AI TIMES* · [`SD-297`](data/CASES-0251-0500.zh-CN.md#sd-297) · [SHIFT AI · 暂记候选日（原文附片）](https://www.youtube.com/watch?v=2ptQT8vrZvI)
 
 <details>
-<summary><strong>邮件与收件箱 · 另 20 条</strong></summary>
+<summary><strong>邮件与收件箱 · 另 21 条</strong></summary>
 
+- **[把 Kajabi 邮件准备到最后一步，由本人发送](https://www.debszabo.com/blog/chatgpt-skydive)** · 🟡 部分完成 · *Blog · Deb Szabo* · [`SD-1343`](data/CASES-1251-1500.zh-CN.md#sd-1343)
 - **[先别发邮件，等我拍手](https://prasintelligence.com/en/articles/skydive-chatgpt-kirim-email)** · 🟢 自述完成 · *Pras Intelligence · Muhammad Prasetyo Pamungkas* · [`SD-1214`](data/CASES-1001-1250.zh-CN.md#sd-1214)
 - **[▶ 趁撤销按钮还在，连喊两声把邮件退回草稿](https://x.com/baileymullens/status/2133034144217055404)** · 🟢 自述完成 · *X · baileymullens* · [`SD-1077`](data/CASES-1001-1250.zh-CN.md#sd-1077)
 - **[发给自己直接寄出，发给别人停在草稿](https://notai.jp/blog/openai-skydive-guide/)** · 🟢 自述完成 · *Blog · Mike K. · AIじゃないよ* · [`SD-1068`](data/CASES-1001-1250.zh-CN.md#sd-1068)
@@ -860,8 +865,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>会议与待办 · 另 19 条</strong></summary>
+<summary><strong>会议与待办 · 另 20 条</strong></summary>
 
+- **[先从日历找空档，再找适合工作坊的采光场地](https://www.debszabo.com/blog/chatgpt-skydive)** · 🟢 自述完成 · *Blog · Deb Szabo* · [`SD-1342`](data/CASES-1251-1500.zh-CN.md#sd-1342)
 - **[让它提醒下午一点半的事，桌面马上出现便笺](https://twit.tv/shows/macbreak-weekly/episodes/1055)** · [▶ 视频](https://www.youtube.com/watch?v=lCRjCcQV0WY&t=2338s) · 🟢 自述完成 · *TWiT · Leo Laporte* · [`SD-1250`](data/CASES-1001-1250.zh-CN.md#sd-1250)
 - **[▶ 连续口述几项安排，中途改日期和时间](https://www.youtube.com/watch?v=k5xJhyC3Qx0&t=976s)** · 🟡 部分完成 · *YouTube · 文恩澄 Rannes Man* · [`SD-1140`](data/CASES-1001-1250.zh-CN.md#sd-1140)
 - **[会议中投屏本地网页，边讨论边记笔记](https://x.com/ytiskw/status/2132670661021893082)** · 🟢 自述完成 · *X · ytiskw* · [`SD-1062`](data/CASES-1001-1250.zh-CN.md#sd-1062)
@@ -1363,7 +1369,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="design"></a>
 
-## 绘图与设计 · 87
+## 绘图与设计 · 88
 
 [▶ 看本类的 61 条原片](VIDEOS.zh-CN.md#watch-design) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=design) · [返回分类](#topics)
 
@@ -1441,8 +1447,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>排版与界面 · 另 13 条</strong></summary>
+<summary><strong>排版与界面 · 另 14 条</strong></summary>
 
+- **[把放大后才显歪的蓝色心形调正](https://nz365guy.com/blog/first-24-hours-with-skydive)** · 🟢 自述完成 · *Blog · Mark Smith* · [`SD-1345`](data/CASES-1251-1500.zh-CN.md#sd-1345)
 - **[▶ 刚刷过去那个地球，停下改那张](https://x.com/OJOaidesign/status/2133574045354676379)** · 🟢 自述完成 · *X · OJOaidesign* · [`SD-1204`](data/CASES-1001-1250.zh-CN.md#sd-1204)
 - **[▶ 贺卡做到一半，用口头纠正帽子的位置](https://www.youtube.com/watch?v=foXNiJt5I9U&t=229s)** · 🟢 自述完成 · *YouTube · Luke Builds AI* · [`SD-1049`](data/CASES-1001-1250.zh-CN.md#sd-1049)
 - **[做一个带链接智能对象的样机模板](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u68a99brpq8/)** · 🟢 自述完成 · *Reddit · chatterwrack* · [`SD-1028`](data/CASES-1001-1250.zh-CN.md#sd-1028)
@@ -1572,16 +1579,17 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="media"></a>
 
-## 视频制作 · 80
+## 视频制作 · 84
 
-[▶ 看本类的 58 条原片](VIDEOS.zh-CN.md#watch-media) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=media) · [返回分类](#topics)
+[▶ 看本类的 59 条原片](VIDEOS.zh-CN.md#watch-media) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=media) · [返回分类](#topics)
 
 - **[▶ 删掉第一个镜头，看后面两段有没有一起前移](https://www.youtube.com/watch?v=PMIqurhGkOI&t=115s)** · 🟢 自述完成<br>2:19 开头还是房屋镜头，2:28 已经消失。到 2:35，Meteor 和 Bramblekeep 两段都在时间线上往前挪了。未见导出。<br>Kdenlive · *YouTube · Nimrod* · [`SD-344`](data/CASES-0251-0500.zh-CN.md#sd-344)
 - **[▶ 先示范一段剪法，让助手在另一段照做](https://www.youtube.com/watch?v=MBM7soMfkBs&t=1421s)** · 🟡 部分完成<br>作者在补充帖里说，他先在 Descript 示范一段重复剪辑，再让助手到另一段复做。24:20 画面中有逐字稿和选中的录屏片段。未能核实两处剪法是否一致。<br>Descript · *YouTube · AI with Amit* · [`SD-354`](data/CASES-0251-0500.zh-CN.md#sd-354) · [作者说明如何先做示范](https://www.reddit.com/r/ChatGPT/comments/1ylku3a/i_let_chatgpt_take_over_my_computer_with_openai/)
 
 <details>
-<summary><strong>录制与导入 · 另 5 条</strong></summary>
+<summary><strong>录制与导入 · 另 6 条</strong></summary>
 
+- **[走一遍仪表盘操作，生成带文字提示的教学短片](https://de.linkedin.com/posts/marcel-quoos-3bb89b13_skydive-ist-gerade-neu-ich-wollte-wissen-activity-7538665867824349184-TVSd)** · 🟢 自述完成 · *LinkedIn · Marcel Quoos* · [`SD-1354`](data/CASES-1251-1500.zh-CN.md#sd-1354)
 - **[给 Skydive 录屏时遇到连接错误](https://x.com/toecheese/status/2132786289720377563)** · 🔴 遇阻 · *X · toecheese* · [`SD-494`](data/CASES-0251-0500.zh-CN.md#sd-494)
 - **[▶ 做网页小游戏，再把录屏导进剪映](https://www.bilibili.com/video/BV1pQUTzaE8E)** · 🟢 自述完成 · *Bilibili · WisdomScience* · [`SD-459`](data/CASES-0251-0500.zh-CN.md#sd-459)
 - **[▶ 接上相机，录屏写稿再剪成健身竖屏短片](https://x.com/greybtc/status/2132756191449338010)** · 🟢 自述完成 · *X · greybtc* · [`SD-292`](data/CASES-0251-0500.zh-CN.md#sd-292)
@@ -1591,8 +1599,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>剪辑与调序 · 另 36 条</strong></summary>
+<summary><strong>剪辑与调序 · 另 37 条</strong></summary>
 
+- **[口述切换远近景，再把刚加的配乐调轻](https://www.mediapost.com/publications/article/420237/hello-hal-weve-been-expecting-you.html)** · 🟢 自述完成 · *MediaPost · Steven Rosenbaum* · [`SD-1339`](data/CASES-1251-1500.zh-CN.md#sd-1339)
 - **[▶ 叫停开场，比较两遍素材后换用第二遍](https://www.youtube.com/watch?v=OA4coY6IbQ4)** · 🟢 自述完成 · *YouTube · OpenAI* · [`SD-1323`](data/CASES-1251-1500.zh-CN.md#sd-1323)
 - **[副机接手客户提出的四处视频修改](https://x.com/rpnickson/status/2133652743952773570)** · 🟢 自述完成 · *X · rpnickson* · [`SD-1222`](data/CASES-1001-1250.zh-CN.md#sd-1222)
 - **[▶ 把视频要求变成分镜画面](https://x.com/sta8ler/status/2133725353378013490)** · 🟡 部分完成 · *X · sta8ler* · [`SD-1215`](data/CASES-1001-1250.zh-CN.md#sd-1215)
@@ -1669,8 +1678,10 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>上传与播放 · 另 13 条</strong></summary>
+<summary><strong>上传与播放 · 另 15 条</strong></summary>
 
+- **[把排错频道的 14 条短片迁回个人频道](https://dylan-haugen.com/chatgpt-skydive-demo/)** · 🟢 自述完成 · *Blog · Dylan Haugen* · [`SD-1338`](data/CASES-1251-1500.zh-CN.md#sd-1338)
+- **[▶ 刚要切到下一条 Shorts，又折回来加关联视频](https://www.youtube.com/watch?v=xKuxMdbiSuE&t=92s)** · 🟢 自述完成 · *YouTube · Dylan Haugen Business* · [`SD-1337`](data/CASES-1251-1500.zh-CN.md#sd-1337)
 - **[▶ 给 TikTok 视频排期时，用电脑会打断助手吗？](https://x.com/lucian__03/status/2132796731804844071)** · 🟡 部分完成 · *X · lucian\_\_03* · [`SD-1259`](data/CASES-1251-1500.zh-CN.md#sd-1259)
 - **[▶ 刚录完就上传 B 站，点发布时交给人按 Tab](https://x.com/vista8/status/2132856658384859359)** · 🟡 部分完成 · *X · vista8* · [`SD-1010`](data/CASES-1001-1250.zh-CN.md#sd-1010)
 - **[换浏览器取素材，排好双语字幕再到微博发稿](https://m.weibo.cn/2/detail/5376724842842287)** · 🟢 自述完成 · *Weibo · 陈两把* · [`SD-1009`](data/CASES-1001-1250.zh-CN.md#sd-1009)
@@ -1748,7 +1759,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="streaming"></a>
 
-## 直播与播客 · 23
+## 直播与播客 · 25
 
 [▶ 看本类的 15 条原片](VIDEOS.zh-CN.md#watch-streaming) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=streaming) · [返回分类](#topics)
 
@@ -1767,8 +1778,10 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>直播控制与节目制作 · 另 16 条</strong></summary>
+<summary><strong>直播控制与节目制作 · 另 18 条</strong></summary>
 
+- **[在 Zoom 转播到会员群时，画箭头交给本人操作](https://www.debszabo.com/blog/chatgpt-skydive)** · 🟡 部分完成 · *Blog · Deb Szabo* · [`SD-1344`](data/CASES-1251-1500.zh-CN.md#sd-1344)
+- **[主播接着讲，助手替换直播右下角的标志](https://limitededitionjonathan.substack.com/p/skydive-openai-has-solved-ai-for)** · 🟢 自述完成 · *Substack · Limited Edition Jonathan* · [`SD-1341`](data/CASES-1251-1500.zh-CN.md#sd-1341)
 - **[▶ 直播请假条从一行改成三行，随后撤回](https://www.youtube.com/watch?v=H1mSIVUsCJ8&t=1567s)** · 🟢 自述完成 · *YouTube · Lacy* · [`SD-1322`](data/CASES-1251-1500.zh-CN.md#sd-1322)
 - **[▶ 直播中改口，把黑白画面换成倒置](https://www.youtube.com/watch?v=H1mSIVUsCJ8&t=1502s)** · 🟢 自述完成 · *YouTube · Lacy* · [`SD-1321`](data/CASES-1251-1500.zh-CN.md#sd-1321)
 - **[▶ 主播离开桌前后，把直播切到手机机位](https://www.youtube.com/watch?v=H1mSIVUsCJ8&t=1048s)** · 🟢 自述完成 · *YouTube · Lacy* · [`SD-1318`](data/CASES-1251-1500.zh-CN.md#sd-1318)
@@ -1877,7 +1890,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="agents"></a>
 
-## 多助手协作 · 33
+## 多助手协作 · 34
 
 [▶ 看本类的 20 条原片](VIDEOS.zh-CN.md#watch-agents) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=agents) · [返回分类](#topics)
 
@@ -1885,8 +1898,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[把不同研究材料分给六条会话，发现排版错了再重发](https://x.com/ansoku_labo/status/2132852951819681934)** · 🟢 自述完成<br>研究者说，助手按不同要求把材料分给五个 AI 的六条会话，其中 Claude 项目和普通会话各收一套。它发现材料显示异常，修好后重发，再把回复和附件陆续交给 ChatGPT 汇总。研究内容未公开，作者没有附视频。<br>ChatGPT + Claude + Other AI chats · *X · ansoku\_labo* · [`SD-759`](data/CASES-0751-1000.zh-CN.md#sd-759) · [作者复盘](https://x.com/ansoku_labo/status/2132978431889748005)
 
 <details>
-<summary><strong>交给另一位助手 · 另 25 条</strong></summary>
+<summary><strong>交给另一位助手 · 另 26 条</strong></summary>
 
+- **[从对话提取待排查问题，附时间交给下一位助手](https://nz365guy.com/blog/first-24-hours-with-skydive)** · 🟢 自述完成 · *Blog · Mark Smith* · [`SD-1351`](data/CASES-1251-1500.zh-CN.md#sd-1351)
 - **[▶ 直播观众提要求，助手转交开发工具改软件](https://www.youtube.com/watch?v=NrH3L3r-aTo&t=19409s)** · 🟢 自述完成 · *YouTube · Ray Fernando* · [`SD-1328`](data/CASES-1251-1500.zh-CN.md#sd-1328)
 - **[▶ 在眼镜上从操作电脑切换到语音问答](https://x.com/TheCreatorAbove/status/2133646104268865712)** · 🟡 部分完成 · *X · TheCreatorAbove* · [`SD-1279`](data/CASES-1251-1500.zh-CN.md#sd-1279)
 - **[▶ 家人还在聊玩法，Codex 里已有需求](https://x.com/AarthiShankaran/status/2133230674102640651)** · 🟢 自述完成 · *X · AarthiShankaran* · [`SD-1157`](data/CASES-1001-1250.zh-CN.md#sd-1157)
@@ -1981,7 +1995,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="desktop"></a>
 
-## 桌面与运维 · 68
+## 桌面与运维 · 71
 
 [▶ 看本类的 19 条原片](VIDEOS.zh-CN.md#watch-desktop) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=desktop) · [返回分类](#topics)
 
@@ -2018,8 +2032,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>文件整理 · 另 13 条</strong></summary>
+<summary><strong>文件整理 · 另 14 条</strong></summary>
 
+- **[整理桌面时，认不准的文件停下来问本人](https://nz365guy.com/blog/first-24-hours-with-skydive)** · 🟢 自述完成 · *Blog · Mark Smith* · [`SD-1347`](data/CASES-1251-1500.zh-CN.md#sd-1347)
 - **[▶ 把清理桌面收窄成排图标和关窗口](https://www.youtube.com/watch?v=Yy6e5E5hGIA&t=965s)** · 🟢 自述完成 · *YouTube · 小賴我想想* · [`SD-1334`](data/CASES-1251-1500.zh-CN.md#sd-1334)
 - **[隔空投送时试图用提示词绕过确认](https://juejin.cn/post/7719378384841031690)** · 🔴 遇阻 · *Juejin · Delock* · [`SD-1075`](data/CASES-1001-1250.zh-CN.md#sd-1075)
 - **[找出 Mac 上一直没找到的 Adobe 残留文件](https://www.reddit.com/r/OpenAI/comments/1yl6idp/comment/19u67nupfk8ar/)** · 🟢 自述完成 · *Reddit · KillaRoyalty* · [`SD-1027`](data/CASES-1001-1250.zh-CN.md#sd-1027)
@@ -2037,8 +2052,10 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>设置与权限 · 另 16 条</strong></summary>
+<summary><strong>设置与权限 · 另 18 条</strong></summary>
 
+- **[保留要用的开机程序，让它们只进托盘](https://nz365guy.com/blog/first-24-hours-with-skydive)** · 🟢 自述完成 · *Blog · Mark Smith* · [`SD-1348`](data/CASES-1251-1500.zh-CN.md#sd-1348)
+- **[关掉无线和有线网络，复查本地模型是否可用](https://nz365guy.com/blog/first-24-hours-with-skydive)** · 🟢 自述完成 · *Blog · Mark Smith* · [`SD-1346`](data/CASES-1251-1500.zh-CN.md#sd-1346)
 - **[拦下全部归档，回到逐条处理](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=260494)** · 🟢 自述完成 · *DC Inside · ㅇㅇ* · [`SD-1182`](data/CASES-1001-1250.zh-CN.md#sd-1182)
 - **[▶ 一句「好」含义不清，改音乐网站权限前又问了一次](https://x.com/altryne/status/2132546746479702266)** · 🟡 部分完成 · *X · altryne* · [`SD-1116`](data/CASES-1001-1250.zh-CN.md#sd-1116)
 - **[先问暗色模式在哪，再让它切换](https://notai.jp/blog/openai-skydive-guide/)** · 🟢 自述完成 · *Blog · Mike K. · AIじゃないよ* · [`SD-1070`](data/CASES-1001-1250.zh-CN.md#sd-1070)
@@ -2082,7 +2099,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="devices"></a>
 
-## 跨设备与智能家居 · 39
+## 跨设备与智能家居 · 40
 
 [▶ 看本类的 22 条原片](VIDEOS.zh-CN.md#watch-devices) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=devices) · [返回分类](#topics)
 
@@ -2127,8 +2144,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>外设与语音控制 · 另 10 条</strong></summary>
+<summary><strong>外设与语音控制 · 另 11 条</strong></summary>
 
+- **[踩踏板静音后，让屏幕显示麦克风状态](https://nz365guy.com/blog/first-24-hours-with-skydive)** · 🟢 自述完成 · *Blog · Mark Smith* · [`SD-1349`](data/CASES-1251-1500.zh-CN.md#sd-1349)
 - **[▶ 隔空看数据，再用语音改演示稿的受众](https://x.com/did0br/status/2133708570550268264)** · 🟢 自述完成 · *X · did0br* · [`SD-1277`](data/CASES-1251-1500.zh-CN.md#sd-1277)
 - **[手里拿着手机，在头显上调出维修手册](https://www.phonerepairguru.com/news/chatgpt-skydive-vr)** · 🟡 部分完成 · *Phone Repair Guru · Phone Repair Guru* · [`SD-1239`](data/CASES-1001-1250.zh-CN.md#sd-1239)
 - **[▶ 戴上头显，给房间摆上圣诞树](https://x.com/rongxuanmu/status/2133637933861404699)** · 🟢 自述完成 · *X · rongxuanmu* · [`SD-1236`](data/CASES-1001-1250.zh-CN.md#sd-1236)

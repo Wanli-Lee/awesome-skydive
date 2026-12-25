@@ -2,7 +2,7 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**541 original videos** · [YouTube · 182](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 121](#short) · [Longer X clips · 158](#long) · [In posts · 30](#embedded)
+**542 original videos** · [YouTube · 183](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 121](#short) · [Longer X clips · 158](#long) · [In posts · 30](#embedded)
 
 [🤖 Robotics across platforms · 40](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -22,7 +22,7 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 **Learning and research**<br>[Education 6](#watch-education) · [Research 24](#watch-research) · [Visual search and review 11](#watch-visual) · [Data analysis 24](#watch-data)
 
-**Creative work**<br>[Drawing and design 61](#watch-design) · [Photo editing 10](#watch-photo) · [3D and animation 18](#watch-modeling) · [Video production 58](#watch-media) · [Music and audio 22](#watch-music) · [Streaming and podcasts 15](#watch-streaming)
+**Creative work**<br>[Drawing and design 61](#watch-design) · [Photo editing 10](#watch-photo) · [3D and animation 18](#watch-modeling) · [Video production 59](#watch-media) · [Music and audio 22](#watch-music) · [Streaming and podcasts 15](#watch-streaming)
 
 **Tech**<br>[Development 9](#watch-development) · [Testing and debugging 13](#watch-testing) · [AI collaboration 20](#watch-agents) · [Engineering and print 15](#watch-engineering) · [Desktop and IT 19](#watch-desktop) · [Connected devices 22](#watch-devices) · [Robotics & Embodied AI 40](#robotics)
 
@@ -923,6 +923,10 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 ### [软核狼哥](https://www.youtube.com/watch?v=STLfretXrXw) · 7:06
 
 - [▶ 2:08　Revisit a print while a spreadsheet task runs](https://www.youtube.com/watch?v=STLfretXrXw&t=128s) · Bambu Studio + 3D printer + Codex · 🟡 Partial · [`SD-1135`](data/CASES-1001-1250.md#sd-1135)
+
+### [Dylan Haugen Business](https://www.youtube.com/watch?v=xKuxMdbiSuE) · 7:12
+
+- [▶ 1:32　Add a related video after asking to move on to the next Short](https://www.youtube.com/watch?v=xKuxMdbiSuE&t=92s) · YouTube Studio · 🟢 Reported done · [`SD-1337`](data/CASES-1251-1500.md#sd-1337)
 
 ### [Jeremy Pop Jones](https://www.youtube.com/watch?v=4HxFxhn-Y0g) · 7:33 · times from footage
 
@@ -2289,12 +2293,13 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-media"></a>
 
-## Video production · 58
+## Video production · 59
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=media) · [All cases and outcomes](README.md#media) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 7:12 | [▶ 1:32 Add a related video after asking to move on to the next Short](https://www.youtube.com/watch?v=xKuxMdbiSuE&t=92s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1337)<br>YouTube · *Dylan Haugen Business* |
 | 2:53 | [▶ Stop the opening and compare two alternate takes](https://www.youtube.com/watch?v=OA4coY6IbQ4) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1323)<br>YouTube · *OpenAI* |
 | 0:45 | [▶ 0:11 Schedule a TikTok upload with one pointer](https://x.com/lucian__03/status/2132796731804844071) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1259)<br>X · *lucian\_\_03* |
 | 2:23 | [▶ 0:35 Turn a video brief into a sequence of illustrated scenes](https://x.com/sta8ler/status/2133725353378013490) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1215)<br>X · *sta8ler* |

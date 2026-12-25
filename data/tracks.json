@@ -513,6 +513,50 @@
         "The site operator uses his own analytics and describes the sheet he received. The numbers were not independently checked.",
         "作者用自己网站的分析数据，描述了收到的表格。流量数字未独立核实。"
       ]
+    },
+    "SD-1338": {
+      "role": [
+        "Channel operator",
+        "频道运营者"
+      ],
+      "basis": "account",
+      "scope": [
+        "The operator describes his own scheduling correction in the follow-up article. The embedded video ends before the migration. Publication was not verified.",
+        "本人记录了频道排期纠错。文内视频在迁移前已结束，未核实最终公开发布。"
+      ]
+    },
+    "SD-1339": {
+      "role": [
+        "Video editor",
+        "视频剪辑师"
+      ],
+      "basis": "account",
+      "scope": [
+        "Rosenbaum names the Substack Live program he was editing. No screen recording, final export or live switching is established.",
+        "作者交代了所剪的 Substack Live 节目。没有录屏或成片可对照，也不能据此认定在直播中实时切台。"
+      ]
+    },
+    "SD-1342": {
+      "role": [
+        "Workshop organizer",
+        "工作坊组织者"
+      ],
+      "basis": "account",
+      "scope": [
+        "Szabo describes planning her workshop in her own business. The reported result is a date and options, not a venue contract.",
+        "作者讲述自己筹办工作坊的过程，只确认有日期与候选场地，未核实签约。"
+      ]
+    },
+    "SD-1344": {
+      "role": [
+        "Membership community operator",
+        "会员社群运营者"
+      ],
+      "basis": "account",
+      "scope": [
+        "The organizer describes a handoff during setup for her own members. The result is on-screen guidance only.",
+        "社群负责人讲述给自己会员准备直播的操作，能核到的结果是屏幕引导与交接。"
+      ]
     }
   },
   "sample": [
@@ -626,7 +670,9 @@
     "SD-1324",
     "SD-1331",
     "SD-1332",
-    "SD-1333"
+    "SD-1333",
+    "SD-1353",
+    "SD-1354"
   ],
   "hold": [
     "SD-004",

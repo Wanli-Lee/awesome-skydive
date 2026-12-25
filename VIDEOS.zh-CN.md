@@ -2,7 +2,7 @@
 
 **[▶ 打开视频筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**541 条原片** · [YouTube · 182](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 121](#short) · [X 长视频 · 158](#long) · [文内录屏 · 30](#embedded)
+**542 条原片** · [YouTube · 183](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 121](#short) · [X 长视频 · 158](#long) · [文内录屏 · 30](#embedded)
 
 [🤖 跨平台机器人演示 · 40](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
 
@@ -22,7 +22,7 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 和文内录屏请�
 
 **学习与研究**<br>[教育学习 6](#watch-education) · [检索与核实 24](#watch-research) · [查图与审片 11](#watch-visual) · [数据分析 24](#watch-data)
 
-**内容创作**<br>[绘图与设计 61](#watch-design) · [照片处理 10](#watch-photo) · [三维与动画 18](#watch-modeling) · [视频制作 58](#watch-media) · [音乐与音频 22](#watch-music) · [直播与播客 15](#watch-streaming)
+**内容创作**<br>[绘图与设计 61](#watch-design) · [照片处理 10](#watch-photo) · [三维与动画 18](#watch-modeling) · [视频制作 59](#watch-media) · [音乐与音频 22](#watch-music) · [直播与播客 15](#watch-streaming)
 
 **技术与设备**<br>[软件开发 9](#watch-development) · [测试与排错 13](#watch-testing) · [多助手协作 20](#watch-agents) · [工程设计与印前 15](#watch-engineering) · [桌面与运维 19](#watch-desktop) · [跨设备与智能家居 22](#watch-devices) · [机器人与具身智能 40](#robotics)
 
@@ -923,6 +923,10 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 ### [软核狼哥](https://www.youtube.com/watch?v=STLfretXrXw) · 7:06
 
 - [▶ 2:08　表格任务还在跑，再查一次打印进度](https://www.youtube.com/watch?v=STLfretXrXw&t=128s) · Bambu Studio + 3D printer + Codex · 🟡 部分完成 · [`SD-1135`](data/CASES-1001-1250.zh-CN.md#sd-1135)
+
+### [Dylan Haugen Business](https://www.youtube.com/watch?v=xKuxMdbiSuE) · 7:12
+
+- [▶ 1:32　刚要切到下一条 Shorts，又折回来加关联视频](https://www.youtube.com/watch?v=xKuxMdbiSuE&t=92s) · YouTube Studio · 🟢 自述完成 · [`SD-1337`](data/CASES-1251-1500.zh-CN.md#sd-1337)
 
 ### [Jeremy Pop Jones](https://www.youtube.com/watch?v=4HxFxhn-Y0g) · 7:33 · 按画面定位
 
@@ -2289,12 +2293,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-media"></a>
 
-## 视频制作 · 58
+## 视频制作 · 59
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=media) · [本类全部案例和结果](README.zh-CN.md#media) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 7:12 | [▶ 1:32 刚要切到下一条 Shorts，又折回来加关联视频](https://www.youtube.com/watch?v=xKuxMdbiSuE&t=92s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1337)<br>YouTube · *Dylan Haugen Business* |
 | 2:53 | [▶ 叫停开场，比较两遍素材后换用第二遍](https://www.youtube.com/watch?v=OA4coY6IbQ4) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1323)<br>YouTube · *OpenAI* |
 | 0:45 | [▶ 0:11 给 TikTok 视频排期时，用电脑会打断助手吗？](https://x.com/lucian__03/status/2132796731804844071) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1259)<br>X · *lucian\_\_03* |
 | 2:23 | [▶ 0:35 把视频要求变成分镜画面](https://x.com/sta8ler/status/2133725353378013490) · 🟡 [部分完成](data/CASES-1001-1250.zh-CN.md#sd-1215)<br>X · *sta8ler* |

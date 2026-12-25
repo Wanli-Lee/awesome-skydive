@@ -1705,5 +1705,21 @@
       "SD-1327",
       "SD-1328"
     ]
+  },
+  {
+    "url": "https://dylan-haugen.com/chatgpt-skydive-demo/",
+    "en": "Haugen’s demo notes and follow-up",
+    "zh": "作者的演示记录与后续操作",
+    "cases": [
+      "SD-1337"
+    ]
+  },
+  {
+    "url": "https://stevenrosenbaum.medium.com/hello-hal-weve-been-expecting-you-3265fd571b7a",
+    "en": "Author’s account on Medium",
+    "zh": "作者在 Medium 的自述",
+    "cases": [
+      "SD-1339"
+    ]
   }
 ]

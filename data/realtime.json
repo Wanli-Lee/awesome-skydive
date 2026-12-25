@@ -1694,6 +1694,15 @@
           ],
           "cue": 856,
           "comparison": true
+        },
+        {
+          "id": "SD-1341",
+          "basis": "account",
+          "note": [
+            "Speech continues during the graphic replacement. There is no account of the presenter making a separate device input at that moment.",
+            "换角标时人还在讲话。原文没说他同时还用另一套输入操作画面。"
+          ],
+          "comparison": true
         }
       ]
     },
@@ -1715,6 +1724,23 @@
         "改口后信息流回滚，点赞标志在最后一刻才变色。另一次，助手从幻灯片切回指定的剪辑软件。遇到已发送或已公开的内容，还要核对改令是否赶上撤销窗口。"
       ],
       "entries": [
+        {
+          "id": "SD-1352",
+          "basis": "account",
+          "note": [
+            "The limit is added after cheap fares appear. The speaker identifies the new filter before comparing carriers. The public transcript gives no click latency.",
+            "先出现便宜航班，才提出中转上限。说话人随后确认新筛选项，再比较航司。公开文字稿无法量出点击延迟。"
+          ]
+        },
+        {
+          "id": "SD-1337",
+          "basis": "account",
+          "note": [
+            "At 2:18 he says to move on. Nine seconds later he asks to go back. At 2:47 he names and accepts the matching video. Later uploads are outside this recording.",
+            "2:18 要求继续，九秒后改口返回。2:47 他点名确认关联的视频。录完后排期的那批另算。"
+          ],
+          "cue": 147
+        },
         {
           "id": "SD-1333",
           "basis": "frames",
@@ -4010,6 +4036,23 @@
           "note": [
             "A spoken instruction works over background music. That does not establish that the assistant used the music to make a decision.",
             "背景有音乐时仍能执行口令，无法证明决策用到了音乐内容。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1340",
+          "basis": "account",
+          "note": [
+            "The host refers to a boundary they just drew. Following the next spoken direction depends on its screen position. The account gives no coordinate trace.",
+            "先画出边界，后一句只说圈内。执行要结合屏幕上的圈和口头指代。文章没给坐标轨迹。"
+          ]
+        },
+        {
+          "id": "SD-1349",
+          "basis": "account",
+          "note": [
+            "The user mutes one channel before speaking to another device. This avoids testing whether Skydive itself can tell who is being addressed.",
+            "用户先关麦，再对另一台设备说话。这个办法避开了听者判别，不能证明助手会自行区分两类指令。"
           ],
           "comparison": true
         }

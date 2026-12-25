@@ -941,5 +941,13 @@
       [920, "He explicitly asks to resume.", "他明确要求回去继续。"],
       [955, "A chart and a completion marker appear.", "画面上出现图表和完成标记。"]
     ]
+  },
+  "SD-1337": {
+    "title": ["Change the rule mid-batch", "批量处理时改规则"],
+    "steps": [
+      [138, "Save privately and move on.", "要求私密保存，继续下一条。"],
+      [147, "Go back to the previous Short and add a related video.", "临时回上一条，加关联视频。"],
+      [243, "Switch the player used to pick the long video.", "换一个球员，按新主角挑长视频。"]
+    ]
   }
 }
