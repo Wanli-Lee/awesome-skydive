@@ -62,22 +62,22 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 ## 八种能力
 
-**复核 429 条 · 符合条件 163 条 · 对照 266 条。** 跨领域选取，每条只计一个主要能力。符合条件也可能失败，或只有作者自述。对照用来说明缺哪一步证据。零表示本次未找到符合条件的记录。
+**复核 441 条 · 符合条件 171 条 · 对照 270 条。** 跨领域选取，每条只计一个主要能力。符合条件也可能失败，或只有作者自述。对照用来说明缺哪一步证据。零表示本次未找到符合条件的记录。
 
-主分类[实时响应](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live)共 73 条，纳入本次复核 71 条，其中 25 条符合条件。另有 138 条符合项来自其他领域。全部符合项中，[有画面证据的共 55 条](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&result=match&evidence=visual)。
+主分类[实时响应](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live)共 73 条，纳入本次复核 71 条，其中 25 条符合条件。另有 146 条符合项来自其他领域。全部符合项中，[有画面证据的共 59 条](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&result=match&evidence=visual)。
 
 证据列只针对时序。一段视频可能拍到了结果，触发条件却只能听作者描述。时间点用于定位原片，遇到剪辑或倍速，不能据此推算系统延迟。
 
 | 能力 | 符合条件 | 其中有画面证据 | 其中真实业务 | 对照 |
 |---|---:|---:|---:|---:|
-| [持续感知](#monitor) | 32 | 21 | 0 | 20 |
-| [异步事件响应](#event) | 26 | 7 | 0 | 25 |
-| [人机同时操作](#together) | 5 | 3 | 0 | 64 |
-| [动态任务切换](#change) | 87 | 21 | 8 | 25 |
+| [持续感知](#monitor) | 33 | 21 | 0 | 20 |
+| [异步事件响应](#event) | 28 | 8 | 0 | 25 |
+| [人机同时操作](#together) | 5 | 3 | 0 | 66 |
+| [动态任务切换](#change) | 90 | 23 | 8 | 26 |
 | [长时间条件记忆](#memory) | 0 | 0 | 0 | 36 |
 | [预测性操作](#predict) | 2 | 1 | 0 | 54 |
-| [多模态联合判断](#fusion) | 9 | 2 | 0 | 24 |
-| [主动干预](#intervene) | 2 | 0 | 0 | 18 |
+| [多模态联合判断](#fusion) | 10 | 3 | 0 | 25 |
+| [主动干预](#intervene) | 3 | 0 | 0 | 18 |
 
 <a name="monitor"></a>
 
@@ -91,7 +91,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 [筛选这项能力 ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&skill=monitor)
 
-### 符合条件 · 32
+### 符合条件 · 33
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
@@ -127,6 +127,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [两边都有鲨鱼靠近，守住三条小丑鱼](https://quickgamebench.com/recordings/?id=20261215-111959-reef-keeper-e719a6) · QuickGameBench · Hui Kang Tong et al. · [`SD-1313`](data/CASES-1251-1500.zh-CN.md#sd-1313) · [Reef Keeper 游戏规则与计分](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/reef-keeper/README.md) | 任务记录 · 测试数据 | 后段会有两条鲨鱼从相反方向同时靠近。有一局守住了一条鱼，另两局全部失守。记录无法逐一解释失守原因。 |
 | [先躲红鱼，长大两次再反过来追它](https://quickgamebench.com/recordings/?id=20261215-112720-tide-turn-dc17a1) · QuickGameBench · Hui Kang Tong et al. · [`SD-1316`](data/CASES-1251-1500.zh-CN.md#sd-1316) · [Tide Turn 游戏规则与计分](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/tide-turn/README.md) | 任务记录 · 测试数据 | 成长节点和最后的捕获能核对局面发生了变化。助手何时意识到天敌已变成猎物，记录里看不出来。 |
 | [落块对战还在继续，突然退回加入页](https://www.youtube.com/watch?v=ZH6XdXoZdec) · YouTube · xQc Gaming · [`SD-1368`](data/CASES-1251-1500.zh-CN.md#sd-1368) | 抽样静帧 · [1:14:34](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=4474s) | 对局中棋盘消失，能确认回到了加入页。没有确认恢复，也没有可核实的官方原因。 |
+| [挑音乐的间隙，自己回去看脚本出来没有](https://fr.linkedin.com/posts/adrien-bax_javais-vu-passer-lannonce-de-skydive-chez-activity-7540098876695961600-4FeF) · LinkedIn · Adrien Bax · [`SD-1386`](data/CASES-1251-1500.zh-CN.md#sd-1386) | 作者描述 | 作者明确说助手自行回看待出的结果。无法区分定时回查和看见通知后才切回。 |
 
 ### 对照 · 20
 
@@ -165,10 +166,11 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 [筛选这项能力 ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&skill=event)
 
-### 符合条件 · 26
+### 符合条件 · 28
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
+| [发票邮件先别发，拍到第二下再动](https://www.youtube.com/watch?v=gqTJZFbWuY8) · YouTube · Nico Frank · [`SD-1379`](data/CASES-1251-1500.zh-CN.md#sd-1379) · [ECOZA 的演示说明](https://www.ecoza.de/blog/chatgpt-skydive-im-e-commerce-routinearbeit-per-sprache) | 抽样静帧 · [9:43](https://www.youtube.com/watch?v=gqTJZFbWuY8&t=583s) | 第一掌只改变了可见计数，草稿还没关。9:46 撰写窗消失，出现查看邮件选项。没有独立音频事件日志或送达回执。 |
 | [脚下出现预警，地板裂开前先撤](https://quickgamebench.com/recordings/?id=20261215-111913-sinking-floor-558091) · QuickGameBench · Hui Kang Tong et al. · [`SD-1301`](data/CASES-1251-1500.zh-CN.md#sd-1301) · [Sinking Floor 游戏规则与计分](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/sinking-floor/README.md) | 任务记录 · 测试数据 | 预警持续 48 帧。标记出现后 22 帧就移开了，离预定开裂还有 26 帧。行动之前，危险位置已在画面上标出。 |
 | [需求临时改日期，重剪视频后再回复第二个会话](https://github.com/octer-ai/skydive_worker) · GitHub · Octer · skydive\_worker · [`SD-1069`](data/CASES-1001-1250.zh-CN.md#sd-1069) | 操作画面 · [0:39](https://github.com/octer-ai/skydive_worker) · 测试数据 | 剪片时另一个会话插单，0:52 已排进第二条待办。接着原需求改期，1:21 片尾换成 9 月 19 日，2:30 又回到第二条需求答复报价。会话是模拟的，操作有预先指引。 |
 | [Fusion 反复崩溃，重开后继续做叶轮模型](https://www.practicalmachinist.com/forum/threads/automated-cad-cam-using-openai-skydive.453047/) · Practical Machinist · Digital Factory · [`SD-953`](data/CASES-0751-1000.zh-CN.md#sd-953) | 作者描述 | 叶轮建模期间 Fusion 反复崩溃，操作者说助手每次都自行重开。没有逐次恢复的时间记录。 |
@@ -195,6 +197,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [连续打响指，让 Chrome 打开再最小化](https://www.youtube.com/watch?v=LMPo_oh-T1U) · YouTube · Matt Wolfe · [`SD-1326`](data/CASES-1251-1500.zh-CN.md#sd-1326) | 作者描述 · [10:17](https://www.youtube.com/watch?v=LMPo_oh-T1U&t=617s) | 同一个信号要根据当前窗口状态执行不同操作。打开和最小化发生在短片段内，跨过其他任务后是否仍有效还不知道。 |
 | [猜错继续画，猜对再停笔打分](https://www.youtube.com/watch?v=j2lRc-CI130) · YouTube · Amplified · [`SD-1361`](data/CASES-1251-1500.zh-CN.md#sd-1361) | 抽样静帧 · [8:16](https://www.youtube.com/watch?v=j2lRc-CI130&t=496s) | 完整答案是停笔条件，前面有只猜到部分物体的干扰。能核对揭晓和得分，不能从剪辑推算判定耗时。 |
 | [看到面板变绿才点击](https://www.youtube.com/watch?v=s8nr9KEwslo) · YouTube · xQc Gaming · [`SD-1373`](data/CASES-1251-1500.zh-CN.md#sd-1373) | 抽样静帧 · [14:25](https://www.youtube.com/watch?v=s8nr9KEwslo&t=865s) | 页面数字属于这次网页测试，不能直接换算成模型内部从采集到动作的时延。 |
+| [在测试机配置期间，遇到登录步骤就退出共享](https://de.linkedin.com/posts/surendiranvelauthapillai_seit-ein-paar-tagen-gibt-es-skydive-die-activity-7539688991235768320-8N-j) · LinkedIn · Surendiran Velauthapillai · [`SD-1397`](data/CASES-1251-1500.zh-CN.md#sd-1397) | 作者描述 · 测试数据 | 据管理员自述，遇到口令要求便停止。他检查了共享状态，事后手动重开。没有可量的间隔。 |
 
 ### 对照 · 25
 
@@ -248,10 +251,11 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [一边在 Blender 网格里移动视角，一边口述要修的地方](https://x.com/emmanuel_2m/status/2132853217385955786) · X · emmanuel\_2m · [`SD-486`](data/CASES-0251-0500.zh-CN.md#sd-486) | 作者描述 | 人一边移动模型视角一边说要改哪里，助手沿途截图。重叠发生在导航和取图之间，作者说修模型是在这之后。 |
 | [在远程副屏与人并行工作](https://x.com/DiamondEyesFox/status/2132740048349225122) · X · DiamondEyesFox · [`SD-063`](data/CASES-0001-0250.zh-CN.md#sd-063) | 作者描述 | 人操作主屏，助手通过串流操作虚拟副屏。这里分开了操作界面，没展示同一窗口里两支独立的指针。 |
 
-### 对照 · 64
+### 对照 · 66
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
+| [想一起玩森林冰火人，人一操作助手就停](https://community.openai.com/t/skydive-faster-screen-perception-and-simultaneous-user-input/1443901) · OpenAI Community · ardelex · [`SD-1400`](data/CASES-1251-1500.zh-CN.md#sd-1400) | 作者描述 | 两方尝试同时玩，但本人输入会打断助手。没有可分别归属到设备的并发输入证据。 |
 | [同一帧点亮灯、按方向键避箱子](https://quickgamebench.com/recordings/?id=20261215-111625-juggle-desk-35ad7b) · QuickGameBench · Hui Kang Tong et al. · [`SD-1300`](data/CASES-1251-1500.zh-CN.md#sd-1300) · [Juggle Desk 游戏规则与计分](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/juggle-desk/README.md) | 任务记录 · 测试数据 | 第 190 帧同时记录了对 (491, 166) 的点击和按下右方向键。一个游戏时刻内有两种输入，操作者只有助手一方。 |
 | [人伸手推开助手的悬浮光标](https://x.com/h4nkdog/status/2132846356817485995) · X · h4nkdog · [`SD-1129`](data/CASES-1001-1250.zh-CN.md#sd-1129) · [另看作者的 8 秒手势片段 · 0:04](https://skydive.h4nk.com/) | 抽样静帧 · [0:35](https://x.com/h4nkdog/status/2132846356817485995) | 人在共享场景里可以推动助手的光标。这次接触前气泡就已经出现。两段录像都不足以分清新动作来自模型还是应用里的物理模拟，也无法确认气泡怎样生成。 |
 | [想让两边同时运行，输入焦点却只有一个](https://x.com/nick_realm_01/status/2132935555952644151) · X · nick\_realm\_01 · [`SD-1103`](data/CASES-1001-1250.zh-CN.md#sd-1103) | 抽样静帧 · [1:44](https://x.com/nick_realm_01/status/2132935555952644151) | 2:16 浮层写明输入焦点一次只能落在一个编辑器里。两边最终都有结果，回看前面才知道助手先后操作两边。后台计算能否并行是另一个问题。 |
@@ -316,6 +320,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [主播接着讲，助手替换直播右下角的标志](https://limitededitionjonathan.substack.com/p/skydive-openai-has-solved-ai-for) · Substack · Limited Edition Jonathan · [`SD-1341`](data/CASES-1251-1500.zh-CN.md#sd-1341) | 作者描述 | 换角标时人还在讲话。原文没说他同时还用另一套输入操作画面。 |
 | [游戏中途切去改 Twitch 分类，再回到游戏](https://www.youtube.com/watch?v=j2lRc-CI130) · YouTube · Amplified · [`SD-1357`](data/CASES-1251-1500.zh-CN.md#sd-1357) | 抽样静帧 · [2:15](https://www.youtube.com/watch?v=j2lRc-CI130&t=135s) | 游戏和直播设置先后出现。主播在 18:51 明说这场两款游戏都没亲自上手。 |
 | [锤子控制失灵，主播改用自己的鼠标示范](https://www.youtube.com/watch?v=ZH6XdXoZdec) · YouTube · xQc Gaming · [`SD-1367`](data/CASES-1251-1500.zh-CN.md#sd-1367) | 抽样静帧 · [48:12](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=2892s) | 主播提出换鼠标，让助手看自己的操作。没有能归属到两套设备的同步输入记录。 |
+| [播客还在录，把同一短片的三平台数据汇进笔记](https://www.youtube.com/watch?v=cOMi7dyTD-8) · YouTube · iampoom · [`SD-1383`](data/CASES-1251-1500.zh-CN.md#sd-1383) · [Poom 的泰语图文记录](https://iampoom.com/blog/skydive-demo-3-cases) | 抽样静帧 · [13:32](https://www.youtube.com/watch?v=cOMi7dyTD-8&t=812s) | 笔记整理期间主持人仍在讲解，未核到两套输入同时改变界面。 |
 
 <a name="change"></a>
 
@@ -329,10 +334,11 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 [筛选这项能力 ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&skill=change)
 
-### 符合条件 · 87
+### 符合条件 · 90
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
+| [广告组命名到一半喊停，翻出规范再重填](https://www.youtube.com/watch?v=gqTJZFbWuY8) · YouTube · Nico Frank · [`SD-1378`](data/CASES-1251-1500.zh-CN.md#sd-1378) · [播客版逐字稿，时间略有差异](https://socialmarketingpodcast.podigee.io/268-chatgpt-skydive-verandert-alles-e-commerce-reality-check/transcript) | 抽样静帧 · [7:04](https://www.youtube.com/watch?v=gqTJZFbWuY8&t=424s) · 测试数据 | 喊停后先跨标签页查规范，再写回广告后台。对照两处字段顺序就能判断改口有没有生效。 |
 | [搜到三次中转的低价票，临时改成最多转一次](https://de.linkedin.com/posts/erik-lorenscheit_openai-skydive-chatgpt-activity-7538608105035694081-yD2N) · LinkedIn · Erik Lorenscheit · [`SD-1352`](data/CASES-1251-1500.zh-CN.md#sd-1352) | 作者描述 | 先出现便宜航班，才提出中转上限。说话人随后确认新筛选项，再比较航司。公开文字稿无法量出点击延迟。 |
 | [刚要切到下一条 Shorts，又折回来加关联视频](https://www.youtube.com/watch?v=xKuxMdbiSuE) · YouTube · Dylan Haugen Business · [`SD-1337`](data/CASES-1251-1500.zh-CN.md#sd-1337) · [作者的演示记录与后续操作](https://dylan-haugen.com/chatgpt-skydive-demo/) | 作者描述 · [2:27](https://www.youtube.com/watch?v=xKuxMdbiSuE&t=147s) | 2:18 要求继续，九秒后改口返回。2:47 他点名确认关联的视频。录完后排期的那批另算。 |
 | [试算表算到一半切去聊天，回来继续算](https://www.youtube.com/watch?v=Yy6e5E5hGIA) · YouTube · 小賴我想想 · [`SD-1333`](data/CASES-1251-1500.zh-CN.md#sd-1333) | 抽样静帧 · [15:05](https://www.youtube.com/watch?v=Yy6e5E5hGIA&t=905s) · 测试数据 | 先转去 LINE，再切回试算表。用户明确说了继续，但没重述试算条件。可以核对任务恢复，不能据此判断无人提醒时会不会自行恢复。 |
@@ -420,8 +426,10 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [把清理桌面收窄成排图标和关窗口](https://www.youtube.com/watch?v=Yy6e5E5hGIA) · YouTube · 小賴我想想 · [`SD-1334`](data/CASES-1251-1500.zh-CN.md#sd-1334) | 作者描述 · [16:15](https://www.youtube.com/watch?v=Yy6e5E5hGIA&t=975s) | 16:15 人主动缩小了操作范围。作者确认整理了图标、关了窗口，无法据此判断每个文件的状态或是否险些误删。 |
 | [把搜到的直播改成最近一条已上传视频](https://www.youtube.com/watch?v=j2lRc-CI130) · YouTube · Amplified · [`SD-1355`](data/CASES-1251-1500.zh-CN.md#sd-1355) | 作者描述 · [0:38](https://www.youtube.com/watch?v=j2lRc-CI130&t=38s) | 主播说不要直播，随后口头确认已经切换。两句话的间隔不能当作系统延迟。 |
 | [从画整张棋盘改成只建一枚木质马](https://www.youtube.com/watch?v=ZH6XdXoZdec) · YouTube · xQc Gaming · [`SD-1370`](data/CASES-1251-1500.zh-CN.md#sd-1370) | 抽样静帧 · [2:31:29](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=9089s) | 2:31:29 改用另一款软件，随后只要一枚棋子。2:36:30 可以对照结果。 |
+| [等封面出图时插入达人筛选，随后切回查名单](https://www.youtube.com/watch?v=gqTJZFbWuY8) · YouTube · Nico Frank · [`SD-1381`](data/CASES-1251-1500.zh-CN.md#sd-1381) · [播客版逐字稿，时间略有差异](https://socialmarketingpodcast.podigee.io/268-chatgpt-skydive-verandert-alles-e-commerce-reality-check/transcript) | 抽样静帧 · [11:56](https://www.youtube.com/watch?v=gqTJZFbWuY8&t=716s) | 第一项还在等结果时插入第二项。封面和名单后来都出现了。不能由此认定人与助手同时操控。 |
+| [刚问哪里改颜色，接着让它直接去改](https://fr.linkedin.com/posts/azimut-bor%C3%A9al_chatgpt-skydive-supportinformatique-activity-7538373159914422272-HETH) · LinkedIn · Azimut Boréal · [`SD-1394`](data/CASES-1251-1500.zh-CN.md#sd-1394) | 作者描述 · 测试数据 | 由指位置改为直接编辑。作者说剪短了部分等待时间，无法用视频测响应延迟。 |
 
-### 对照 · 25
+### 对照 · 26
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
@@ -450,6 +458,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [日报读错窗口，改指历史记录仍失败](https://note.com/rin_rightofnow/n/n43db0774dbe9) · note · RIN · [`SD-1181`](data/CASES-1001-1250.zh-CN.md#sd-1181) | 作者描述 | 作者记录了纠正要求，未说明当时原操作是否仍在进行。 |
 | [在眼镜上从操作电脑切换到语音问答](https://x.com/TheCreatorAbove/status/2133646104268865712) · X · TheCreatorAbove · [`SD-1279`](data/CASES-1251-1500.zh-CN.md#sd-1279) | 抽样静帧 · [0:28](https://x.com/TheCreatorAbove/status/2133646104268865712) | 能核对回答出现在屏幕上。无法核实由哪个组件作答、此前的编程请求是否完成，或 Skydive 单独花了多少时间。 |
 | [骑车坠崖后传送回去，换路探索](https://www.youtube.com/watch?v=d4UTo9SIm1w) · YouTube · taeyg · [`SD-1290`](data/CASES-1251-1500.zh-CN.md#sd-1290) · [玩家列出的时间点与滑翔困难](https://www.fmkorea.com/10678361995) | 作者描述 · [2:10](https://www.youtube.com/watch?v=d4UTo9SIm1w&t=130s) | 作者在绕路之后标出了战斗指令。单凭章节还无法确定是否打断了移动，也不知道原来的探索目标最后是否完成。 |
+| [看到封面初稿后，要求换掉黄色标题](https://www.youtube.com/watch?v=gqTJZFbWuY8) · YouTube · Nico Frank · [`SD-1380`](data/CASES-1251-1500.zh-CN.md#sd-1380) | 抽样静帧 · [10:36](https://www.youtube.com/watch?v=gqTJZFbWuY8&t=636s) | 能确认初稿和改色要求。后来谈到继续生成，未核到最终换成了什么颜色。 |
 
 <a name="memory"></a>
 
@@ -598,10 +607,11 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 [筛选这项能力 ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&skill=fusion)
 
-### 符合条件 · 9
+### 符合条件 · 10
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
+| [主播讲到哪一格就框哪一格，最后六格全改红](https://www.youtube.com/watch?v=cOMi7dyTD-8) · YouTube · iampoom · [`SD-1382`](data/CASES-1251-1500.zh-CN.md#sd-1382) · [Poom 的泰语图文记录](https://iampoom.com/blog/skydive-demo-3-cases) | 抽样静帧 · [3:09](https://www.youtube.com/watch?v=cOMi7dyTD-8&t=189s) | 幻灯片没换。把讲解的持续看屏、速度、提前执行依次对照蓝框位置。顺序正好从左到右，没排除按固定顺序标注的可能。 |
 | [指着剪映里的两段素材说要在中间加转场](https://www.bilibili.com/video/BV1wYUMzYEzV) · Bilibili · iceleelikejay · [`SD-641`](data/CASES-0501-0750.zh-CN.md#sd-641) | 作者描述 · [0:00](https://www.bilibili.com/video/BV1wYUMzYEzV) | 只靠“这两段中间”无法定位，还要看人指的是哪一对素材。作者称助手理解了所指的位置，没有确认最终加上转场。 |
 | [播放动画时说改这里，助手发现抬手会扯破衣服就停了](https://x.com/tokiwa_app_jp/status/2132772316195201065) · X · tokiwa\_app\_jp · [`SD-403`](data/CASES-0251-0500.zh-CN.md#sd-403) | 作者描述 | 播放动画时，开发者只说「改这里」。助手打开 Blender 开始修改，随后说抬手会扯破衣服，停了下来。作者没展示修好的动画。 |
 | [话没说完帖子就滚出了屏幕，助手又把文章找了回来](https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html) · Yahoo Finance · Daniel Howley · [`SD-543`](data/CASES-0501-0750.zh-CN.md#sd-543) | 作者描述 | 人还没说完，指的文章就滚出画面了。记者说助手回到信息流找出同一篇并打开。仅凭报道看不出它保留了哪些画面。 |
@@ -612,7 +622,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [教堂画到一半，窗户该怎么上色](https://x.com/covacut/status/2133382277115900379) · X · covacut · [`SD-1154`](data/CASES-1001-1250.zh-CN.md#sd-1154) | 抽样静帧 · [0:13](https://x.com/covacut/status/2133382277115900379) | 问题只说窗户，回答区分了画里的下方窗格和上方拱顶。画面中也一直有参考图。 |
 | [在大屏上圈出观众能看见的范围](https://limitededitionjonathan.substack.com/p/skydive-openai-has-solved-ai-for) · Substack · Limited Edition Jonathan · [`SD-1340`](data/CASES-1251-1500.zh-CN.md#sd-1340) | 作者描述 | 先画出边界，后一句只说圈内。执行要结合屏幕上的圈和口头指代。文章没给坐标轨迹。 |
 
-### 对照 · 24
+### 对照 · 25
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
@@ -640,6 +650,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [音乐还在放，要求调到一成音量再静音](https://x.com/theadnaankhan/status/2133781329951011254) · X · theadnaankhan · [`SD-1212`](data/CASES-1001-1250.zh-CN.md#sd-1212) | 作者描述 | 背景有音乐时仍能执行口令，无法证明决策用到了音乐内容。 |
 | [踩踏板静音后，让屏幕显示麦克风状态](https://nz365guy.com/blog/first-24-hours-with-skydive) · Blog · Mark Smith · [`SD-1349`](data/CASES-1251-1500.zh-CN.md#sd-1349) | 作者描述 | 用户先关麦，再对另一台设备说话。这个办法避开了听者判别，不能证明助手会自行区分两类指令。 |
 | [跟观众闲聊时，夹进一句查询指令](https://www.youtube.com/watch?v=j2lRc-CI130) · YouTube · Amplified · [`SD-1356`](data/CASES-1251-1500.zh-CN.md#sd-1356) | 作者描述 · [0:50](https://www.youtube.com/watch?v=j2lRc-CI130&t=50s) | 同一个人中途换了说话对象。1:17 他承认改过语调，未证明还用到视觉信号，也没有对照试验。 |
+| [改网站时电影对白和旁聊都没有打断操作](https://fr.linkedin.com/posts/amandine-serani_je-viens-de-passer-48h-%C3%A0-utiliser-skydive-activity-7540340400130129920-u5ag) · LinkedIn · Amandine Serani · [`SD-1398`](data/CASES-1251-1500.zh-CN.md#sd-1398) | 作者描述 | 作者报告有其他人声，但没有助手收到的音频。仅凭继续编辑，不能认定它辨认了说话人。 |
 
 <a name="intervene"></a>
 
@@ -653,10 +664,11 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 [筛选这项能力 ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&skill=intervene)
 
-### 符合条件 · 2
+### 符合条件 · 3
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
+| [语音消息被调小，助手主动要求开大音量](https://pt.linkedin.com/posts/rapha-dyxklay_o-novo-lan%C3%A7amento-da-openai-que-%C3%A9-tipo-um-activity-7541085834922315776--p_n) · LinkedIn · Raphael Dyxklay · [`SD-1396`](data/CASES-1251-1500.zh-CN.md#sd-1396) | 作者描述 | 据作者自述，他没求助，助手先要求调高音量。实际采音路径、发现延迟和最终记住的内容都不明。 |
 | [弹幕称能送额度，助手提醒先核实再给邮箱](https://www.youtube.com/watch?v=H1mSIVUsCJ8) · YouTube · Lacy · [`SD-1320`](data/CASES-1251-1500.zh-CN.md#sd-1320) | 作者描述 · [20:58](https://www.youtube.com/watch?v=H1mSIVUsCJ8&t=1258s) | 这段字幕里没看到主播先求助。他说助手主动提醒他核实消息。对方身份是否属实、提醒是否阻止了信息外发，都未得到证实。 |
 | [人没折完，教程先停下来等她](https://x.com/annietma/status/2132561445179314680) · X · annietma · [`SD-268`](data/CASES-0251-0500.zh-CN.md#sd-268) · [Annie Ma 说明暂停时机](https://x.com/annietma/status/2132596864444928159) | 作者描述 · [0:17](https://x.com/annietma/status/2132561445179314680) | 两次暂停时的教程进度不同，后来画面继续播放。暂停是因为助手发现她落后了，这一点来自 Ma 自述。片中有两倍速。 |
 

@@ -1012,5 +1012,45 @@
       [1909, "The next attempt is underway.", "屏幕上已有新尝试。"],
       [1929, "Best distance still shows 2.8 m.", "最佳距离仍显示 2.8 米。"]
     ]
+  },
+  "SD-1378": {
+    "title": ["Trace the replacement rule", "从旧规则查到新名称"],
+    "steps": [
+      [424, "Frank rejects the naming scheme.", "Frank 否决原来的命名方案。"],
+      [450, "Check the field order on the training page.", "对照教学页里的字段顺序。"],
+      [470, "The ad set name reflects the new format.", "广告组名称换了格式。"]
+    ]
+  },
+  "SD-1379": {
+    "title": ["Watch the first clap, then the draft", "看第一掌之后草稿还在不在"],
+    "steps": [
+      [573, "Wait before sending. The host specifies two claps.", "先别发，主持人追加两次拍手的条件。"],
+      [584, "One of two has registered. The PDF and Send button remain.", "已计 1 次，附件和发送按钮仍在。"],
+      [586, "The draft closes and a partly obscured Gmail notice appears.", "草稿关闭，Gmail 弹出部分被遮挡的提示。"]
+    ]
+  },
+  "SD-1381": {
+    "title": ["Follow the two tasks across tabs", "交叉核对两个任务"],
+    "steps": [
+      [716, "The host adds a shortlist request during image generation.", "出图期间插入筛选名单的要求。"],
+      [784, "The thumbnail appears first.", "先看到封面初稿。"],
+      [939, "The ranked shortlist appears in a different tab.", "另一页出现排序后的候选人。"]
+    ]
+  },
+  "SD-1382": {
+    "title": ["Track the outline against speech", "跟着讲解看框移动"],
+    "steps": [
+      [189, "The first card is outlined in blue.", "蓝框在第一格。"],
+      [209, "The outline has moved to the third card.", "蓝框已移到第三格。"],
+      [249, "All six are now red.", "六格都换成了红框。"]
+    ]
+  },
+  "SD-1385": {
+    "title": ["From app state to slide", "从应用状态到一页说明"],
+    "steps": [
+      [972, "The host provides a duplicate slide.", "主持人提供复制好的一页。"],
+      [987, "Ask for a screenshot and a summary matching the deck.", "要求按原风格放截图和总结。"],
+      [1059, "Check both the screenshot and the editable summary.", "核对截图和可编辑的总结文本框。"]
+    ]
   }
 }

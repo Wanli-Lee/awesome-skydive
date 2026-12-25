@@ -1721,5 +1721,33 @@
     "cases": [
       "SD-1339"
     ]
+  },
+  {
+    "url": "https://www.ecoza.de/blog/chatgpt-skydive-im-e-commerce-routinearbeit-per-sprache",
+    "en": "ECOZA’s notes on the demo",
+    "zh": "ECOZA 的演示说明",
+    "cases": [
+      "SD-1379"
+    ]
+  },
+  {
+    "url": "https://socialmarketingpodcast.podigee.io/268-chatgpt-skydive-verandert-alles-e-commerce-reality-check/transcript",
+    "en": "Podcast transcript with approximate times",
+    "zh": "播客版逐字稿，时间略有差异",
+    "cases": [
+      "SD-1378",
+      "SD-1381"
+    ]
+  },
+  {
+    "url": "https://iampoom.com/blog/skydive-demo-3-cases",
+    "en": "Poom’s walkthrough in Thai",
+    "zh": "Poom 的泰语图文记录",
+    "cases": [
+      "SD-1382",
+      "SD-1383",
+      "SD-1384",
+      "SD-1385"
+    ]
   }
 ]

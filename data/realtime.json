@@ -553,6 +553,14 @@
           ],
           "cue": 1191,
           "comparison": true
+        },
+        {
+          "id": "SD-1386",
+          "basis": "account",
+          "note": [
+            "The reported action is returning to check an outstanding result. The account does not distinguish periodic checks from a response to a visible notification.",
+            "作者明确说助手自行回看待出的结果。无法区分定时回查和看见通知后才切回。"
+          ]
         }
       ]
     },
@@ -574,6 +582,15 @@
         "模拟会话里，剪辑进行到一半有新请求排进待办。另有 CAD 用户说每次崩溃都能自行重开。还缺真实客户新订单到达后，无需催促就接单的记录。"
       ],
       "entries": [
+        {
+          "id": "SD-1379",
+          "basis": "frames",
+          "note": [
+            "The first clap changes a visible counter without closing the draft. By 9:46 the composer is gone and a view-message option appears. No independent audio log or delivery confirmation is available.",
+            "第一掌只改变了可见计数，草稿还没关。9:46 撰写窗消失，出现查看邮件选项。没有独立音频事件日志或送达回执。"
+          ],
+          "cue": 583
+        },
         {
           "id": "SD-1364",
           "basis": "frames",
@@ -1081,6 +1098,14 @@
             "页面数字属于这次网页测试，不能直接换算成模型内部从采集到动作的时延。"
           ],
           "cue": 865
+        },
+        {
+          "id": "SD-1397",
+          "basis": "account",
+          "note": [
+            "A login prompt is the reported stopping cue. The administrator describes checking the sharing state and explicitly restarting. No elapsed time is given.",
+            "据管理员自述，遇到口令要求便停止。他检查了共享状态，事后手动重开。没有可量的间隔。"
+          ]
         }
       ]
     },
@@ -1102,6 +1127,15 @@
         "《Last Light-Up》里主播把二号角色交给助手，一个人跳起，另一个在地面出腿。《双人成行》里两人同挂一根拉杆。《Bomb Party》里双方连续 12 帧沿不同行移动。三段都能看到同时动作，均未附同步设备日志。"
       ],
       "entries": [
+        {
+          "id": "SD-1400",
+          "basis": "account",
+          "note": [
+            "Both players tried to act in real time, but the reported interruption prevented reliable overlap. There is no device-level evidence of concurrent input.",
+            "两方尝试同时玩，但本人输入会打断助手。没有可分别归属到设备的并发输入证据。"
+          ],
+          "comparison": true
+        },
         {
           "id": "SD-1300",
           "basis": "log",
@@ -1789,6 +1823,16 @@
           ],
           "cue": 2892,
           "comparison": true
+        },
+        {
+          "id": "SD-1383",
+          "basis": "frames",
+          "note": [
+            "The host keeps presenting while the note is compiled. Continued speech alone cannot establish separate simultaneous device inputs.",
+            "笔记整理期间主持人仍在讲解，未核到两套输入同时改变界面。"
+          ],
+          "cue": 812,
+          "comparison": true
         }
       ]
     },
@@ -1810,6 +1854,15 @@
         "改口后信息流回滚，点赞标志在最后一刻才变色。另一次，助手从幻灯片切回指定的剪辑软件。遇到已发送或已公开的内容，还要核对改令是否赶上撤销窗口。"
       ],
       "entries": [
+        {
+          "id": "SD-1378",
+          "basis": "frames",
+          "note": [
+            "The interruption leads to a lookup, then a write back in another tab. Compare the order of fields in the reference and in the ad editor.",
+            "喊停后先跨标签页查规范，再写回广告后台。对照两处字段顺序就能判断改口有没有生效。"
+          ],
+          "cue": 424
+        },
         {
           "id": "SD-1352",
           "basis": "account",
@@ -2887,6 +2940,33 @@
             "2:31:29 改用另一款软件，随后只要一枚棋子。2:36:30 可以对照结果。"
           ],
           "cue": 9089
+        },
+        {
+          "id": "SD-1380",
+          "basis": "frames",
+          "note": [
+            "The first design and the objection are clear. Further generation is discussed, but the exact replacement text color is not established.",
+            "能确认初稿和改色要求。后来谈到继续生成，未核到最终换成了什么颜色。"
+          ],
+          "cue": 636,
+          "comparison": true
+        },
+        {
+          "id": "SD-1381",
+          "basis": "frames",
+          "note": [
+            "A request for a second deliverable arrives while the first is pending. The cover and the shortlist both appear later. The recording does not show two operators working independently.",
+            "第一项还在等结果时插入第二项。封面和名单后来都出现了。不能由此认定人与助手同时操控。"
+          ],
+          "cue": 716
+        },
+        {
+          "id": "SD-1394",
+          "basis": "account",
+          "note": [
+            "The presenter moves from asking for a pointer to asking for an edit. Some waits were shortened, so the video is unsuitable for latency measurement.",
+            "由指位置改为直接编辑。作者说剪短了部分等待时间，无法用视频测响应延迟。"
+          ]
         }
       ]
     },
@@ -3907,6 +3987,15 @@
       ],
       "entries": [
         {
+          "id": "SD-1382",
+          "basis": "frames",
+          "note": [
+            "The same slide remains visible. Match what the host says about continuous viewing, speed and early execution with the changing outline. The order alone cannot rule out sequential highlighting.",
+            "幻灯片没换。把讲解的持续看屏、速度、提前执行依次对照蓝框位置。顺序正好从左到右，没排除按固定顺序标注的可能。"
+          ],
+          "cue": 189
+        },
+        {
           "id": "SD-641",
           "basis": "account",
           "cue": 0,
@@ -4219,6 +4308,15 @@
           ],
           "cue": 50,
           "comparison": true
+        },
+        {
+          "id": "SD-1398",
+          "basis": "account",
+          "note": [
+            "There is reported competing speech but no recording of what the assistant heard. Continuing the edit is insufficient to establish speaker recognition.",
+            "作者报告有其他人声，但没有助手收到的音频。仅凭继续编辑，不能认定它辨认了说话人。"
+          ],
+          "comparison": true
         }
       ]
     },
@@ -4240,6 +4338,14 @@
         "折纸者跟不上时，教程停下来等她。另一段直播里，Lacy 说助手提醒他给邮箱前先核实对方。画面记录了他的反应，后来是否给出邮箱仍不清楚。"
       ],
       "entries": [
+        {
+          "id": "SD-1396",
+          "basis": "account",
+          "note": [
+            "The author reports a request to correct the sound level before he asked for help. The audio path, detection delay and what was ultimately retained are unknown.",
+            "据作者自述，他没求助，助手先要求调高音量。实际采音路径、发现延迟和最终记住的内容都不明。"
+          ]
+        },
         {
           "id": "SD-1320",
           "basis": "account",

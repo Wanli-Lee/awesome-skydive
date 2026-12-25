@@ -3538,5 +3538,26 @@
       "SD-1376": 1643
     },
     "poster": "https://i.ytimg.com/vi/s8nr9KEwslo/mqdefault.jpg"
+  },
+  "SD-1377": {
+    "seconds": 1251,
+    "chapters": {
+      "SD-1377": 176,
+      "SD-1378": 274,
+      "SD-1379": 518,
+      "SD-1380": 600,
+      "SD-1381": 716
+    },
+    "poster": "https://i.ytimg.com/vi/gqTJZFbWuY8/mqdefault.jpg"
+  },
+  "SD-1382": {
+    "seconds": 1361,
+    "chapters": {
+      "SD-1382": 125,
+      "SD-1383": 528,
+      "SD-1384": 847,
+      "SD-1385": 972
+    },
+    "poster": "https://i.ytimg.com/vi/cOMi7dyTD-8/mqdefault.jpg"
   }
 }
