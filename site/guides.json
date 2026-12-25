@@ -862,5 +862,21 @@
       [1568, "He announces that he is bringing chat back.", "他自己先说要打开聊天。"],
       [1571, "He describes an unintended interpretation of his earlier remark.", "他接着说，先前的话被误当作了指令。"]
     ]
+  },
+  "SD-1289": {
+    "title": ["Who plays which fighter?", "谁在操控哪位角色？"],
+    "steps": [
+      [183, "The selection screen shows 1P Chancy and 2P Princess.", "选人页标出 1P Chancy 和 2P Princess。"],
+      [249, "One jumps as the other kicks on the street.", "街上一个起跳，一个在地面出腿。"],
+      [345, "The host identifies Princess as Skydive’s character.", "主播说女角色由 Skydive 控制。"]
+    ]
+  },
+  "SD-1290": {
+    "title": ["Three moments in the player’s notes", "玩家标出的三个时刻"],
+    "steps": [
+      [51, "The rider goes over the edge.", "骑车坠崖。"],
+      [75, "After returning, the rider gets off the bike and goes around.", "传送回来，下车绕路。"],
+      [130, "The player gives a combat instruction.", "玩家下达战斗指令。"]
+    ]
   }
 }

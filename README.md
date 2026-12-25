@@ -4,9 +4,9 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[1288 cases](#topics)** · **[534 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [63 failures](#blocked) · [Latest](data/CASES-1251-1500.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[1297 cases](#topics)** · **[536 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [64 failures](#blocked) · [Latest](data/CASES-1251-1500.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
-**[Public demos · 1142](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 46](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 100](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
+**[Public demos · 1151](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 46](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 100](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
 
 Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
 
@@ -69,7 +69,7 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Tech**<br>[Development 17](#development) · [Testing and debugging 26](#testing) · [AI collaboration 32](#agents) · [Engineering and print 22](#engineering) · [Desktop and IT 67](#desktop) · [Connected devices 38](#devices) · [Robotics & Embodied AI 52](#robotics)
 
-**Games and sport**<br>[Boards and puzzles 49](#tabletop) · [Action and strategy 124](#games) · [Sports and fitness 9](#sports)
+**Games and sport**<br>[Boards and puzzles 49](#tabletop) · [Action and strategy 133](#games) · [Sports and fitness 9](#sports)
 
 <a name="work"></a>
 
@@ -272,6 +272,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[Turn a fast-moving worm toward three apples](https://realtimeagents.org/leaderboard/?task=nibbles_level1_eat3)** · The first-run judge counts 28 keys in 53 s. The worm eats an apple around 17.7 s, turns one or two cells late near 30 s and crashes around 33 s. None of the three runs reaches the three-apple goal. · *Realtime Agents · Realtime Agents*
 - **[▶ The puck comes back while the mallet stays left](https://x.com/lef237/status/2133143972860362925)** · The score goes from 0–6 to 1–6. Near 14.55 s the pointer moves left. At 14.85 s the puck is on the right. By 15.18 s it is approaching the near goal while the mallet remains on the left. The result shows a 1–7 loss. · *X · lef237*
 - **[▶ A red snake approaches moving traffic and disappears](https://x.com/mattsteele/status/2133793684995051779)** · At 0:07 the red snake turns beneath a long yellow one. Around 0:16 its body breaks into dots near blue and green snakes. The end screen shows the name Skydive and a final length of 124. · *X · mattsteele*
+- **[Enter a match and lose pointer control even outside the game](https://github.com/openai/codex/issues/69953)** · The reporter could use Skydive’s pointer on the desktop before a windowed match. In the match, keyboard input and capture still worked, but even desktop clicks by Skydive failed. Closing the game restored control. No cause was established. · *GitHub · wangdihong96-cmd*
 
 <a name="live"></a>
 
@@ -2334,17 +2335,18 @@ X · <code>1:00</code><br>Simulation
 
 <a name="games"></a>
 
-## Action and strategy · 124
+## Action and strategy · 133
 
-[▶ Watch 79 videos](VIDEOS.md#watch-games) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=games) · [All categories](#topics)
+[▶ Watch 81 videos](VIDEOS.md#watch-games) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=games) · [All categories](#topics)
 
 - **[▶ Put out a lava fire with two hearts left](https://x.com/ValsAI/status/2132620448202637597)** · 🟢 Reported done<br>The screen is on fire by 0:04. At 0:05 the selected slot switches to a water bucket. Before 0:06 water spreads and the flames disappear with two hearts left. Health begins recovering by 0:09. These are timestamps in a clip, not a response-time measurement.<br>Minecraft · *X · ValsAI* · [`SD-448`](data/CASES-0251-0500.md#sd-448)
 - **[Play StarCraft II against the computer](https://x.com/petergyang/status/2132709803478905193)** · [▶ Watch](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · 🟡 Partial<br>Peter Yang’s StarCraft II chapter starts at 0:40. He reports beating Easy opponents and losing on Hard, where controlling individual units was a struggle. His comparison comes from follow-up matches.<br>StarCraft II · *X · petergyang* · [`SD-074`](data/CASES-0001-0250.md#sd-074)
 - **[▶ Cross a field of moving dots](https://x.com/sir_lemmings/status/2132713458151903379)** · 🔴 Blocked<br>The task is to steer the red square between moving obstacles. The failure count reaches five by 1:06. The creator says the agent never cleared level one.<br>The World’s Hardest Game · *X · sir\_lemmings* · [`SD-129`](data/CASES-0001-0250.md#sd-129) · [A new run with pauses reaches level 6 at 7:08](https://x.com/sir_lemmings/status/2133235458645836033)
 
 <details>
-<summary><strong>Strategy and team play · 30 more</strong></summary>
+<summary><strong>Strategy and team play · 31 more</strong></summary>
 
+- **[Enter a match and lose pointer control even outside the game](https://github.com/openai/codex/issues/69953)** · 🔴 Blocked · *GitHub · wangdihong96-cmd* · [`SD-1294`](data/CASES-1251-1500.md#sd-1294)
 - **[▶ Divide attention between scouting, food and villager production](https://x.com/kleffew94/status/2133678785706770609)** · 🟡 Partial · *X · kleffew94* · [`SD-1282`](data/CASES-1251-1500.md#sd-1282)
 - **[▶ Call plays by voice during a live match](https://x.com/huddyliuuu/status/2133448695282532840)** · 🟢 Reported done · *X · huddyliuuu* · [`SD-1233`](data/CASES-1001-1250.md#sd-1233)
 - **[▶ Overtime in the match that crossed 1,000 trophies](https://x.com/nielsmdt99/status/2132686905636684181)** · 🟢 Reported done · *X · nielsmdt99* · [`SD-1230`](data/CASES-1001-1250.md#sd-1230)
@@ -2379,8 +2381,12 @@ X · <code>1:00</code><br>Simulation
 </details>
 
 <details>
-<summary><strong>Exploration and survival · 36 more</strong></summary>
+<summary><strong>Exploration and survival · 40 more</strong></summary>
 
+- **[Wait for a reply before posing and thanking another player](https://gall.dcinside.com/mgallery/board/view/?exception_mode=recommend&id=aoegame&no=32159165&page=1)** · 🟢 Reported done · *DC Inside · 타쿠타쿠챠오* · [`SD-1297`](data/CASES-1251-1500.md#sd-1297)
+- **[Try to keep a character moving through a 3D world](https://www.fmkorea.com/10674371770)** · 🟡 Partial · *FM Korea · 챠닄* · [`SD-1295`](data/CASES-1251-1500.md#sd-1295)
+- **[▶ Try another route after riding off a cliff](https://www.youtube.com/watch?v=d4UTo9SIm1w&t=15s)** · 🟡 Partial · *YouTube · taeyg* · [`SD-1290`](data/CASES-1251-1500.md#sd-1290)
+- **[▶ Give Skydive Player 2 and take on the same enemies](https://www.youtube.com/watch?v=BV9s4I_IGqs&t=170s)** · 🟢 Reported done · *YouTube · AionForge* · [`SD-1289`](data/CASES-1251-1500.md#sd-1289)
 - **[▶ Find the free bed in Ur with the player talking the party through it](https://x.com/masafumi/status/2134162392959651946)** · 🟢 Reported done · *X · masafumi* · [`SD-1281`](data/CASES-1251-1500.md#sd-1281)
 - **[▶ Switch from dodging obstacles to a text terminal](https://x.com/banteg/status/2132602994558386243)** · 🟢 Reported done · *X · banteg* · [`SD-1275`](data/CASES-1251-1500.md#sd-1275)
 - **[▶ Two players pull one lever, then split up for a fuse](https://x.com/Xianbao_QIAN/status/2133350254737277430)** · 🟢 Reported done · *X · Xianbao\_QIAN* · [`SD-1266`](data/CASES-1251-1500.md#sd-1266)
@@ -2421,8 +2427,12 @@ X · <code>1:00</code><br>Simulation
 </details>
 
 <details>
-<summary><strong>Timing and precision · 55 more</strong></summary>
+<summary><strong>Timing and precision · 59 more</strong></summary>
 
+- **[Calibrate a shot against a human opponent](https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625944&page=1)** · 🟢 Reported done · *DC Inside · 특갤러* · [`SD-1296`](data/CASES-1251-1500.md#sd-1296)
+- **[Cast skills while camera control and normal attacks fail](https://linux.do/t/topic/3417302)** · 🟡 Partial · *LINUX DO · kbqingkong* · [`SD-1293`](data/CASES-1251-1500.md#sd-1293)
+- **[Return to a missed target and restore the original controls](https://community.openai.com/t/gaming-with-skydive-got-hilarous/1445160)** · 🟢 Reported done · *OpenAI Community · Lumagrowl* · [`SD-1292`](data/CASES-1251-1500.md#sd-1292)
+- **[Check the controls, then lose three lives against an easy bot](https://community.openai.com/t/gaming-with-skydive-got-hilarous/1445160)** · 🟡 Partial · *OpenAI Community · Lumagrowl* · [`SD-1291`](data/CASES-1251-1500.md#sd-1291)
 - **[▶ Check the targets and the final hit count in Gridshot](https://x.com/thexpin/status/2132720315579134371)** · 🟢 Reported done · *X · thexpin* · [`SD-1283`](data/CASES-1251-1500.md#sd-1283)
 - **[▶ Ask for a counter timed to the player’s jump](https://x.com/mihilopps/status/2132864954340716834)** · 🟢 Reported done · *X · mihilopps* · [`SD-1267`](data/CASES-1251-1500.md#sd-1267)
 - **[Steer the bouncing ball until all 40 bricks break](https://github.com/game2player/game2player.github.io/blob/91818f98a89e1a22cfedd2939fbb6b34c497e94f/assets/skydives/data.js)** · 🟢 Reported done · *GitHub · Game2Player* · [`SD-1264`](data/CASES-1251-1500.md#sd-1264)
@@ -2523,7 +2533,7 @@ X · <code>1:00</code><br>Simulation
 
 ## How we select cases
 
-We collect first-person accounts and attributed demonstrations of specific tasks. The sources span 2026-12-14 to 2026-12-20. We skip wish lists, general announcements and reposts without new observations.
+We collect first-person accounts and attributed demonstrations of specific tasks. The sources span 2026-12-14 to 2026-12-24. We skip wish lists, general announcements and reposts without new observations.
 
 Titles link to the original source or a video chapter. Where the only evidence is a description or chapter title, we limit the claim to what it states. Official demos and press sessions are identified in the summaries. We have not independently repeated the tasks.
 

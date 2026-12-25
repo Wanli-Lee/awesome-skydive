@@ -2,7 +2,7 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**534 original videos** · [YouTube · 175](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 121](#short) · [Longer X clips · 158](#long) · [In posts · 30](#embedded)
+**536 original videos** · [YouTube · 177](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 121](#short) · [Longer X clips · 158](#long) · [In posts · 30](#embedded)
 
 [🤖 Robotics across platforms · 40](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -26,7 +26,7 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 **Tech**<br>[Development 9](#watch-development) · [Testing and debugging 13](#watch-testing) · [AI collaboration 20](#watch-agents) · [Engineering and print 14](#watch-engineering) · [Desktop and IT 18](#watch-desktop) · [Connected devices 21](#watch-devices) · [Robotics & Embodied AI 40](#robotics)
 
-**Games and sport**<br>[Boards and puzzles 36](#watch-tabletop) · [Action and strategy 79](#watch-games) · [Sports and fitness 6](#watch-sports)
+**Games and sport**<br>[Boards and puzzles 36](#watch-tabletop) · [Action and strategy 81](#watch-games) · [Sports and fitness 6](#watch-sports)
 
 <a name="realtime"></a>
 
@@ -898,6 +898,10 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 - [▶ Coach a pool player by voice](https://www.youtube.com/watch?v=aaMg-DCegBI) · Pool Champs · ⚪ Unclear · [`SD-118`](data/CASES-0001-0250.md#sd-118)
 
+### [taeyg](https://www.youtube.com/watch?v=d4UTo9SIm1w) · 7:40
+
+- [▶ 0:15　Try another route after riding off a cliff](https://www.youtube.com/watch?v=d4UTo9SIm1w&t=15s) · Wuthering Waves · 🟡 Partial · [`SD-1290`](data/CASES-1251-1500.md#sd-1290)
+
 ### [AI akademija](https://www.youtube.com/watch?v=LZv5SloeBag) · 7:59
 
 - [▶ 1:15　Open Safari with a finger snap](https://www.youtube.com/watch?v=LZv5SloeBag&t=75s) · Safari + macOS · 🟢 Reported done · [`SD-992`](data/CASES-0751-1000.md#sd-992)
@@ -953,6 +957,10 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 ### [Elber Domingos · IMPACTUS Academy](https://www.youtube.com/watch?v=Sp0hJxc1OcQ) · 9:46
 
 - [▶ 1:58　Get a sent notice while still dictating the email](https://www.youtube.com/watch?v=Sp0hJxc1OcQ&t=118s) · Gmail · 🟡 Partial · [`SD-442`](data/CASES-0251-0500.md#sd-442)
+
+### [AionForge](https://www.youtube.com/watch?v=BV9s4I_IGqs) · 10:20
+
+- [▶ 2:50　Give Skydive Player 2 and take on the same enemies](https://www.youtube.com/watch?v=BV9s4I_IGqs&t=170s) · Last Light-Up · 🟢 Reported done · [`SD-1289`](data/CASES-1251-1500.md#sd-1289)
 
 ### [漂向乌托邦](https://www.youtube.com/watch?v=rkZ6gQkMO2s) · 10:51
 
@@ -2554,12 +2562,14 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-games"></a>
 
-## Action and strategy · 79
+## Action and strategy · 81
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=games) · [All cases and outcomes](README.md#games) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 7:40 | [▶ 0:15 Try another route after riding off a cliff](https://www.youtube.com/watch?v=d4UTo9SIm1w&t=15s) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1290)<br>YouTube · *taeyg* |
+| 10:20 | [▶ 2:50 Give Skydive Player 2 and take on the same enemies](https://www.youtube.com/watch?v=BV9s4I_IGqs&t=170s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1289)<br>YouTube · *AionForge* |
 | 1:39 | [▶ 0:43 Check the targets and the final hit count in Gridshot](https://x.com/thexpin/status/2132720315579134371) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1283)<br>X · *thexpin* |
 | 2:24 | [▶ 1:23 Divide attention between scouting, food and villager production](https://x.com/kleffew94/status/2133678785706770609) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1282)<br>X · *kleffew94* |
 | 1:49 | [▶ 0:06 Find the free bed in Ur with the player talking the party through it](https://x.com/masafumi/status/2134162392959651946) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1281)<br>X · *masafumi* |

@@ -941,6 +941,14 @@
           ],
           "comparison": true,
           "cue": 1535
+        },
+        {
+          "id": "SD-1297",
+          "basis": "account",
+          "note": [
+            "The trigger was another player replying. The account distinguishes misleading idle animations from the exchange that led to the pose. The gap between reply and action is unknown.",
+            "触发条件是其他玩家回话。作者区分了挂机动画带来的误判和最终引出动作的真人回复。回复到动作间隔多久没有记录。"
+          ]
         }
       ]
     },
@@ -958,10 +966,19 @@
         "共同编辑时分别录下双方输入，标出开始、让出控制、恢复三个时点。后台任务仍在跑，不能单独证明双方都在操作。"
       ],
       "finding": [
-        "In It Takes Two the two labeled players hang on the same lever. In Bomb Party the two characters move on separate rows for 12 frames. The recordings show overlapping game states. Neither includes synchronized hardware events.",
-        "《双人成行》里，标明分工的两名玩家同时挂住一根拉杆。《Bomb Party》里，两名角色在不同行连续 12 帧一起移动。能核对游戏状态的重叠，两段都没有同步的设备输入记录。"
+        "In Last Light-Up the host assigns the second fighter to Skydive. One jumps while the other kicks. It Takes Two shows both players hanging from a lever. In Bomb Party they move along separate rows for 12 frames. None includes synchronized device logs.",
+        "《Last Light-Up》里主播把二号角色交给助手，一个人跳起，另一个在地面出腿。《双人成行》里两人同挂一根拉杆。《Bomb Party》里双方连续 12 帧沿不同行移动。三段都能看到同时动作，均未附同步设备日志。"
       ],
       "entries": [
+        {
+          "id": "SD-1289",
+          "basis": "frames",
+          "note": [
+            "At 4:09 Chancy jumps left as Princess kicks from the ground. At 5:45 the host identifies the second player. The shared fight is visible, but the edit lacks synchronized controller logs.",
+            "4:09 Chancy 向左跃起，Princess 同时在地面抬腿出招。5:45 主播指明二号玩家身份。可以核对同屏战斗，剪辑里没有两套控制器的同步输入日志。"
+          ],
+          "cue": 249
+        },
         {
           "id": "SD-1266",
           "basis": "frames",
@@ -2573,6 +2590,16 @@
           ],
           "cue": 28,
           "comparison": true
+        },
+        {
+          "id": "SD-1290",
+          "basis": "account",
+          "note": [
+            "The player marks a combat order after rerouting. The chapter alone cannot establish whether the new order interrupted an ongoing move or what happened to the original target.",
+            "作者在绕路之后标出了战斗指令。单凭章节还无法确定是否打断了移动，也不知道原来的探索目标最后是否完成。"
+          ],
+          "cue": 130,
+          "comparison": true
         }
       ]
     },
@@ -3410,6 +3437,15 @@
             "能对上琴键反馈与用户评价，缺少每个音符的目标时刻和实际按键时间，无法判断有没有提前选键或整首都踩准节拍。"
           ],
           "cue": 74,
+          "comparison": true
+        },
+        {
+          "id": "SD-1296",
+          "basis": "account",
+          "note": [
+            "The report describes hits after a trial shot. No trace shows whether the opponent was moving or the aim point led them.",
+            "原帖说试射后能命中，没有轨迹说明对手当时是否移动，或瞄准点是否提前到位。"
+          ],
           "comparison": true
         }
       ]

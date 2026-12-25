@@ -62,20 +62,20 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 ## 八种能力
 
-**复核 372 条 · 符合条件 134 条 · 对照 238 条。** 跨领域选取，每条只计一个主要能力。符合条件也可能失败，或只有作者自述。对照用来说明缺哪一步证据。零表示本次未找到符合条件的记录。
+**复核 376 条 · 符合条件 136 条 · 对照 240 条。** 跨领域选取，每条只计一个主要能力。符合条件也可能失败，或只有作者自述。对照用来说明缺哪一步证据。零表示本次未找到符合条件的记录。
 
-主分类[实时响应](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live)共 69 条，纳入本次复核 67 条，其中 23 条符合条件。另有 111 条符合项来自其他领域。全部符合项中，[有画面证据的共 44 条](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&result=match&evidence=visual)。
+主分类[实时响应](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live)共 69 条，纳入本次复核 67 条，其中 23 条符合条件。另有 113 条符合项来自其他领域。全部符合项中，[有画面证据的共 45 条](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&result=match&evidence=visual)。
 
 证据列只针对时序。一段视频可能拍到了结果，触发条件却只能听作者描述。时间点用于定位原片，遇到剪辑或倍速，不能据此推算系统延迟。
 
 | 能力 | 符合条件 | 其中有画面证据 | 其中真实业务 | 对照 |
 |---|---:|---:|---:|---:|
 | [持续感知](#monitor) | 24 | 18 | 0 | 19 |
-| [异步事件响应](#event) | 21 | 5 | 0 | 23 |
-| [人机同时操作](#together) | 4 | 2 | 0 | 59 |
-| [动态任务切换](#change) | 75 | 16 | 8 | 24 |
+| [异步事件响应](#event) | 22 | 5 | 0 | 23 |
+| [人机同时操作](#together) | 5 | 3 | 0 | 59 |
+| [动态任务切换](#change) | 75 | 16 | 8 | 25 |
 | [长时间条件记忆](#memory) | 0 | 0 | 0 | 31 |
-| [预测性操作](#predict) | 1 | 1 | 0 | 43 |
+| [预测性操作](#predict) | 1 | 1 | 0 | 44 |
 | [多模态联合判断](#fusion) | 8 | 2 | 0 | 22 |
 | [主动干预](#intervene) | 1 | 0 | 0 | 17 |
 
@@ -156,7 +156,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 [筛选这项能力 ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&skill=event)
 
-### 符合条件 · 21
+### 符合条件 · 22
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
@@ -181,6 +181,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [人在 iMac 工作，另一台 Mac 完工后出声](https://pt.linkedin.com/pulse/do-monitor-colorido-ao-skydive-os-meus-wows-com-flavio-pripas-zofrc) · LinkedIn · Flavio Pripas · [`SD-1201`](data/CASES-1001-1250.zh-CN.md#sd-1201) | 作者描述 | 作者报告的触发条件是另一台电脑任务完成，声音由操作系统发出。 |
 | [主播一转头，直播间跟着切机位](https://x.com/RomainLanery/status/2133279088311984231) · X · RomainLanery · [`SD-1213`](data/CASES-1001-1250.zh-CN.md#sd-1213) | 作者描述 · [1:08](https://x.com/RomainLanery/status/2133279088311984231) | 主播说触发条件是转头。剪辑里能核实机位变化，无法量出延迟或排除别的提示。 |
 | [先别发邮件，等我拍手](https://prasintelligence.com/en/articles/skydive-chatgpt-kirim-email) · Pras Intelligence · Muhammad Prasetyo Pamungkas · [`SD-1214`](data/CASES-1001-1250.zh-CN.md#sd-1214) | 作者描述 | 作者先约定规则，再发出非语言信号。未测反应时间或误触发。 |
+| [在《洛奇》里等路人回话，再摆姿势致谢](https://gall.dcinside.com/mgallery/board/view/?exception_mode=recommend&id=aoegame&no=32159165&page=1) · DC Inside · 타쿠타쿠챠오 · [`SD-1297`](data/CASES-1251-1500.zh-CN.md#sd-1297) | 作者描述 | 触发条件是其他玩家回话。作者区分了挂机动画带来的误判和最终引出动作的真人回复。回复到动作间隔多久没有记录。 |
 
 ### 对照 · 23
 
@@ -214,7 +215,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 ## 人机同时操作
 
-《双人成行》里，标明分工的两名玩家同时挂住一根拉杆。《Bomb Party》里，两名角色在不同行连续 12 帧一起移动。能核对游戏状态的重叠，两段都没有同步的设备输入记录。
+《Last Light-Up》里主播把二号角色交给助手，一个人跳起，另一个在地面出腿。《双人成行》里两人同挂一根拉杆。《Bomb Party》里双方连续 12 帧沿不同行移动。三段都能看到同时动作，均未附同步设备日志。
 
 **判断条件**　人在继续操作设备，助手同期也得有可辨认的动作。要写清人和助手各自用什么输入，共用一个光标还是分开操作。
 
@@ -222,10 +223,11 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 [筛选这项能力 ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&skill=together)
 
-### 符合条件 · 4
+### 符合条件 · 5
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
+| [自己当一号玩家，让 Skydive 当二号队友](https://www.youtube.com/watch?v=BV9s4I_IGqs) · YouTube · AionForge · [`SD-1289`](data/CASES-1251-1500.zh-CN.md#sd-1289) · [主播发布双人合作片段](https://x.com/AionForge/status/2136208457661341753) | 抽样静帧 · [4:09](https://www.youtube.com/watch?v=BV9s4I_IGqs&t=249s) | 4:09 Chancy 向左跃起，Princess 同时在地面抬腿出招。5:45 主播指明二号玩家身份。可以核对同屏战斗，剪辑里没有两套控制器的同步输入日志。 |
 | [一人一端压下拉杆，再分头找保险丝](https://x.com/Xianbao_QIAN/status/2133350254737277430) · X · Xianbao\_QIAN · [`SD-1266`](data/CASES-1251-1500.zh-CN.md#sd-1266) | 抽样静帧 · [0:07](https://x.com/Xianbao_QIAN/status/2133350254737277430) | 0:07 小梅已经挂住左端，科迪还在右端下方。0:08.7 两人都挂在杆上。0:54 起的分屏是科迪两次尝试的回放。角色归属取自视频标注，未展示两套设备和按键时刻。 |
 | [作者和 Skydive 在同一张迷宫里对战](https://x.com/sashimisoba/status/2134251288179437876) · X · sashimisoba · [`SD-1216`](data/CASES-1001-1250.zh-CN.md#sd-1216) · [作者跟帖附多人版游戏入口](https://x.com/sashimisoba/status/2134251564135338389) | 抽样静帧 · [0:21](https://x.com/sashimisoba/status/2134251288179437876) | 将画面按 820 × 540 计，连续 12 帧里狐狸的横坐标从 370 减至 315，企鹅从 559 减至 504。游戏提示可用方向键或 WASD。原片只录到一端画面，没录到双方按键。 |
 | [一边在 Blender 网格里移动视角，一边口述要修的地方](https://x.com/emmanuel_2m/status/2132853217385955786) · X · emmanuel\_2m · [`SD-486`](data/CASES-0251-0500.zh-CN.md#sd-486) | 作者描述 | 人一边移动模型视角一边说要改哪里，助手沿途截图。重叠发生在导航和取图之间，作者说修模型是在这之后。 |
@@ -387,7 +389,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [表格挡住图片，临时反悔要原版](https://www.youtube.com/watch?v=35ARnBYN8Y4) · YouTube · esor huang · [`SD-1193`](data/CASES-1001-1250.zh-CN.md#sd-1193) | 作者描述 · [1:49](https://www.youtube.com/watch?v=35ARnBYN8Y4&t=109s) | 编辑中用户反悔。既要看原内容恢复没有，又要看是否留下多余页面。 |
 | [刚刷过去那个地球，停下改那张](https://x.com/OJOaidesign/status/2133574045354676379) · X · OJOaidesign · [`SD-1204`](data/CASES-1001-1250.zh-CN.md#sd-1204) | 作者描述 · [0:09](https://x.com/OJOaidesign/status/2133574045354676379) · 测试数据 | 指令在滚动列表里点名地球，后面的编辑器显示对应图案。厂商剪辑没有测响应耗时。 |
 
-### 对照 · 24
+### 对照 · 25
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
@@ -415,6 +417,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [做巴黎行程表时追加双时区和格式](https://www.youtube.com/watch?v=ERuz8D9wgBY) · YouTube · 네이티브캠퍼스 · [`SD-1171`](data/CASES-1001-1250.zh-CN.md#sd-1171) · [Native Campus 分段说明](https://nativecampus.com/blog/chatgpt-skydive) | 作者描述 · [1:52](https://www.youtube.com/watch?v=ERuz8D9wgBY&t=112s) | 编辑过程中追加了格式要求，原文没有逐格确认。 |
 | [日报读错窗口，改指历史记录仍失败](https://note.com/rin_rightofnow/n/n43db0774dbe9) · note · RIN · [`SD-1181`](data/CASES-1001-1250.zh-CN.md#sd-1181) | 作者描述 | 作者记录了纠正要求，未说明当时原操作是否仍在进行。 |
 | [在眼镜上从操作电脑切换到语音问答](https://x.com/TheCreatorAbove/status/2133646104268865712) · X · TheCreatorAbove · [`SD-1279`](data/CASES-1251-1500.zh-CN.md#sd-1279) | 抽样静帧 · [0:28](https://x.com/TheCreatorAbove/status/2133646104268865712) | 能核对回答出现在屏幕上。无法核实由哪个组件作答、此前的编程请求是否完成，或 Skydive 单独花了多少时间。 |
+| [骑车坠崖后传送回去，换路探索](https://www.youtube.com/watch?v=d4UTo9SIm1w) · YouTube · taeyg · [`SD-1290`](data/CASES-1251-1500.zh-CN.md#sd-1290) · [玩家列出的时间点与滑翔困难](https://www.fmkorea.com/10678361995) | 作者描述 · [2:10](https://www.youtube.com/watch?v=d4UTo9SIm1w&t=130s) | 作者在绕路之后标出了战斗指令。单凭章节还无法确定是否打断了移动，也不知道原来的探索目标最后是否完成。 |
 
 <a name="memory"></a>
 
@@ -486,7 +489,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 |---|---|
 | [光标先到，音符后到，这一拍却漏了](https://x.com/masayan_ai_hack/status/2133472637607354796) · X · masayan\_ai\_hack · [`SD-1217`](data/CASES-1001-1250.zh-CN.md#sd-1217) · [作者在 YouTube 发布的同一轮音游对比](https://www.youtube.com/watch?v=VY01vFvzZG8&t=18s) | 抽样静帧 · [0:08](https://x.com/masayan_ai_hack/status/2133472637607354796) · [作者的左右分屏剪辑 · X 0:14](https://x.com/msyn_ai/status/2133819551574028606) | 0:09.12 指针仍在右侧，0:09.15 已到中键。约 0:09.32 下落音符的下缘才到指针所在行。能确认固定轨道上提前就位，无法确认实际点击时刻和决策方法。 |
 
-### 对照 · 43
+### 对照 · 44
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
@@ -533,6 +536,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [从躲障碍切到文字终端，一局游戏两种节奏](https://x.com/banteg/status/2132602994558386243) · X · banteg · [`SD-1275`](data/CASES-1251-1500.zh-CN.md#sd-1275) · [游戏作者单发的终端片段](https://x.com/banteg/status/2132603222481309978) | 抽样静帧 · [11:16](https://x.com/banteg/status/2132602994558386243) | 同一局里的任务形态发生变化。另发的终端短片按同一次演示处理。无法从录像复原按键与移动障碍的精确先后。 |
 | [练枪命中 75 次，靶子在动还是视角在变？](https://x.com/thexpin/status/2132720315579134371) · X · thexpin · [`SD-1283`](data/CASES-1251-1500.zh-CN.md#sd-1283) | 抽样静帧 · [0:43](https://x.com/thexpin/status/2132720315579134371) · 测试数据 | 把画面缩放到 640 × 360 后，43.5 到 43.6 秒三个靶心都上移了约 89 至 92 像素，背景也一起移动。分数能核对命中率，不能据此推出靶子独立运动或指针提前落位。 |
 | [虚拟钢琴弹错了，边听边纠正](https://x.com/dansemperepico/status/2133247573913993325) · X · dansemperepico · [`SD-1285`](data/CASES-1251-1500.zh-CN.md#sd-1285) | 抽样静帧 · [1:14](https://x.com/dansemperepico/status/2133247573913993325) | 能对上琴键反馈与用户评价，缺少每个音符的目标时刻和实际按键时间，无法判断有没有提前选键或整首都踩准节拍。 |
+| [先试射一次，再和真人打炮击小游戏](https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625944&page=1) · DC Inside · 특갤러 · [`SD-1296`](data/CASES-1251-1500.zh-CN.md#sd-1296) | 作者描述 | 原帖说试射后能命中，没有轨迹说明对手当时是否移动，或瞄准点是否提前到位。 |
 
 <a name="fusion"></a>
 

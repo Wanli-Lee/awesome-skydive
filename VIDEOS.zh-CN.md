@@ -2,7 +2,7 @@
 
 **[▶ 打开视频筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**534 条原片** · [YouTube · 175](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 121](#short) · [X 长视频 · 158](#long) · [文内录屏 · 30](#embedded)
+**536 条原片** · [YouTube · 177](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 121](#short) · [X 长视频 · 158](#long) · [文内录屏 · 30](#embedded)
 
 [🤖 跨平台机器人演示 · 40](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
 
@@ -26,7 +26,7 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 和文内录屏请�
 
 **技术与设备**<br>[软件开发 9](#watch-development) · [测试与排错 13](#watch-testing) · [多助手协作 20](#watch-agents) · [工程设计与印前 14](#watch-engineering) · [桌面与运维 18](#watch-desktop) · [跨设备与智能家居 21](#watch-devices) · [机器人与具身智能 40](#robotics)
 
-**游戏与运动**<br>[棋牌与解谜 36](#watch-tabletop) · [动作与策略游戏 79](#watch-games) · [运动与健身 6](#watch-sports)
+**游戏与运动**<br>[棋牌与解谜 36](#watch-tabletop) · [动作与策略游戏 81](#watch-games) · [运动与健身 6](#watch-sports)
 
 <a name="realtime"></a>
 
@@ -898,6 +898,10 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 - [▶ 口述球路，让助手控制鼠标](https://www.youtube.com/watch?v=aaMg-DCegBI) · Pool Champs · ⚪ 结果未明 · [`SD-118`](data/CASES-0001-0250.zh-CN.md#sd-118)
 
+### [taeyg](https://www.youtube.com/watch?v=d4UTo9SIm1w) · 7:40
+
+- [▶ 0:15　骑车坠崖后传送回去，换路探索](https://www.youtube.com/watch?v=d4UTo9SIm1w&t=15s) · Wuthering Waves · 🟡 部分完成 · [`SD-1290`](data/CASES-1251-1500.zh-CN.md#sd-1290)
+
 ### [AI akademija](https://www.youtube.com/watch?v=LZv5SloeBag) · 7:59
 
 - [▶ 1:15　打一声响指打开 Safari](https://www.youtube.com/watch?v=LZv5SloeBag&t=75s) · Safari + macOS · 🟢 自述完成 · [`SD-992`](data/CASES-0751-1000.zh-CN.md#sd-992)
@@ -953,6 +957,10 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 ### [Elber Domingos · IMPACTUS Academy](https://www.youtube.com/watch?v=Sp0hJxc1OcQ) · 9:46
 
 - [▶ 1:58　正文还没说完，Gmail 已经弹出发送提示](https://www.youtube.com/watch?v=Sp0hJxc1OcQ&t=118s) · Gmail · 🟡 部分完成 · [`SD-442`](data/CASES-0251-0500.zh-CN.md#sd-442)
+
+### [AionForge](https://www.youtube.com/watch?v=BV9s4I_IGqs) · 10:20
+
+- [▶ 2:50　自己当一号玩家，让 Skydive 当二号队友](https://www.youtube.com/watch?v=BV9s4I_IGqs&t=170s) · Last Light-Up · 🟢 自述完成 · [`SD-1289`](data/CASES-1251-1500.zh-CN.md#sd-1289)
 
 ### [漂向乌托邦](https://www.youtube.com/watch?v=rkZ6gQkMO2s) · 10:51
 
@@ -2554,12 +2562,14 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-games"></a>
 
-## 动作与策略游戏 · 79
+## 动作与策略游戏 · 81
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=games) · [本类全部案例和结果](README.zh-CN.md#games) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 7:40 | [▶ 0:15 骑车坠崖后传送回去，换路探索](https://www.youtube.com/watch?v=d4UTo9SIm1w&t=15s) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1290)<br>YouTube · *taeyg* |
+| 10:20 | [▶ 2:50 自己当一号玩家，让 Skydive 当二号队友](https://www.youtube.com/watch?v=BV9s4I_IGqs&t=170s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1289)<br>YouTube · *AionForge* |
 | 1:39 | [▶ 0:43 练枪命中 75 次，靶子在动还是视角在变？](https://x.com/thexpin/status/2132720315579134371) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1283)<br>X · *thexpin* |
 | 2:24 | [▶ 1:23 一边探路找食物，一边补村民](https://x.com/kleffew94/status/2133678785706770609) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1282)<br>X · *kleffew94* |
 | 1:49 | [▶ 0:06 进乌尔村找免费床位，玩家一路开麦带路](https://x.com/masafumi/status/2134162392959651946) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1281)<br>X · *masafumi* |

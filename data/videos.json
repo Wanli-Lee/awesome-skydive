@@ -3428,5 +3428,19 @@
       "SD-1285": 74
     },
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2133247323929272320/img/MByXxK5hiPgrsuht.jpg"
+  },
+  "SD-1289": {
+    "seconds": 620,
+    "chapters": {
+      "SD-1289": 170
+    },
+    "poster": "https://i.ytimg.com/vi/BV9s4I_IGqs/mqdefault.jpg"
+  },
+  "SD-1290": {
+    "seconds": 460,
+    "chapters": {
+      "SD-1290": 15
+    },
+    "poster": "https://i.ytimg.com/vi/d4UTo9SIm1w/mqdefault.jpg"
   }
 }

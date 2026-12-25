@@ -4,9 +4,9 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 1288](#topics)** · **[视频 534](VIDEOS.zh-CN.md)** · **[文章 41](READING.zh-CN.md)** · [遇阻 63](#blocked) · [最新收录](data/CASES-1251-1500.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 1297](#topics)** · **[视频 536](VIDEOS.zh-CN.md)** · **[文章 41](READING.zh-CN.md)** · [遇阻 64](#blocked) · [最新收录](data/CASES-1251-1500.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
-**[公开 Demo · 1142](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 46](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 100](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
+**[公开 Demo · 1151](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 46](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 100](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
 
 公开 Demo 收录可照着尝试的操作，允许测试数据。业务实测要求本人经办、任务真实、结果明确。每项任务只计一次，证据不足的记录保留在待核区。
 
@@ -69,7 +69,7 @@ X · <code>0:37</code>
 
 **技术与设备**<br>[软件开发 17](#development) · [测试与排错 26](#testing) · [多助手协作 32](#agents) · [工程设计与印前 22](#engineering) · [桌面与运维 67](#desktop) · [跨设备与智能家居 38](#devices) · [机器人与具身智能 52](#robotics)
 
-**游戏与运动**<br>[棋牌与解谜 49](#tabletop) · [动作与策略游戏 124](#games) · [运动与健身 9](#sports)
+**游戏与运动**<br>[棋牌与解谜 49](#tabletop) · [动作与策略游戏 133](#games) · [运动与健身 9](#sports)
 
 <a name="work"></a>
 
@@ -272,6 +272,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[贪吃蛇转弯总是晚一两格](https://realtimeagents.org/leaderboard/?task=nibbles_level1_eat3)** · 判分记录显示首轮 53 秒内发出 28 次按键。约 17.7 秒吃到一个苹果，约 30 秒时转向晚了一两格，约 33 秒撞墙。三轮都没达到吃三个苹果的目标。 · *Realtime Agents · Realtime Agents*
 - **[▶ 球已经折返，球拍还停在左边](https://x.com/lef237/status/2133143972860362925)** · 开头是 0 比 6，随后追回一分。约 14.55 秒指针移到左侧，14.85 秒球已到右边。15.18 秒球正接近近端球门，球拍仍在左侧。最终以 1 比 7 落败。 · *X · lef237*
 - **[▶ 红蛇接近另外两条蛇后散成光点](https://x.com/mattsteele/status/2133793684995051779)** · 0:07 红蛇在一条长黄蛇下方转向。约 0:16，红蛇在蓝蛇和绿蛇旁散成光点。结算页显示玩家名 Skydive，最终长度 124。 · *X · mattsteele*
+- **[进入对局后，助手连游戏外的鼠标也动不了](https://github.com/openai/codex/issues/69953)** · 报告者开局前能让助手操作桌面。窗口模式进入对局后，画面采集和键盘仍可用，助手连游戏外的桌面也点不了。关闭游戏后鼠标恢复。原因未明。 · *GitHub · wangdihong96-cmd*
 
 <a name="live"></a>
 
@@ -2334,17 +2335,18 @@ X · <code>1:00</code><br>仿真
 
 <a name="games"></a>
 
-## 动作与策略游戏 · 124
+## 动作与策略游戏 · 133
 
-[▶ 看本类的 79 条原片](VIDEOS.zh-CN.md#watch-games) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=games) · [返回分类](#topics)
+[▶ 看本类的 81 条原片](VIDEOS.zh-CN.md#watch-games) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=games) · [返回分类](#topics)
 
 - **[▶ 只剩两颗心，切水桶灭火](https://x.com/ValsAI/status/2132620448202637597)** · 🟢 自述完成<br>0:04 画面已起火，0:05 快捷栏切到水桶。还没到 0:06 水就铺开，火消失时只剩两颗心。0:09 血量开始恢复。这是片内时间，不能当作模型延迟。<br>Minecraft · *X · ValsAI* · [`SD-448`](data/CASES-0251-0500.zh-CN.md#sd-448)
 - **[星际争霸 II，简单和困难难度表现如何](https://x.com/petergyang/status/2132709803478905193)** · [▶ 视频](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · 🟡 部分完成<br>Peter Yang 的视频从 0:40 开始演示《星际争霸 II》。他在后续对局后发帖说，Skydive 能赢简单难度的电脑，打不过困难难度，弱点是单个单位的微操。<br>StarCraft II · *X · petergyang* · [`SD-074`](data/CASES-0001-0250.zh-CN.md#sd-074)
 - **[▶ 穿过移动的蓝点阵](https://x.com/sir_lemmings/status/2132713458151903379)** · 🔴 遇阻<br>要把红色方块送到另一端。约 1:06，失败次数已到五次。作者说这次一直没过第一关。<br>The World’s Hardest Game · *X · sir\_lemmings* · [`SD-129`](data/CASES-0001-0250.zh-CN.md#sd-129) · [新一轮使用暂停，7:08 已到第 6 关](https://x.com/sir_lemmings/status/2133235458645836033)
 
 <details>
-<summary><strong>策略与团队对局 · 另 30 条</strong></summary>
+<summary><strong>策略与团队对局 · 另 31 条</strong></summary>
 
+- **[进入对局后，助手连游戏外的鼠标也动不了](https://github.com/openai/codex/issues/69953)** · 🔴 遇阻 · *GitHub · wangdihong96-cmd* · [`SD-1294`](data/CASES-1251-1500.zh-CN.md#sd-1294)
 - **[▶ 一边探路找食物，一边补村民](https://x.com/kleffew94/status/2133678785706770609)** · 🟡 部分完成 · *X · kleffew94* · [`SD-1282`](data/CASES-1251-1500.zh-CN.md#sd-1282)
 - **[▶ 两人语音指挥，镜像手机上实时出牌](https://x.com/huddyliuuu/status/2133448695282532840)** · 🟢 自述完成 · *X · huddyliuuu* · [`SD-1233`](data/CASES-1001-1250.zh-CN.md#sd-1233)
 - **[▶ 从 973 到 1,005 杯，最后一局打进加时](https://x.com/nielsmdt99/status/2132686905636684181)** · 🟢 自述完成 · *X · nielsmdt99* · [`SD-1230`](data/CASES-1001-1250.zh-CN.md#sd-1230)
@@ -2379,8 +2381,12 @@ X · <code>1:00</code><br>仿真
 </details>
 
 <details>
-<summary><strong>探索与生存 · 另 36 条</strong></summary>
+<summary><strong>探索与生存 · 另 40 条</strong></summary>
 
+- **[在《洛奇》里等路人回话，再摆姿势致谢](https://gall.dcinside.com/mgallery/board/view/?exception_mode=recommend&id=aoegame&no=32159165&page=1)** · 🟢 自述完成 · *DC Inside · 타쿠타쿠챠오* · [`SD-1297`](data/CASES-1251-1500.zh-CN.md#sd-1297)
+- **[在三维场景里移动，角色走走停停](https://www.fmkorea.com/10674371770)** · 🟡 部分完成 · *FM Korea · 챠닄* · [`SD-1295`](data/CASES-1251-1500.zh-CN.md#sd-1295)
+- **[▶ 骑车坠崖后传送回去，换路探索](https://www.youtube.com/watch?v=d4UTo9SIm1w&t=15s)** · 🟡 部分完成 · *YouTube · taeyg* · [`SD-1290`](data/CASES-1251-1500.zh-CN.md#sd-1290)
+- **[▶ 自己当一号玩家，让 Skydive 当二号队友](https://www.youtube.com/watch?v=BV9s4I_IGqs&t=170s)** · 🟢 自述完成 · *YouTube · AionForge* · [`SD-1289`](data/CASES-1251-1500.zh-CN.md#sd-1289)
 - **[▶ 进乌尔村找免费床位，玩家一路开麦带路](https://x.com/masafumi/status/2134162392959651946)** · 🟢 自述完成 · *X · masafumi* · [`SD-1281`](data/CASES-1251-1500.zh-CN.md#sd-1281)
 - **[▶ 从躲障碍切到文字终端，一局游戏两种节奏](https://x.com/banteg/status/2132602994558386243)** · 🟢 自述完成 · *X · banteg* · [`SD-1275`](data/CASES-1251-1500.zh-CN.md#sd-1275)
 - **[▶ 一人一端压下拉杆，再分头找保险丝](https://x.com/Xianbao_QIAN/status/2133350254737277430)** · 🟢 自述完成 · *X · Xianbao\_QIAN* · [`SD-1266`](data/CASES-1251-1500.zh-CN.md#sd-1266)
@@ -2421,8 +2427,12 @@ X · <code>1:00</code><br>仿真
 </details>
 
 <details>
-<summary><strong>时机与精细操控 · 另 55 条</strong></summary>
+<summary><strong>时机与精细操控 · 另 59 条</strong></summary>
 
+- **[先试射一次，再和真人打炮击小游戏](https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625944&page=1)** · 🟢 自述完成 · *DC Inside · 특갤러* · [`SD-1296`](data/CASES-1251-1500.zh-CN.md#sd-1296)
+- **[技能能放，转视角和普攻却跟不上](https://linux.do/t/topic/3417302)** · 🟡 部分完成 · *LINUX DO · kbqingkong* · [`SD-1293`](data/CASES-1251-1500.zh-CN.md#sd-1293)
+- **[返回补打漏掉的木靶，最后把键位改回去](https://community.openai.com/t/gaming-with-skydive-got-hilarous/1445160)** · 🟢 自述完成 · *OpenAI Community · Lumagrowl* · [`SD-1292`](data/CASES-1251-1500.zh-CN.md#sd-1292)
+- **[查完按键再对战，面对简单电脑仍连续自毁三次](https://community.openai.com/t/gaming-with-skydive-got-hilarous/1445160)** · 🟡 部分完成 · *OpenAI Community · Lumagrowl* · [`SD-1291`](data/CASES-1251-1500.zh-CN.md#sd-1291)
 - **[▶ 练枪命中 75 次，靶子在动还是视角在变？](https://x.com/thexpin/status/2132720315579134371)** · 🟢 自述完成 · *X · thexpin* · [`SD-1283`](data/CASES-1251-1500.zh-CN.md#sd-1283)
 - **[▶ 让对方看准自己起跳的时机出拳](https://x.com/mihilopps/status/2132864954340716834)** · 🟢 自述完成 · *X · mihilopps* · [`SD-1267`](data/CASES-1251-1500.zh-CN.md#sd-1267)
 - **[操纵弹球清掉全部 40 块砖](https://github.com/game2player/game2player.github.io/blob/91818f98a89e1a22cfedd2939fbb6b34c497e94f/assets/skydives/data.js)** · 🟢 自述完成 · *GitHub · Game2Player* · [`SD-1264`](data/CASES-1251-1500.zh-CN.md#sd-1264)
@@ -2523,7 +2533,7 @@ X · <code>1:00</code><br>仿真
 
 ## 收录方法
 
-我们收录有具体任务的亲历记录与具名演示。当前材料来自 2026-12-14 至 2026-12-20。使用愿望、单纯发布消息和没有新增观察的转述均不计入。
+我们收录有具体任务的亲历记录与具名演示。当前材料来自 2026-12-14 至 2026-12-24。使用愿望、单纯发布消息和没有新增观察的转述均不计入。
 
 标题指向原帖或视频章节。只有作者简介和章节信息时，摘要只写其中明确提到的操作与结果。官方演示和媒体体验在摘要中注明。维护者未逐条独立复测。
 

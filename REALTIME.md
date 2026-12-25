@@ -62,20 +62,20 @@ Endless Frontier ran GPT-6.1 Terra once per interface on each task. These are in
 
 ## Eight questions
 
-**372 tasks reviewed · 134 matches · 238 comparisons.** One primary skill per task, across all domains. Matches include failures and firsthand accounts. Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.
+**376 tasks reviewed · 136 matches · 240 comparisons.** One primary skill per task, across all domains. Matches include failures and firsthand accounts. Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.
 
-Of 69 cases filed under [Live reactions](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live), 67 were reviewed here and 23 met a rule. Another 111 matches came from other domains. Across all matches, [44 have visual evidence](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&result=match&evidence=visual).
+Of 69 cases filed under [Live reactions](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live), 67 were reviewed here and 23 met a rule. Another 113 matches came from other domains. Across all matches, [45 have visual evidence](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&result=match&evidence=visual).
 
 The evidence column refers to timing. A recording can show the result while the author supplies the trigger. Times are positions in the source, including edited clips. They are unsuitable for measuring system latency.
 
 | Skill | Matches | With visual evidence | In fieldwork | Comparisons |
 |---|---:|---:|---:|---:|
 | [Continuous perception](#monitor) | 24 | 18 | 0 | 19 |
-| [Event response](#event) | 21 | 5 | 0 | 23 |
-| [Simultaneous control](#together) | 4 | 2 | 0 | 59 |
-| [Mid-task redirection](#change) | 75 | 16 | 8 | 24 |
+| [Event response](#event) | 22 | 5 | 0 | 23 |
+| [Simultaneous control](#together) | 5 | 3 | 0 | 59 |
+| [Mid-task redirection](#change) | 75 | 16 | 8 | 25 |
 | [Delayed conditions](#memory) | 0 | 0 | 0 | 31 |
-| [Predictive actions](#predict) | 1 | 1 | 0 | 43 |
+| [Predictive actions](#predict) | 1 | 1 | 0 | 44 |
 | [Multimodal judgment](#fusion) | 8 | 2 | 0 | 22 |
 | [Proactive intervention](#intervene) | 1 | 0 | 0 | 17 |
 
@@ -156,7 +156,7 @@ Two simulated chats show a job joining a queue during an edit. A CAD user report
 
 [Filter this skill ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=event)
 
-### Matches · 21
+### Matches · 22
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -181,6 +181,7 @@ Two simulated chats show a job joining a queue during an edit. A CAD user report
 | [Announce completion from a second Mac](https://pt.linkedin.com/pulse/do-monitor-colorido-ao-skydive-os-meus-wows-com-flavio-pripas-zofrc) · LinkedIn · Flavio Pripas · [`SD-1201`](data/CASES-1001-1250.md#sd-1201) | Described by author | The reported cue is task completion on the other machine. The sound comes from the operating system. |
 | [Switch live cameras when the host turns his head](https://x.com/RomainLanery/status/2133279088311984231) · X · RomainLanery · [`SD-1213`](data/CASES-1001-1250.md#sd-1213) | Described by author · [1:08](https://x.com/RomainLanery/status/2133279088311984231) | The host attributes camera changes to his head turns. The edit confirms the views changed but cannot establish the delay or rule out a hidden cue. |
 | [Hold an email until a clap](https://prasintelligence.com/en/articles/skydive-chatgpt-kirim-email) · Pras Intelligence · Muhammad Prasetyo Pamungkas · [`SD-1214`](data/CASES-1001-1250.md#sd-1214) | Described by author | The author describes a nonverbal cue after the rule was set. Response time and false triggers were not tested. |
+| [Wait for a reply before posing and thanking another player](https://gall.dcinside.com/mgallery/board/view/?exception_mode=recommend&id=aoegame&no=32159165&page=1) · DC Inside · 타쿠타쿠챠오 · [`SD-1297`](data/CASES-1251-1500.md#sd-1297) | Described by author | The trigger was another player replying. The account distinguishes misleading idle animations from the exchange that led to the pose. The gap between reply and action is unknown. |
 
 ### Comparisons · 23
 
@@ -214,7 +215,7 @@ Two simulated chats show a job joining a queue during an edit. A CAD user report
 
 ## Simultaneous control
 
-In It Takes Two the two labeled players hang on the same lever. In Bomb Party the two characters move on separate rows for 12 frames. The recordings show overlapping game states. Neither includes synchronized hardware events.
+In Last Light-Up the host assigns the second fighter to Skydive. One jumps while the other kicks. It Takes Two shows both players hanging from a lever. In Bomb Party they move along separate rows for 12 frames. None includes synchronized device logs.
 
 **What counts**　The person must still be operating a device while the assistant does something observable. Record which inputs each used. Separate displays and a shared cursor pose different tests.
 
@@ -222,10 +223,11 @@ In It Takes Two the two labeled players hang on the same lever. In Bomb Party th
 
 [Filter this skill ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=together)
 
-### Matches · 4
+### Matches · 5
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
+| [Give Skydive Player 2 and take on the same enemies](https://www.youtube.com/watch?v=BV9s4I_IGqs) · YouTube · AionForge · [`SD-1289`](data/CASES-1251-1500.md#sd-1289) · [The host introduces his co-op partner](https://x.com/AionForge/status/2136208457661341753) | Sampled frames · [4:09](https://www.youtube.com/watch?v=BV9s4I_IGqs&t=249s) | At 4:09 Chancy jumps left as Princess kicks from the ground. At 5:45 the host identifies the second player. The shared fight is visible, but the edit lacks synchronized controller logs. |
 | [Two players pull one lever, then split up for a fuse](https://x.com/Xianbao_QIAN/status/2133350254737277430) · X · Xianbao\_QIAN · [`SD-1266`](data/CASES-1251-1500.md#sd-1266) | Sampled frames · [0:07](https://x.com/Xianbao_QIAN/status/2133350254737277430) | At 0:07 May is attached to the left end and Cody is below the other end. At 0:08.7 both are attached. The split at 0:54 instead compares two attempts by Cody. The labels establish roles in the edit. The controllers and their timestamps are absent. |
 | [Two players move through the same maze](https://x.com/sashimisoba/status/2134251288179437876) · X · sashimisoba · [`SD-1216`](data/CASES-1001-1250.md#sd-1216) · [The creator’s link to the multiplayer game](https://x.com/sashimisoba/status/2134251564135338389) | Sampled frames · [0:21](https://x.com/sashimisoba/status/2134251288179437876) | Across 12 consecutive frames scaled to 820 × 540, the fox moves from x=370 to 315 and the penguin from 559 to 504. The game lists WASD or arrows for movement. The clip shows one client and neither keyboard. |
 | [Describe a repair while navigating a Blender mesh](https://x.com/emmanuel_2m/status/2132853217385955786) · X · emmanuel\_2m · [`SD-486`](data/CASES-0251-0500.md#sd-486) | Described by author | The designer navigates a mesh and speaks while the assistant takes screenshots along the way. The overlap is navigation and capture. The reported repair follows afterward. |
@@ -387,7 +389,7 @@ A scrolling feed reverses on request and a like appears just before the clip end
 | [Recover a slide after a table covers the picture](https://www.youtube.com/watch?v=35ARnBYN8Y4) · YouTube · esor huang · [`SD-1193`](data/CASES-1001-1250.md#sd-1193) | Described by author · [1:49](https://www.youtube.com/watch?v=35ARnBYN8Y4&t=109s) | The user reverses an edit. Both the restored content and the absence of a duplicate slide matter. |
 | [Stop on the globe and remix that design](https://x.com/OJOaidesign/status/2133574045354676379) · X · OJOaidesign · [`SD-1204`](data/CASES-1001-1250.md#sd-1204) | Described by author · [0:09](https://x.com/OJOaidesign/status/2133574045354676379) · Test data | The cue identifies a design in a moving list. The later editor shows the globe. The vendor edit provides no latency measurement. |
 
-### Comparisons · 24
+### Comparisons · 25
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -415,6 +417,7 @@ A scrolling feed reverses on request and a like appears just before the clip end
 | [Add two time zones and restyle a Paris itinerary](https://www.youtube.com/watch?v=ERuz8D9wgBY) · YouTube · 네이티브캠퍼스 · [`SD-1171`](data/CASES-1001-1250.md#sd-1171) · [Native Campus chapter notes](https://nativecampus.com/blog/chatgpt-skydive) | Described by author · [1:52](https://www.youtube.com/watch?v=ERuz8D9wgBY&t=112s) | Formatting instructions arrive during the edit. The write-up does not confirm each cell. |
 | [Recover from the wrong window during a daily report](https://note.com/rin_rightofnow/n/n43db0774dbe9) · note · RIN · [`SD-1181`](data/CASES-1001-1250.md#sd-1181) | Described by author | The redirect is documented. Whether the first action was still running remains unclear. |
 | [Switch between a Mac request and a spoken answer on glasses](https://x.com/TheCreatorAbove/status/2133646104268865712) · X · TheCreatorAbove · [`SD-1279`](data/CASES-1251-1500.md#sd-1279) | Sampled frames · [0:28](https://x.com/TheCreatorAbove/status/2133646104268865712) | The answer is visible. The clip does not establish which component produced it, whether the preceding coding request finished or how long a Skydive action took. |
+| [Try another route after riding off a cliff](https://www.youtube.com/watch?v=d4UTo9SIm1w) · YouTube · taeyg · [`SD-1290`](data/CASES-1251-1500.md#sd-1290) · [Player’s timeline and notes on gliding](https://www.fmkorea.com/10678361995) | Described by author · [2:10](https://www.youtube.com/watch?v=d4UTo9SIm1w&t=130s) | The player marks a combat order after rerouting. The chapter alone cannot establish whether the new order interrupted an ongoing move or what happened to the original target. |
 
 <a name="memory"></a>
 
@@ -486,7 +489,7 @@ In the rhythm game the cursor reaches the center key before a falling note cross
 |---|---|
 | [Reach the key before the note and still miss](https://x.com/masayan_ai_hack/status/2133472637607354796) · X · masayan\_ai\_hack · [`SD-1217`](data/CASES-1001-1250.md#sd-1217) · [The creator’s other upload of this chart](https://www.youtube.com/watch?v=VY01vFvzZG8&t=18s) | Sampled frames · [0:08](https://x.com/masayan_ai_hack/status/2133472637607354796) · [The creator’s shorter comparison · X 0:14](https://x.com/msyn_ai/status/2133819551574028606) | At 0:09.12 the pointer is still on the right. By 0:09.15 it is on the middle key. The lower edge of the falling note reaches the pointer row around 0:09.32. This shows early positioning on a fixed lane. The click time and strategy are unknown. |
 
-### Comparisons · 43
+### Comparisons · 44
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -533,6 +536,7 @@ In the rhythm game the cursor reaches the center key before a falling note cross
 | [Switch from dodging obstacles to a text terminal](https://x.com/banteg/status/2132602994558386243) · X · banteg · [`SD-1275`](data/CASES-1251-1500.md#sd-1275) · [Terminal excerpt shared by the game’s creator](https://x.com/banteg/status/2132603222481309978) | Sampled frames · [11:16](https://x.com/banteg/status/2132602994558386243) | The game changes the task while keeping a single run. The terminal excerpt is from the same game. The footage lacks keypress times relative to the moving obstacles. |
 | [Check the targets and the final hit count in Gridshot](https://x.com/thexpin/status/2132720315579134371) · X · thexpin · [`SD-1283`](data/CASES-1251-1500.md#sd-1283) | Sampled frames · [0:43](https://x.com/thexpin/status/2132720315579134371) · Test data | In frames scaled to 640 × 360, all three centers rise by roughly 89–92 pixels together between 43.5 and 43.6 seconds. The scene shifts with them. The score establishes accuracy, with no independent moving-target or pointer trace. |
 | [Correct a virtual-piano performance while the keys light up](https://x.com/dansemperepico/status/2133247573913993325) · X · dansemperepico · [`SD-1285`](data/CASES-1251-1500.md#sd-1285) | Sampled frames · [1:14](https://x.com/dansemperepico/status/2133247573913993325) | The visible keyboard feedback and the player’s verdict do not give the target onset of each note. No input log settles whether a key was selected before the beat or whether the full performance was in time. |
+| [Calibrate a shot against a human opponent](https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625944&page=1) · DC Inside · 특갤러 · [`SD-1296`](data/CASES-1251-1500.md#sd-1296) | Described by author | The report describes hits after a trial shot. No trace shows whether the opponent was moving or the aim point led them. |
 
 <a name="fusion"></a>
 
