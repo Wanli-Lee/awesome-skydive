@@ -59,6 +59,15 @@
       ],
       "entries": [
         {
+          "id": "SD-1324",
+          "basis": "frames",
+          "note": [
+            "The overlay inside the laptop screen changes as the presenter keeps signing. This confirms successive updates in the demonstration. The clip does not establish latency per gesture or generalization to other signers.",
+            "主持人继续做手势，笔记本屏幕内的文字分段更新。可以核对连续变化，无法据此测量每个动作的延迟或推断换人后的准确率。"
+          ],
+          "cue": 82
+        },
+        {
           "id": "SD-1119",
           "basis": "frames",
           "cue": 7347,
@@ -997,6 +1006,15 @@
             "The trigger was another player replying. The account distinguishes misleading idle animations from the exchange that led to the pose. The gap between reply and action is unknown.",
             "触发条件是其他玩家回话。作者区分了挂机动画带来的误判和最终引出动作的真人回复。回复到动作间隔多久没有记录。"
           ]
+        },
+        {
+          "id": "SD-1326",
+          "basis": "account",
+          "note": [
+            "The second cue depends on the current window state. Opening and minimizing are demonstrated over seconds. Whether the same rule survives unrelated work remains open.",
+            "同一个信号要根据当前窗口状态执行不同操作。打开和最小化发生在短片段内，跨过其他任务后是否仍有效还不知道。"
+          ],
+          "cue": 617
         }
       ]
     },
@@ -1666,6 +1684,16 @@
             "能核对作者描述的后台处理和预览任务有重叠。未提供人和助手同时编辑的事件记录、最终印刷结果或用时。"
           ],
           "comparison": true
+        },
+        {
+          "id": "SD-1335",
+          "basis": "account",
+          "note": [
+            "A split view can show two tasks. The presenter asks about two cursors and keyboards, but provides no simultaneous input trace.",
+            "分屏可以同时查看两个任务。主播询问能否用两套键鼠，没有实际并发输入记录。"
+          ],
+          "cue": 856,
+          "comparison": true
         }
       ]
     },
@@ -1687,6 +1715,24 @@
         "改口后信息流回滚，点赞标志在最后一刻才变色。另一次，助手从幻灯片切回指定的剪辑软件。遇到已发送或已公开的内容，还要核对改令是否赶上撤销窗口。"
       ],
       "entries": [
+        {
+          "id": "SD-1333",
+          "basis": "frames",
+          "note": [
+            "Watch the switch to LINE and the return to the spreadsheet. The user says to continue but does not repeat the assumptions. That separates resuming a task from recalling a condition without prompting.",
+            "先转去 LINE，再切回试算表。用户明确说了继续，但没重述试算条件。可以核对任务恢复，不能据此判断无人提醒时会不会自行恢复。"
+          ],
+          "cue": 905
+        },
+        {
+          "id": "SD-1322",
+          "basis": "frames",
+          "note": [
+            "After asking for smaller text and a video, the host cancels those changes at 27:06. Eight seconds later in the edit the notice is gone. The stream does not expose the saved OBS scene state.",
+            "要求缩字、放视频之后，主播在 27:06 改口让助手撤回。成片中八秒后文字已消失，OBS 保存的场景配置不可见。"
+          ],
+          "cue": 1626
+        },
         {
           "id": "SD-327",
           "basis": "frames",
@@ -2657,6 +2703,60 @@
           ],
           "cue": 130,
           "comparison": true
+        },
+        {
+          "id": "SD-1319",
+          "basis": "account",
+          "note": [
+            "The requested source changes mid-task from trends to live chat. The next draft is attributed to chat, and the host still rejects it.",
+            "写帖过程中素材来源从热点改成弹幕。主播说下一版取自弹幕，但仍否决了内容。"
+          ],
+          "cue": 1150
+        },
+        {
+          "id": "SD-1321",
+          "basis": "frames",
+          "note": [
+            "The host switches the requested effect at 25:39, then asks to undo the flip. The stream shows both the inversion and the return to an upright picture.",
+            "25:39 主播改口要求翻转，随后又让助手翻回来。原片能看到倒置和恢复正立两个结果。"
+          ],
+          "cue": 1539
+        },
+        {
+          "id": "SD-1327",
+          "basis": "account",
+          "note": [
+            "At 4:38:54 the host asks for a slower tempo. After another adjustment he calls a stop at 4:39:17 and accepts the result. The short edit gives the numeric readout.",
+            "长版 4:38:54 开始要求降速，调整几次后 4:39:17 叫停，随后认可结果。具体数值可看作者的短版。"
+          ],
+          "cue": 16734
+        },
+        {
+          "id": "SD-1329",
+          "basis": "account",
+          "note": [
+            "At 6:32 the player abandons the harder area and asks for an Act I encounter. The creator reports that the character can fight those easier enemies. The player also supplied the save-edit idea.",
+            "6:32 玩家放弃原来的高难度区域，要求改去第一幕。作者说助手能对付那里的小怪。修改存档的主意也是玩家给的。"
+          ],
+          "cue": 392
+        },
+        {
+          "id": "SD-1331",
+          "basis": "frames",
+          "note": [
+            "At 8:40 the request changes from one row to a square array, with a zoom interruption. At 9:11 the host adds color instructions. The grid survives the change. No CAD file was checked.",
+            "8:40 从一排改成方阵，中途还插入了缩放。9:11 又加了配色要求。后续画面中阵列和编号仍在，未核对图纸文件。"
+          ],
+          "cue": 520
+        },
+        {
+          "id": "SD-1334",
+          "basis": "account",
+          "note": [
+            "The user explicitly restricts the operation at 16:15. The account supports tidying and closing windows. It cannot establish the state of every file or averted deletion.",
+            "16:15 人主动缩小了操作范围。作者确认整理了图标、关了窗口，无法据此判断每个文件的状态或是否险些误删。"
+          ],
+          "cue": 975
         }
       ]
     },
@@ -2678,6 +2778,26 @@
         "首次确认规则 32 分 51 秒后，口头禅标记再次出现。主播在这之前约 3 分 50 秒重述过规则，仍缺少连续 30 分钟无提醒的确证。"
       ],
       "entries": [
+        {
+          "id": "SD-1328",
+          "basis": "account",
+          "note": [
+            "The request at 5:23:29 and the result at 5:57:10 are 33 min 41 s apart. Compression comes up again at 5:36:28. A delegated build also remained in progress. No dormant rule was shown firing.",
+            "5:23:29 提需求到 5:57:10 发现结果，相隔 33 分 41 秒。5:36:28 又提到了压缩功能，后台还有开发任务在跑。未观察到搁置的条件自行触发。"
+          ],
+          "cue": 19409,
+          "comparison": true
+        },
+        {
+          "id": "SD-1318",
+          "basis": "frames",
+          "note": [
+            "The host gives an explicit time interval. He issues no new command in the sampled switch. No evidence ties the action to detecting an empty chair or to a rule set half an hour earlier.",
+            "主播明确指定了等待时长，切换片段中未见再次发令。没有证据说明助手是因为看见空椅子才切台，也没有半小时前设定的条件。"
+          ],
+          "cue": 1074,
+          "comparison": true
+        },
         {
           "id": "SD-1253",
           "basis": "frames",
@@ -3575,6 +3695,16 @@
             "计分区分水果和炸弹，累计数量没有给出手势与某个下落物体相交的具体时刻。"
           ],
           "comparison": true
+        },
+        {
+          "id": "SD-1336",
+          "basis": "account",
+          "note": [
+            "The user proposes giving two seconds of advance notice. Live calls resume after the map briefing. No synchronized record shows that Skydive independently led a moving enemy.",
+            "用户提出提前两秒发令。看过地图后，现场提示又出现了。没有同步记录证明助手自行预判了移动敌人。"
+          ],
+          "cue": 1835,
+          "comparison": true
         }
       ]
     },
@@ -3899,10 +4029,19 @@
         "在测试环境分别做一次无害的错误选择和一次正确选择。保留最初指令，记录警告相对错误出现的时点，核对人有没有先求助。"
       ],
       "finding": [
-        "The paper crane tutorial paused when the learner fell behind. Fixing the assistant’s own layout is a separate case. We have yet to verify an unsolicited warning that prevented a user mistake.",
-        "折纸者落后时，教程停下来等她。另有助手修正自己排版的案例。还没核到用户即将操作失误时，助手先提醒并避免了错误的完整记录。"
+        "A paper crane tutorial pauses as the learner falls behind. In another recording Lacy reports a warning before sharing his email. The camera shows his reaction. We cannot tell whether he shared it later.",
+        "折纸者跟不上时，教程停下来等她。另一段直播里，Lacy 说助手提醒他给邮箱前先核实对方。画面记录了他的反应，后来是否给出邮箱仍不清楚。"
       ],
       "entries": [
+        {
+          "id": "SD-1320",
+          "basis": "account",
+          "note": [
+            "The excerpt’s captions contain no request for advice. The host reports receiving a warning. The offer’s authenticity and whether the warning prevented disclosure are unresolved.",
+            "这段字幕里没看到主播先求助。他说助手主动提醒他核实消息。对方身份是否属实、提醒是否阻止了信息外发，都未得到证实。"
+          ],
+          "cue": 1258
+        },
         {
           "id": "SD-268",
           "basis": "account",

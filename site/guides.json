@@ -878,5 +878,68 @@
       [75, "After returning, the rider gets off the bike and goes around.", "传送回来，下车绕路。"],
       [130, "The player gives a combat instruction.", "玩家下达战斗指令。"]
     ]
+  },
+  "SD-1318": {
+    "title": ["Watch the source selector", "看控制台和直播画面"],
+    "steps": [
+      [1055, "The host requests a switch in 20 seconds.", "主播指定 20 秒后切台。"],
+      [1074, "The second feed is selected. The pointer rests on the third.", "仍勾选第二路，光标已在第三路上。"],
+      [1079, "The picture changes to a handheld view.", "画面已切成手持视角。"]
+    ]
+  },
+  "SD-1320": {
+    "title": ["What did the host see?", "提醒是怎样记录下来的？"],
+    "steps": [
+      [1246, "The host reads a message offering credits.", "主播读出提供额度的消息。"],
+      [1258, "He relays the advice to verify the offer first.", "他转述了先核实再给邮箱的提醒。"]
+    ]
+  },
+  "SD-1322": {
+    "title": ["Follow the break notice", "跟着画面上的请假条看"],
+    "steps": [
+      [1582, "One line spans the screen.", "单行文字横跨画面。"],
+      [1587, "The notice has grown to three lines.", "提示变成三行大字。"],
+      [1634, "The notice is gone after a request to undo.", "要求撤回后，提示消失了。"]
+    ]
+  },
+  "SD-1324": {
+    "title": ["Watch the overlay inside the laptop", "看笔记本屏幕里的文字"],
+    "steps": [
+      [82, "The presenter signs with both hands.", "主持人用双手打手语。"],
+      [85, "A caption refers to learning sign language.", "出现关于学习手语的字幕。"],
+      [90, "A second caption begins to form.", "下一句字幕开始出现。"]
+    ]
+  },
+  "SD-1327": {
+    "title": ["Hear the course correction in the full stream", "原直播里的几次改口"],
+    "steps": [
+      [16734, "The host asks to slow down.", "主播要求放慢。"],
+      [16742, "He wants it even slower.", "他还想再慢一些。"],
+      [16757, "He calls a stop and accepts the tempo.", "他叫停并认可了速度。"]
+    ]
+  },
+  "SD-1328": {
+    "title": ["A request returns during a long stream", "这 33 分钟里发生了什么？"],
+    "steps": [
+      [19409, "The host relays the audience request.", "主播转述观众需求。"],
+      [20188, "He mentions testing compression.", "他再次提到在测试压缩功能。"],
+      [21430, "He notices the new controls.", "他注意到新增的控件。"]
+    ]
+  },
+  "SD-1331": {
+    "title": ["What survives the interruption?", "插话之后保留了哪些要求？"],
+    "steps": [
+      [520, "Interrupt a copy operation to change the view.", "复制到一半，先缩小视图。"],
+      [551, "The host asks for another color change.", "作者又指定了配色。"],
+      [577, "Green row and column labels remain visible.", "绿色行列编号仍然可见。"]
+    ]
+  },
+  "SD-1333": {
+    "title": ["Leave the sheet, then return", "离开试算表，再回来"],
+    "steps": [
+      [905, "The presenter switches to LINE.", "作者转去处理 LINE 消息。"],
+      [920, "He explicitly asks to resume.", "他明确要求回去继续。"],
+      [955, "A chart and a completion marker appear.", "画面上出现图表和完成标记。"]
+    ]
   }
 }
