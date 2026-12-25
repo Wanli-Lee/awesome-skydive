@@ -1557,5 +1557,144 @@
     "cases": [
       "SD-1290"
     ]
+  },
+  {
+    "url": "https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/bounce-catch/README.md",
+    "en": "Bounce Catch rules and scoring",
+    "zh": "Bounce Catch 游戏规则与计分",
+    "cases": [
+      "SD-1298"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/html/2612.40075v1#S4.SS4",
+    "en": "Authors’ analysis of four replay windows",
+    "zh": "作者对四个回放片段的分析",
+    "cases": [
+      "SD-1299",
+      "SD-1303",
+      "SD-1304",
+      "SD-1305"
+    ]
+  },
+  {
+    "url": "https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/juggle-desk/README.md",
+    "en": "Juggle Desk rules and scoring",
+    "zh": "Juggle Desk 游戏规则与计分",
+    "cases": [
+      "SD-1300"
+    ]
+  },
+  {
+    "url": "https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/sinking-floor/README.md",
+    "en": "Sinking Floor rules and scoring",
+    "zh": "Sinking Floor 游戏规则与计分",
+    "cases": [
+      "SD-1301"
+    ]
+  },
+  {
+    "url": "https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/circles/README.md",
+    "en": "Circles rules and scoring",
+    "zh": "Circles 游戏规则与计分",
+    "cases": [
+      "SD-1302"
+    ]
+  },
+  {
+    "url": "https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/cup-shuffle/README.md",
+    "en": "Cup Shuffle rules and scoring",
+    "zh": "Cup Shuffle 游戏规则与计分",
+    "cases": [
+      "SD-1306"
+    ]
+  },
+  {
+    "url": "https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/belt-jigsaw/README.md",
+    "en": "Belt Jigsaw rules and scoring",
+    "zh": "Belt Jigsaw 游戏规则与计分",
+    "cases": [
+      "SD-1307"
+    ]
+  },
+  {
+    "url": "https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/sheepdog/README.md",
+    "en": "Sheepdog rules and scoring",
+    "zh": "Sheepdog 游戏规则与计分",
+    "cases": [
+      "SD-1308"
+    ]
+  },
+  {
+    "url": "https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/marsh-shot/README.md",
+    "en": "Marsh Shot rules and scoring",
+    "zh": "Marsh Shot 游戏规则与计分",
+    "cases": [
+      "SD-1309"
+    ]
+  },
+  {
+    "url": "https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/clear-two/README.md",
+    "en": "Clear Two rules and scoring",
+    "zh": "Clear Two 游戏规则与计分",
+    "cases": [
+      "SD-1310"
+    ]
+  },
+  {
+    "url": "https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/butter-pan/README.md",
+    "en": "Butter Pan rules and scoring",
+    "zh": "Butter Pan 游戏规则与计分",
+    "cases": [
+      "SD-1311"
+    ]
+  },
+  {
+    "url": "https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/orchard-slash/README.md",
+    "en": "Orchard Slash rules and scoring",
+    "zh": "Orchard Slash 游戏规则与计分",
+    "cases": [
+      "SD-1312"
+    ]
+  },
+  {
+    "url": "https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/reef-keeper/README.md",
+    "en": "Reef Keeper rules and scoring",
+    "zh": "Reef Keeper 游戏规则与计分",
+    "cases": [
+      "SD-1313"
+    ]
+  },
+  {
+    "url": "https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/prism-vault/README.md",
+    "en": "Prism Vault rules and scoring",
+    "zh": "Prism Vault 游戏规则与计分",
+    "cases": [
+      "SD-1314"
+    ]
+  },
+  {
+    "url": "https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/star-corridor/README.md",
+    "en": "Star Corridor rules and scoring",
+    "zh": "Star Corridor 游戏规则与计分",
+    "cases": [
+      "SD-1315"
+    ]
+  },
+  {
+    "url": "https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/tide-turn/README.md",
+    "en": "Tide Turn rules and scoring",
+    "zh": "Tide Turn 游戏规则与计分",
+    "cases": [
+      "SD-1316"
+    ]
+  },
+  {
+    "url": "https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/balloon-guard/README.md",
+    "en": "Balloon Guard rules and scoring",
+    "zh": "Balloon Guard 游戏规则与计分",
+    "cases": [
+      "SD-1317"
+    ]
   }
 ]

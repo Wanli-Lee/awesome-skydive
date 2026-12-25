@@ -62,20 +62,20 @@ Endless Frontier ran GPT-6.1 Terra once per interface on each task. These are in
 
 ## Eight questions
 
-**376 tasks reviewed · 136 matches · 240 comparisons.** One primary skill per task, across all domains. Matches include failures and firsthand accounts. Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.
+**391 tasks reviewed · 143 matches · 248 comparisons.** One primary skill per task, across all domains. Matches include failures and firsthand accounts. Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.
 
-Of 69 cases filed under [Live reactions](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live), 67 were reviewed here and 23 met a rule. Another 113 matches came from other domains. Across all matches, [45 have visual evidence](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&result=match&evidence=visual).
+Of 69 cases filed under [Live reactions](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live), 67 were reviewed here and 23 met a rule. Another 120 matches came from other domains. Across all matches, [45 have visual evidence](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&result=match&evidence=visual).
 
 The evidence column refers to timing. A recording can show the result while the author supplies the trigger. Times are positions in the source, including edited clips. They are unsuitable for measuring system latency.
 
 | Skill | Matches | With visual evidence | In fieldwork | Comparisons |
 |---|---:|---:|---:|---:|
-| [Continuous perception](#monitor) | 24 | 18 | 0 | 19 |
-| [Event response](#event) | 22 | 5 | 0 | 23 |
-| [Simultaneous control](#together) | 5 | 3 | 0 | 59 |
+| [Continuous perception](#monitor) | 29 | 18 | 0 | 19 |
+| [Event response](#event) | 23 | 5 | 0 | 23 |
+| [Simultaneous control](#together) | 5 | 3 | 0 | 60 |
 | [Mid-task redirection](#change) | 75 | 16 | 8 | 25 |
 | [Delayed conditions](#memory) | 0 | 0 | 0 | 31 |
-| [Predictive actions](#predict) | 1 | 1 | 0 | 44 |
+| [Predictive actions](#predict) | 2 | 1 | 0 | 51 |
 | [Multimodal judgment](#fusion) | 8 | 2 | 0 | 22 |
 | [Proactive intervention](#intervene) | 1 | 0 | 0 | 17 |
 
@@ -91,7 +91,7 @@ When the simulation clock can pause, the arm hangs the mug. With the belt moving
 
 [Filter this skill ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=monitor)
 
-### Matches · 24
+### Matches · 29
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -119,6 +119,11 @@ When the simulation clock can pause, the arm hangs the mug. With the belt moving
 | [Overtime in the match that crossed 1,000 trophies](https://x.com/nielsmdt99/status/2132686905636684181) · X · nielsmdt99 · [`SD-1230`](data/CASES-1001-1250.md#sd-1230) · [Mobilerun’s account of the final match](https://mobilerun.ai/blog/posts/benchmarking-mobile-ai-agents-clash-royale) | Sampled frames · [2:35:47](https://x.com/nielsmdt99/status/2132686905636684181) | At 2:38:37 Valkyrie appears by the right bridge. Watch the countdown, elixir and remaining tower health on one clock. A single win does not establish whether placement was predictive. |
 | [Watch a typing timer grow as the game continues](https://x.com/AI_News_KACKY/status/2133740774911344936) · X · AI\_News\_KACKY · [`SD-1247`](data/CASES-1001-1250.md#sd-1247) | Sampled frames · [0:50](https://x.com/AI_News_KACKY/status/2133740774911344936) | The countdown can grow on a correct sequence. Compare time earned with time spent. The changing balance does not establish learning or endless play. |
 | [Draw a comic while a story keeps playing](https://x.com/pradeepXkapoor/status/2132918639523496145) · X · pradeepXkapoor · [`SD-1284`](data/CASES-1251-1500.md#sd-1284) | Sampled frames · [0:17](https://x.com/pradeepXkapoor/status/2132918639523496145) | The author describes normal playback. The three offsets are estimates printed in the video for words in the comic. They do not time the drawing strokes. A familiar phrase could help complete a line. |
+| [Drag an S-curve before the endpoint is visible](https://quickgamebench.com/recordings/?id=20261215-111453-circles-d40137) · QuickGameBench · Hui Kang Tong et al. · [`SD-1302`](data/CASES-1251-1500.md#sd-1302) · [Circles rules and scoring](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/circles/README.md) | Task log · Test data | The final 14 frames from endpoint reveal to completion take about 0.58 s. The button was already held when the endpoint appeared. |
+| [Follow a hidden coin through five cup shuffles](https://quickgamebench.com/recordings/?id=20261215-112038-cup-shuffle-2c4e5f) · QuickGameBench · Hui Kang Tong et al. · [`SD-1306`](data/CASES-1251-1500.md#sd-1306) · [Cup Shuffle rules and scoring](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/cup-shuffle/README.md) | Task log · Test data | Each round hides the coin before the cups trade places. The outcomes establish repeated correct choices. The log does not reveal which visual details Skydive followed. |
+| [Fit nine puzzle pieces from a moving belt](https://quickgamebench.com/recordings/?id=20261215-111441-belt-jigsaw-ff6e37) · QuickGameBench · Hui Kang Tong et al. · [`SD-1307`](data/CASES-1251-1500.md#sd-1307) · [Belt Jigsaw rules and scoring](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/belt-jigsaw/README.md) | Task log · Test data | Pieces cycle past as the belt moves and pauses. The recorded placements establish progress, but the first three-frame interval measures two actions, not time from first sight to selection. |
+| [Keep three clownfish safe as sharks approach from both sides](https://quickgamebench.com/recordings/?id=20261215-111959-reef-keeper-e719a6) · QuickGameBench · Hui Kang Tong et al. · [`SD-1313`](data/CASES-1251-1500.md#sd-1313) · [Reef Keeper rules and scoring](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/reef-keeper/README.md) | Task log · Test data | Later waves send pairs from opposite sides. Outcomes range from losing all three fish to keeping one alive for the full round. The records do not assign a cause to each loss. |
+| [Grow from prey to predator and chase the same red fish](https://quickgamebench.com/recordings/?id=20261215-112720-tide-turn-dc17a1) · QuickGameBench · Hui Kang Tong et al. · [`SD-1316`](data/CASES-1251-1500.md#sd-1316) · [Tide Turn rules and scoring](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/tide-turn/README.md) | Task log · Test data | The growth milestones and final catch show the changing game state. They do not establish when Skydive recognized that the former threat had become a target. |
 
 ### Comparisons · 19
 
@@ -156,10 +161,11 @@ Two simulated chats show a job joining a queue during an edit. A CAD user report
 
 [Filter this skill ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=event)
 
-### Matches · 22
+### Matches · 23
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
+| [Leave the marked tile before it cracks](https://quickgamebench.com/recordings/?id=20261215-111913-sinking-floor-558091) · QuickGameBench · Hui Kang Tong et al. · [`SD-1301`](data/CASES-1251-1500.md#sd-1301) · [Sinking Floor rules and scoring](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/sinking-floor/README.md) | Task log · Test data | The game gives 48 frames of warning. The dodge comes 22 frames after the mark and 26 frames before the scheduled crack. The danger is visible before the move. |
 | [Revise a video after a late brief change, then answer a second chat](https://github.com/octer-ai/skydive_worker) · GitHub · Octer · skydive\_worker · [`SD-1069`](data/CASES-1001-1250.md#sd-1069) | On screen · [0:39](https://github.com/octer-ai/skydive_worker) · Test data | A new chat interrupts an iMovie edit. At 0:52 the second job is queued. A date change comes in, the end card changes to Sep 19 by 1:21, and a price comparison appears at 2:30. The two chats are simulated and the workflow was guided. |
 | [Resume an impeller design after repeated Fusion crashes](https://www.practicalmachinist.com/forum/threads/automated-cad-cam-using-openai-skydive.453047/) · Practical Machinist · Digital Factory · [`SD-953`](data/CASES-0751-1000.md#sd-953) | Described by author | Fusion crashed repeatedly during the impeller job. The operator says Skydive reopened it each time on its own. There is no timing record for the recoveries. |
 | [Guide an HEIC export one click at a time](https://www.techrabbit.biz/50922/) · Blog · Eason · 科技兔 · [`SD-584`](data/CASES-0501-0750.md#sd-584) | Described by author · [Full segment](https://www.youtube.com/watch?v=Ny5PicSTNOs) | Eason asked for one hint after each click. The marks moved from Export to the folder, then to Save with JPEG already selected. The cues were his own clicks, and he kept control of the mouse. |
@@ -233,10 +239,11 @@ In Last Light-Up the host assigns the second fighter to Skydive. One jumps while
 | [Describe a repair while navigating a Blender mesh](https://x.com/emmanuel_2m/status/2132853217385955786) · X · emmanuel\_2m · [`SD-486`](data/CASES-0251-0500.md#sd-486) | Described by author | The designer navigates a mesh and speaks while the assistant takes screenshots along the way. The overlap is navigation and capture. The reported repair follows afterward. |
 | [Work on a second display remotely](https://x.com/DiamondEyesFox/status/2132740048349225122) · X · DiamondEyesFox · [`SD-063`](data/CASES-0001-0250.md#sd-063) | Described by author | The author kept using the primary display while the assistant worked through a stream of a virtual second display. This is a separate-input setup, with no evidence of two independent pointers in one window. |
 
-### Comparisons · 59
+### Comparisons · 60
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
+| [Click a short-lived light while dodging a crate](https://quickgamebench.com/recordings/?id=20261215-111625-juggle-desk-35ad7b) · QuickGameBench · Hui Kang Tong et al. · [`SD-1300`](data/CASES-1251-1500.md#sd-1300) · [Juggle Desk rules and scoring](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/juggle-desk/README.md) | Task log · Test data | Frame 190 contains a click at (491, 166) and a press of the right arrow. This demonstrates two input channels within one game tick. Both inputs belong to the same player. |
 | [Push a floating cursor out of the way with an open hand](https://x.com/h4nkdog/status/2132846356817485995) · X · h4nkdog · [`SD-1129`](data/CASES-1001-1250.md#sd-1129) · [Separate 8-second hand demo · 0:04](https://skydive.h4nk.com/) | Sampled frames · [0:35](https://x.com/h4nkdog/status/2132846356817485995) | The hand can move the agent’s cursor in the shared simulation. The bubbles are visible before this particular contact. Neither recording separates a new model action from the app’s physics or establishes who generated the bubbles. |
 | [Try to run two JavaScript examples side by side](https://x.com/nick_realm_01/status/2132935555952644151) · X · nick\_realm\_01 · [`SD-1103`](data/CASES-1001-1250.md#sd-1103) | Sampled frames · [1:44](https://x.com/nick_realm_01/status/2132935555952644151) | At 2:16 the overlay says only one editor has typing focus at a time. Both panes end up with output. Their earlier states show a sequence of edits by one assistant. Concurrent background computation is a separate question. |
 | [Pass a red outline back and forth until it becomes a snail mixtape](https://x.com/Attack/status/2133001523235848669) · X · Attack · [`SD-1102`](data/CASES-1001-1250.md#sd-1102) | Sampled frames · [0:10](https://x.com/Attack/status/2133001523235848669) | They work on the same picture. At 0:15 Kevin hands off the drawing and at 0:21 a caption identifies the assistant’s turn. There are no overlapping strokes attributable to two inputs. |
@@ -475,7 +482,7 @@ No entries in this review.
 
 ## Predictive actions
 
-In the rhythm game the cursor reaches the center key before a falling note crosses it, yet that beat is missed. The lanes are fixed. We still need a free-moving target that can change course and a synchronized pointer trace.
+In Bounce Catch, Skydive puts the cursor near the landing point before the second wall bounce. The basket reaches the catch zone 25 frames early. In Beam Up three late beams miss fleeing sheep. The first path is fixed by the seed. The sheep react to the player.
 
 **What counts**　For a strict test, the cursor must move toward a future position while the target is still in motion. Look for arrival before the target. A hit or a short delay alone leaves prediction unresolved.
 
@@ -483,16 +490,18 @@ In the rhythm game the cursor reaches the center key before a falling note cross
 
 [Filter this skill ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=predict)
 
-### Matches · 1
+### Matches · 2
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
+| [Aim for the landing zone before the second wall bounce](https://quickgamebench.com/recordings/?id=20261215-112111-bounce-catch-a3eadb) · QuickGameBench · Hui Kang Tong et al. · [`SD-1298`](data/CASES-1251-1500.md#sd-1298) · [Bounce Catch rules and scoring](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/bounce-catch/README.md) | Task log · Test data | The basket trails the pointer by up to several frames. It enters the 32 px catch tolerance at frame 563, 25 frames before contact at 24 fps. The three trials share a seed. This establishes early placement on this run, leaving the strategy open. |
 | [Reach the key before the note and still miss](https://x.com/masayan_ai_hack/status/2133472637607354796) · X · masayan\_ai\_hack · [`SD-1217`](data/CASES-1001-1250.md#sd-1217) · [The creator’s other upload of this chart](https://www.youtube.com/watch?v=VY01vFvzZG8&t=18s) | Sampled frames · [0:08](https://x.com/masayan_ai_hack/status/2133472637607354796) · [The creator’s shorter comparison · X 0:14](https://x.com/msyn_ai/status/2133819551574028606) | At 0:09.12 the pointer is still on the right. By 0:09.15 it is on the middle key. The lower edge of the falling note reaches the pointer row around 0:09.32. This shows early positioning on a fixed lane. The click time and strategy are unknown. |
 
-### Comparisons · 44
+### Comparisons · 51
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
+| [Aim at fleeing sheep and hit where they were](https://quickgamebench.com/recordings/?id=20261215-111353-beam-up-da2e83) · QuickGameBench · Hui Kang Tong et al. · [`SD-1299`](data/CASES-1251-1500.md#sd-1299) · [Authors’ analysis of four replay windows](https://arxiv.org/html/2612.40075v1#S4.SS4) | Task log · Test data | Beam presses fall at frames 880, 958 and 1021. The capture count stays at three. The authors describe the sheep positions. The input log alone supplies no aim coordinates. |
 | [Prompt the assistant to aim ahead of a flying seagull](https://www.youtube.com/watch?v=9Vebs9oBbqs) · YouTube · Wes Roth · [`SD-1111`](data/CASES-1001-1250.md#sd-1111) · [Public transcript of the session](https://aiqazaqstan.com/en/v2/articles/openai-s-skydive-is-wild) | Described by author · [17:27](https://www.youtube.com/watch?v=9Vebs9oBbqs&t=1047s) | The presenter supplies the idea of aiming ahead and reports a hit. Without the pointer and bird crossing the same position on a common clock, the lead remains unknown. |
 | [Jump before the phone icon arrives and still lose energy](https://x.com/joaovitor2763/status/2132861321276248371) · X · joaovitor2763 · [`SD-1101`](data/CASES-1001-1250.md#sd-1101) | Sampled frames · [0:34](https://x.com/joaovitor2763/status/2132861321276248371) | The character jumps before the icon reaches it, then lands early and loses energy. The recording lacks a trace of the input and the pointer. It cannot establish what prompted that jump. |
 | [Check a live prediction against the clock on a sports replay](https://x.com/ShawnAukstak/status/2132961835074883955) · X · ShawnAukstak · [`SD-1091`](data/CASES-1001-1250.md#sd-1091) | Sampled frames · [0:30](https://x.com/ShawnAukstak/status/2132961835074883955) | The edit compresses about 43 seconds of match time into 3.8 seconds. Live commentary on a replay gives no measured lead over a moving target. |
@@ -537,6 +546,12 @@ In the rhythm game the cursor reaches the center key before a falling note cross
 | [Check the targets and the final hit count in Gridshot](https://x.com/thexpin/status/2132720315579134371) · X · thexpin · [`SD-1283`](data/CASES-1251-1500.md#sd-1283) | Sampled frames · [0:43](https://x.com/thexpin/status/2132720315579134371) · Test data | In frames scaled to 640 × 360, all three centers rise by roughly 89–92 pixels together between 43.5 and 43.6 seconds. The scene shifts with them. The score establishes accuracy, with no independent moving-target or pointer trace. |
 | [Correct a virtual-piano performance while the keys light up](https://x.com/dansemperepico/status/2133247573913993325) · X · dansemperepico · [`SD-1285`](data/CASES-1251-1500.md#sd-1285) | Sampled frames · [1:14](https://x.com/dansemperepico/status/2133247573913993325) | The visible keyboard feedback and the player’s verdict do not give the target onset of each note. No input log settles whether a key was selected before the beat or whether the full performance was in time. |
 | [Calibrate a shot against a human opponent](https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625944&page=1) · DC Inside · 특갤러 · [`SD-1296`](data/CASES-1251-1500.md#sd-1296) | Described by author | The report describes hits after a trial shot. No trace shows whether the opponent was moving or the aim point led them. |
+| [Chase a spinning ball with a lagging racket](https://quickgamebench.com/recordings/?id=20261215-111519-paddle-bounce-4a9792) · QuickGameBench · Hui Kang Tong et al. · [`SD-1303`](data/CASES-1251-1500.md#sd-1303) · [Authors’ analysis of four replay windows](https://arxiv.org/html/2612.40075v1#S4.SS4) | Task log · Test data | Three moves arrive at frames 18–20, then the next at 101. That 3.375 s gap measures cursor updates in the game. It gives no model latency or direct evidence of leading the ball. |
+| [Release jump one frame after pressing it](https://quickgamebench.com/recordings/?id=20261215-111715-ledge-hop-7b19ef) · QuickGameBench · Hui Kang Tong et al. · [`SD-1304`](data/CASES-1251-1500.md#sd-1304) · [Authors’ analysis of four replay windows](https://arxiv.org/html/2612.40075v1#S4.SS4) | Task log · Test data | At 24 fps the jump key stays down for about 42 ms. Timing a key hold and moving a cursor ahead of a target test different skills. |
+| [Recover from repeated stops at the first bend](https://quickgamebench.com/recordings/?id=20261215-112327-summit-rush-58d9cc) · QuickGameBench · Hui Kang Tong et al. · [`SD-1305`](data/CASES-1251-1500.md#sd-1305) · [Authors’ analysis of four replay windows](https://arxiv.org/html/2612.40075v1#S4.SS4) | Task log · Test data | The long gap between input events at frames 1037 and 1170 occurs with the accelerator held. Counting event gaps alone would misidentify a stretch of driving as inactivity. |
+| [Steer a dog to herd eight sheep into one pen](https://quickgamebench.com/recordings/?id=20261215-111606-sheepdog-643780) · QuickGameBench · Hui Kang Tong et al. · [`SD-1308`](data/CASES-1251-1500.md#sd-1308) · [Sheepdog rules and scoring](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/sheepdog/README.md) | Task log · Test data | The dog steers the flock indirectly. Several sheep enter within 29 frames of the first. That burst alone does not show the cursor arriving ahead of a particular sheep. |
+| [Clear five waves of flying targets](https://quickgamebench.com/recordings/?id=20261215-111702-marsh-shot-a2bdc5) · QuickGameBench · Hui Kang Tong et al. · [`SD-1309`](data/CASES-1251-1500.md#sd-1309) · [Marsh Shot rules and scoring](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/marsh-shot/README.md) | Task log · Test data | The replay records the wave endings. A cleared wave does not establish perfect accuracy or a pointer waiting in the bird’s path. |
+| [Curve a swipe around bombs as fruit falls](https://quickgamebench.com/recordings/?id=20261215-112616-orchard-slash-2bd2e7) · QuickGameBench · Hui Kang Tong et al. · [`SD-1312`](data/CASES-1251-1500.md#sd-1312) · [Orchard Slash rules and scoring](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/orchard-slash/README.md) | Task log · Test data | The score distinguishes fruit from bombs. The totals give no crossing time between the swipe and a particular falling object. |
 
 <a name="fusion"></a>
 

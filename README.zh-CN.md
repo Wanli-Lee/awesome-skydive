@@ -4,9 +4,9 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 1297](#topics)** · **[视频 536](VIDEOS.zh-CN.md)** · **[文章 41](READING.zh-CN.md)** · [遇阻 64](#blocked) · [最新收录](data/CASES-1251-1500.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 1317](#topics)** · **[视频 536](VIDEOS.zh-CN.md)** · **[文章 41](READING.zh-CN.md)** · [遇阻 64](#blocked) · [最新收录](data/CASES-1251-1500.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
-**[公开 Demo · 1151](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 46](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 100](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
+**[公开 Demo · 1171](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 46](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 100](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
 
 公开 Demo 收录可照着尝试的操作，允许测试数据。业务实测要求本人经办、任务真实、结果明确。每项任务只计一次，证据不足的记录保留在待核区。
 
@@ -69,7 +69,7 @@ X · <code>0:37</code>
 
 **技术与设备**<br>[软件开发 17](#development) · [测试与排错 26](#testing) · [多助手协作 32](#agents) · [工程设计与印前 22](#engineering) · [桌面与运维 67](#desktop) · [跨设备与智能家居 38](#devices) · [机器人与具身智能 52](#robotics)
 
-**游戏与运动**<br>[棋牌与解谜 49](#tabletop) · [动作与策略游戏 133](#games) · [运动与健身 9](#sports)
+**游戏与运动**<br>[棋牌与解谜 52](#tabletop) · [动作与策略游戏 150](#games) · [运动与健身 9](#sports)
 
 <a name="work"></a>
 
@@ -2265,7 +2265,7 @@ X · <code>1:00</code><br>仿真
 
 <a name="tabletop"></a>
 
-## 棋牌与解谜 · 49
+## 棋牌与解谜 · 52
 
 [▶ 看本类的 36 条原片](VIDEOS.zh-CN.md#watch-tabletop) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=tabletop) · [返回分类](#topics)
 
@@ -2300,8 +2300,11 @@ X · <code>1:00</code><br>仿真
 </details>
 
 <details>
-<summary><strong>解谜与看图 · 另 26 条</strong></summary>
+<summary><strong>解谜与看图 · 另 29 条</strong></summary>
 
+- **[旋转下落方块，尝试一次消掉两行](https://quickgamebench.com/recordings/?id=20261215-112138-tetris-c21369)** · 🟡 部分完成 · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1310`](data/CASES-1251-1500.zh-CN.md#sd-1310)
+- **[从传送带取下九块拼图，逐一放对](https://quickgamebench.com/recordings/?id=20261215-111441-belt-jigsaw-ff6e37)** · 🟢 自述完成 · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1307`](data/CASES-1251-1500.zh-CN.md#sd-1307)
+- **[连续五轮追踪杯下的硬币](https://quickgamebench.com/recordings/?id=20261215-112038-cup-shuffle-2c4e5f)** · 🟢 自述完成 · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1306`](data/CASES-1251-1500.zh-CN.md#sd-1306)
 - **[▶ 从同一个开局分别合出 256](https://x.com/andrewchli/status/2133596835805864275)** · 🟢 自述完成 · *X · andrewchli* · [`SD-1271`](data/CASES-1251-1500.zh-CN.md#sd-1271)
 - **[▶ 结算页已是第一，排行榜还显示第四](https://x.com/Av1dlive/status/2133318962842829116)** · 🟢 自述完成 · *X · Av1dlive* · [`SD-1268`](data/CASES-1251-1500.zh-CN.md#sd-1268)
 - **[▶ 限时画花，下一题又变成画护照](https://x.com/altryne/status/2132546746479702266)** · 🟡 部分完成 · *X · altryne* · [`SD-1117`](data/CASES-1001-1250.zh-CN.md#sd-1117)
@@ -2335,7 +2338,7 @@ X · <code>1:00</code><br>仿真
 
 <a name="games"></a>
 
-## 动作与策略游戏 · 133
+## 动作与策略游戏 · 150
 
 [▶ 看本类的 81 条原片](VIDEOS.zh-CN.md#watch-games) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=games) · [返回分类](#topics)
 
@@ -2344,8 +2347,9 @@ X · <code>1:00</code><br>仿真
 - **[▶ 穿过移动的蓝点阵](https://x.com/sir_lemmings/status/2132713458151903379)** · 🔴 遇阻<br>要把红色方块送到另一端。约 1:06，失败次数已到五次。作者说这次一直没过第一关。<br>The World’s Hardest Game · *X · sir\_lemmings* · [`SD-129`](data/CASES-0001-0250.zh-CN.md#sd-129) · [新一轮使用暂停，7:08 已到第 6 关](https://x.com/sir_lemmings/status/2133235458645836033)
 
 <details>
-<summary><strong>策略与团队对局 · 另 31 条</strong></summary>
+<summary><strong>策略与团队对局 · 另 32 条</strong></summary>
 
+- **[调动牧羊犬，把八只羊赶进围栏](https://quickgamebench.com/recordings/?id=20261215-111606-sheepdog-643780)** · 🟢 自述完成 · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1308`](data/CASES-1251-1500.zh-CN.md#sd-1308)
 - **[进入对局后，助手连游戏外的鼠标也动不了](https://github.com/openai/codex/issues/69953)** · 🔴 遇阻 · *GitHub · wangdihong96-cmd* · [`SD-1294`](data/CASES-1251-1500.zh-CN.md#sd-1294)
 - **[▶ 一边探路找食物，一边补村民](https://x.com/kleffew94/status/2133678785706770609)** · 🟡 部分完成 · *X · kleffew94* · [`SD-1282`](data/CASES-1251-1500.zh-CN.md#sd-1282)
 - **[▶ 两人语音指挥，镜像手机上实时出牌](https://x.com/huddyliuuu/status/2133448695282532840)** · 🟢 自述完成 · *X · huddyliuuu* · [`SD-1233`](data/CASES-1001-1250.zh-CN.md#sd-1233)
@@ -2427,8 +2431,24 @@ X · <code>1:00</code><br>仿真
 </details>
 
 <details>
-<summary><strong>时机与精细操控 · 另 59 条</strong></summary>
+<summary><strong>时机与精细操控 · 另 75 条</strong></summary>
 
+- **[两箭用完要等装填，漏掉气球还得重来](https://quickgamebench.com/recordings/?id=20261215-112431-balloon-guard-038520)** · 🟡 部分完成 · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1317`](data/CASES-1251-1500.zh-CN.md#sd-1317)
+- **[先躲红鱼，长大两次再反过来追它](https://quickgamebench.com/recordings/?id=20261215-112720-tide-turn-dc17a1)** · 🟢 自述完成 · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1316`](data/CASES-1251-1500.zh-CN.md#sd-1316)
+- **[一边变道一边射击，限时一分钟清五波](https://quickgamebench.com/recordings/?id=20261215-111819-star-corridor-f344f4)** · 🟢 自述完成 · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1315`](data/CASES-1251-1500.zh-CN.md#sd-1315)
+- **[低头、跳跃再开火，连续打开五道门](https://quickgamebench.com/recordings/?id=20261215-112238-prism-vault-342ee3)** · 🟢 自述完成 · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1314`](data/CASES-1251-1500.zh-CN.md#sd-1314)
+- **[两边都有鲨鱼靠近，守住三条小丑鱼](https://quickgamebench.com/recordings/?id=20261215-111959-reef-keeper-e719a6)** · 🟡 部分完成 · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1313`](data/CASES-1251-1500.zh-CN.md#sd-1313)
+- **[水果落下时沿弧线划过，避开炸弹](https://quickgamebench.com/recordings/?id=20261215-112616-orchard-slash-2bd2e7)** · 🟡 部分完成 · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1312`](data/CASES-1251-1500.zh-CN.md#sd-1312)
+- **[倾斜平底锅，让黄油滑过最后几处空白](https://quickgamebench.com/recordings/?id=20261215-112533-butter-pan-0b570d)** · 🟡 部分完成 · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1311`](data/CASES-1251-1500.zh-CN.md#sd-1311)
+- **[追着飞鸟点击，连续清掉五波](https://quickgamebench.com/recordings/?id=20261215-111702-marsh-shot-a2bdc5)** · 🟢 自述完成 · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1309`](data/CASES-1251-1500.zh-CN.md#sd-1309)
+- **[首弯刹停后反复卡在路边](https://quickgamebench.com/recordings/?id=20261215-112327-summit-rush-58d9cc)** · 🟡 部分完成 · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1305`](data/CASES-1251-1500.zh-CN.md#sd-1305)
+- **[跳跃键只按了一帧，角色落在沟前](https://quickgamebench.com/recordings/?id=20261215-111715-ledge-hop-7b19ef)** · 🟡 部分完成 · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1304`](data/CASES-1251-1500.zh-CN.md#sd-1304)
+- **[球拍有惯性，追旋转球最多连颠两次](https://quickgamebench.com/recordings/?id=20261215-111519-paddle-bounce-4a9792)** · 🟡 部分完成 · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1303`](data/CASES-1251-1500.zh-CN.md#sd-1303)
+- **[按住鼠标沿着逐渐露出的 S 弯拖动](https://quickgamebench.com/recordings/?id=20261215-111453-circles-d40137)** · 🟢 自述完成 · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1302`](data/CASES-1251-1500.zh-CN.md#sd-1302)
+- **[脚下出现预警，地板裂开前先撤](https://quickgamebench.com/recordings/?id=20261215-111913-sinking-floor-558091)** · 🟢 自述完成 · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1301`](data/CASES-1251-1500.zh-CN.md#sd-1301)
+- **[同一帧点亮灯、按方向键避箱子](https://quickgamebench.com/recordings/?id=20261215-111625-juggle-desk-35ad7b)** · 🟢 自述完成 · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1300`](data/CASES-1251-1500.zh-CN.md#sd-1300)
+- **[羊已跑开，光束三次落在空处](https://quickgamebench.com/recordings/?id=20261215-111353-beam-up-da2e83)** · 🟡 部分完成 · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1299`](data/CASES-1251-1500.zh-CN.md#sd-1299)
+- **[球还没第二次撞墙，鼠标已经移向落点](https://quickgamebench.com/recordings/?id=20261215-112111-bounce-catch-a3eadb)** · 🟢 自述完成 · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1298`](data/CASES-1251-1500.zh-CN.md#sd-1298)
 - **[先试射一次，再和真人打炮击小游戏](https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625944&page=1)** · 🟢 自述完成 · *DC Inside · 특갤러* · [`SD-1296`](data/CASES-1251-1500.zh-CN.md#sd-1296)
 - **[技能能放，转视角和普攻却跟不上](https://linux.do/t/topic/3417302)** · 🟡 部分完成 · *LINUX DO · kbqingkong* · [`SD-1293`](data/CASES-1251-1500.zh-CN.md#sd-1293)
 - **[返回补打漏掉的木靶，最后把键位改回去](https://community.openai.com/t/gaming-with-skydive-got-hilarous/1445160)** · 🟢 自述完成 · *OpenAI Community · Lumagrowl* · [`SD-1292`](data/CASES-1251-1500.zh-CN.md#sd-1292)

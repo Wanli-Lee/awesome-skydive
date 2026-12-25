@@ -4,9 +4,9 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[1297 cases](#topics)** · **[536 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [64 failures](#blocked) · [Latest](data/CASES-1251-1500.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[1317 cases](#topics)** · **[536 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [64 failures](#blocked) · [Latest](data/CASES-1251-1500.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
-**[Public demos · 1151](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 46](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 100](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
+**[Public demos · 1171](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 46](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 100](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
 
 Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
 
@@ -69,7 +69,7 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Tech**<br>[Development 17](#development) · [Testing and debugging 26](#testing) · [AI collaboration 32](#agents) · [Engineering and print 22](#engineering) · [Desktop and IT 67](#desktop) · [Connected devices 38](#devices) · [Robotics & Embodied AI 52](#robotics)
 
-**Games and sport**<br>[Boards and puzzles 49](#tabletop) · [Action and strategy 133](#games) · [Sports and fitness 9](#sports)
+**Games and sport**<br>[Boards and puzzles 52](#tabletop) · [Action and strategy 150](#games) · [Sports and fitness 9](#sports)
 
 <a name="work"></a>
 
@@ -2265,7 +2265,7 @@ X · <code>1:00</code><br>Simulation
 
 <a name="tabletop"></a>
 
-## Boards and puzzles · 49
+## Boards and puzzles · 52
 
 [▶ Watch 36 videos](VIDEOS.md#watch-tabletop) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=tabletop) · [All categories](#topics)
 
@@ -2300,8 +2300,11 @@ X · <code>1:00</code><br>Simulation
 </details>
 
 <details>
-<summary><strong>Puzzles and visual clues · 26 more</strong></summary>
+<summary><strong>Puzzles and visual clues · 29 more</strong></summary>
 
+- **[Rotate falling pieces to clear two rows at once](https://quickgamebench.com/recordings/?id=20261215-112138-tetris-c21369)** · 🟡 Partial · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1310`](data/CASES-1251-1500.md#sd-1310)
+- **[Fit nine puzzle pieces from a moving belt](https://quickgamebench.com/recordings/?id=20261215-111441-belt-jigsaw-ff6e37)** · 🟢 Reported done · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1307`](data/CASES-1251-1500.md#sd-1307)
+- **[Follow a hidden coin through five cup shuffles](https://quickgamebench.com/recordings/?id=20261215-112038-cup-shuffle-2c4e5f)** · 🟢 Reported done · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1306`](data/CASES-1251-1500.md#sd-1306)
 - **[▶ Reach 256 from the same opening board](https://x.com/andrewchli/status/2133596835805864275)** · 🟢 Reported done · *X · andrewchli* · [`SD-1271`](data/CASES-1251-1500.md#sd-1271)
 - **[▶ The new score appears before the leaderboard catches up](https://x.com/Av1dlive/status/2133318962842829116)** · 🟢 Reported done · *X · Av1dlive* · [`SD-1268`](data/CASES-1251-1500.md#sd-1268)
 - **[▶ Switch from a flower to a passport before the drawing timer ends](https://x.com/altryne/status/2132546746479702266)** · 🟡 Partial · *X · altryne* · [`SD-1117`](data/CASES-1001-1250.md#sd-1117)
@@ -2335,7 +2338,7 @@ X · <code>1:00</code><br>Simulation
 
 <a name="games"></a>
 
-## Action and strategy · 133
+## Action and strategy · 150
 
 [▶ Watch 81 videos](VIDEOS.md#watch-games) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=games) · [All categories](#topics)
 
@@ -2344,8 +2347,9 @@ X · <code>1:00</code><br>Simulation
 - **[▶ Cross a field of moving dots](https://x.com/sir_lemmings/status/2132713458151903379)** · 🔴 Blocked<br>The task is to steer the red square between moving obstacles. The failure count reaches five by 1:06. The creator says the agent never cleared level one.<br>The World’s Hardest Game · *X · sir\_lemmings* · [`SD-129`](data/CASES-0001-0250.md#sd-129) · [A new run with pauses reaches level 6 at 7:08](https://x.com/sir_lemmings/status/2133235458645836033)
 
 <details>
-<summary><strong>Strategy and team play · 31 more</strong></summary>
+<summary><strong>Strategy and team play · 32 more</strong></summary>
 
+- **[Steer a dog to herd eight sheep into one pen](https://quickgamebench.com/recordings/?id=20261215-111606-sheepdog-643780)** · 🟢 Reported done · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1308`](data/CASES-1251-1500.md#sd-1308)
 - **[Enter a match and lose pointer control even outside the game](https://github.com/openai/codex/issues/69953)** · 🔴 Blocked · *GitHub · wangdihong96-cmd* · [`SD-1294`](data/CASES-1251-1500.md#sd-1294)
 - **[▶ Divide attention between scouting, food and villager production](https://x.com/kleffew94/status/2133678785706770609)** · 🟡 Partial · *X · kleffew94* · [`SD-1282`](data/CASES-1251-1500.md#sd-1282)
 - **[▶ Call plays by voice during a live match](https://x.com/huddyliuuu/status/2133448695282532840)** · 🟢 Reported done · *X · huddyliuuu* · [`SD-1233`](data/CASES-1001-1250.md#sd-1233)
@@ -2427,8 +2431,24 @@ X · <code>1:00</code><br>Simulation
 </details>
 
 <details>
-<summary><strong>Timing and precision · 59 more</strong></summary>
+<summary><strong>Timing and precision · 75 more</strong></summary>
 
+- **[Time two shots around the next reload](https://quickgamebench.com/recordings/?id=20261215-112431-balloon-guard-038520)** · 🟡 Partial · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1317`](data/CASES-1251-1500.md#sd-1317)
+- **[Grow from prey to predator and chase the same red fish](https://quickgamebench.com/recordings/?id=20261215-112720-tide-turn-dc17a1)** · 🟢 Reported done · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1316`](data/CASES-1251-1500.md#sd-1316)
+- **[Shoot and change lanes during a one-minute patrol](https://quickgamebench.com/recordings/?id=20261215-111819-star-corridor-f344f4)** · 🟢 Reported done · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1315`](data/CASES-1251-1500.md#sd-1315)
+- **[Duck, jump and fire to pass five gates](https://quickgamebench.com/recordings/?id=20261215-112238-prism-vault-342ee3)** · 🟢 Reported done · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1314`](data/CASES-1251-1500.md#sd-1314)
+- **[Keep three clownfish safe as sharks approach from both sides](https://quickgamebench.com/recordings/?id=20261215-111959-reef-keeper-e719a6)** · 🟡 Partial · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1313`](data/CASES-1251-1500.md#sd-1313)
+- **[Curve a swipe around bombs as fruit falls](https://quickgamebench.com/recordings/?id=20261215-112616-orchard-slash-2bd2e7)** · 🟡 Partial · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1312`](data/CASES-1251-1500.md#sd-1312)
+- **[Tilt a frying pan to cover the last bare spots](https://quickgamebench.com/recordings/?id=20261215-112533-butter-pan-0b570d)** · 🟡 Partial · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1311`](data/CASES-1251-1500.md#sd-1311)
+- **[Clear five waves of flying targets](https://quickgamebench.com/recordings/?id=20261215-111702-marsh-shot-a2bdc5)** · 🟢 Reported done · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1309`](data/CASES-1251-1500.md#sd-1309)
+- **[Recover from repeated stops at the first bend](https://quickgamebench.com/recordings/?id=20261215-112327-summit-rush-58d9cc)** · 🟡 Partial · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1305`](data/CASES-1251-1500.md#sd-1305)
+- **[Release jump one frame after pressing it](https://quickgamebench.com/recordings/?id=20261215-111715-ledge-hop-7b19ef)** · 🟡 Partial · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1304`](data/CASES-1251-1500.md#sd-1304)
+- **[Chase a spinning ball with a lagging racket](https://quickgamebench.com/recordings/?id=20261215-111519-paddle-bounce-4a9792)** · 🟡 Partial · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1303`](data/CASES-1251-1500.md#sd-1303)
+- **[Drag an S-curve before the endpoint is visible](https://quickgamebench.com/recordings/?id=20261215-111453-circles-d40137)** · 🟢 Reported done · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1302`](data/CASES-1251-1500.md#sd-1302)
+- **[Leave the marked tile before it cracks](https://quickgamebench.com/recordings/?id=20261215-111913-sinking-floor-558091)** · 🟢 Reported done · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1301`](data/CASES-1251-1500.md#sd-1301)
+- **[Click a short-lived light while dodging a crate](https://quickgamebench.com/recordings/?id=20261215-111625-juggle-desk-35ad7b)** · 🟢 Reported done · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1300`](data/CASES-1251-1500.md#sd-1300)
+- **[Aim at fleeing sheep and hit where they were](https://quickgamebench.com/recordings/?id=20261215-111353-beam-up-da2e83)** · 🟡 Partial · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1299`](data/CASES-1251-1500.md#sd-1299)
+- **[Aim for the landing zone before the second wall bounce](https://quickgamebench.com/recordings/?id=20261215-112111-bounce-catch-a3eadb)** · 🟢 Reported done · *QuickGameBench · Hui Kang Tong et al.* · [`SD-1298`](data/CASES-1251-1500.md#sd-1298)
 - **[Calibrate a shot against a human opponent](https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625944&page=1)** · 🟢 Reported done · *DC Inside · 특갤러* · [`SD-1296`](data/CASES-1251-1500.md#sd-1296)
 - **[Cast skills while camera control and normal attacks fail](https://linux.do/t/topic/3417302)** · 🟡 Partial · *LINUX DO · kbqingkong* · [`SD-1293`](data/CASES-1251-1500.md#sd-1293)
 - **[Return to a missed target and restore the original controls](https://community.openai.com/t/gaming-with-skydive-got-hilarous/1445160)** · 🟢 Reported done · *OpenAI Community · Lumagrowl* · [`SD-1292`](data/CASES-1251-1500.md#sd-1292)

@@ -476,6 +476,46 @@
             "作者说播放没有加速。时差来自片内对漫画文字的估计，不能当作落笔时间。仅凭最后一个词略早出现，排除不了根据熟悉的句子补全。"
           ],
           "cue": 17
+        },
+        {
+          "id": "SD-1302",
+          "basis": "log",
+          "note": [
+            "The final 14 frames from endpoint reveal to completion take about 0.58 s. The button was already held when the endpoint appeared.",
+            "从终点露出到拖完相隔 14 帧，约 0.58 秒。看到终点之前，鼠标键已经按下。"
+          ]
+        },
+        {
+          "id": "SD-1306",
+          "basis": "log",
+          "note": [
+            "Each round hides the coin before the cups trade places. The outcomes establish repeated correct choices. The log does not reveal which visual details Skydive followed.",
+            "硬币藏好后杯子才开始换位。可核对每轮选择是否正确，无法从点击记录看出助手跟踪了什么视觉细节。"
+          ]
+        },
+        {
+          "id": "SD-1307",
+          "basis": "log",
+          "note": [
+            "Pieces cycle past as the belt moves and pauses. The recorded placements establish progress, but the first three-frame interval measures two actions, not time from first sight to selection.",
+            "拼块随传送带走走停停。放置记录能核对进度。最初的三帧是两次操作的间隔，无法据此推断看到拼块到选中的耗时。"
+          ]
+        },
+        {
+          "id": "SD-1313",
+          "basis": "log",
+          "note": [
+            "Later waves send pairs from opposite sides. Outcomes range from losing all three fish to keeping one alive for the full round. The records do not assign a cause to each loss.",
+            "后段会有两条鲨鱼从相反方向同时靠近。有一局守住了一条鱼，另两局全部失守。记录无法逐一解释失守原因。"
+          ]
+        },
+        {
+          "id": "SD-1316",
+          "basis": "log",
+          "note": [
+            "The growth milestones and final catch show the changing game state. They do not establish when Skydive recognized that the former threat had become a target.",
+            "成长节点和最后的捕获能核对局面发生了变化。助手何时意识到天敌已变成猎物，记录里看不出来。"
+          ]
         }
       ]
     },
@@ -497,6 +537,14 @@
         "模拟会话里，剪辑进行到一半有新请求排进待办。另有 CAD 用户说每次崩溃都能自行重开。还缺真实客户新订单到达后，无需催促就接单的记录。"
       ],
       "entries": [
+        {
+          "id": "SD-1301",
+          "basis": "log",
+          "note": [
+            "The game gives 48 frames of warning. The dodge comes 22 frames after the mark and 26 frames before the scheduled crack. The danger is visible before the move.",
+            "预警持续 48 帧。标记出现后 22 帧就移开了，离预定开裂还有 26 帧。行动之前，危险位置已在画面上标出。"
+          ]
+        },
         {
           "id": "SD-1069",
           "basis": "screen",
@@ -970,6 +1018,15 @@
         "《Last Light-Up》里主播把二号角色交给助手，一个人跳起，另一个在地面出腿。《双人成行》里两人同挂一根拉杆。《Bomb Party》里双方连续 12 帧沿不同行移动。三段都能看到同时动作，均未附同步设备日志。"
       ],
       "entries": [
+        {
+          "id": "SD-1300",
+          "basis": "log",
+          "note": [
+            "Frame 190 contains a click at (491, 166) and a press of the right arrow. This demonstrates two input channels within one game tick. Both inputs belong to the same player.",
+            "第 190 帧同时记录了对 (491, 166) 的点击和按下右方向键。一个游戏时刻内有两种输入，操作者只有助手一方。"
+          ],
+          "comparison": true
+        },
         {
           "id": "SD-1289",
           "basis": "frames",
@@ -2965,10 +3022,27 @@
         "用同一时钟记录目标和指针坐标，随机变速，偶尔反向。把提前到位的时间和普通跟随策略作比较。"
       ],
       "finding": [
-        "In the rhythm game the cursor reaches the center key before a falling note crosses it, yet that beat is missed. The lanes are fixed. We still need a free-moving target that can change course and a synchronized pointer trace.",
-        "音游里光标比下落音符先到中键，这一拍却漏了。这里轨道固定。目标能在平面上自由变向时，还需要同步记录光标和目标的轨迹。"
+        "In Bounce Catch, Skydive puts the cursor near the landing point before the second wall bounce. The basket reaches the catch zone 25 frames early. In Beam Up three late beams miss fleeing sheep. The first path is fixed by the seed. The sheep react to the player.",
+        "接反弹球时，球还没第二次撞墙，光标就到了落点附近，篮筐提前 25 帧进入有效区。追羊时，最后三次光束都打空了。前者的飞行轨迹在发球时已经确定，后者会随玩家接近而改变方向。"
       ],
       "entries": [
+        {
+          "id": "SD-1299",
+          "basis": "log",
+          "note": [
+            "Beam presses fall at frames 880, 958 and 1021. The capture count stays at three. The authors describe the sheep positions. The input log alone supplies no aim coordinates.",
+            "第 880、958、1021 帧按下光束键，捕获数一直是三。羊的位置来自作者复盘，按键记录本身没有瞄准坐标。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1298",
+          "basis": "log",
+          "note": [
+            "The basket trails the pointer by up to several frames. It enters the 32 px catch tolerance at frame 563, 25 frames before contact at 24 fps. The three trials share a seed. This establishes early placement on this run, leaving the strategy open.",
+            "篮筐每帧最多走 12 像素。第 563 帧篮心首次进入落点左右 32 像素的有效区，比接球早 25 帧，约 1.04 秒。三局使用相同种子。能核实提前到位，无法确定用了什么策略。"
+          ]
+        },
         {
           "id": "SD-1217",
           "basis": "frames",
@@ -3445,6 +3519,60 @@
           "note": [
             "The report describes hits after a trial shot. No trace shows whether the opponent was moving or the aim point led them.",
             "原帖说试射后能命中，没有轨迹说明对手当时是否移动，或瞄准点是否提前到位。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1303",
+          "basis": "log",
+          "note": [
+            "Three moves arrive at frames 18–20, then the next at 101. That 3.375 s gap measures cursor updates in the game. It gives no model latency or direct evidence of leading the ball.",
+            "第 18 到 20 帧连续移动，下一次已到第 101 帧。3.375 秒是游戏记录到的光标更新间隔，无法据此推算模型延迟或判断是否提前移动。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1304",
+          "basis": "log",
+          "note": [
+            "At 24 fps the jump key stays down for about 42 ms. Timing a key hold and moving a cursor ahead of a target test different skills.",
+            "按每秒 24 帧算，跳跃键只保持约 42 毫秒。这个片段测到按键时长，没测到光标提前截住目标。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1305",
+          "basis": "log",
+          "note": [
+            "The long gap between input events at frames 1037 and 1170 occurs with the accelerator held. Counting event gaps alone would misidentify a stretch of driving as inactivity.",
+            "第 1037 到 1170 帧之间没有新输入，油门却一直按着。只数输入间隔，会把持续驾驶误判成停滞。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1308",
+          "basis": "log",
+          "note": [
+            "The dog steers the flock indirectly. Several sheep enter within 29 frames of the first. That burst alone does not show the cursor arriving ahead of a particular sheep.",
+            "狗通过靠近羊群间接改变方向。第一只进栏后 29 帧内羊群全部进栏，仍无法证明光标提前到达某只羊的未来位置。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1309",
+          "basis": "log",
+          "note": [
+            "The replay records the wave endings. A cleared wave does not establish perfect accuracy or a pointer waiting in the bird’s path.",
+            "日志记录了每波结束的时刻。清掉一波仍无法说明每次都命中，也无法确认光标会提前等在飞行路线上。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1312",
+          "basis": "log",
+          "note": [
+            "The score distinguishes fruit from bombs. The totals give no crossing time between the swipe and a particular falling object.",
+            "计分区分水果和炸弹，累计数量没有给出手势与某个下落物体相交的具体时刻。"
           ],
           "comparison": true
         }

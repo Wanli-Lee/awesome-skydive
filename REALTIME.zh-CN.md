@@ -62,20 +62,20 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 ## 八种能力
 
-**复核 376 条 · 符合条件 136 条 · 对照 240 条。** 跨领域选取，每条只计一个主要能力。符合条件也可能失败，或只有作者自述。对照用来说明缺哪一步证据。零表示本次未找到符合条件的记录。
+**复核 391 条 · 符合条件 143 条 · 对照 248 条。** 跨领域选取，每条只计一个主要能力。符合条件也可能失败，或只有作者自述。对照用来说明缺哪一步证据。零表示本次未找到符合条件的记录。
 
-主分类[实时响应](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live)共 69 条，纳入本次复核 67 条，其中 23 条符合条件。另有 113 条符合项来自其他领域。全部符合项中，[有画面证据的共 45 条](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&result=match&evidence=visual)。
+主分类[实时响应](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live)共 69 条，纳入本次复核 67 条，其中 23 条符合条件。另有 120 条符合项来自其他领域。全部符合项中，[有画面证据的共 45 条](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&result=match&evidence=visual)。
 
 证据列只针对时序。一段视频可能拍到了结果，触发条件却只能听作者描述。时间点用于定位原片，遇到剪辑或倍速，不能据此推算系统延迟。
 
 | 能力 | 符合条件 | 其中有画面证据 | 其中真实业务 | 对照 |
 |---|---:|---:|---:|---:|
-| [持续感知](#monitor) | 24 | 18 | 0 | 19 |
-| [异步事件响应](#event) | 22 | 5 | 0 | 23 |
-| [人机同时操作](#together) | 5 | 3 | 0 | 59 |
+| [持续感知](#monitor) | 29 | 18 | 0 | 19 |
+| [异步事件响应](#event) | 23 | 5 | 0 | 23 |
+| [人机同时操作](#together) | 5 | 3 | 0 | 60 |
 | [动态任务切换](#change) | 75 | 16 | 8 | 25 |
 | [长时间条件记忆](#memory) | 0 | 0 | 0 | 31 |
-| [预测性操作](#predict) | 1 | 1 | 0 | 44 |
+| [预测性操作](#predict) | 2 | 1 | 0 | 51 |
 | [多模态联合判断](#fusion) | 8 | 2 | 0 | 22 |
 | [主动干预](#intervene) | 1 | 0 | 0 | 17 |
 
@@ -91,7 +91,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 [筛选这项能力 ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&skill=monitor)
 
-### 符合条件 · 24
+### 符合条件 · 29
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
@@ -119,6 +119,11 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [从 973 到 1,005 杯，最后一局打进加时](https://x.com/nielsmdt99/status/2132686905636684181) · X · nielsmdt99 · [`SD-1230`](data/CASES-1001-1250.zh-CN.md#sd-1230) · [Mobilerun 团队复盘最后一局](https://mobilerun.ai/blog/posts/benchmarking-mobile-ai-agents-clash-royale) | 抽样静帧 · [2:35:47](https://x.com/nielsmdt99/status/2132686905636684181) | 2:38:37 右桥旁出现女武神。对照倒计时、圣水和剩余塔血观察这次部署。仅凭一局胜利无法断定是否提前预判。 |
 | [边打字边加时，剩余时间反而多了](https://x.com/AI_News_KACKY/status/2133740774911344936) · X · AI\_News\_KACKY · [`SD-1247`](data/CASES-1001-1250.zh-CN.md#sd-1247) | 抽样静帧 · [0:50](https://x.com/AI_News_KACKY/status/2133740774911344936) | 正确输入会得到额外时间，适合比较加时和用时。余额变多不足以证明助手在学习，或能够无限玩下去。 |
 | [旁白不停，漫画从水鼠画到鸭妈妈](https://x.com/pradeepXkapoor/status/2132918639523496145) · X · pradeepXkapoor · [`SD-1284`](data/CASES-1251-1500.zh-CN.md#sd-1284) | 抽样静帧 · [0:17](https://x.com/pradeepXkapoor/status/2132918639523496145) | 作者说播放没有加速。时差来自片内对漫画文字的估计，不能当作落笔时间。仅凭最后一个词略早出现，排除不了根据熟悉的句子补全。 |
+| [按住鼠标沿着逐渐露出的 S 弯拖动](https://quickgamebench.com/recordings/?id=20261215-111453-circles-d40137) · QuickGameBench · Hui Kang Tong et al. · [`SD-1302`](data/CASES-1251-1500.zh-CN.md#sd-1302) · [Circles 游戏规则与计分](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/circles/README.md) | 任务记录 · 测试数据 | 从终点露出到拖完相隔 14 帧，约 0.58 秒。看到终点之前，鼠标键已经按下。 |
+| [连续五轮追踪杯下的硬币](https://quickgamebench.com/recordings/?id=20261215-112038-cup-shuffle-2c4e5f) · QuickGameBench · Hui Kang Tong et al. · [`SD-1306`](data/CASES-1251-1500.zh-CN.md#sd-1306) · [Cup Shuffle 游戏规则与计分](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/cup-shuffle/README.md) | 任务记录 · 测试数据 | 硬币藏好后杯子才开始换位。可核对每轮选择是否正确，无法从点击记录看出助手跟踪了什么视觉细节。 |
+| [从传送带取下九块拼图，逐一放对](https://quickgamebench.com/recordings/?id=20261215-111441-belt-jigsaw-ff6e37) · QuickGameBench · Hui Kang Tong et al. · [`SD-1307`](data/CASES-1251-1500.zh-CN.md#sd-1307) · [Belt Jigsaw 游戏规则与计分](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/belt-jigsaw/README.md) | 任务记录 · 测试数据 | 拼块随传送带走走停停。放置记录能核对进度。最初的三帧是两次操作的间隔，无法据此推断看到拼块到选中的耗时。 |
+| [两边都有鲨鱼靠近，守住三条小丑鱼](https://quickgamebench.com/recordings/?id=20261215-111959-reef-keeper-e719a6) · QuickGameBench · Hui Kang Tong et al. · [`SD-1313`](data/CASES-1251-1500.zh-CN.md#sd-1313) · [Reef Keeper 游戏规则与计分](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/reef-keeper/README.md) | 任务记录 · 测试数据 | 后段会有两条鲨鱼从相反方向同时靠近。有一局守住了一条鱼，另两局全部失守。记录无法逐一解释失守原因。 |
+| [先躲红鱼，长大两次再反过来追它](https://quickgamebench.com/recordings/?id=20261215-112720-tide-turn-dc17a1) · QuickGameBench · Hui Kang Tong et al. · [`SD-1316`](data/CASES-1251-1500.zh-CN.md#sd-1316) · [Tide Turn 游戏规则与计分](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/tide-turn/README.md) | 任务记录 · 测试数据 | 成长节点和最后的捕获能核对局面发生了变化。助手何时意识到天敌已变成猎物，记录里看不出来。 |
 
 ### 对照 · 19
 
@@ -156,10 +161,11 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 [筛选这项能力 ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&skill=event)
 
-### 符合条件 · 22
+### 符合条件 · 23
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
+| [脚下出现预警，地板裂开前先撤](https://quickgamebench.com/recordings/?id=20261215-111913-sinking-floor-558091) · QuickGameBench · Hui Kang Tong et al. · [`SD-1301`](data/CASES-1251-1500.zh-CN.md#sd-1301) · [Sinking Floor 游戏规则与计分](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/sinking-floor/README.md) | 任务记录 · 测试数据 | 预警持续 48 帧。标记出现后 22 帧就移开了，离预定开裂还有 26 帧。行动之前，危险位置已在画面上标出。 |
 | [需求临时改日期，重剪视频后再回复第二个会话](https://github.com/octer-ai/skydive_worker) · GitHub · Octer · skydive\_worker · [`SD-1069`](data/CASES-1001-1250.zh-CN.md#sd-1069) | 操作画面 · [0:39](https://github.com/octer-ai/skydive_worker) · 测试数据 | 剪片时另一个会话插单，0:52 已排进第二条待办。接着原需求改期，1:21 片尾换成 9 月 19 日，2:30 又回到第二条需求答复报价。会话是模拟的，操作有预先指引。 |
 | [Fusion 反复崩溃，重开后继续做叶轮模型](https://www.practicalmachinist.com/forum/threads/automated-cad-cam-using-openai-skydive.453047/) · Practical Machinist · Digital Factory · [`SD-953`](data/CASES-0751-1000.zh-CN.md#sd-953) | 作者描述 | 叶轮建模期间 Fusion 反复崩溃，操作者说助手每次都自行重开。没有逐次恢复的时间记录。 |
 | [只圈下一步，等人点完再教他把 HEIC 存成 JPG](https://www.techrabbit.biz/50922/) · Blog · Eason · 科技兔 · [`SD-584`](data/CASES-0501-0750.zh-CN.md#sd-584) | 作者描述 · [整段视频](https://www.youtube.com/watch?v=Ny5PicSTNOs) | Eason 先约好每点完一步才给下一条提示。他点了“导出”，助手就圈出目标文件夹。文件夹选好后，助手又提示 JPEG 已选，可以保存。全程由人点击。 |
@@ -233,10 +239,11 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [一边在 Blender 网格里移动视角，一边口述要修的地方](https://x.com/emmanuel_2m/status/2132853217385955786) · X · emmanuel\_2m · [`SD-486`](data/CASES-0251-0500.zh-CN.md#sd-486) | 作者描述 | 人一边移动模型视角一边说要改哪里，助手沿途截图。重叠发生在导航和取图之间，作者说修模型是在这之后。 |
 | [在远程副屏与人并行工作](https://x.com/DiamondEyesFox/status/2132740048349225122) · X · DiamondEyesFox · [`SD-063`](data/CASES-0001-0250.zh-CN.md#sd-063) | 作者描述 | 人操作主屏，助手通过串流操作虚拟副屏。这里分开了操作界面，没展示同一窗口里两支独立的指针。 |
 
-### 对照 · 59
+### 对照 · 60
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
+| [同一帧点亮灯、按方向键避箱子](https://quickgamebench.com/recordings/?id=20261215-111625-juggle-desk-35ad7b) · QuickGameBench · Hui Kang Tong et al. · [`SD-1300`](data/CASES-1251-1500.zh-CN.md#sd-1300) · [Juggle Desk 游戏规则与计分](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/juggle-desk/README.md) | 任务记录 · 测试数据 | 第 190 帧同时记录了对 (491, 166) 的点击和按下右方向键。一个游戏时刻内有两种输入，操作者只有助手一方。 |
 | [人伸手推开助手的悬浮光标](https://x.com/h4nkdog/status/2132846356817485995) · X · h4nkdog · [`SD-1129`](data/CASES-1001-1250.zh-CN.md#sd-1129) · [另看作者的 8 秒手势片段 · 0:04](https://skydive.h4nk.com/) | 抽样静帧 · [0:35](https://x.com/h4nkdog/status/2132846356817485995) | 人在共享场景里可以推动助手的光标。这次接触前气泡就已经出现。两段录像都不足以分清新动作来自模型还是应用里的物理模拟，也无法确认气泡怎样生成。 |
 | [想让两边同时运行，输入焦点却只有一个](https://x.com/nick_realm_01/status/2132935555952644151) · X · nick\_realm\_01 · [`SD-1103`](data/CASES-1001-1250.zh-CN.md#sd-1103) | 抽样静帧 · [1:44](https://x.com/nick_realm_01/status/2132935555952644151) | 2:16 浮层写明输入焦点一次只能落在一个编辑器里。两边最终都有结果，回看前面才知道助手先后操作两边。后台计算能否并行是另一个问题。 |
 | [人先画一条线，助手接笔，最后变成蜗牛磁带](https://x.com/Attack/status/2133001523235848669) · X · Attack · [`SD-1102`](data/CASES-1001-1250.zh-CN.md#sd-1102) | 抽样静帧 · [0:10](https://x.com/Attack/status/2133001523235848669) | 两人改的是同一张图。0:15 Kevin 交棒，0:21 字幕明确标注轮到助手。没有能分别归属两路输入、时间又重叠的笔画。 |
@@ -475,7 +482,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 ## 预测性操作
 
-音游里光标比下落音符先到中键，这一拍却漏了。这里轨道固定。目标能在平面上自由变向时，还需要同步记录光标和目标的轨迹。
+接反弹球时，球还没第二次撞墙，光标就到了落点附近，篮筐提前 25 帧进入有效区。追羊时，最后三次光束都打空了。前者的飞行轨迹在发球时已经确定，后者会随玩家接近而改变方向。
 
 **判断条件**　严格按提前移动来查。目标还在运动时，光标先朝未来的位置移动，并且早于目标到达。只看到命中或反应快，还不足以断定预判。
 
@@ -483,16 +490,18 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 [筛选这项能力 ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&skill=predict)
 
-### 符合条件 · 1
+### 符合条件 · 2
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
+| [球还没第二次撞墙，鼠标已经移向落点](https://quickgamebench.com/recordings/?id=20261215-112111-bounce-catch-a3eadb) · QuickGameBench · Hui Kang Tong et al. · [`SD-1298`](data/CASES-1251-1500.zh-CN.md#sd-1298) · [Bounce Catch 游戏规则与计分](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/bounce-catch/README.md) | 任务记录 · 测试数据 | 篮筐每帧最多走 12 像素。第 563 帧篮心首次进入落点左右 32 像素的有效区，比接球早 25 帧，约 1.04 秒。三局使用相同种子。能核实提前到位，无法确定用了什么策略。 |
 | [光标先到，音符后到，这一拍却漏了](https://x.com/masayan_ai_hack/status/2133472637607354796) · X · masayan\_ai\_hack · [`SD-1217`](data/CASES-1001-1250.zh-CN.md#sd-1217) · [作者在 YouTube 发布的同一轮音游对比](https://www.youtube.com/watch?v=VY01vFvzZG8&t=18s) | 抽样静帧 · [0:08](https://x.com/masayan_ai_hack/status/2133472637607354796) · [作者的左右分屏剪辑 · X 0:14](https://x.com/msyn_ai/status/2133819551574028606) | 0:09.12 指针仍在右侧，0:09.15 已到中键。约 0:09.32 下落音符的下缘才到指针所在行。能确认固定轨道上提前就位，无法确认实际点击时刻和决策方法。 |
 
-### 对照 · 44
+### 对照 · 51
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
+| [羊已跑开，光束三次落在空处](https://quickgamebench.com/recordings/?id=20261215-111353-beam-up-da2e83) · QuickGameBench · Hui Kang Tong et al. · [`SD-1299`](data/CASES-1251-1500.zh-CN.md#sd-1299) · [作者对四个回放片段的分析](https://arxiv.org/html/2612.40075v1#S4.SS4) | 任务记录 · 测试数据 | 第 880、958、1021 帧按下光束键，捕获数一直是三。羊的位置来自作者复盘，按键记录本身没有瞄准坐标。 |
 | [让助手点飞过的海鸥，主持人提醒要往前一点](https://www.youtube.com/watch?v=9Vebs9oBbqs) · YouTube · Wes Roth · [`SD-1111`](data/CASES-1001-1250.zh-CN.md#sd-1111) · [节目公开转写](https://aiqazaqstan.com/en/v2/articles/openai-s-skydive-is-wild) | 作者描述 · [17:27](https://www.youtube.com/watch?v=9Vebs9oBbqs&t=1047s) | 提前量是主持人提示的，命中也是他的说法。还缺光标和海鸥先后经过同一位置的时间记录。 |
 | [来电图标还没到就起跳，落地后还是扣了分](https://x.com/joaovitor2763/status/2132861321276248371) · X · joaovitor2763 · [`SD-1101`](data/CASES-1001-1250.zh-CN.md#sd-1101) | 抽样静帧 · [0:34](https://x.com/joaovitor2763/status/2132861321276248371) | 图标还没到，角色先跳了起来，结果落地太早被扣分。片中没有输入记录或光标轨迹，无法确认这次起跳针对哪个目标。 |
 | [看柔术解说有没有说在前面，先对比赛时钟](https://x.com/ShawnAukstak/status/2132961835074883955) · X · ShawnAukstak · [`SD-1091`](data/CASES-1001-1250.zh-CN.md#sd-1091) | 抽样静帧 · [0:30](https://x.com/ShawnAukstak/status/2132961835074883955) | 成片约 3.8 秒跨过了 43 秒赛程。录像上的即时判断不能给出光标相对运动目标的提前量。 |
@@ -537,6 +546,12 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [练枪命中 75 次，靶子在动还是视角在变？](https://x.com/thexpin/status/2132720315579134371) · X · thexpin · [`SD-1283`](data/CASES-1251-1500.zh-CN.md#sd-1283) | 抽样静帧 · [0:43](https://x.com/thexpin/status/2132720315579134371) · 测试数据 | 把画面缩放到 640 × 360 后，43.5 到 43.6 秒三个靶心都上移了约 89 至 92 像素，背景也一起移动。分数能核对命中率，不能据此推出靶子独立运动或指针提前落位。 |
 | [虚拟钢琴弹错了，边听边纠正](https://x.com/dansemperepico/status/2133247573913993325) · X · dansemperepico · [`SD-1285`](data/CASES-1251-1500.zh-CN.md#sd-1285) | 抽样静帧 · [1:14](https://x.com/dansemperepico/status/2133247573913993325) | 能对上琴键反馈与用户评价，缺少每个音符的目标时刻和实际按键时间，无法判断有没有提前选键或整首都踩准节拍。 |
 | [先试射一次，再和真人打炮击小游戏](https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625944&page=1) · DC Inside · 특갤러 · [`SD-1296`](data/CASES-1251-1500.zh-CN.md#sd-1296) | 作者描述 | 原帖说试射后能命中，没有轨迹说明对手当时是否移动，或瞄准点是否提前到位。 |
+| [球拍有惯性，追旋转球最多连颠两次](https://quickgamebench.com/recordings/?id=20261215-111519-paddle-bounce-4a9792) · QuickGameBench · Hui Kang Tong et al. · [`SD-1303`](data/CASES-1251-1500.zh-CN.md#sd-1303) · [作者对四个回放片段的分析](https://arxiv.org/html/2612.40075v1#S4.SS4) | 任务记录 · 测试数据 | 第 18 到 20 帧连续移动，下一次已到第 101 帧。3.375 秒是游戏记录到的光标更新间隔，无法据此推算模型延迟或判断是否提前移动。 |
+| [跳跃键只按了一帧，角色落在沟前](https://quickgamebench.com/recordings/?id=20261215-111715-ledge-hop-7b19ef) · QuickGameBench · Hui Kang Tong et al. · [`SD-1304`](data/CASES-1251-1500.zh-CN.md#sd-1304) · [作者对四个回放片段的分析](https://arxiv.org/html/2612.40075v1#S4.SS4) | 任务记录 · 测试数据 | 按每秒 24 帧算，跳跃键只保持约 42 毫秒。这个片段测到按键时长，没测到光标提前截住目标。 |
+| [首弯刹停后反复卡在路边](https://quickgamebench.com/recordings/?id=20261215-112327-summit-rush-58d9cc) · QuickGameBench · Hui Kang Tong et al. · [`SD-1305`](data/CASES-1251-1500.zh-CN.md#sd-1305) · [作者对四个回放片段的分析](https://arxiv.org/html/2612.40075v1#S4.SS4) | 任务记录 · 测试数据 | 第 1037 到 1170 帧之间没有新输入，油门却一直按着。只数输入间隔，会把持续驾驶误判成停滞。 |
+| [调动牧羊犬，把八只羊赶进围栏](https://quickgamebench.com/recordings/?id=20261215-111606-sheepdog-643780) · QuickGameBench · Hui Kang Tong et al. · [`SD-1308`](data/CASES-1251-1500.zh-CN.md#sd-1308) · [Sheepdog 游戏规则与计分](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/sheepdog/README.md) | 任务记录 · 测试数据 | 狗通过靠近羊群间接改变方向。第一只进栏后 29 帧内羊群全部进栏，仍无法证明光标提前到达某只羊的未来位置。 |
+| [追着飞鸟点击，连续清掉五波](https://quickgamebench.com/recordings/?id=20261215-111702-marsh-shot-a2bdc5) · QuickGameBench · Hui Kang Tong et al. · [`SD-1309`](data/CASES-1251-1500.zh-CN.md#sd-1309) · [Marsh Shot 游戏规则与计分](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/marsh-shot/README.md) | 任务记录 · 测试数据 | 日志记录了每波结束的时刻。清掉一波仍无法说明每次都命中，也无法确认光标会提前等在飞行路线上。 |
+| [水果落下时沿弧线划过，避开炸弹](https://quickgamebench.com/recordings/?id=20261215-112616-orchard-slash-2bd2e7) · QuickGameBench · Hui Kang Tong et al. · [`SD-1312`](data/CASES-1251-1500.zh-CN.md#sd-1312) · [Orchard Slash 游戏规则与计分](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/orchard-slash/README.md) | 任务记录 · 测试数据 | 计分区分水果和炸弹，累计数量没有给出手势与某个下落物体相交的具体时刻。 |
 
 <a name="fusion"></a>
 
