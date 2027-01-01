@@ -1145,5 +1145,42 @@
       [14711, "A trophy animation is visible after the cue changes.", "口令修改后，画面出现奖杯动画。"],
       [23170, "The chat view is visible again after the host corrects the scene.", "主播纠正场景后，聊天画面重新出现。"]
     ]
+  },
+  "SD-1669": {
+    "title": ["Two desks, fictional files", "两台设备，虚构资料"],
+    "steps": [
+      [90, "The host describes working in Excel during the review.", "作者标出自己处理 Excel、助手同时审文件的段落。"],
+      [100, "Look for the K-1 behind the closing statement.", "留意结算单后面的 K-1。"],
+      [131, "The message is saved as a draft.", "邮件留在草稿箱。"]
+    ]
+  },
+  "SD-1670": {
+    "title": ["A second device checks a closing", "另一台设备复核交割单"],
+    "steps": [
+      [94, "Janusz describes reviewing a different agreement.", "Janusz 说自己在审另一份协议。"],
+      [120, "Check the review task for the fictional deposit.", "核对虚构交易里的定金复核任务。"]
+    ]
+  },
+  "SD-1673": {
+    "title": ["A question during a report", "做到一半，插问最高分"],
+    "steps": [
+      [254, "The example starts with a replica school portal.", "作者介绍模拟教务系统。"],
+      [290, "The task is to turn CSV data into a report.", "原任务是从 CSV 数据生成报告。"],
+      [328, "Check the response to the new question about the top score.", "核对改口询问最高分之后的屏幕标注。"]
+    ]
+  },
+  "SD-1680": {
+    "title": ["Two counters on a boxing replay", "拳赛回放，两名拳手分别计数"],
+    "steps": [
+      [221, "West asks for a separate count for each fighter.", "West 要求为两位拳手分别计数。"],
+      [298, "The host asks for a particular round.", "主播改为点名查找某一回合。"]
+    ]
+  },
+  "SD-1683": {
+    "title": ["A second source for street data", "街道数据换个来源"],
+    "steps": [
+      [322, "The original download fails.", "第一次下载奥兰多街道数据失败。"],
+      [390, "The presenter marks the switch to Geofabrik.", "作者标出通过 Geofabrik 查找路网的段落。"]
+    ]
   }
 }

@@ -60,6 +60,7 @@
         "Messaging",
         "Multiple chats",
         "Notion Calendar",
+        "Outlook",
         "project chat",
         "Proton Mail",
         "QQ",
@@ -85,6 +86,7 @@
         "AlgoLab",
         "Asana",
         "Citavi",
+        "Clio Manage",
         "Comic reader",
         "Desktop forms",
         "DEVONthink",
@@ -144,6 +146,7 @@
       [
         "accounting software",
         "Apple Numbers",
+        "ArcGIS Online",
         "Bank portal",
         "Bitcoin chart",
         "bookkeeping",
@@ -169,6 +172,7 @@
         "Moneybird",
         "PayPal",
         "Positron",
+        "QGIS",
         "QuickBooks Online",
         "R",
         "Receipt files",
@@ -892,7 +896,8 @@
         "Stockfish",
         "Sudoku",
         "The Password Game",
-        "Tic-tac-toe"
+        "Tic-tac-toe",
+        "Wordle"
       ]
     ],
     "play": [

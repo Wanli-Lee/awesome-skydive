@@ -2513,5 +2513,13 @@
     "cases": [
       "SD-1665"
     ]
+  },
+  {
+    "url": "https://www.edwardtechnology.com/openai-skydive-consulting",
+    "en": "Edward Technology’s description of the two computers",
+    "zh": "Edward Technology 对双机操作的说明",
+    "cases": [
+      "SD-1671"
+    ]
   }
 ]

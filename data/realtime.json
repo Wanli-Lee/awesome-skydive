@@ -692,6 +692,15 @@
             "看最后一次得分如何消失。0:54.60 至 0:56.27，击毁计数刚增加就回退。1:03.80 出现放弃提示，计时仍有剩余。画面没有拍到结束操作的按钮。"
           ],
           "cue": 54
+        },
+        {
+          "id": "SD-1680",
+          "basis": "account",
+          "note": [
+            "The author describes counts following two moving fighters during playback. The source is a recording. No reference count or speed measurement is supplied.",
+            "作者说计数要随两位拳手各自的动作更新。素材是比赛回放，没有逐拳标注和播放速度实测。"
+          ],
+          "cue": 221
         }
       ]
     },
@@ -1401,6 +1410,16 @@
             "The identity check interrupted an active batch. The author says a separate assistant could not relay a message to the Mac and describes no new instruction to switch channels.",
             "一批更新做到一半遇到身份验证。作者称另一个助手无法向 Mac 转达消息，未提到另行下令切换渠道。"
           ]
+        },
+        {
+          "id": "SD-1683",
+          "basis": "account",
+          "note": [
+            "The street download fails and another source is found. The author says he talked Skydive through the work, leaving a new prompt between those two events possible.",
+            "下载出错后找到了替代来源。作者说自己一直用语音指导，无法排除他在失败和换源之间又下了指令。"
+          ],
+          "cue": 322,
+          "comparison": true
         }
       ]
     },
@@ -2252,6 +2271,36 @@
             "The host briefly took the mouse during recovery. He does not identify another input stream that kept operating alongside him.",
             "恢复直播过程中，主播短暂接手鼠标。没有证据显示此时助手也在独立操作。"
           ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1669",
+          "basis": "account",
+          "note": [
+            "Janusz marks 1:30 as the overlap between his spreadsheet and the tablet review. At 1:40 he shows the hidden form. The chapter list cannot align individual inputs on the two devices.",
+            "作者把 1:30 标为自己操作表格、平板审文件的重叠段，1:40 讲藏起来的税表。仅凭章节还无法对齐两台设备的每次输入。"
+          ],
+          "cue": 90,
+          "comparison": true
+        },
+        {
+          "id": "SD-1670",
+          "basis": "account",
+          "note": [
+            "The author places the two separate assignments at 1:34. Refreshing Clio at 2:00 checks for a task. It cannot establish when both devices received input.",
+            "作者把两台设备各做一件事标在 1:34。2:00 刷新 Clio 可以核对任务是否出现，无法据此确定双方按键是否重叠。"
+          ],
+          "cue": 94,
+          "comparison": true
+        },
+        {
+          "id": "SD-1687",
+          "basis": "account",
+          "note": [
+            "The overlapping actions are narration and drawing. The presenter explicitly ruled out using his own pointer, so the clip does not establish two simultaneous editing inputs.",
+            "重叠的是讲解和作图。主持人明确说自己没动鼠标，无法据此证明双方同时操作画布。"
+          ],
+          "cue": 65,
           "comparison": true
         }
       ]
@@ -3738,6 +3787,44 @@
             "There was little time for the writer to revise. The stated request included sending and the host does not describe giving a stop signal before the click.",
             "留给人修改的时间很短。原话包括发信，主持人没说自己在点击前已经叫停。"
           ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1673",
+          "basis": "account",
+          "note": [
+            "At 4:50 the planned task runs from a CSV to a report. The author describes redirecting it midway and marks 5:28 for the response. He does not say whether it resumed the report.",
+            "4:50 这段原本要把 CSV 做成报告。作者明确说自己中途换了要求，5:28 可核对响应。他没说明之后有没有接着做原报告。"
+          ],
+          "cue": 328
+        },
+        {
+          "id": "SD-1676",
+          "basis": "account",
+          "note": [
+            "Joshi describes a mid-plan change of destination. The revised sheet still reports a difference against the original limit. The chapter starts with the travel task, before the change.",
+            "作者明确说目的地在规划中途改变，新表仍按原上限算差额。2:23 是旅行任务的起点，改口发生在这之后。"
+          ],
+          "cue": 143
+        },
+        {
+          "id": "SD-1678",
+          "basis": "account",
+          "note": [
+            "The presenter adds a condition before the next search. The chapter list does not say how much of the source Skydive read or whether an earlier action stopped.",
+            "作者在下一轮检索前补了一条要求。章节没说明助手读了多少原文，也无法确认上一项操作是否就此停下。"
+          ],
+          "cue": 119,
+          "comparison": true
+        },
+        {
+          "id": "SD-1681",
+          "basis": "account",
+          "note": [
+            "The correction comes after the move. Undoing an action cannot establish that a spoken interruption would have stopped it before the piece moved.",
+            "纠错发生在落子之后。能够悔棋，还无法证明在棋子落下前插话就能把它叫停。"
+          ],
+          "cue": 41,
           "comparison": true
         }
       ]
