@@ -3321,6 +3321,66 @@
             "The user supplied the missing context after seeing the wrong search. The change of location is reported, with no timing data for the handoff.",
             "看到助手找错地方后，用户才补上幻灯片这一限定。作者明确说查找位置变了，没有给出切换耗时。"
           ]
+        },
+        {
+          "id": "SD-1484",
+          "basis": "account",
+          "note": [
+            "At about 3:12 the full batch is already merging when Connor asks to limit it to five. ISO 1200 supplies the time. The account does not say how many other photos were already processed.",
+            "按 ISO 1200 的时间索引，约 3:12 整批合并已经开始，摄影师临时缩到五张。其余照片有多少已经处理，原文没说。"
+          ],
+          "cue": 192
+        },
+        {
+          "id": "SD-1485",
+          "basis": "account",
+          "note": [
+            "The photographer noticed the distortion and reversed his own instruction. His account credits the improvement to a small rotation after undoing Auto.",
+            "最先发现畸变的是摄影师本人。他推翻刚才的口令，要求先撤销自动校正再小幅旋转，认为这次效果更好。"
+          ],
+          "cue": 286
+        },
+        {
+          "id": "SD-1486",
+          "basis": "account",
+          "note": [
+            "Connor says he stopped the order after the line item was added. The chapter starts with export. It gives no precise cancellation time or receipt.",
+            "Connor 说在项目加入后才叫停。链接从导出步骤开始，不能据此确定退出订单的时刻，也没有撤单回执。"
+          ]
+        },
+        {
+          "id": "SD-1489",
+          "basis": "account",
+          "note": [
+            "The spoken estimate gives way to an audible cue. Nine seconds refers to the material being edited. The final trim length is unknown.",
+            "切点从估计的秒数改成听到人声的位置。九秒指待剪素材，最终剪掉了多久并不确定。"
+          ]
+        },
+        {
+          "id": "SD-1491",
+          "basis": "account",
+          "note": [
+            "The author places the new instruction near the end. A check would need the folder contents before and after renaming. His text gives only the request.",
+            "作者说快结束时才要求改文件名。要验证执行结果，需对比改名前后的文件夹内容，文字只确认了请求。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1494",
+          "basis": "account",
+          "note": [
+            "The extra job arrived while the edit was unfinished. Checking the download and later exporting the cut provide two separate checkpoints. The link starts at the editing chapter.",
+            "剪辑没结束就接到另一项工作。可分别核对是否回查下载、是否回去导出成片。链接从剪辑章节开头开始。"
+          ]
+        },
+        {
+          "id": "SD-1502",
+          "basis": "account",
+          "note": [
+            "Mosetti reports intervening during the analysis. The link opens the full session. His post leaves the before-and-after values unspecified.",
+            "Mosetti 说自己在分析途中插话纠正。链接从完整演示开头播放，原帖未给改动前后的数字。"
+          ],
+          "comparison": true
         }
       ]
     },
@@ -4799,6 +4859,31 @@
           "note": [
             "The spoken reference depends on both the last reply and the order of items on the phone. The reporter identifies the clip that played.",
             "要把指代和手机上的排列对上，还得记得刚刚回复的是哪条。记者确认找回并播放了目标片段。"
+          ]
+        },
+        {
+          "id": "SD-1492",
+          "basis": "account",
+          "note": [
+            "A question about the review refers to the current status text. Zhao also reports that talking to a friend during the review did not interrupt it.",
+            "“谁在审核”指向当时屏幕上的审核提示。Zhao 还说和朋友说话时，助手继续核对文件。"
+          ]
+        },
+        {
+          "id": "SD-1493",
+          "basis": "account",
+          "note": [
+            "A switch from narration to a direct instruction changes the response. The article does not isolate a visual cue needed to tell the two apart.",
+            "对观众讲解和直接下指令时，助手反应不同。原文没有说明是否必须结合视觉信号才能区分这两种话。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1497",
+          "basis": "account",
+          "note": [
+            "The request named an upgrade but left the model to be identified visually. Rawlings’s team describes a second view before the search. The chapter also covers two unrelated errands.",
+            "口令只说找升级款，具体型号要看实物。团队称助手先要求换个方式展示，再去查价。链接指向三项事务共用的章节。"
           ]
         }
       ]

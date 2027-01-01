@@ -98,11 +98,11 @@ Skydive opened iCloud while looking for CES invitations. Ulanoff redirected it t
 
 **[Turn an art school PDF into a fillable form and enlarge its checkboxes](https://note.com/akolamble/n/n50302b1cfff3)** · Reported done
 
-[Art school operator and teacher](https://note.com/akolamble) · *note · Ako (@akolamble)* · 2026-12-18 · [`SD-1466`](data/CASES-1251-1500.md#sd-1466)
+[Art school operator and teacher](https://art-art.com.au/nsa1/about-nsa-teachers/) · *note · Ako (@akolamble)* · 2026-12-18 · [`SD-1466`](data/CASES-1251-1500.md#sd-1466) · [Northshore School of Art · blank 2027 form](https://www.art-art.com.au/Enrolment.pdf)
 
 After a first PDF, the art school operator asked for fillable fields and then larger checkboxes. Ako says Skydive rebuilt the form, revised the boxes and replaced the website copy through Cyberduck. The PDF utility and a successful submission are unverified.
 
-**Firsthand report**　Ako describes revising the school’s application form and replacing the live copy. The report does not establish whether an applicant used it.
+**Firsthand report**　Sydney’s Northshore School of Art lists Ako Lamble as a teacher and offers the 2027 form. The public PDF confirms a fillable form exists. The editing and upload are her account.
 
 <a name="sd-1254"></a>
 

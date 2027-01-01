@@ -3695,5 +3695,64 @@
     },
     "credit": "安達恵利子",
     "url": "https://www.youtube.com/watch?v=vh_aF-_ox4w"
+  },
+  "SD-1484": {
+    "seconds": 382,
+    "poster": "https://i.ytimg.com/vi/YKh-RmUZDaE/mqdefault.jpg",
+    "chapters": {
+      "SD-1484": 36,
+      "SD-1485": 229,
+      "SD-1486": 312
+    }
+  },
+  "SD-1487": {
+    "seconds": 41,
+    "embedded": true
+  },
+  "SD-1489": {
+    "seconds": 61,
+    "embedded": true
+  },
+  "SD-1491": {
+    "seconds": 211,
+    "embedded": true
+  },
+  "SD-1493": {
+    "seconds": 1026,
+    "poster": "https://i.ytimg.com/vi/3piIePQhCgU/mqdefault.jpg",
+    "chapters": {
+      "SD-1493": 0,
+      "SD-1494": 169,
+      "SD-1495": 299,
+      "SD-1496": 536,
+      "SD-1497": 536,
+      "SD-1498": 536,
+      "SD-1499": 843
+    }
+  },
+  "SD-1500": {
+    "seconds": 1206,
+    "poster": "https://i.ytimg.com/vi/db8C-vR0_ZI/mqdefault.jpg",
+    "chapters": {
+      "SD-1500": 876,
+      "SD-1501": 1072
+    }
+  },
+  "SD-1502": {
+    "seconds": 1997,
+    "poster": "https://i.ytimg.com/vi/Jg2SC95jRUk/mqdefault.jpg",
+    "chapters": {
+      "SD-1502": 0
+    },
+    "credit": "Ivan Mosetti",
+    "url": "https://www.youtube.com/watch?v=Jg2SC95jRUk"
+  },
+  "SD-1503": {
+    "seconds": 189,
+    "embedded": true
+  },
+  "SD-1504": {
+    "seconds": 61,
+    "embedded": true
   }
 }

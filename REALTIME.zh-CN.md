@@ -62,9 +62,9 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 ## 八种能力
 
-**复核 497 条 · 符合条件 196 条 · 对照 301 条。** 跨领域选取，每条只计一个主要能力。符合条件也可能失败，或只有作者自述。对照用来说明缺哪一步证据。零表示本次未找到符合条件的记录。
+**复核 507 条 · 符合条件 203 条 · 对照 304 条。** 跨领域选取，每条只计一个主要能力。符合条件也可能失败，或只有作者自述。对照用来说明缺哪一步证据。零表示本次未找到符合条件的记录。
 
-主分类[实时响应](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live)共 83 条，纳入本次复核 81 条，其中 31 条符合条件。另有 165 条符合项来自其他领域。全部符合项中，[有画面证据的共 59 条](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&result=match&evidence=visual)。
+主分类[实时响应](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live)共 84 条，纳入本次复核 82 条，其中 31 条符合条件。另有 172 条符合项来自其他领域。全部符合项中，[有画面证据的共 59 条](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&result=match&evidence=visual)。
 
 证据列只针对时序。一段视频可能拍到了结果，触发条件却只能听作者描述。时间点用于定位原片，遇到剪辑或倍速，不能据此推算系统延迟。
 
@@ -73,10 +73,10 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [持续感知](#monitor) | 37 | 21 | 0 | 24 |
 | [异步事件响应](#event) | 35 | 8 | 1 | 31 |
 | [人机同时操作](#together) | 5 | 3 | 0 | 70 |
-| [动态任务切换](#change) | 101 | 23 | 9 | 31 |
+| [动态任务切换](#change) | 106 | 23 | 9 | 33 |
 | [长时间条件记忆](#memory) | 0 | 0 | 0 | 40 |
 | [预测性操作](#predict) | 2 | 1 | 0 | 61 |
-| [多模态联合判断](#fusion) | 12 | 3 | 0 | 26 |
+| [多模态联合判断](#fusion) | 14 | 3 | 0 | 27 |
 | [主动干预](#intervene) | 4 | 0 | 0 | 18 |
 
 <a name="monitor"></a>
@@ -359,7 +359,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 [筛选这项能力 ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&skill=change)
 
-### 符合条件 · 101
+### 符合条件 · 106
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
@@ -460,12 +460,17 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [长途车选座图打开时，才追加要靠过道](https://www.elobservador.com.uy/ciencia-y-tecnologia/comprar-asado-y-un-pasaje-punta-del-este-lo-que-hace-el-nuevo-chatgpt-la-voz-y-pocos-segundos-n6067910) · El Observador · Juan Pablo De Marco · [`SD-1418`](data/CASES-1251-1500.zh-CN.md#sd-1418) | 作者描述 | 查好班次后才追加座位偏好。作者说过道座确实被选中，进入乘客信息页还要另催一次。 |
 | [剪静音剪到一半，改为保留短停顿](https://note.com/michael_pwe/n/n6aa80e88061f) · note · マイケル · [`SD-1462`](data/CASES-1251-1500.zh-CN.md#sd-1462) | 作者描述 · [整段视频](https://www.youtube.com/watch?v=vwXSEuzFVWE) | 第三项测试改变了后续下刀的规则。两个时长指被剪素材的前后片长，口头改令在示范片中的精确位置未核实。 |
 | [搜索刚开始，听见用户想用 Chrome 就换掉 Safari](https://note.com/meg_log4659/n/n08ae29388828) · note · Meg · [`SD-1463`](data/CASES-1251-1500.zh-CN.md#sd-1463) | 作者描述 | 搜索目标没变，操作中的浏览器换了。作者描述了切换过程，未计量响应时间。 |
-| [招生表做完再改成可填写版，半路还要放大勾选框](https://note.com/akolamble/n/n50302b1cfff3) · note · Ako (@akolamble) · [`SD-1466`](data/CASES-1251-1500.zh-CN.md#sd-1466) | 作者描述 · 真实业务 | 助手在做可填写版本时接到放大勾选框的要求。Ako 还说有两次屏幕停下后看不出是否完成，需要自己提出做完后通知。 |
+| [招生表做完再改成可填写版，半路还要放大勾选框](https://note.com/akolamble/n/n50302b1cfff3) · note · Ako (@akolamble) · [`SD-1466`](data/CASES-1251-1500.zh-CN.md#sd-1466) · [学校官网 · 2027 年空白报名表](https://www.art-art.com.au/Enrolment.pdf) | 作者描述 · 真实业务 | 助手在做可填写版本时接到放大勾选框的要求。Ako 还说有两次屏幕停下后看不出是否完成，需要自己提出做完后通知。 |
 | [原本在查热文，临时追加修改咨询入口](https://note.com/hito_ai_note/n/nc58cb7db7243) · note · HITO · [`SD-1468`](data/CASES-1251-1500.zh-CN.md#sd-1468) | 作者描述 | 追加要求把只读分析变成了改稿。作者说明了页面上实际增加的文字，未报告后续有多少人填表。 |
 | [一句话换掉正在试听的曲子，再把上菜顺序排回来](https://note.com/findmarking/n/n8a4bc5b19c30) · note · ほかっちゃ · [`SD-1471`](data/CASES-1251-1500.zh-CN.md#sd-1471) | 作者描述 | 哪道菜先上是用户看回放时判断的。重排用到了拍摄时间。原文无法证明助手能听到试听音频。 |
 | [看到助手查错应用，补一句要找的是幻灯片样式](https://note.com/taka_sas_1979/n/n7de2a2f95f97) · note · 隆之 · [`SD-1472`](data/CASES-1251-1500.zh-CN.md#sd-1472) | 作者描述 | 看到助手找错地方后，用户才补上幻灯片这一限定。作者明确说查找位置变了，没有给出切换耗时。 |
+| [整批房源照片合并到一半，改成只试五张](https://www.youtube.com/watch?v=YKh-RmUZDaE) · YouTube · Cole Connor · [`SD-1484`](data/CASES-1251-1500.zh-CN.md#sd-1484) · [ISO 1200 · 房源照片各操作的时间点](https://www.iso1200.com/2026/12/chatgpt-skydive-edited-real-estate.html) | 作者描述 · [3:12](https://www.youtube.com/watch?v=YKh-RmUZDaE&t=192s) · 测试数据 | 按 ISO 1200 的时间索引，约 3:12 整批合并已经开始，摄影师临时缩到五张。其余照片有多少已经处理，原文没说。 |
+| [第三张房源照被自动校歪，撤销再向右微调](https://www.youtube.com/watch?v=YKh-RmUZDaE) · YouTube · Cole Connor · [`SD-1485`](data/CASES-1251-1500.zh-CN.md#sd-1485) · [Cole Connor 亲述五张房源照和测试订单](https://coleconnor.com/chatgpt-skydive-real-estate-photography/) | 作者描述 · [4:46](https://www.youtube.com/watch?v=YKh-RmUZDaE&t=286s) · 测试数据 | 最先发现畸变的是摄影师本人。他推翻刚才的口令，要求先撤销自动校正再小幅旋转，认为这次效果更好。 |
+| [房源测试订单加上 100 美元摄影项目后退出](https://www.youtube.com/watch?v=YKh-RmUZDaE) · YouTube · Cole Connor · [`SD-1486`](data/CASES-1251-1500.zh-CN.md#sd-1486) · [Cole Connor 亲述五张房源照和测试订单](https://coleconnor.com/chatgpt-skydive-real-estate-photography/) | 作者描述 · [整段视频](https://www.youtube.com/watch?v=YKh-RmUZDaE&t=312s) · 测试数据 | Connor 说在项目加入后才叫停。链接从导出步骤开始，不能据此确定退出订单的时刻，也没有撤单回执。 |
+| [先估剪掉九秒，再改成从开口处开始](https://de.linkedin.com/posts/andreathari_45-minuten-mit-skydive-dem-neuen-tool-von-activity-7540027065157197824-eZBw) · LinkedIn · Andre Athari · [`SD-1489`](data/CASES-1251-1500.zh-CN.md#sd-1489) | 作者描述 · [整段视频](https://de.linkedin.com/posts/andreathari_45-minuten-mit-skydive-dem-neuen-tool-von-activity-7540027065157197824-eZBw) | 切点从估计的秒数改成听到人声的位置。九秒指待剪素材，最终剪掉了多久并不确定。 |
+| [剪辑时插入下载 Illustrator 的任务，再回去剪完](https://www.youtube.com/watch?v=3piIePQhCgU) · YouTube · Chris Rawlings · [`SD-1494`](data/CASES-1251-1500.zh-CN.md#sd-1494) · [Sophie Society 复盘 Chris Rawlings 的首日试用](https://sophiesociety.com/blog/openai-skydive-voice-computer-control/) | 作者描述 · [整段视频](https://www.youtube.com/watch?v=3piIePQhCgU&t=169s) | 剪辑没结束就接到另一项工作。可分别核对是否回查下载、是否回去导出成片。链接从剪辑章节开头开始。 |
 
-### 对照 · 31
+### 对照 · 33
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
@@ -500,6 +505,8 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [撤回按类型整理的五组文件，再按日期分成三组](https://note.com/michael_pwe/n/n6aa80e88061f) · note · マイケル · [`SD-1461`](data/CASES-1251-1500.zh-CN.md#sd-1461) | 作者描述 · [整段视频](https://www.youtube.com/watch?v=vwXSEuzFVWE) · 测试数据 | 第一项测试中，用户改口时第一轮归类已完成。能核对的是同一批文件是否全部按照新规则重新归类。 |
 | [把咖啡费调低 20 日元，再检查合计有没有跟着变](https://note.com/glossy_llama2528/n/nb4e561b5509b) · note · 谷口俊二 · [`SD-1464`](data/CASES-1251-1500.zh-CN.md#sd-1464) | 作者描述 · 测试数据 | 第 02 节可核对明细和派生合计是否都改了。价格改口时，原来的记事本条目是否已经写完并不清楚。 |
 | [测试 Excel 工具时插话问现在在做什么](https://note.com/ai_jitsuyo_next/n/nf490dc1a30cc) · note · AI実用のつづき · [`SD-1467`](data/CASES-1251-1500.zh-CN.md#sd-1467) | 作者描述 | 原文确认任务中途出现了屏幕回复。具体改了哪一步、有多少操作不需要人再指示，作者都没有说明。 |
+| [取十张火车票凭证，收尾时追加重命名要求](https://fr.linkedin.com/posts/lionelmyszka_jai-test%C3%A9-skydive-sur-ce-quon-appelle-un-activity-7539448015489515521-7AIy) · LinkedIn · Lionel Myszka · [`SD-1491`](data/CASES-1251-1500.zh-CN.md#sd-1491) | 作者描述 · [整段视频](https://fr.linkedin.com/posts/lionelmyszka_jai-test%C3%A9-skydive-sur-ce-quon-appelle-un-activity-7539448015489515521-7AIy) | 作者说快结束时才要求改文件名。要验证执行结果，需对比改名前后的文件夹内容，文字只确认了请求。 |
+| [在代理公司演示账套中途口头纠正电商分析](https://it.linkedin.com/posts/ivan-mosetti_ho-fatto-fare-a-skydive-il-nuovo-agente-activity-7540680521346080768-6YAz) · LinkedIn · Ivan Mosetti · [`SD-1502`](data/CASES-1501-1750.zh-CN.md#sd-1502) | 作者描述 · [整段视频](https://www.youtube.com/watch?v=Jg2SC95jRUk) · 测试数据 | Mosetti 说自己在分析途中插话纠正。链接从完整演示开头播放，原帖未给改动前后的数字。 |
 
 <a name="memory"></a>
 
@@ -659,7 +666,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 [筛选这项能力 ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&skill=fusion)
 
-### 符合条件 · 12
+### 符合条件 · 14
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
@@ -675,8 +682,10 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [教堂画到一半，窗户该怎么上色](https://x.com/covacut/status/2133382277115900379) · X · covacut · [`SD-1154`](data/CASES-1001-1250.zh-CN.md#sd-1154) | 抽样静帧 · [0:13](https://x.com/covacut/status/2133382277115900379) | 问题只说窗户，回答区分了画里的下方窗格和上方拱顶。画面中也一直有参考图。 |
 | [在大屏上圈出观众能看见的范围](https://limitededitionjonathan.substack.com/p/skydive-openai-has-solved-ai-for) · Substack · Limited Edition Jonathan · [`SD-1340`](data/CASES-1251-1500.zh-CN.md#sd-1340) | 作者描述 | 先画出边界，后一句只说圈内。执行要结合屏幕上的圈和口头指代。文章没给坐标轨迹。 |
 | [说出相对位置，找回刚回复那条下面的视频](https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/) · WIRED · Reece Rogers · [`SD-1422`](data/CASES-1251-1500.zh-CN.md#sd-1422) | 作者描述 | 要把指代和手机上的排列对上，还得记得刚刚回复的是哪条。记者确认找回并播放了目标片段。 |
+| [给猫申请理赔，插话问究竟是谁在审核](https://cn.linkedin.com/posts/chayennezhao_%E6%88%91%E4%B8%8D%E8%A1%8C%E4%BA%86%E6%88%91%E6%98%AF-xx%E6%88%91%E7%BB%99-openai-%E8%B7%AA%E4%BA%86-%E6%88%91%E4%B8%8D%E8%A1%8C%E4%BA%86%E5%A5%BD%E7%97%9B%E8%8B%A6%E5%95%8A-%E6%88%91%E5%88%9A%E6%89%8D%E7%94%A8-activity-7541078295170256896-VBOZ) · LinkedIn · Chenyang Zhao · [`SD-1492`](data/CASES-1251-1500.zh-CN.md#sd-1492) | 作者描述 | “谁在审核”指向当时屏幕上的审核提示。Zhao 还说和朋友说话时，助手继续核对文件。 |
+| [镜头里看不清麦克风型号，先请人拿出来再找升级款](https://www.youtube.com/watch?v=3piIePQhCgU) · YouTube · Chris Rawlings · [`SD-1497`](data/CASES-1251-1500.zh-CN.md#sd-1497) · [Sophie Society 复盘 Chris Rawlings 的首日试用](https://sophiesociety.com/blog/openai-skydive-voice-computer-control/) | 作者描述 · [整段视频](https://www.youtube.com/watch?v=3piIePQhCgU&t=536s) | 口令只说找升级款，具体型号要看实物。团队称助手先要求换个方式展示，再去查价。链接指向三项事务共用的章节。 |
 
-### 对照 · 26
+### 对照 · 27
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
@@ -706,6 +715,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [踩踏板静音后，让屏幕显示麦克风状态](https://nz365guy.com/blog/first-24-hours-with-skydive) · Blog · Mark Smith · [`SD-1349`](data/CASES-1251-1500.zh-CN.md#sd-1349) | 作者描述 | 用户先关麦，再对另一台设备说话。这个办法避开了听者判别，不能证明助手会自行区分两类指令。 |
 | [跟观众闲聊时，夹进一句查询指令](https://www.youtube.com/watch?v=j2lRc-CI130) · YouTube · Amplified · [`SD-1356`](data/CASES-1251-1500.zh-CN.md#sd-1356) | 作者描述 · [0:50](https://www.youtube.com/watch?v=j2lRc-CI130&t=50s) | 同一个人中途换了说话对象。1:17 他承认改过语调，未证明还用到视觉信号，也没有对照试验。 |
 | [改网站时电影对白和旁聊都没有打断操作](https://fr.linkedin.com/posts/amandine-serani_je-viens-de-passer-48h-%C3%A0-utiliser-skydive-activity-7540340400130129920-u5ag) · LinkedIn · Amandine Serani · [`SD-1398`](data/CASES-1251-1500.zh-CN.md#sd-1398) | 作者描述 | 作者报告有其他人声，但没有助手收到的音频。仅凭继续编辑，不能认定它辨认了说话人。 |
+| [对镜头解说时不动，点名打开页面才执行](https://www.youtube.com/watch?v=3piIePQhCgU) · YouTube · Chris Rawlings · [`SD-1493`](data/CASES-1251-1500.zh-CN.md#sd-1493) · [Sophie Society 复盘 Chris Rawlings 的首日试用](https://sophiesociety.com/blog/openai-skydive-voice-computer-control/) | 作者描述 · [整段视频](https://www.youtube.com/watch?v=3piIePQhCgU) | 对观众讲解和直接下指令时，助手反应不同。原文没有说明是否必须结合视觉信号才能区分这两种话。 |
 
 <a name="intervene"></a>
 

@@ -98,11 +98,11 @@ Manami 为 12 月 16 日上午十点的 LINE 贴图共创活动准备 Zoom 链�
 
 **[招生表做完再改成可填写版，半路还要放大勾选框](https://note.com/akolamble/n/n50302b1cfff3)** · 自述完成
 
-[艺术学校经营者兼教师](https://note.com/akolamble) · *note · Ako (@akolamble)* · 2026-12-18 · [`SD-1466`](data/CASES-1251-1500.zh-CN.md#sd-1466)
+[艺术学校经营者兼教师](https://art-art.com.au/nsa1/about-nsa-teachers/) · *note · Ako (@akolamble)* · 2026-12-18 · [`SD-1466`](data/CASES-1251-1500.zh-CN.md#sd-1466) · [学校官网 · 2027 年空白报名表](https://www.art-art.com.au/Enrolment.pdf)
 
 艺术学校经营者看到第一版 PDF 后，追加了可直接填写的要求，制作中又嫌勾选框太小。Ako 说助手重做表单、放大勾选框，并通过 Cyberduck 替换了网站上的版本。未核实具体 PDF 工具或成功提交记录。
 
-**本人自述**　作者自述修改本校申请表并替换网站上的原件。没有申请人实际填报的证据。
+**本人自述**　悉尼 Northshore School of Art 官网列有教师 Ako Lamble，并提供 2027 年可填写的报名表。表单能核验，编辑与上传过程来自她的自述。
 
 <a name="sd-1254"></a>
 

@@ -1052,5 +1052,20 @@
       [987, "Ask for a screenshot and a summary matching the deck.", "要求按原风格放截图和总结。"],
       [1059, "Check both the screenshot and the editable summary.", "核对截图和可编辑的总结文本框。"]
     ]
+  },
+  "SD-1484": {
+    "title": ["Narrow the batch while it runs", "合并过程中收窄范围"],
+    "steps": [
+      [36, "Choose only photos taken before 10 am.", "只选上午十点前拍的照片。"],
+      [178, "Look for automatic grouping of bracketed exposures.", "看不同曝光的照片如何自动堆叠。"],
+      [192, "Connor changes the request to five photos.", "摄影师改口只试五张。"]
+    ]
+  },
+  "SD-1485": {
+    "title": ["Undo the correction on photo three", "撤销第三张的自动校正"],
+    "steps": [
+      [229, "Request Auto in the Transform panel.", "先要求在变换面板用自动校正。"],
+      [286, "Connor spots the skew and asks for a slight rotation instead.", "摄影师发现画面歪了，让助手撤销后稍微转动。"]
+    ]
   }
 }

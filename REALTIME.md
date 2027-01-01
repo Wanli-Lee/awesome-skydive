@@ -62,9 +62,9 @@ Endless Frontier ran GPT-6.1 Terra once per interface on each task. These are in
 
 ## Eight questions
 
-**497 tasks reviewed · 196 matches · 301 comparisons.** One primary skill per task, across all domains. Matches include failures and firsthand accounts. Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.
+**507 tasks reviewed · 203 matches · 304 comparisons.** One primary skill per task, across all domains. Matches include failures and firsthand accounts. Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.
 
-Of 83 cases filed under [Live reactions](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live), 81 were reviewed here and 31 met a rule. Another 165 matches came from other domains. Across all matches, [59 have visual evidence](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&result=match&evidence=visual).
+Of 84 cases filed under [Live reactions](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live), 82 were reviewed here and 31 met a rule. Another 172 matches came from other domains. Across all matches, [59 have visual evidence](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&result=match&evidence=visual).
 
 The evidence column refers to timing. A recording can show the result while the author supplies the trigger. Times are positions in the source, including edited clips. They are unsuitable for measuring system latency.
 
@@ -73,10 +73,10 @@ The evidence column refers to timing. A recording can show the result while the 
 | [Continuous perception](#monitor) | 37 | 21 | 0 | 24 |
 | [Event response](#event) | 35 | 8 | 1 | 31 |
 | [Simultaneous control](#together) | 5 | 3 | 0 | 70 |
-| [Mid-task redirection](#change) | 101 | 23 | 9 | 31 |
+| [Mid-task redirection](#change) | 106 | 23 | 9 | 33 |
 | [Delayed conditions](#memory) | 0 | 0 | 0 | 40 |
 | [Predictive actions](#predict) | 2 | 1 | 0 | 61 |
-| [Multimodal judgment](#fusion) | 12 | 3 | 0 | 26 |
+| [Multimodal judgment](#fusion) | 14 | 3 | 0 | 27 |
 | [Proactive intervention](#intervene) | 4 | 0 | 0 | 18 |
 
 <a name="monitor"></a>
@@ -359,7 +359,7 @@ A scrolling feed reverses on request and a like appears just before the clip end
 
 [Filter this skill ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=change)
 
-### Matches · 101
+### Matches · 106
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -460,12 +460,17 @@ A scrolling feed reverses on request and a like appears just before the clip end
 | [Add an aisle seat as the bus map opens](https://www.elobservador.com.uy/ciencia-y-tecnologia/comprar-asado-y-un-pasaje-punta-del-este-lo-que-hace-el-nuevo-chatgpt-la-voz-y-pocos-segundos-n6067910) · El Observador · Juan Pablo De Marco · [`SD-1418`](data/CASES-1251-1500.md#sd-1418) | Described by author | The route and departure were already set when the seat preference arrived. The author reports a selected aisle seat. Reaching the passenger form took another instruction. |
 | [Keep short pauses after silence trimming has begun](https://note.com/michael_pwe/n/n6aa80e88061f) · note · マイケル · [`SD-1462`](data/CASES-1251-1500.md#sd-1462) | Described by author · [Full segment](https://www.youtube.com/watch?v=vwXSEuzFVWE) | The third test changes the rule for subsequent cuts. The two durations describe the edited footage. There is no verified timecode for the spoken revision. |
 | [Switch an ongoing web search from Safari to Chrome](https://note.com/meg_log4659/n/n08ae29388828) · note · Meg · [`SD-1463`](data/CASES-1251-1500.md#sd-1463) | Described by author | The browser changes while the search goal stays the same. The author reports the switch without giving a measured response time. |
-| [Turn an art school PDF into a fillable form and enlarge its checkboxes](https://note.com/akolamble/n/n50302b1cfff3) · note · Ako (@akolamble) · [`SD-1466`](data/CASES-1251-1500.md#sd-1466) | Described by author · Fieldwork | The checkbox size changed while the fillable form was being prepared. Ako also reports twice having to ask for a completion notice when the screen stopped moving. |
+| [Turn an art school PDF into a fillable form and enlarge its checkboxes](https://note.com/akolamble/n/n50302b1cfff3) · note · Ako (@akolamble) · [`SD-1466`](data/CASES-1251-1500.md#sd-1466) · [Northshore School of Art · blank 2027 form](https://www.art-art.com.au/Enrolment.pdf) | Described by author · Fieldwork | The checkbox size changed while the fillable form was being prepared. Ako also reports twice having to ask for a completion notice when the screen stopped moving. |
 | [Turn an audience review into a live edit of a consultation page](https://note.com/hito_ai_note/n/nc58cb7db7243) · note · HITO · [`SD-1468`](data/CASES-1251-1500.md#sd-1468) | Described by author | The follow-up changed the job from reading to editing. The author reports a specific change to the page, with no evidence about subsequent sign-ups. |
 | [Reject a track by ear and restore the order of dinner photos](https://note.com/findmarking/n/n8a4bc5b19c30) · note · ほかっちゃ · [`SD-1471`](data/CASES-1251-1500.md#sd-1471) | Described by author | The diner supplied the judgment about which course came first. The revised sequence used image timestamps. The account does not establish whether Skydive could hear the preview audio. |
 | [Redirect a CSS search after spotting the wrong app](https://note.com/taka_sas_1979/n/n7de2a2f95f97) · note · 隆之 · [`SD-1472`](data/CASES-1251-1500.md#sd-1472) | Described by author | The user supplied the missing context after seeing the wrong search. The change of location is reported, with no timing data for the handoff. |
+| [Cut a full property shoot down to five photos mid-merge](https://www.youtube.com/watch?v=YKh-RmUZDaE) · YouTube · Cole Connor · [`SD-1484`](data/CASES-1251-1500.md#sd-1484) · [ISO 1200 · timing notes for the shoot](https://www.iso1200.com/2026/12/chatgpt-skydive-edited-real-estate.html) | Described by author · [3:12](https://www.youtube.com/watch?v=YKh-RmUZDaE&t=192s) · Test data | At about 3:12 the full batch is already merging when Connor asks to limit it to five. ISO 1200 supplies the time. The account does not say how many other photos were already processed. |
+| [Undo an automatic perspective fix on photo three](https://www.youtube.com/watch?v=YKh-RmUZDaE) · YouTube · Cole Connor · [`SD-1485`](data/CASES-1251-1500.md#sd-1485) · [Cole Connor · Firsthand account of the five-photo test](https://coleconnor.com/chatgpt-skydive-real-estate-photography/) | Described by author · [4:46](https://www.youtube.com/watch?v=YKh-RmUZDaE&t=286s) · Test data | The photographer noticed the distortion and reversed his own instruction. His account credits the improvement to a small rotation after undoing Auto. |
+| [Back out of a test order after adding a $100 photography item](https://www.youtube.com/watch?v=YKh-RmUZDaE) · YouTube · Cole Connor · [`SD-1486`](data/CASES-1251-1500.md#sd-1486) · [Cole Connor · Firsthand account of the five-photo test](https://coleconnor.com/chatgpt-skydive-real-estate-photography/) | Described by author · [Full segment](https://www.youtube.com/watch?v=YKh-RmUZDaE&t=312s) · Test data | Connor says he stopped the order after the line item was added. The chapter starts with export. It gives no precise cancellation time or receipt. |
+| [Move a rough nine-second trim to the start of speech](https://de.linkedin.com/posts/andreathari_45-minuten-mit-skydive-dem-neuen-tool-von-activity-7540027065157197824-eZBw) · LinkedIn · Andre Athari · [`SD-1489`](data/CASES-1251-1500.md#sd-1489) | Described by author · [Full segment](https://de.linkedin.com/posts/andreathari_45-minuten-mit-skydive-dem-neuen-tool-von-activity-7540027065157197824-eZBw) | The spoken estimate gives way to an audible cue. Nine seconds refers to the material being edited. The final trim length is unknown. |
+| [Pause a video edit for an Illustrator download, then return to the cut](https://www.youtube.com/watch?v=3piIePQhCgU) · YouTube · Chris Rawlings · [`SD-1494`](data/CASES-1251-1500.md#sd-1494) · [Sophie Society · Chris Rawlings’s first day with Skydive](https://sophiesociety.com/blog/openai-skydive-voice-computer-control/) | Described by author · [Full segment](https://www.youtube.com/watch?v=3piIePQhCgU&t=169s) | The extra job arrived while the edit was unfinished. Checking the download and later exporting the cut provide two separate checkpoints. The link starts at the editing chapter. |
 
-### Comparisons · 31
+### Comparisons · 33
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -500,6 +505,8 @@ A scrolling feed reverses on request and a like appears just before the clip end
 | [Undo five file groups and sort the same nine files by date](https://note.com/michael_pwe/n/n6aa80e88061f) · note · マイケル · [`SD-1461`](data/CASES-1251-1500.md#sd-1461) | Described by author · [Full segment](https://www.youtube.com/watch?v=vwXSEuzFVWE) · Test data | In the first test, the earlier grouping has already finished when the instruction changes. The observable result is a complete re-sort of the same files. |
 | [Correct a coffee price and check whether the total follows](https://note.com/glossy_llama2528/n/nb4e561b5509b) · note · 谷口俊二 · [`SD-1464`](data/CASES-1251-1500.md#sd-1464) | Described by author · Test data | Section 02 checks that a correction reached both the item and its derived total. The account does not say whether the original note was still being written when the price changed. |
 | [Ask for a running explanation during a spreadsheet test](https://note.com/ai_jitsuyo_next/n/nf490dc1a30cc) · note · AI実用のつづき · [`SD-1467`](data/CASES-1251-1500.md#sd-1467) | Described by author | The author confirms an on-screen reply during the task but does not identify which operations changed after the corrections or how much proceeded without guidance. |
+| [Add a filename requirement to a batch of rail receipts](https://fr.linkedin.com/posts/lionelmyszka_jai-test%C3%A9-skydive-sur-ce-quon-appelle-un-activity-7539448015489515521-7AIy) · LinkedIn · Lionel Myszka · [`SD-1491`](data/CASES-1251-1500.md#sd-1491) | Described by author · [Full segment](https://fr.linkedin.com/posts/lionelmyszka_jai-test%C3%A9-skydive-sur-ce-quon-appelle-un-activity-7539448015489515521-7AIy) | The author places the new instruction near the end. A check would need the folder contents before and after renaming. His text gives only the request. |
+| [Redirect an e-commerce review by voice in an agency sandbox](https://it.linkedin.com/posts/ivan-mosetti_ho-fatto-fare-a-skydive-il-nuovo-agente-activity-7540680521346080768-6YAz) · LinkedIn · Ivan Mosetti · [`SD-1502`](data/CASES-1501-1750.md#sd-1502) | Described by author · [Full segment](https://www.youtube.com/watch?v=Jg2SC95jRUk) · Test data | Mosetti reports intervening during the analysis. The link opens the full session. His post leaves the before-and-after values unspecified. |
 
 <a name="memory"></a>
 
@@ -659,7 +666,7 @@ Watch what “between these two” refers to on an editing timeline. The example
 
 [Filter this skill ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=fusion)
 
-### Matches · 12
+### Matches · 14
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -675,8 +682,10 @@ Watch what “between these two” refers to on an editing timeline. The example
 | [Ask how to paint the windows as the church takes shape](https://x.com/covacut/status/2133382277115900379) · X · covacut · [`SD-1154`](data/CASES-1001-1250.md#sd-1154) | Sampled frames · [0:13](https://x.com/covacut/status/2133382277115900379) | The question names the windows. The answer distinguishes the lower panes from the arches in the scene. The reference stays visible too. |
 | [Outline the broadcast area to give window directions on a large monitor](https://limitededitionjonathan.substack.com/p/skydive-openai-has-solved-ai-for) · Substack · Limited Edition Jonathan · [`SD-1340`](data/CASES-1251-1500.md#sd-1340) | Described by author | The host refers to a boundary they just drew. Following the next spoken direction depends on its screen position. The account gives no coordinate trace. |
 | [Recover a clip by its position relative to a previous reply](https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/) · WIRED · Reece Rogers · [`SD-1422`](data/CASES-1251-1500.md#sd-1422) | Described by author | The spoken reference depends on both the last reply and the order of items on the phone. The reporter identifies the clip that played. |
+| [Ask who is reviewing the files during a pet insurance claim](https://cn.linkedin.com/posts/chayennezhao_%E6%88%91%E4%B8%8D%E8%A1%8C%E4%BA%86%E6%88%91%E6%98%AF-xx%E6%88%91%E7%BB%99-openai-%E8%B7%AA%E4%BA%86-%E6%88%91%E4%B8%8D%E8%A1%8C%E4%BA%86%E5%A5%BD%E7%97%9B%E8%8B%A6%E5%95%8A-%E6%88%91%E5%88%9A%E6%89%8D%E7%94%A8-activity-7541078295170256896-VBOZ) · LinkedIn · Chenyang Zhao · [`SD-1492`](data/CASES-1251-1500.md#sd-1492) | Described by author | A question about the review refers to the current status text. Zhao also reports that talking to a friend during the review did not interrupt it. |
+| [Ask for a second look at a microphone before searching for an upgrade](https://www.youtube.com/watch?v=3piIePQhCgU) · YouTube · Chris Rawlings · [`SD-1497`](data/CASES-1251-1500.md#sd-1497) · [Sophie Society · Chris Rawlings’s first day with Skydive](https://sophiesociety.com/blog/openai-skydive-voice-computer-control/) | Described by author · [Full segment](https://www.youtube.com/watch?v=3piIePQhCgU&t=536s) | The request named an upgrade but left the model to be identified visually. Rawlings’s team describes a second view before the search. The chapter also covers two unrelated errands. |
 
-### Comparisons · 26
+### Comparisons · 27
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -706,6 +715,7 @@ Watch what “between these two” refers to on an editing timeline. The example
 | [Show when a foot pedal has muted the microphone](https://nz365guy.com/blog/first-24-hours-with-skydive) · Blog · Mark Smith · [`SD-1349`](data/CASES-1251-1500.md#sd-1349) | Described by author | The user mutes one channel before speaking to another device. This avoids testing whether Skydive itself can tell who is being addressed. |
 | [Slip one search request into a conversation with viewers](https://www.youtube.com/watch?v=j2lRc-CI130) · YouTube · Amplified · [`SD-1356`](data/CASES-1251-1500.md#sd-1356) | Described by author · [0:50](https://www.youtube.com/watch?v=j2lRc-CI130&t=50s) | This is a single speaker switching addressees. The speaker himself mentions a cadence change at 1:17. No independent visual cue or controlled distractor test is documented. |
 | [Keep working on a website through movie dialogue and side conversations](https://fr.linkedin.com/posts/amandine-serani_je-viens-de-passer-48h-%C3%A0-utiliser-skydive-activity-7540340400130129920-u5ag) · LinkedIn · Amandine Serani · [`SD-1398`](data/CASES-1251-1500.md#sd-1398) | Described by author | There is reported competing speech but no recording of what the assistant heard. Continuing the edit is insufficient to establish speaker recognition. |
+| [Separate on-camera narration from a request to open a page](https://www.youtube.com/watch?v=3piIePQhCgU) · YouTube · Chris Rawlings · [`SD-1493`](data/CASES-1251-1500.md#sd-1493) · [Sophie Society · Chris Rawlings’s first day with Skydive](https://sophiesociety.com/blog/openai-skydive-voice-computer-control/) | Described by author · [Full segment](https://www.youtube.com/watch?v=3piIePQhCgU) | A switch from narration to a direct instruction changes the response. The article does not isolate a visual cue needed to tell the two apart. |
 
 <a name="intervene"></a>
 

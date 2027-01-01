@@ -576,10 +576,10 @@
       ],
       "basis": "account",
       "scope": [
-        "Ako describes revising the school’s application form and replacing the live copy. The report does not establish whether an applicant used it.",
-        "作者自述修改本校申请表并替换网站上的原件。没有申请人实际填报的证据。"
+        "Sydney’s Northshore School of Art lists Ako Lamble as a teacher and offers the 2027 form. The public PDF confirms a fillable form exists. The editing and upload are her account.",
+        "悉尼 Northshore School of Art 官网列有教师 Ako Lamble，并提供 2027 年可填写的报名表。表单能核验，编辑与上传过程来自她的自述。"
       ],
-      "role_url": "https://note.com/akolamble"
+      "role_url": "https://art-art.com.au/nsa1/about-nsa-teachers/"
     }
   },
   "sample": [
@@ -727,7 +727,13 @@
     "SD-1475",
     "SD-1481",
     "SD-1482",
-    "SD-1483"
+    "SD-1483",
+    "SD-1484",
+    "SD-1485",
+    "SD-1486",
+    "SD-1488",
+    "SD-1499",
+    "SD-1502"
   ],
   "hold": [
     "SD-004",

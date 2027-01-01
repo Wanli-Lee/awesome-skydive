@@ -1814,5 +1814,44 @@
     "cases": [
       "SD-1474"
     ]
+  },
+  {
+    "url": "https://coleconnor.com/chatgpt-skydive-real-estate-photography/",
+    "en": "Cole Connor · Firsthand account of the five-photo test",
+    "zh": "Cole Connor 亲述五张房源照和测试订单",
+    "cases": [
+      "SD-1485",
+      "SD-1486"
+    ]
+  },
+  {
+    "url": "https://sophiesociety.com/blog/openai-skydive-voice-computer-control/",
+    "en": "Sophie Society · Chris Rawlings’s first day with Skydive",
+    "zh": "Sophie Society 复盘 Chris Rawlings 的首日试用",
+    "cases": [
+      "SD-1493",
+      "SD-1494",
+      "SD-1495",
+      "SD-1496",
+      "SD-1497",
+      "SD-1498",
+      "SD-1499"
+    ]
+  },
+  {
+    "url": "https://www.iso1200.com/2026/12/chatgpt-skydive-edited-real-estate.html",
+    "en": "ISO 1200 · timing notes for the shoot",
+    "zh": "ISO 1200 · 房源照片各操作的时间点",
+    "cases": [
+      "SD-1484"
+    ]
+  },
+  {
+    "url": "https://www.art-art.com.au/Enrolment.pdf",
+    "en": "Northshore School of Art · blank 2027 form",
+    "zh": "学校官网 · 2027 年空白报名表",
+    "cases": [
+      "SD-1466"
+    ]
   }
 ]
