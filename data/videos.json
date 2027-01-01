@@ -4431,5 +4431,16 @@
   "SD-1782": {
     "seconds": 121,
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2134683345254535168/img/1lnaxvioGXzQIM-d.jpg"
+  },
+  "SD-1783": {
+    "seconds": 1855,
+    "poster": "https://i.ytimg.com/vi/wwaynAqD1z0/mqdefault.jpg",
+    "chapters": {
+      "SD-1783": 245,
+      "SD-1784": 374,
+      "SD-1785": 536,
+      "SD-1786": 946,
+      "SD-1787": 1218
+    }
   }
 }

@@ -2,7 +2,7 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**719 original videos** · [YouTube · 229](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 182](#short) · [Longer X clips · 213](#long) · [In posts · 45](#embedded)
+**720 original videos** · [YouTube · 230](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 182](#short) · [Longer X clips · 213](#long) · [In posts · 45](#embedded)
 
 [🤖 Robotics across platforms · 57](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -16,15 +16,15 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 **Interaction**<br>[Live reactions 46](#watch-live) · [Dictation and translation 8](#watch-voice) · [Task switching 34](#watch-multitasking) · [On-screen help 26](#watch-guidance) · [Accessibility 7](#watch-accessibility)
 
-**Daily life**<br>[Travel 21](#watch-travel) · [Shopping 17](#watch-shopping) · [Food and dining 8](#watch-food) · [Tickets and support 3](#watch-services) · [Family and care 1](#watch-care) · [Public services 4](#watch-civic)
+**Daily life**<br>[Travel 21](#watch-travel) · [Shopping 18](#watch-shopping) · [Food and dining 8](#watch-food) · [Tickets and support 3](#watch-services) · [Family and care 1](#watch-care) · [Public services 4](#watch-civic)
 
-**Work**<br>[Mail and meetings 27](#watch-office) · [Documents and forms 21](#watch-documents) · [Finance 26](#watch-finance) · [Sales, ads and hiring 20](#watch-business) · [Writing and publishing 18](#watch-publishing) · [Property and construction 7](#watch-property)
+**Work**<br>[Mail and meetings 27](#watch-office) · [Documents and forms 22](#watch-documents) · [Finance 26](#watch-finance) · [Sales, ads and hiring 20](#watch-business) · [Writing and publishing 18](#watch-publishing) · [Property and construction 7](#watch-property)
 
 **Learning and research**<br>[Education 11](#watch-education) · [Research 26](#watch-research) · [Visual search and review 16](#watch-visual) · [Data analysis 31](#watch-data)
 
-**Creative work**<br>[Drawing and design 72](#watch-design) · [Photo editing 13](#watch-photo) · [3D and animation 20](#watch-modeling) · [Video production 76](#watch-media) · [Music and audio 35](#watch-music) · [Streaming and podcasts 20](#watch-streaming)
+**Creative work**<br>[Drawing and design 72](#watch-design) · [Photo editing 13](#watch-photo) · [3D and animation 21](#watch-modeling) · [Video production 76](#watch-media) · [Music and audio 35](#watch-music) · [Streaming and podcasts 20](#watch-streaming)
 
-**Tech**<br>[Development 13](#watch-development) · [Testing and debugging 17](#watch-testing) · [AI collaboration 26](#watch-agents) · [Engineering and print 19](#watch-engineering) · [Desktop and IT 25](#watch-desktop) · [Connected devices 29](#watch-devices) · [Robotics & Embodied AI 57](#robotics)
+**Tech**<br>[Development 13](#watch-development) · [Testing and debugging 17](#watch-testing) · [AI collaboration 26](#watch-agents) · [Engineering and print 19](#watch-engineering) · [Desktop and IT 26](#watch-desktop) · [Connected devices 29](#watch-devices) · [Robotics & Embodied AI 57](#robotics)
 
 **Games and sport**<br>[Boards and puzzles 45](#watch-tabletop) · [Action and strategy 119](#watch-games) · [Sports and fitness 8](#watch-sports)
 
@@ -404,6 +404,14 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 - [▶ 11:36　Ask the agent to build a speaking voice](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=696s) · Speech output · 🟢 Reported done · [`SD-152`](data/CASES-0001-0250.md#sd-152)
 - [▶ 19:19　Switch between chess and building a game](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=1159s) · Chess + game development · ⚪ Unclear · [`SD-153`](data/CASES-0001-0250.md#sd-153)
 - [▶ 21:55　Switch between four changing windows](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=1315s) · Chess.com + YouTube Shorts + GeoGuessr · 🟢 Reported done · [`SD-350`](data/CASES-0251-0500.md#sd-350)
+
+### [れん学長のAIツール実験室](https://www.youtube.com/watch?v=wwaynAqD1z0) · 30:55
+
+- [▶ 4:05　Suggest a command after fifteen files have moved by mouse](https://www.youtube.com/watch?v=wwaynAqD1z0&t=245s) · Mac + Terminal · 🟢 Reported done · [`SD-1783`](data/CASES-1751-2000.md#sd-1783)
+- [▶ 6:14　Ask the same question as Chrome tabs are sorted](https://www.youtube.com/watch?v=wwaynAqD1z0&t=374s) · Chrome · 🟡 Partial · [`SD-1784`](data/CASES-1751-2000.md#sd-1784)
+- [▶ 8:56　Mention an overlap and let the assistant write the image revision](https://www.youtube.com/watch?v=wwaynAqD1z0&t=536s) · PowerPoint + ChatGPT · 🟡 Partial · [`SD-1785`](data/CASES-1751-2000.md#sd-1785)
+- [▶ 15:46　Distinguish an actual reorder from its cart-only replay](https://www.youtube.com/watch?v=wwaynAqD1z0&t=946s) · Rakuten · 🟢 Reported done · [`SD-1786`](data/CASES-1751-2000.md#sd-1786)
+- [▶ 20:18　Compare two routes to a small Blender house](https://www.youtube.com/watch?v=wwaynAqD1z0&t=1218s) · Blender + Codex · 🟢 Reported done · [`SD-1787`](data/CASES-1751-2000.md#sd-1787)
 
 ### [Lacy](https://www.youtube.com/watch?v=H1mSIVUsCJ8) · 39:00
 
@@ -2262,12 +2270,13 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-shopping"></a>
 
-## Shopping · 17
+## Shopping · 18
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=shopping) · [All cases and outcomes](README.md#shopping) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 30:55 | [▶ 15:46 Distinguish an actual reorder from its cart-only replay](https://www.youtube.com/watch?v=wwaynAqD1z0&t=946s) · 🟢 [Reported done](data/CASES-1751-2000.md#sd-1786)<br>YouTube · *れん学長のAIツール実験室* |
 | 1:54 | [▶ Build a down-jacket comparison before ordering](https://x.com/ketchupz1999/status/2134647211443237018) · 🟢 [Reported done](data/CASES-1751-2000.md#sd-1770)<br>X · *ketchupz1999* |
 | 0:37 | [▶ Compile a top ten from a year of personal purchases](https://x.com/ktyshmz/status/2139010708079882633) · [Account](https://x.com/ktyshmz/status/2139010704946663624) · 🟢 [Reported done](data/CASES-1751-2000.md#sd-1751)<br>X · *ktyshmz* |
 | 17:06 | [▶ 8:56 Ask for a second look at a microphone before searching for an upgrade](https://www.youtube.com/watch?v=3piIePQhCgU&t=536s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1497)<br>[▶ 8:56 Separate an order cancellation fee from the item charge](https://www.youtube.com/watch?v=3piIePQhCgU&t=536s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1498)<br>YouTube · *Chris Rawlings* |
@@ -2376,12 +2385,13 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-documents"></a>
 
-## Documents and forms · 21
+## Documents and forms · 22
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=documents) · [All cases and outcomes](README.md#documents) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 30:55 | [▶ 8:56 Mention an overlap and let the assistant write the image revision](https://www.youtube.com/watch?v=wwaynAqD1z0&t=536s) · 🟡 [Partial](data/CASES-1751-2000.md#sd-1785)<br>YouTube · *れん学長のAIツール実験室* |
 | 0:09 | [▶ Write design prompts for the way a page unfolds](https://x.com/Aweracker_Yash/status/2139007750596395478) · 🟢 [Reported done](data/CASES-1751-2000.md#sd-1753)<br>X · *Aweracker\_Yash* |
 | 1:11 | [▶ Decline a shared copy and mark 79 items for redaction](https://x.com/will_luttrell/status/2135406005941084244) · 🟢 [Reported done](data/CASES-1501-1750.md#sd-1649)<br>X · *will\_luttrell* |
 | 22:41 | [▶ 16:12 Document the just-finished setup in a screenshot and a slide](https://www.youtube.com/watch?v=cOMi7dyTD-8&t=972s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1385)<br>YouTube · *iampoom* |
@@ -2736,12 +2746,13 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-modeling"></a>
 
-## 3D and animation · 20
+## 3D and animation · 21
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=modeling) · [All cases and outcomes](README.md#modeling) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 30:55 | [▶ 20:18 Compare two routes to a small Blender house](https://www.youtube.com/watch?v=wwaynAqD1z0&t=1218s) · 🟢 [Reported done](data/CASES-1751-2000.md#sd-1787)<br>YouTube · *れん学長のAIツール実験室* |
 | 2:15 | [▶ Pose a game character and export it with a rig](https://x.com/tuncerdeniz/status/2136943636986356108) · 🟢 [Reported done](data/CASES-1501-1750.md#sd-1632)<br>X · *tuncerdeniz* |
 | 2:40:22 | [▶ 2:23:12 Replace a painted chessboard with a single modeled wooden knight](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=8592s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1370)<br>YouTube · *xQc Gaming* |
 | 19:09 | [▶ 9:44 Rebuild an old side table from a reference after a pause](https://www.youtube.com/watch?v=Yy6e5E5hGIA&t=584s) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1332)<br>YouTube · *小賴我想想* |
@@ -3034,12 +3045,13 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-desktop"></a>
 
-## Desktop and IT · 25
+## Desktop and IT · 26
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=desktop) · [All cases and outcomes](README.md#desktop) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 30:55 | [▶ 4:05 Suggest a command after fifteen files have moved by mouse](https://www.youtube.com/watch?v=wwaynAqD1z0&t=245s) · 🟢 [Reported done](data/CASES-1751-2000.md#sd-1783)<br>[▶ 6:14 Ask the same question as Chrome tabs are sorted](https://www.youtube.com/watch?v=wwaynAqD1z0&t=374s) · 🟡 [Partial](data/CASES-1751-2000.md#sd-1784)<br>YouTube · *れん学長のAIツール実験室* |
 | 0:18 | [▶ Ask for one Mac window in each quadrant](https://x.com/devjaime_ai/status/2136692318266650704) · 🟡 [Partial](data/CASES-1751-2000.md#sd-1767)<br>X · *devjaime\_ai* |
 | 0:24 | [▶ Close the overlay while the agent is still working](https://x.com/akira_papa_IT/status/2134387041043730918) · 🟢 [Reported done](data/CASES-1751-2000.md#sd-1756)<br>X · *akira\_papa\_IT* |
 | 0:59 | [▶ Find the active microphone in a two-screen recording setup](https://x.com/fadi_zuabi/status/2134471675328729140) · 🟢 [Reported done](data/CASES-1501-1750.md#sd-1714)<br>X · *fadi\_zuabi* |

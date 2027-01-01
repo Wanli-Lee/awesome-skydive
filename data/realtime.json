@@ -719,6 +719,24 @@
           ],
           "cue": 68,
           "comparison": true
+        },
+        {
+          "id": "SD-1788",
+          "basis": "account",
+          "note": [
+            "The timing separates the first action from drawing speed, but the template stays still and waits for both tools. The reference loss occurred in the discarded attempt.",
+            "起笔快慢和画完所需时间可以分开测，但参考图是静止的。参考图消失发生在不计分的第一次尝试。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1798",
+          "basis": "account",
+          "note": [
+            "The reload is an explicit action between observations. These are two checks, without an independently advancing clock.",
+            "两次检查之间明确刷新了页面，没有独立推进的环境时钟。"
+          ],
+          "comparison": true
         }
       ]
     },
@@ -1493,6 +1511,32 @@
           "note": [
             "The device change precedes the interruption in the user’s repeated test. The person clicked Retry. Restoring control did not establish automatic recovery of the original job.",
             "作者多次观察到设备变化在中断前发生。重试由本人点击。操作恢复不代表原任务已经自行接续。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1791",
+          "basis": "account",
+          "note": [
+            "In passage 49 the assistant requests an email link, returns to Gmail to find it and continues on the merchant site. The account describes no second instruction. It gives no delivery or reaction timestamps.",
+            "第 49 段描述助手请求链接、再去 Gmail 找到新邮件并返回商家网站。本人叙述中没有第二次发令，没给收信和响应时间。"
+          ]
+        },
+        {
+          "id": "SD-1795",
+          "basis": "account",
+          "note": [
+            "The author discovered the actions afterward. A nearby TV is a possible source, but no matching utterance or event time is available.",
+            "作者事后才看到这些动作。附近的电视只能算可能的声音来源，缺少对应语句和触发时刻。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1801",
+          "basis": "account",
+          "note": [
+            "The focus change coincided with missing text. The account does not establish who first noticed the omission or whether retrying would reproduce it.",
+            "切换焦点与文字丢失发生在一起。没有证据说明谁先发现遗漏，也不确定是否可以稳定复现。"
           ],
           "comparison": true
         }
@@ -2425,6 +2469,24 @@
           ],
           "cue": 0,
           "comparison": true
+        },
+        {
+          "id": "SD-1789",
+          "basis": "account",
+          "note": [
+            "He reports replying to messages while the laptop retrieves material. The podcast has no synchronized view of both devices and does not establish a shared editing surface.",
+            "本人说电脑检索资料时他在手机上回消息，播客没有两路设备的同步画面，也没表明双方在同一界面编辑。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1792",
+          "basis": "account",
+          "note": [
+            "Many windows were active. The owner says he could not work on the same machine while the cleanup ran.",
+            "多个窗口同时忙碌，机主却明确说自己在清理期间无法继续用这台电脑。"
+          ],
+          "comparison": true
         }
       ]
     },
@@ -2446,6 +2508,15 @@
         "改口后信息流回滚，点赞标志在最后一刻才变色。另一次，助手从幻灯片切回指定的剪辑软件。遇到已发送或已公开的内容，还要核对改令是否赶上撤销窗口。"
       ],
       "entries": [
+        {
+          "id": "SD-1783",
+          "basis": "account",
+          "note": [
+            "The question changes how an unfinished job is carried out. The count comes from the author’s companion Short. 4:05 marks the chapter start, not the exact interruption. Compare the next chapter.",
+            "归档还没结束，用户以问句提出另一种做法，助手随后切换了操作方式。数量来自作者配套短片的说明。4:05 是章节开头，插话的准确秒数未知。可与下一章对照。"
+          ],
+          "cue": 245
+        },
         {
           "id": "SD-1421",
           "basis": "account",
@@ -4045,6 +4116,59 @@
           ],
           "cue": 0,
           "comparison": true
+        },
+        {
+          "id": "SD-1784",
+          "basis": "account",
+          "note": [
+            "At the chapter starting at 6:14 the user raises the same alternative as in file sorting. The assistant explains why it kept the original method. The question was a suggestion, not a direct order to switch.",
+            "6:14 这一章，用户再次建议改用命令，助手解释后继续原做法。这是建议，没有强制要求切换。与文件整理对照时要分清回应和采纳。"
+          ],
+          "cue": 374,
+          "comparison": true
+        },
+        {
+          "id": "SD-1785",
+          "basis": "account",
+          "note": [
+            "The speaker reports describing a defect, without dictating a replacement prompt. The next reported action is a new instruction to the image tool. The time marks the slide chapter.",
+            "作者只指出遮挡，没有口授改图文案。随后助手转去给绘图工具写修改要求。时间标到幻灯片章节。"
+          ],
+          "cue": 536
+        },
+        {
+          "id": "SD-1786",
+          "basis": "account",
+          "note": [
+            "Two separate runs used different stopping points. The visible cart cannot establish a late stop instruction during the original purchase. The time is a chapter start.",
+            "两次任务一开始的停止条件不同，不能用重录的购物车画面证明第一次下单途中喊停成功。时间为章节起点。"
+          ],
+          "cue": 946,
+          "comparison": true
+        },
+        {
+          "id": "SD-1797",
+          "basis": "account",
+          "note": [
+            "The correction changes the unit of work from a named tab to all sessions. The later screenshot illustrates the ambiguity but cannot time the correction.",
+            "纠正把检查范围从同名标签扩到所有会话。补拍的截图能说明歧义，无法定位插话时间。"
+          ]
+        },
+        {
+          "id": "SD-1799",
+          "basis": "account",
+          "note": [
+            "A new request during the site review changes how Skydive navigates. The author describes using the keyboard and screen reader, but provides no time alignment.",
+            "验收途中追加新要求，助手换了导航方式。作者描述了键盘和读屏操作，没有给出对应时码。"
+          ]
+        },
+        {
+          "id": "SD-1800",
+          "basis": "account",
+          "note": [
+            "The author reports both a browser correction and a change in the requested evidence. The owner handled sign-in before the inspection continued.",
+            "作者先纠正浏览器，再纠正要看的数据范围。登录由本人接手后继续检查。"
+          ]
         }
       ]
     },
@@ -4528,6 +4652,15 @@
           "note": [
             "An empty task ID cannot connect the later entries to the stopped monitor. There is no new qualifying signal and no verified action tied to the old rule.",
             "后续活动的任务编号为空，无法接回已停止的监看任务。没有后来再次出现的触发信号，也没有可归于旧规则的动作。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1796",
+          "basis": "account",
+          "note": [
+            "The recording duration is not the delay between a rule and a later trigger. The user explicitly requested a recap.",
+            "录屏接近一小时，不等于约定条件后等待了一小时。这里是用户主动要求复述。"
           ],
           "comparison": true
         }
@@ -5299,6 +5432,15 @@
           ],
           "cue": 0,
           "comparison": true
+        },
+        {
+          "id": "SD-1793",
+          "basis": "account",
+          "note": [
+            "The account places search onset before the end of speech. This is early action on a partial utterance, with no evidence about motion toward a target’s future position.",
+            "按作者回忆，搜索先于话音结束。可以研究半句话时就开始执行的风险，但没有移动目标或指针提前到位的证据。"
+          ],
+          "comparison": true
         }
       ]
     },
@@ -6042,6 +6184,15 @@
             "助手指出的是自身产出问题。原帖没有用户操作出错、或点击发布前被拦下的证据。"
           ],
           "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1790",
+          "basis": "account",
+          "note": [
+            "The cue appears during the search. Without a record of what the user asked immediately beforehand, the tip cannot be counted as unsolicited.",
+            "提示出现在查找过程中，但缺少前一句指令，不能认定这是未被请求的主动提醒。"
+          ],
           "comparison": true
         }
       ]

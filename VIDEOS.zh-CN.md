@@ -2,7 +2,7 @@
 
 **[▶ 打开视频筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**719 条原片** · [YouTube · 229](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 182](#short) · [X 长视频 · 213](#long) · [文内录屏 · 45](#embedded)
+**720 条原片** · [YouTube · 230](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 182](#short) · [X 长视频 · 213](#long) · [文内录屏 · 45](#embedded)
 
 [🤖 跨平台机器人演示 · 57](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
 
@@ -16,15 +16,15 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 和文内录屏请�
 
 **人机互动**<br>[实时响应 46](#watch-live) · [听写与翻译 8](#watch-voice) · [多任务与接管 34](#watch-multitasking) · [指点与教学 26](#watch-guidance) · [辅助功能 7](#watch-accessibility)
 
-**生活服务**<br>[差旅出行 21](#watch-travel) · [购物与退换 17](#watch-shopping) · [餐饮与食谱 8](#watch-food) · [票务与客服 3](#watch-services) · [家庭与照护 1](#watch-care) · [政务与公共服务 4](#watch-civic)
+**生活服务**<br>[差旅出行 21](#watch-travel) · [购物与退换 18](#watch-shopping) · [餐饮与食谱 8](#watch-food) · [票务与客服 3](#watch-services) · [家庭与照护 1](#watch-care) · [政务与公共服务 4](#watch-civic)
 
-**办公与经营**<br>[沟通与日程 27](#watch-office) · [文档与表单 21](#watch-documents) · [财务与行情 26](#watch-finance) · [销售、广告与招聘 20](#watch-business) · [编辑与发布 18](#watch-publishing) · [房产与建筑 7](#watch-property)
+**办公与经营**<br>[沟通与日程 27](#watch-office) · [文档与表单 22](#watch-documents) · [财务与行情 26](#watch-finance) · [销售、广告与招聘 20](#watch-business) · [编辑与发布 18](#watch-publishing) · [房产与建筑 7](#watch-property)
 
 **学习与研究**<br>[教育学习 11](#watch-education) · [检索与核实 26](#watch-research) · [查图与审片 16](#watch-visual) · [数据分析 31](#watch-data)
 
-**内容创作**<br>[绘图与设计 72](#watch-design) · [照片处理 13](#watch-photo) · [三维与动画 20](#watch-modeling) · [视频制作 76](#watch-media) · [音乐与音频 35](#watch-music) · [直播与播客 20](#watch-streaming)
+**内容创作**<br>[绘图与设计 72](#watch-design) · [照片处理 13](#watch-photo) · [三维与动画 21](#watch-modeling) · [视频制作 76](#watch-media) · [音乐与音频 35](#watch-music) · [直播与播客 20](#watch-streaming)
 
-**技术与设备**<br>[软件开发 13](#watch-development) · [测试与排错 17](#watch-testing) · [多助手协作 26](#watch-agents) · [工程设计与印前 19](#watch-engineering) · [桌面与运维 25](#watch-desktop) · [跨设备与智能家居 29](#watch-devices) · [机器人与具身智能 57](#robotics)
+**技术与设备**<br>[软件开发 13](#watch-development) · [测试与排错 17](#watch-testing) · [多助手协作 26](#watch-agents) · [工程设计与印前 19](#watch-engineering) · [桌面与运维 26](#watch-desktop) · [跨设备与智能家居 29](#watch-devices) · [机器人与具身智能 57](#robotics)
 
 **游戏与运动**<br>[棋牌与解谜 45](#watch-tabletop) · [动作与策略游戏 119](#watch-games) · [运动与健身 8](#watch-sports)
 
@@ -404,6 +404,14 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 - [▶ 11:36　直播时让助手给自己做一个发声工具](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=696s) · Speech output · 🟢 自述完成 · [`SD-152`](data/CASES-0001-0250.zh-CN.md#sd-152)
 - [▶ 19:19　下棋途中穿插写游戏](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=1159s) · Chess + game development · ⚪ 结果未明 · [`SD-153`](data/CASES-0001-0250.zh-CN.md#sd-153)
 - [▶ 21:55　四个窗口都在动，助手刚才在忙哪一个？](https://www.youtube.com/watch?v=xPQhHj4Gprw&t=1315s) · Chess.com + YouTube Shorts + GeoGuessr · 🟢 自述完成 · [`SD-350`](data/CASES-0251-0500.zh-CN.md#sd-350)
+
+### [れん学長のAIツール実験室](https://www.youtube.com/watch?v=wwaynAqD1z0) · 30:55
+
+- [▶ 4:05　鼠标搬了 15 个文件，用户一句提醒，余下 93 个改用命令](https://www.youtube.com/watch?v=wwaynAqD1z0&t=245s) · Mac + Terminal · 🟢 自述完成 · [`SD-1783`](data/CASES-1751-2000.zh-CN.md#sd-1783)
+- [▶ 6:14　整理 19 个标签时再问能否用命令，这次助手没换方法](https://www.youtube.com/watch?v=wwaynAqD1z0&t=374s) · Chrome · 🟡 部分完成 · [`SD-1784`](data/CASES-1751-2000.zh-CN.md#sd-1784)
+- [▶ 8:56　只说吉祥物挡住了机器人，助手自己写改图要求](https://www.youtube.com/watch?v=wwaynAqD1z0&t=536s) · PowerPoint + ChatGPT · 🟡 部分完成 · [`SD-1785`](data/CASES-1751-2000.zh-CN.md#sd-1785)
+- [▶ 15:46　第一次确认复购，重录时只准加到购物车](https://www.youtube.com/watch?v=wwaynAqD1z0&t=946s) · Rakuten · 🟢 自述完成 · [`SD-1786`](data/CASES-1751-2000.zh-CN.md#sd-1786)
+- [▶ 20:18　同一座 Blender 小屋，分别用界面操作和代码生成](https://www.youtube.com/watch?v=wwaynAqD1z0&t=1218s) · Blender + Codex · 🟢 自述完成 · [`SD-1787`](data/CASES-1751-2000.zh-CN.md#sd-1787)
 
 ### [Lacy](https://www.youtube.com/watch?v=H1mSIVUsCJ8) · 39:00
 
@@ -2262,12 +2270,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-shopping"></a>
 
-## 购物与退换 · 17
+## 购物与退换 · 18
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=shopping) · [本类全部案例和结果](README.zh-CN.md#shopping) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 30:55 | [▶ 15:46 第一次确认复购，重录时只准加到购物车](https://www.youtube.com/watch?v=wwaynAqD1z0&t=946s) · 🟢 [自述完成](data/CASES-1751-2000.zh-CN.md#sd-1786)<br>YouTube · *れん学長のAIツール実験室* |
 | 1:54 | [▶ 选羽绒服时，助手自己开 Numbers 拉了张对比表](https://x.com/ketchupz1999/status/2134647211443237018) · 🟢 [自述完成](data/CASES-1751-2000.zh-CN.md#sd-1770)<br>X · *ketchupz1999* |
 | 0:37 | [▶ 从用过的亚马逊商品里整理年度十佳](https://x.com/ktyshmz/status/2139010708079882633) · [原文](https://x.com/ktyshmz/status/2139010704946663624) · 🟢 [自述完成](data/CASES-1751-2000.zh-CN.md#sd-1751)<br>X · *ktyshmz* |
 | 17:06 | [▶ 8:56 镜头里看不清麦克风型号，先请人拿出来再找升级款](https://www.youtube.com/watch?v=3piIePQhCgU&t=536s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1497)<br>[▶ 8:56 取消订单后分清商品款和取消费](https://www.youtube.com/watch?v=3piIePQhCgU&t=536s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1498)<br>YouTube · *Chris Rawlings* |
@@ -2376,12 +2385,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-documents"></a>
 
-## 文档与表单 · 21
+## 文档与表单 · 22
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=documents) · [本类全部案例和结果](README.zh-CN.md#documents) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 30:55 | [▶ 8:56 只说吉祥物挡住了机器人，助手自己写改图要求](https://www.youtube.com/watch?v=wwaynAqD1z0&t=536s) · 🟡 [部分完成](data/CASES-1751-2000.zh-CN.md#sd-1785)<br>YouTube · *れん学長のAIツール実験室* |
 | 0:09 | [▶ 先把网页叙事、滚动和交互方式写成提示词](https://x.com/Aweracker_Yash/status/2139007750596395478) · 🟢 [自述完成](data/CASES-1751-2000.zh-CN.md#sd-1753)<br>X · *Aweracker\_Yash* |
 | 1:11 | [▶ 先拒绝把未遮盖副本存到共享盘，再标出 79 处](https://x.com/will_luttrell/status/2135406005941084244) · 🟢 [自述完成](data/CASES-1501-1750.zh-CN.md#sd-1649)<br>X · *will\_luttrell* |
 | 22:41 | [▶ 16:12 把刚才的操作截下来，配上步骤写进幻灯片](https://www.youtube.com/watch?v=cOMi7dyTD-8&t=972s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1385)<br>YouTube · *iampoom* |
@@ -2736,12 +2746,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-modeling"></a>
 
-## 三维与动画 · 20
+## 三维与动画 · 21
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=modeling) · [本类全部案例和结果](README.zh-CN.md#modeling) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 30:55 | [▶ 20:18 同一座 Blender 小屋，分别用界面操作和代码生成](https://www.youtube.com/watch?v=wwaynAqD1z0&t=1218s) · 🟢 [自述完成](data/CASES-1751-2000.zh-CN.md#sd-1787)<br>YouTube · *れん学長のAIツール実験室* |
 | 2:15 | [▶ 捏好游戏角色、摆姿势，导出带骨骼的 GLB](https://x.com/tuncerdeniz/status/2136943636986356108) · 🟢 [自述完成](data/CASES-1501-1750.zh-CN.md#sd-1632)<br>X · *tuncerdeniz* |
 | 2:40:22 | [▶ 2:23:12 从画整张棋盘改成只建一枚木质马](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=8592s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1370)<br>YouTube · *xQc Gaming* |
 | 19:09 | [▶ 9:44 中途停下后重申要求，照旧模型重画边几](https://www.youtube.com/watch?v=Yy6e5E5hGIA&t=584s) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1332)<br>YouTube · *小賴我想想* |
@@ -3034,12 +3045,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-desktop"></a>
 
-## 桌面与运维 · 25
+## 桌面与运维 · 26
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=desktop) · [本类全部案例和结果](README.zh-CN.md#desktop) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 30:55 | [▶ 4:05 鼠标搬了 15 个文件，用户一句提醒，余下 93 个改用命令](https://www.youtube.com/watch?v=wwaynAqD1z0&t=245s) · 🟢 [自述完成](data/CASES-1751-2000.zh-CN.md#sd-1783)<br>[▶ 6:14 整理 19 个标签时再问能否用命令，这次助手没换方法](https://www.youtube.com/watch?v=wwaynAqD1z0&t=374s) · 🟡 [部分完成](data/CASES-1751-2000.zh-CN.md#sd-1784)<br>YouTube · *れん学長のAIツール実験室* |
 | 0:18 | [▶ 口述把四个 Mac 窗口各放到屏幕一角](https://x.com/devjaime_ai/status/2136692318266650704) · 🟡 [部分完成](data/CASES-1751-2000.zh-CN.md#sd-1767)<br>X · *devjaime\_ai* |
 | 0:24 | [▶ 点浮窗右上角的叉，正在做的事停了吗？](https://x.com/akira_papa_IT/status/2134387041043730918) · 🟢 [自述完成](data/CASES-1751-2000.zh-CN.md#sd-1756)<br>X · *akira\_papa\_IT* |
 | 0:59 | [▶ 问当前用哪支麦，助手先打开了扬声器](https://x.com/fadi_zuabi/status/2134471675328729140) · 🟢 [自述完成](data/CASES-1501-1750.zh-CN.md#sd-1714)<br>X · *fadi\_zuabi* |

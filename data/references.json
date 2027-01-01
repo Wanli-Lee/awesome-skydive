@@ -2611,5 +2611,31 @@
     "cases": [
       "SD-1754"
     ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=VvHaqLtQ1EU",
+    "en": "Ren · the two interruptions and item counts",
+    "zh": "作者在短片说明里列出两次插话和处理数",
+    "cases": [
+      "SD-1783",
+      "SD-1784"
+    ]
+  },
+  {
+    "url": "https://note.com/renkon40/n/n1ebd6d3e5172",
+    "en": "Ren · working notes and recording limits",
+    "zh": "作者对实测过程和重录范围的说明",
+    "cases": [
+      "SD-1785",
+      "SD-1786"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=YE-Ozo3cqQE",
+    "en": "Ren · side-by-side houses and timing caveat",
+    "zh": "作者对比两版小屋并说明计时差异",
+    "cases": [
+      "SD-1787"
+    ]
   }
 ]
