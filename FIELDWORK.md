@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [简体中文](FIELDWORK.zh-CN.md) · [Filter fieldwork ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)
 
-50 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
+51 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
 
 ## Dictation and translation · 1
 
@@ -479,6 +479,18 @@ Around 1:55 Sheel Mohnot says he has started Skydive on the show agenda. By 2:18
 In episode 5414, around 8:15, Tom Merritt describes dictating into his regular text file, then having Skydive copy the passage into the show’s rundown in Google Docs and make it bold. Around 8:54 he explains why he went back to typing. He was faster on his own.
 
 **Firsthand report**　Merritt describes editing the rundown for his show. The episode captures his account. The screen edits and the final rundown are unavailable.
+
+## Testing and debugging · 1
+
+<a name="sd-1413"></a>
+
+**[A batch stalls on image 51 and the assistant flags it](https://note.com/dalhi/n/ne9bdf28f8ffc?hl=en)** · Reported done
+
+Systems engineer · *note · Dalhi* · 2026-12-21 · [`SD-1413`](data/CASES-1251-1500.md#sd-1413)
+
+Systems engineer Dalhi asked Skydive to flag anything unusual during a work test. When progress stalled for about three minutes it displayed an alert and checked the run history and logs. Processing resumed and reached 89/89, with 13 items still marked for review.
+
+**Firsthand report**　The engineer describes an assigned system test and retained approval over the run. Completion counts processed images. A five-row spot check does not validate every result.
 
 ## AI collaboration · 2
 

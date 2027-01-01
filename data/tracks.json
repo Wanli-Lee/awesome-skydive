@@ -557,6 +557,17 @@
         "The organizer describes a handoff during setup for her own members. The result is on-screen guidance only.",
         "社群负责人讲述给自己会员准备直播的操作，能核到的结果是屏幕引导与交接。"
       ]
+    },
+    "SD-1413": {
+      "role": [
+        "Systems engineer",
+        "系统工程师"
+      ],
+      "basis": "account",
+      "scope": [
+        "The engineer describes an assigned system test and retained approval over the run. Completion counts processed images. A five-row spot check does not validate every result.",
+        "工程师记录了本人负责的系统测试，启动由人授权。89 是处理张数，只抽查了五行，不能推及全部识别结果。"
+      ]
     }
   },
   "sample": [
@@ -690,7 +701,11 @@
     "SD-1409",
     "SD-1410",
     "SD-1411",
-    "SD-1412"
+    "SD-1412",
+    "SD-1414",
+    "SD-1415",
+    "SD-1416",
+    "SD-1427"
   ],
   "hold": [
     "SD-004",

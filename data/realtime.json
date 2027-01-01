@@ -59,6 +59,15 @@
       ],
       "entries": [
         {
+          "id": "SD-1426",
+          "basis": "account",
+          "note": [
+            "The counts come from the assistant itself. The screenshot taken afterward does not measure the frequency of capture, model updates or actions.",
+            "数字来自助手自报。事后截取的画面测不出屏幕采集频率、模型更新频率或操作频率。"
+          ],
+          "comparison": true
+        },
+        {
           "id": "SD-1402",
           "basis": "log",
           "note": [
@@ -608,6 +617,22 @@
       ],
       "entries": [
         {
+          "id": "SD-1417",
+          "basis": "account",
+          "note": [
+            "In the section on gestures, the reporter tried the drink cue himself. The clap example next to it belongs to another person. The elapsed time is an estimate for the task.",
+            "在讲手势的一节，记者本人试的是喝茶。旁边的拍手例子来自别人。不到一分钟是对操作过程的估计。"
+          ]
+        },
+        {
+          "id": "SD-1413",
+          "basis": "account",
+          "note": [
+            "Dalhi asked for general warnings in advance, without naming a stall threshold. The account describes the alert before the log check. Neither the cause nor what restarted progress is known.",
+            "工程师事先只说留意异常，没指定卡多久该提醒。按本人记录，助手先提醒，再查日志。停滞原因和恢复原因都未知。"
+          ]
+        },
+        {
           "id": "SD-1379",
           "basis": "frames",
           "note": [
@@ -1156,6 +1181,14 @@
             "时间表事先可见。相对计划时刻的误差，不能拿来当突然亮绿灯后的反应时间。"
           ],
           "comparison": true
+        },
+        {
+          "id": "SD-1425",
+          "basis": "account",
+          "note": [
+            "One sound has to produce opposite actions on successive occasions. The report does not establish a long gap or a change of task between claps.",
+            "同一种声音连续出现时，要根据当时的播放状态做相反的动作。原文没说两次拍手之间隔了多久或换过任务。"
+          ]
         }
       ]
     },
@@ -1904,6 +1937,22 @@
         "改口后信息流回滚，点赞标志在最后一刻才变色。另一次，助手从幻灯片切回指定的剪辑软件。遇到已发送或已公开的内容，还要核对改令是否赶上撤销窗口。"
       ],
       "entries": [
+        {
+          "id": "SD-1421",
+          "basis": "account",
+          "note": [
+            "The previous cart state mattered. Rogers reports that all three old picks were removed before the new offer. The seller’s acceptance is a separate result.",
+            "这里能核对改口前留下的购物车状态。作者说原来三双都先被移除，之后才有新报价。卖家接受出价是另一个结果。"
+          ]
+        },
+        {
+          "id": "SD-1414",
+          "basis": "account",
+          "note": [
+            "The time changes and the note is filled after the no-booking instruction. A hover at the end cannot establish why the last click did not happen.",
+            "先改时间，说过不订后还继续填了靠窗备注。片尾悬停在确认按钮上，无法据此判断为何没点下去。"
+          ]
+        },
         {
           "id": "SD-1378",
           "basis": "frames",
@@ -3016,6 +3065,30 @@
           "note": [
             "The presenter moves from asking for a pointer to asking for an edit. Some waits were shortened, so the video is unsuitable for latency measurement.",
             "由指位置改为直接编辑。作者说剪短了部分等待时间，无法用视频测响应延迟。"
+          ]
+        },
+        {
+          "id": "SD-1415",
+          "basis": "account",
+          "note": [
+            "First look for one column per profit amount, then for the field swap. On the second pivot the row labels change while the totals stay put. Waiting was edited out.",
+            "先看每个利润数值都单独成列，再看字段换位。第二张表换了行标签，总计不动。录像剪掉了部分等待。"
+          ]
+        },
+        {
+          "id": "SD-1416",
+          "basis": "account",
+          "note": [
+            "The initial brief specified the colors. The later complaint concerned the density of the text. The envelope was the assistant’s choice.",
+            "最初的要求指定了配色，后来嫌文字太密。信封是助手自行选的图形。"
+          ]
+        },
+        {
+          "id": "SD-1418",
+          "basis": "account",
+          "note": [
+            "The route and departure were already set when the seat preference arrived. The author reports a selected aisle seat. Reaching the passenger form took another instruction.",
+            "查好班次后才追加座位偏好。作者说过道座确实被选中，进入乘客信息页还要另催一次。"
           ]
         }
       ]
@@ -4421,6 +4494,14 @@
             "作者报告有其他人声，但没有助手收到的音频。仅凭继续编辑，不能认定它辨认了说话人。"
           ],
           "comparison": true
+        },
+        {
+          "id": "SD-1422",
+          "basis": "account",
+          "note": [
+            "The spoken reference depends on both the last reply and the order of items on the phone. The reporter identifies the clip that played.",
+            "要把指代和手机上的排列对上，还得记得刚刚回复的是哪条。记者确认找回并播放了目标片段。"
+          ]
         }
       ]
     },
