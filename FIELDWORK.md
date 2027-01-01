@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [简体中文](FIELDWORK.zh-CN.md) · [Filter fieldwork ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)
 
-52 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
+53 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
 
 ## Dictation and translation · 1
 
@@ -144,7 +144,17 @@ A consultant says Skydive copied the last Excel workbook, followed the file nami
 
 **Firsthand report**　The client requested the timesheet. The consultant confirmed the send with Tab. The time saved is an estimate.
 
-## Finance · 5
+## Finance · 6
+
+<a name="sd-1512"></a>
+
+**[▶ Enter an emailed invoice after the owner authenticates](https://www.youtube.com/watch?v=ec0sYI0s5SA&t=2920s)** · Reported done
+
+[Podcast host and analyst](https://bitcoinalpha.nl/over-ons) · *YouTube · Turing Station · Bert Slagter* · 2026-12-16 · [`SD-1512`](data/CASES-1501-1750.md#sd-1512) · [Turing Station’s timed transcript](https://turingstation.nl/podcast/26-bedient-openai-s-skydive-je-computer-echt-sneller-dan-jijzelf)
+
+At 48:40 in the show transcript, Bert Slagter recalls asking Skydive to enter an invoice from his inbox into his own books. He authenticated by fingerprint and says the assistant chose the right VAT code and saved the entry.
+
+**Firsthand report**　Slagter describes an invoice he received and a saved entry in his own accounts. He handled login. The recording is his account of the work, with no public invoice or ledger for comparison.
 
 <a name="sd-1178"></a>
 

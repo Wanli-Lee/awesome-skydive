@@ -1067,5 +1067,36 @@
       [229, "Request Auto in the Transform panel.", "先要求在变换面板用自动校正。"],
       [286, "Connor spots the skew and asks for a slight rotation instead.", "摄影师发现画面歪了，让助手撤销后稍微转动。"]
     ]
+  },
+  "SD-1510": {
+    "title": ["Stop the drum machine", "给鼓机喊暂停"],
+    "steps": [
+      [2494, "Bert asks for a faster beat and two tom hits.", "Bert 要求加快节拍、补两下通鼓。"],
+      [2542, "Bart asks to pause. Bert repeats the instruction.", "Bart 喊暂停，Bert 复述了一遍。"]
+    ]
+  },
+  "SD-1511": {
+    "title": ["Change the number of diners", "临时加三个人吃饭"],
+    "steps": [
+      [2543, "The hosts switch from the beat to a recipe.", "两人从鼓机切换到找菜谱。"],
+      [2601, "Bert changes the quantities from six servings to nine.", "Bert 发现人数不对，把六人份改为九人份。"],
+      [2677, "Peter confirms receipt. The quantities are not checked on air.", "Peter 确认收到邮件，节目里没有逐项核对用量。"]
+    ]
+  },
+  "SD-1520": {
+    "title": ["Move the archery range", "改建靶场的位置"],
+    "steps": [
+      [119, "Lastman marks two cursors during a mouse test.", "Lastman 标出试鼠标时出现的两个光标。"],
+      [460, "He describes redirecting the building placement.", "他在后配解说中说，自己出言改了建造位置。"],
+      [654, "He reports winning with help against the easy AI.", "他报告在提示下打赢了简单电脑。"]
+    ]
+  },
+  "SD-1521": {
+    "title": ["A second game with the host talking", "主播继续说话的第二局"],
+    "steps": [
+      [172, "He keeps talking as the next match starts.", "下一局开始，他继续说话。"],
+      [274, "The second game goes into overtime.", "第二局进入加时。"],
+      [331, "The host marks a tiebreaker win.", "主播标出平局判定获胜的时刻。"]
+    ]
   }
 }

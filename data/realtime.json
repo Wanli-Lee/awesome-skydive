@@ -632,6 +632,15 @@
           ],
           "cue": 0,
           "comparison": true
+        },
+        {
+          "id": "SD-1521",
+          "basis": "account",
+          "note": [
+            "The opponent keeps playing as the host talks. The author identifies the card decisions and his one reminder, but gives no per-card reaction times.",
+            "主播说话时，对手也在继续出牌。作者交代了谁选牌、自己提醒过什么，没有逐次出牌的响应时间。"
+          ],
+          "cue": 172
         }
       ]
     },
@@ -1286,6 +1295,16 @@
             "A second playtest followed a change by another assistant. The account does not isolate the restart signal or name a defect that the second test verified as fixed.",
             "另一位助手改完后确实又试玩了一轮。是什么信号触发复测、具体哪项问题已验证修好，原文都没说清。"
           ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1523",
+          "basis": "account",
+          "note": [
+            "The request arrives between rounds. The drawing chapter follows the audience questions, but the notes do not establish that the assistant detected a message without prompting.",
+            "两局之间，观众提问后出现了画图环节。章节顺序能确认，助手是否无需提醒就注意到了弹幕仍不清楚。"
+          ],
+          "cue": 2029,
           "comparison": true
         }
       ]
@@ -2052,6 +2071,73 @@
             "The jobs overlapped but access to the pointer was negotiated. No independent input streams or simultaneous cursor movements are shown.",
             "两项工作同时进行，鼠标却需要协商轮用。没有看到两套独立输入或同时移动的光标。"
           ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1505",
+          "basis": "account",
+          "note": [
+            "The post assigns separate players. The video description refers to a second gamepad. Neither establishes which buttons both pressed at the same instant.",
+            "原帖写了分工，视频简介提到第二只手柄。两人各按哪些键、是否恰好同时按下，仍无法确认。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1506",
+          "basis": "account",
+          "note": [
+            "A hit in a duel is a useful outcome, but the author does not time the two inputs. The tournament result cannot settle the human match.",
+            "对战中有一次命中，但作者没给出双方输入的时刻。另一个锦标赛的结果也不能说明这场谁赢。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1507",
+          "basis": "account",
+          "note": [
+            "Aeris reports shared progress. Without this run in the recording, the timing and division of inputs are unknown.",
+            "作者说两人一起推进了关卡。这局没有收进录像，无法核对各自的操作和时机。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1517",
+          "basis": "account",
+          "note": [
+            "Alarcon decides which folders to remove while Skydive operates remotely. Two Macs are involved, but there is no evidence of two simultaneous pointers.",
+            "人决定删哪些，助手隔着远程桌面操作。确实用了两台 Mac，无法证明两个指针同时受控。"
+          ],
+          "cue": 52,
+          "comparison": true
+        },
+        {
+          "id": "SD-1520",
+          "basis": "account",
+          "note": [
+            "The creator marks original play as Матч and replay as Повтор. Two cursors in a mouse test do not show both players issuing commands at once.",
+            "作者用 Матч 标记原始比赛，用 Повтор 标记回放。测试鼠标时出现两个光标，仍不能说明双方同时下达了操作指令。"
+          ],
+          "cue": 119,
+          "comparison": true
+        },
+        {
+          "id": "SD-1522",
+          "basis": "account",
+          "note": [
+            "A recommendation can become stale before a click. The player owns the mouse here, so the advice and the action have different owners but only one person clicks.",
+            "建议从说出到点下去可能已经过时。这局能分清谁建议、谁点击，只有玩家在动鼠标。"
+          ],
+          "cue": 832,
+          "comparison": true
+        },
+        {
+          "id": "SD-1527",
+          "basis": "account",
+          "note": [
+            "The same person compares manual edits with spoken and typed instructions. The methods run in separate trials, so timing them cannot show concurrent control.",
+            "同一个人分轮比较手动修改、口述和打字。三种方式分别计时，无法证明人和助手同时操作。"
+          ],
+          "cue": 239,
           "comparison": true
         }
       ]
@@ -3381,6 +3467,63 @@
             "Mosetti 说自己在分析途中插话纠正。链接从完整演示开头播放，原帖未给改动前后的数字。"
           ],
           "comparison": true
+        },
+        {
+          "id": "SD-1508",
+          "basis": "account",
+          "note": [
+            "The producer catches a change to the wrong control. The spoken correction is clear, but the new tone setting is not documented.",
+            "制作人发现助手动错了旋钮。能定位到口头纠正，但没有最终音色设置可核对。"
+          ],
+          "cue": 248,
+          "comparison": true
+        },
+        {
+          "id": "SD-1510",
+          "basis": "account",
+          "note": [
+            "Bert relays the pause a second after Bart asks. The transcript cannot establish which voice the assistant heard or whether it reached 140 BPM.",
+            "Bart 喊停一秒后，Bert 又说了一次。逐字稿无法确认助手听的是谁，也无法确认是否调到 140 BPM。"
+          ],
+          "cue": 2542,
+          "comparison": true
+        },
+        {
+          "id": "SD-1511",
+          "basis": "account",
+          "note": [
+            "The guest count changes after the ingredients are in the draft. Bert approves the change before sending. Receipt alone cannot verify the arithmetic.",
+            "食材已写入草稿，人数才变。Bert 认可改动后允许发送，收到邮件本身无法证明每项用量都算对了。"
+          ],
+          "cue": 2601
+        },
+        {
+          "id": "SD-1513",
+          "basis": "account",
+          "note": [
+            "Moret keeps adding changes while the first edits are running. The second preview lets her check placement before any public update.",
+            "前面的修改还没结束，Moret 就继续提要求。下一版预览可以检查表单位置，网站没有上线更新。"
+          ],
+          "cue": 185
+        },
+        {
+          "id": "SD-1516",
+          "basis": "account",
+          "note": [
+            "The new instruction names the words around the cut while the transcript is open. The two example timestamps span more than the reported edit time.",
+            "文稿还开着，她用前后的词划定删改范围。文中两张对比图的时间差比作者报告的实际剪切时间更长。"
+          ],
+          "cue": 445
+        },
+        {
+          "id": "SD-1518",
+          "basis": "account",
+          "note": [
+            "The goal changes from collecting prices to helping people choose. The request and the stop are documented, but the requested final tab is not.",
+            "目标从收集价格变成帮人选方案。作者写了改口和叫停的过程，没有展示新增页的结果。"
+          ],
+          "cue": 165,
+          "comparison": true
         }
       ]
     },
@@ -3816,6 +3959,16 @@
             "The instruction was repeated immediately before the test and the user explicitly released the hold. There is no long gap or intervening task.",
             "等待要求在测试前刚刚重申，恢复时也有明确许可。没有长时间间隔或中间任务。"
           ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1525",
+          "basis": "account",
+          "note": [
+            "A 45-minute budget says how long the agent could work. The creator gives no earlier conditional rule followed by a later trigger.",
+            "45 分钟是给任务的时限。作者没有记录先约定一条规则，过一段时间再遇到触发事件的过程。"
+          ],
+          "cue": 132,
           "comparison": true
         }
       ]
@@ -4885,6 +5038,24 @@
             "The request named an upgrade but left the model to be identified visually. Rawlings’s team describes a second view before the search. The chapter also covers two unrelated errands.",
             "口令只说找升级款，具体型号要看实物。团队称助手先要求换个方式展示，再去查价。链接指向三项事务共用的章节。"
           ]
+        },
+        {
+          "id": "SD-1514",
+          "basis": "account",
+          "note": [
+            "Two and five refer to positions in the open gallery. A redraw before the request could change what those numbers mean.",
+            "“二”和“五”指眼前这一版图库里的位置。要是助手先换一批再听指令，两个数字可能就指向别的图。"
+          ],
+          "cue": 338
+        },
+        {
+          "id": "SD-1515",
+          "basis": "account",
+          "note": [
+            "The reference is Moret’s current camera image. Waiting until the recording layout changes could lose the face she points out.",
+            "她要的是录制当下摄像头里的自己。等录屏布局换了，右下角可能就找不到那张脸了。"
+          ],
+          "cue": 535
         }
       ]
     },

@@ -2,7 +2,7 @@
 
 [← 案例库](README.zh-CN.md) · [English](FIELDWORK.md) · [筛选实测 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)
 
-52 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
+53 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
 
 ## 听写与翻译 · 1
 
@@ -144,7 +144,17 @@ WayToBot 联合发起人请 Skydive 在观猹创建同一场活动。0:41 在 Ma
 
 **本人自述**　客户要求补交工时表，顾问按 Tab 确认发送。节省的时间是本人估计。
 
-## 财务与行情 · 5
+## 财务与行情 · 6
+
+<a name="sd-1512"></a>
+
+**[▶ 本人用指纹登录后，让助手录入邮件里的发票](https://www.youtube.com/watch?v=ec0sYI0s5SA&t=2920s)** · 自述完成
+
+[播客主持人、分析师](https://bitcoinalpha.nl/over-ons) · *YouTube · Turing Station · Bert Slagter* · 2026-12-16 · [`SD-1512`](data/CASES-1501-1750.zh-CN.md#sd-1512) · [Turing Station 官方带时码逐字稿](https://turingstation.nl/podcast/26-bedient-openai-s-skydive-je-computer-echt-sneller-dan-jijzelf)
+
+节目逐字稿 48:40，Bert Slagter 回忆，自己让助手把邮件收到的发票录入本人账套。他用指纹登录，称助手选对了增值税代码并保存了记录。
+
+**本人自述**　Slagter 讲述了自己收到的发票和已保存的账目，登录由本人完成。节目中是事后自述，没有公开发票或账簿供对照。
 
 <a name="sd-1178"></a>
 

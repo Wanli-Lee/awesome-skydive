@@ -1853,5 +1853,61 @@
     "cases": [
       "SD-1466"
     ]
+  },
+  {
+    "url": "https://turingstation.nl/podcast/26-bedient-openai-s-skydive-je-computer-echt-sneller-dan-jijzelf",
+    "en": "Turing Station’s timed transcript",
+    "zh": "Turing Station 官方带时码逐字稿",
+    "cases": [
+      "SD-1510",
+      "SD-1511",
+      "SD-1512"
+    ]
+  },
+  {
+    "url": "https://www.growthacademy.global/blog/openai-skydive-small-business-owners",
+    "en": "Moret’s screenshots and video timestamps",
+    "zh": "Moret 标注了时间的截图与说明",
+    "cases": [
+      "SD-1513",
+      "SD-1514",
+      "SD-1515",
+      "SD-1516"
+    ]
+  },
+  {
+    "url": "https://christopheralarcon.com/blog/how-to-use-chatgpt-skydive",
+    "en": "Alarcon’s test notes and screenshots",
+    "zh": "Alarcon 的测试记录与截图",
+    "cases": [
+      "SD-1517",
+      "SD-1518",
+      "SD-1519"
+    ]
+  },
+  {
+    "url": "https://dtf.ru/chatgpt/5489659-zastavil-chat-gpt-igrat-v-kompyuter",
+    "en": "The player’s original DTF post",
+    "zh": "玩家在 DTF 的原帖",
+    "cases": [
+      "SD-1520"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=831J7DEBDeg",
+    "en": "ViruSs links both edits to this livestream",
+    "zh": "ViruSs 为两段剪辑标出的同一场直播",
+    "cases": [
+      "SD-1523",
+      "SD-1524"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=gG6HQWi3M3s",
+    "en": "Developer’s shorter cut and account of the live ranking",
+    "zh": "开发者剪辑与局中排名说明",
+    "cases": [
+      "SD-160"
+    ]
   }
 ]

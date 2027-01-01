@@ -1619,7 +1619,8 @@
   "SD-636": {
     "seconds": 551,
     "chapters": {
-      "SD-636": 478
+      "SD-636": 478,
+      "SD-1516": 403
     },
     "poster": "https://i.ytimg.com/vi/bdaJIZwkqR8/mqdefault.jpg"
   },
@@ -3754,5 +3755,122 @@
   "SD-1504": {
     "seconds": 61,
     "embedded": true
+  },
+  "SD-1505": {
+    "seconds": 1175,
+    "poster": "https://i.ytimg.com/vi/pBs2m7T4UbQ/mqdefault.jpg",
+    "chapters": {
+      "SD-1505": 0
+    },
+    "credit": "Æris_antireal",
+    "url": "https://www.youtube.com/watch?v=pBs2m7T4UbQ"
+  },
+  "SD-1506": {
+    "seconds": 570,
+    "poster": "https://i.ytimg.com/vi/0zG2K7zSidE/mqdefault.jpg",
+    "chapters": {
+      "SD-1506": 0
+    },
+    "credit": "Æris_antireal",
+    "url": "https://www.youtube.com/watch?v=0zG2K7zSidE"
+  },
+  "SD-1508": {
+    "seconds": 815,
+    "poster": "https://i.ytimg.com/vi/ZIS5722SFZE/mqdefault.jpg",
+    "chapters": {
+      "SD-1508": 248,
+      "SD-1509": 660
+    }
+  },
+  "SD-1510": {
+    "seconds": 6360,
+    "poster": "https://i.ytimg.com/vi/ec0sYI0s5SA/mqdefault.jpg",
+    "chapters": {
+      "SD-1510": 2463,
+      "SD-1511": 2543,
+      "SD-1512": 2920
+    },
+    "timing": "transcript"
+  },
+  "SD-1513": {
+    "seconds": 585,
+    "poster": "https://i.ytimg.com/vi/KncyL9TV3W0/mqdefault.jpg",
+    "chapters": {
+      "SD-1513": 185,
+      "SD-1514": 335,
+      "SD-1515": 535
+    }
+  },
+  "SD-1517": {
+    "seconds": 719,
+    "poster": "https://i.ytimg.com/vi/xrMzo-4nUh8/mqdefault.jpg",
+    "chapters": {
+      "SD-1517": 52,
+      "SD-1518": 165,
+      "SD-1519": 453
+    }
+  },
+  "SD-1520": {
+    "seconds": 711,
+    "poster": "https://i.ytimg.com/vi/kK-aYFxMBt4/mqdefault.jpg",
+    "chapters": {
+      "SD-1520": 119
+    }
+  },
+  "SD-1521": {
+    "seconds": 394,
+    "poster": "https://i.ytimg.com/vi/iWIXC3vrWkM/mqdefault.jpg",
+    "chapters": {
+      "SD-1521": 55
+    }
+  },
+  "SD-1522": {
+    "seconds": 6320,
+    "poster": "https://i.ytimg.com/vi/vV-bIHFV0tM/mqdefault.jpg",
+    "chapters": {
+      "SD-1522": 832
+    }
+  },
+  "SD-1523": {
+    "seconds": 3689,
+    "poster": "https://i.ytimg.com/vi/a6-o5GogBLU/mqdefault.jpg",
+    "chapters": {
+      "SD-1523": 2029
+    }
+  },
+  "SD-1524": {
+    "seconds": 4605,
+    "poster": "https://i.ytimg.com/vi/-yn_cbYzWaM/mqdefault.jpg",
+    "chapters": {
+      "SD-1524": 12
+    }
+  },
+  "SD-1525": {
+    "seconds": 833,
+    "poster": "https://i.ytimg.com/vi/_w0q61PZ4OA/mqdefault.jpg",
+    "chapters": {
+      "SD-1525": 132
+    }
+  },
+  "SD-1526": {
+    "seconds": 530,
+    "poster": "https://i.ytimg.com/vi/NgBsdHb--n8/mqdefault.jpg",
+    "chapters": {
+      "SD-1526": 72
+    }
+  },
+  "SD-1527": {
+    "seconds": 327,
+    "poster": "https://i.ytimg.com/vi/Gedl8ZEHAPg/mqdefault.jpg",
+    "chapters": {
+      "SD-1527": 239
+    }
+  },
+  "SD-1528": {
+    "seconds": 1211,
+    "poster": "https://i.ytimg.com/vi/5BOXrBIlmK4/mqdefault.jpg",
+    "chapters": {
+      "SD-1528": 94
+    }
   }
 }

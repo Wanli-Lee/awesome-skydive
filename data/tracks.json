@@ -580,6 +580,18 @@
         "悉尼 Northshore School of Art 官网列有教师 Ako Lamble，并提供 2027 年可填写的报名表。表单能核验，编辑与上传过程来自她的自述。"
       ],
       "role_url": "https://art-art.com.au/nsa1/about-nsa-teachers/"
+    },
+    "SD-1512": {
+      "role": [
+        "Podcast host and analyst",
+        "播客主持人、分析师"
+      ],
+      "basis": "account",
+      "scope": [
+        "Slagter describes an invoice he received and a saved entry in his own accounts. He handled login. The recording is his account of the work, with no public invoice or ledger for comparison.",
+        "Slagter 讲述了自己收到的发票和已保存的账目，登录由本人完成。节目中是事后自述，没有公开发票或账簿供对照。"
+      ],
+      "role_url": "https://bitcoinalpha.nl/over-ons"
     }
   },
   "sample": [
@@ -733,7 +745,9 @@
     "SD-1486",
     "SD-1488",
     "SD-1499",
-    "SD-1502"
+    "SD-1502",
+    "SD-1513",
+    "SD-1514"
   ],
   "hold": [
     "SD-004",
