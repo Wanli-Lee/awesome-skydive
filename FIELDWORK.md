@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [简体中文](FIELDWORK.zh-CN.md) · [Filter fieldwork ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)
 
-61 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
+62 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
 
 ## Dictation and translation · 1
 
@@ -559,6 +559,18 @@ Around 1:55 Sheel Mohnot says he has started Skydive on the show agenda. By 2:18
 In episode 5414, around 8:15, Tom Merritt describes dictating into his regular text file, then having Skydive copy the passage into the show’s rundown in Google Docs and make it bold. Around 8:54 he explains why he went back to typing. He was faster on his own.
 
 **Firsthand report**　Merritt describes editing the rundown for his show. The episode captures his account. The screen edits and the final rundown are unavailable.
+
+## Development · 1
+
+<a name="sd-1758"></a>
+
+**[▶ Set up domain records for Sceneplot email](https://x.com/Mhstr_unique/status/2135075344403042742)** · Partial
+
+Software engineer · *X · Mhstr\_unique* · 2026-12-21 · [`SD-1758`](data/CASES-1751-2000.md#sd-1758)
+
+Software engineer Umar Zakari reports using voice instructions on a Mac to switch between Resend and Cloudflare and configure DNS for Sceneplot. Registration of the records and end-to-end delivery were not independently checked.
+
+**Firsthand report**　Zakari names his job and the project. He describes configuration in progress across two services. No successful test message is documented.
 
 ## Testing and debugging · 2
 

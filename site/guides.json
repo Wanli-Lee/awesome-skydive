@@ -1197,5 +1197,13 @@
       [11, "The speaker’s caption specifies Contract ID.", "口述字幕要求使用 Contract ID。"],
       [16, "Skydive identifies Supplier ID and asks before adding a column.", "提示已有 Supplier ID，询问是否要加列。"]
     ]
+  },
+  "SD-1749": {
+    "title": ["Recheck a WordPress category", "回查旧条目的归档分类"],
+    "steps": [
+      [48, "The archive box is checked in the editor.", "编辑器里勾选了“历史收录”。"],
+      [92, "The speaker asks about the previous category.", "用户追问原分类有没有取消。"],
+      [99, "Codex appears under the archive label in the list.", "列表中的 Codex 已归入“历史收录”。"]
+    ]
   }
 }

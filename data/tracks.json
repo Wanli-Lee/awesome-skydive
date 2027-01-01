@@ -682,6 +682,17 @@
         "The author identifies the lecture and audience and shows the deck. The report concerns preparation, with no claim of live cueing during the lecture.",
         "作者交代讲座对象并展示成稿。声音控制发生在制作课件时，未说在讲座现场用过。"
       ]
+    },
+    "SD-1758": {
+      "role": [
+        "Software engineer",
+        "软件工程师"
+      ],
+      "basis": "account",
+      "scope": [
+        "Zakari names his job and the project. He describes configuration in progress across two services. No successful test message is documented.",
+        "Zakari 说明了自己的岗位和项目，记录了跨两个服务配置域名的过程。没有测试邮件成功送达的证据。"
+      ]
     }
   },
   "sample": [
@@ -948,7 +959,8 @@
     "SD-1745",
     "SD-1746",
     "SD-1747",
-    "SD-1748"
+    "SD-1748",
+    "SD-1782"
   ],
   "hold": [
     "SD-004",

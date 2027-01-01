@@ -1517,6 +1517,16 @@
       ],
       "entries": [
         {
+          "id": "SD-1749",
+          "basis": "frames",
+          "note": [
+            "The speaker announces a game at 0:28. Sampled frames show the site editor and task list, without a visible second game input. The spoken checks during cleanup are observable.",
+            "0:28 用户说去玩游戏。抽查画面里有编辑器和后台清单，能看到用户中途追问，没看到另一路游戏输入。"
+          ],
+          "cue": 28,
+          "comparison": true
+        },
+        {
           "id": "SD-1430",
           "basis": "frames",
           "note": [
@@ -2404,6 +2414,16 @@
             "The same visible insertion point led to different destinations after an input-device switch. Both inputs came from the person, one after the other. This isolates a handoff problem rather than simultaneous control.",
             "可见插入点相同，换设备后文字去向不同。两次输入都来自人，并且先后发生。这里能检验输入交接，未测试人机同时控制。"
           ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1760",
+          "basis": "account",
+          "note": [
+            "Watching a separate game does not establish that the user and the assistant were both sending inputs. The author says the recording is sped up.",
+            "看球可以与查车同时发生，但没证据表明人和助手同时操作设备。作者说明录像已加速。"
+          ],
+          "cue": 0,
           "comparison": true
         }
       ]
@@ -3985,6 +4005,46 @@
             "订单在邮件里一改再改，但执行中没有人插话。提交前随时可以回看每次修改。"
           ],
           "comparison": true
+        },
+        {
+          "id": "SD-1750",
+          "basis": "account",
+          "note": [
+            "The new message is followed by a different choice of tools. The card may already have been finished when the message arrived, so a mid-action switch is unproven.",
+            "新消息之后换了工具。消息发出时卡片可能已完成，未证明正在执行的操作被中途打断。"
+          ],
+          "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1751",
+          "basis": "account",
+          "note": [
+            "The author says they occasionally spoke up after giving an initial instruction. The post does not identify a changed requirement or the action taken in response.",
+            "作者说给过一次初始指令，后来边看边偶尔插话。未交代具体改了哪项要求，也没有可定位的对应动作。"
+          ],
+          "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1755",
+          "basis": "account",
+          "note": [
+            "The user noticed the new table during the operation. The account does not establish an instruction to undo it or any later removal.",
+            "用户看到新增表格后当场开口。原文没明确要求撤销的措辞，也没确认助手后来删掉了表格。"
+          ],
+          "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1756",
+          "basis": "account",
+          "note": [
+            "Dismissing a window while work continues does not establish that a stop command was sent and ignored.",
+            "窗口缩小后仍在执行，只能说明关窗的效果，不能据此认定助手无视了停止命令。"
+          ],
+          "cue": 0,
+          "comparison": true
         }
       ]
     },
@@ -5229,6 +5289,16 @@
           ],
           "cue": 0,
           "comparison": true
+        },
+        {
+          "id": "SD-1762",
+          "basis": "account",
+          "note": [
+            "The course keeps scrolling, but neither pre-jump timing nor a pointer trajectory is available. A difficult game alone cannot identify predictive control.",
+            "赛道持续滚动，但没有障碍到达前的起跳时刻或指针轨迹。仅凭游戏难度无法判断有没有提前量。"
+          ],
+          "cue": 0,
+          "comparison": true
         }
       ]
     },
@@ -5678,6 +5748,16 @@
           "note": [
             "The author describes a camera signal and work on the sound in the same session. The source does not isolate what one hand motion changed or separate it from spoken direction.",
             "能确认作者描述了同一场制作中的手势和调音。单个手势改变了什么参数、能否与口述的影响分开，还缺证据。"
+          ],
+          "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1757",
+          "basis": "account",
+          "note": [
+            "The editor reports a difference between two sets of footage. Without the same frames tested with and without speech, the effect of the soundtrack is unresolved.",
+            "作者比较的是两批素材。没看到同一组画面在有声和去掉对白后分别测试，不能单独归因于对白。"
           ],
           "cue": 0,
           "comparison": true
