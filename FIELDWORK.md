@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [简体中文](FIELDWORK.zh-CN.md) · [Filter fieldwork ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)
 
-53 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
+54 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
 
 ## Dictation and translation · 1
 
@@ -512,7 +512,17 @@ Systems engineer Dalhi asked Skydive to flag anything unusual during a work test
 
 **Firsthand report**　The engineer describes an assigned system test and retained approval over the run. Completion counts processed images. A five-row spot check does not validate every result.
 
-## AI collaboration · 2
+## AI collaboration · 3
+
+<a name="sd-1560"></a>
+
+**[Review a live file-sharing site while Codex checks the code](https://linkinseconds.com/blog/openai-skydive-alternatives)** · Reported done
+
+[File-sharing service founder and operator](https://linkinseconds.com/about) · *Link in Seconds · Sunny* · 2026-12-16 · [`SD-1560`](data/CASES-1501-1750.md#sd-1560)
+
+Sunny reports running Skydive through the site’s admin pages, Search Console, analytics and social accounts while Codex reviewed code. The operator says Claude Code verified five of six findings and part of the sixth, then handled the fixes. No independent audit is provided.
+
+**Firsthand report**　The operator in Surat describes a review of his own service. Skydive read the dashboards, Codex examined the code and Claude Code checked the findings and made fixes. The six findings belong to the combined review.
 
 <a name="sd-1019"></a>
 

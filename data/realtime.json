@@ -641,6 +641,24 @@
             "主播说话时，对手也在继续出牌。作者交代了谁选牌、自己提醒过什么，没有逐次出牌的响应时间。"
           ],
           "cue": 172
+        },
+        {
+          "id": "SD-1530",
+          "basis": "account",
+          "note": [
+            "Compare the upper-left answer with the changing scene near the trees and bridge. Ling describes concurrent play and commentary. Her chapter markers do not measure how current the answer was.",
+            "把左上角的回答与右侧树林、桥边的变化放在一起看。作者说它边打边解说，章节时间不能说明回复落后画面多久。"
+          ],
+          "cue": 944
+        },
+        {
+          "id": "SD-1537",
+          "basis": "account",
+          "note": [
+            "The reader reports that the annotations kept pace. The interview leaves open whether each page turn required a new request.",
+            "读者说注释跟得上阅读速度，访谈没有说明每次翻页后是否要重新开口。"
+          ],
+          "comparison": true
         }
       ]
     },
@@ -1305,6 +1323,15 @@
             "两局之间，观众提问后出现了画图环节。章节顺序能确认，助手是否无需提醒就注意到了弹幕仍不清楚。"
           ],
           "cue": 2029,
+          "comparison": true
+        },
+        {
+          "id": "SD-1539",
+          "basis": "account",
+          "note": [
+            "Who is being addressed changes while the microphone stays open. The author reports selective responses in one setting, without testing voice identification.",
+            "麦克风开着，说话对象中途改变。作者只记录了这次有选择地回应，未测试声纹识别。"
+          ],
           "comparison": true
         }
       ]
@@ -3524,6 +3551,39 @@
           ],
           "cue": 165,
           "comparison": true
+        },
+        {
+          "id": "SD-1535",
+          "basis": "account",
+          "note": [
+            "Chen changed how the agent should find silence. He describes the switch in the post. The attached 3:37 clip records the earlier project, so it cannot verify the timing of this instruction.",
+            "改的是寻找静音片段的方法。切换过程来自作者自述，所附的 3 分 37 秒视频录的是上一次项目，不能用来给这次改令计时。"
+          ]
+        },
+        {
+          "id": "SD-1536",
+          "basis": "account",
+          "note": [
+            "Huang also says he sometimes spoke incorrectly and the action finished before he could correct it. The account does not identify an attempted reversal in this particular example.",
+            "黄东旭还说有时自己说错，没来得及改口操作就结束了。他没有说这次开字幕时也尝试过撤回。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1540",
+          "basis": "account",
+          "note": [
+            "The first interruption changes the starting point. A second question about the single column leads to a repair before aggregation. This sequence is documented in the author’s write-up.",
+            "第一次打断改了建表方式，第二次追问促使助手先分栏再汇总。顺序来自作者的实测文章。"
+          ]
+        },
+        {
+          "id": "SD-1550",
+          "basis": "account",
+          "note": [
+            "The stop command arrives during work. The author reports a halt, with no timing or check of the last edit. The input setup used prerecorded audio.",
+            "停止指令在操作中途进入。作者确认停下，未计时或检查最后一笔修改。测试使用预录语音。"
+          ]
         }
       ]
     },
@@ -4634,6 +4694,16 @@
           ],
           "cue": 0,
           "comparison": true
+        },
+        {
+          "id": "SD-1532",
+          "basis": "account",
+          "note": [
+            "Check the aim as the view changes. The author reports firing, but the chapter does not show how far in advance the crosshair moved.",
+            "对照视角变化和准星位置。作者说助手开了枪，章节说明不足以判断准星有没有提前到位。"
+          ],
+          "cue": 192,
+          "comparison": true
         }
       ]
     },
@@ -5056,6 +5126,16 @@
             "她要的是录制当下摄像头里的自己。等录屏布局换了，右下角可能就找不到那张脸了。"
           ],
           "cue": 535
+        },
+        {
+          "id": "SD-1529",
+          "basis": "account",
+          "note": [
+            "The phone interprets the gesture. Skydive receives a spoken number. Ling says the phone corrected a counting error a few seconds later in the first trial. Whether the correction beat the click is unclear.",
+            "手势由手机识别，Skydive 收到的是口头报数。灵姐说第一轮手机数错，过了几秒才更正。改口有没有赶上点击，简介没有交代。"
+          ],
+          "cue": 855,
+          "comparison": true
         }
       ]
     },

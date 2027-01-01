@@ -592,6 +592,18 @@
         "Slagter 讲述了自己收到的发票和已保存的账目，登录由本人完成。节目中是事后自述，没有公开发票或账簿供对照。"
       ],
       "role_url": "https://bitcoinalpha.nl/over-ons"
+    },
+    "SD-1560": {
+      "role": [
+        "File-sharing service founder and operator",
+        "文件分享服务创始人兼运营者"
+      ],
+      "basis": "account",
+      "scope": [
+        "The operator in Surat describes a review of his own service. Skydive read the dashboards, Codex examined the code and Claude Code checked the findings and made fixes. The six findings belong to the combined review.",
+        "印度苏拉特的经营者复盘本人运营的网站。Skydive 巡查后台，Codex 看代码，Claude Code 复核和修正。六项发现来自联合检查，不能都归给 Skydive。"
+      ],
+      "role_url": "https://linkinseconds.com/about"
     }
   },
   "sample": [
@@ -747,7 +759,18 @@
     "SD-1499",
     "SD-1502",
     "SD-1513",
-    "SD-1514"
+    "SD-1514",
+    "SD-1529",
+    "SD-1540",
+    "SD-1541",
+    "SD-1550",
+    "SD-1551",
+    "SD-1552",
+    "SD-1553",
+    "SD-1554",
+    "SD-1555",
+    "SD-1556",
+    "SD-1557"
   ],
   "hold": [
     "SD-004",

@@ -2,7 +2,7 @@
 
 [← 案例库](README.zh-CN.md) · [English](FIELDWORK.md) · [筛选实测 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)
 
-53 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
+54 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
 
 ## 听写与翻译 · 1
 
@@ -512,7 +512,17 @@ Szabo 想把 Zoom 会议转播到 Facebook 会员群。她说助手用箭头引�
 
 **本人自述**　工程师记录了本人负责的系统测试，启动由人授权。89 是处理张数，只抽查了五行，不能推及全部识别结果。
 
-## 多助手协作 · 2
+## 多助手协作 · 3
+
+<a name="sd-1560"></a>
+
+**[助手巡查文件分享站后台，Codex 同时检查代码](https://linkinseconds.com/blog/openai-skydive-alternatives)** · 自述完成
+
+[文件分享服务创始人兼运营者](https://linkinseconds.com/about) · *Link in Seconds · Sunny* · 2026-12-16 · [`SD-1560`](data/CASES-1501-1750.zh-CN.md#sd-1560)
+
+Sunny 说自己让助手查运营中的网站后台、Search Console、分析工具和社交账号，同时让 Codex 查代码。按站方自述，Claude Code 复核六项发现，五项成立、一项部分成立，后续修复也由 Claude Code 承担。未见独立审计。
+
+**本人自述**　印度苏拉特的经营者复盘本人运营的网站。Skydive 巡查后台，Codex 看代码，Claude Code 复核和修正。六项发现来自联合检查，不能都归给 Skydive。
 
 <a name="sd-1019"></a>
 

@@ -1909,5 +1909,57 @@
     "cases": [
       "SD-160"
     ]
+  },
+  {
+    "url": "https://ytget.cc/entry/openai-skydive-computer-control-test",
+    "en": "YTGet notes and stills",
+    "zh": "YTGet 看片笔记与截图",
+    "cases": [
+      "SD-1531",
+      "SD-1532"
+    ]
+  },
+  {
+    "url": "https://superskydive.ai/zh/use-cases/terry-chen-skydive-photoshop",
+    "en": "SuperSkydive viewing notes",
+    "zh": "SuperSkydive 看片记录",
+    "cases": [
+      "SD-1533",
+      "SD-1534"
+    ]
+  },
+  {
+    "url": "https://weibo.com/2/detail/5376732144077297",
+    "en": "Chen’s 3:37 recording of the earlier edit",
+    "zh": "陈两把补发的 3 分 37 秒操作录屏",
+    "cases": [
+      "SD-1009"
+    ]
+  },
+  {
+    "url": "https://www.huxiu.com/article/4918179.html",
+    "en": "Interview text by 硅谷101",
+    "zh": "硅谷101 访谈文字稿",
+    "cases": [
+      "SD-1536",
+      "SD-1537",
+      "SD-1538"
+    ]
+  },
+  {
+    "url": "https://www.v2ex.com/t/1266158#r_18405620",
+    "en": "The player names the game in an earlier reply",
+    "zh": "玩家在前一条回帖中注明游戏名",
+    "cases": [
+      "SD-1544"
+    ]
+  },
+  {
+    "url": "https://www.v2ex.com/t/1266548#r_18412775",
+    "en": "Follow-up in the same thread",
+    "zh": "同帖后续讨论",
+    "cases": [
+      "SD-1549"
+    ]
   }
 ]

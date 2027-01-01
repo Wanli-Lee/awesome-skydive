@@ -3872,5 +3872,31 @@
     "chapters": {
       "SD-1528": 94
     }
+  },
+  "SD-1529": {
+    "seconds": 1119,
+    "embedded": true,
+    "chapters": {
+      "SD-1529": 839
+    }
+  },
+  "SD-1530": {
+    "seconds": 1576,
+    "poster": "https://i.ytimg.com/vi/2aDi5urblSo/mqdefault.jpg",
+    "chapters": {
+      "SD-1530": 631
+    },
+    "credit": "灵姐说AI · Ling Talk AI",
+    "url": "https://www.youtube.com/watch?v=2aDi5urblSo"
+  },
+  "SD-1531": {
+    "seconds": 1186,
+    "poster": "https://i.ytimg.com/vi/1mMQyJGu5Ro/mqdefault.jpg",
+    "chapters": {
+      "SD-1531": 84,
+      "SD-1532": 192,
+      "SD-1533": 390,
+      "SD-1534": 455
+    }
   }
 }

@@ -1098,5 +1098,20 @@
       [274, "The second game goes into overtime.", "第二局进入加时。"],
       [331, "The host marks a tiebreaker win.", "主播标出平局判定获胜的时刻。"]
     ]
+  },
+  "SD-1529": {
+    "title": ["Follow the spoken handoff", "跟着声音看两台设备如何接力"],
+    "steps": [
+      [839, "Check which device sees the raised fingers and which one controls the pointer.", "先分清哪台设备看手势，哪台控制光标。"],
+      [855, "Listen for the phone’s correction and compare it with the click on the computer.", "留意手机报错后何时更正，再看电脑在何时点击。"]
+    ]
+  },
+  "SD-1530": {
+    "title": ["Three attempts at the same game", "三局对照"],
+    "steps": [
+      [631, "The first defeat leads into the retry.", "第一局落败，留意接下来如何重试。"],
+      [785, "Check the second explanation against the replay.", "对照第二局录像和助手自己的复盘。"],
+      [944, "For ten seconds at normal speed, compare the answer with the action near the bridge.", "看十秒原速画面，核对回答与桥边的战况。"]
+    ]
   }
 }
