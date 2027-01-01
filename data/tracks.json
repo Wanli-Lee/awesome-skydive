@@ -568,6 +568,18 @@
         "The engineer describes an assigned system test and retained approval over the run. Completion counts processed images. A five-row spot check does not validate every result.",
         "工程师记录了本人负责的系统测试，启动由人授权。89 是处理张数，只抽查了五行，不能推及全部识别结果。"
       ]
+    },
+    "SD-1466": {
+      "role": [
+        "Art school operator and teacher",
+        "艺术学校经营者兼教师"
+      ],
+      "basis": "account",
+      "scope": [
+        "Ako describes revising the school’s application form and replacing the live copy. The report does not establish whether an applicant used it.",
+        "作者自述修改本校申请表并替换网站上的原件。没有申请人实际填报的证据。"
+      ],
+      "role_url": "https://note.com/akolamble"
     }
   },
   "sample": [
@@ -705,7 +717,17 @@
     "SD-1414",
     "SD-1415",
     "SD-1416",
-    "SD-1427"
+    "SD-1427",
+    "SD-1457",
+    "SD-1458",
+    "SD-1459",
+    "SD-1461",
+    "SD-1464",
+    "SD-1474",
+    "SD-1475",
+    "SD-1481",
+    "SD-1482",
+    "SD-1483"
   ],
   "hold": [
     "SD-004",

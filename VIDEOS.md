@@ -2,7 +2,7 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**574 original videos** · [YouTube · 188](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 135](#short) · [Longer X clips · 171](#long) · [In posts · 30](#embedded)
+**577 original videos** · [YouTube · 191](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 135](#short) · [Longer X clips · 171](#long) · [In posts · 30](#embedded)
 
 [🤖 Robotics across platforms · 43](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -22,11 +22,11 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 **Learning and research**<br>[Education 7](#watch-education) · [Research 25](#watch-research) · [Visual search and review 11](#watch-visual) · [Data analysis 25](#watch-data)
 
-**Creative work**<br>[Drawing and design 63](#watch-design) · [Photo editing 10](#watch-photo) · [3D and animation 19](#watch-modeling) · [Video production 61](#watch-media) · [Music and audio 23](#watch-music) · [Streaming and podcasts 17](#watch-streaming)
+**Creative work**<br>[Drawing and design 63](#watch-design) · [Photo editing 10](#watch-photo) · [3D and animation 19](#watch-modeling) · [Video production 63](#watch-media) · [Music and audio 23](#watch-music) · [Streaming and podcasts 17](#watch-streaming)
 
-**Tech**<br>[Development 9](#watch-development) · [Testing and debugging 14](#watch-testing) · [AI collaboration 23](#watch-agents) · [Engineering and print 15](#watch-engineering) · [Desktop and IT 20](#watch-desktop) · [Connected devices 24](#watch-devices) · [Robotics & Embodied AI 43](#robotics)
+**Tech**<br>[Development 9](#watch-development) · [Testing and debugging 14](#watch-testing) · [AI collaboration 23](#watch-agents) · [Engineering and print 15](#watch-engineering) · [Desktop and IT 21](#watch-desktop) · [Connected devices 24](#watch-devices) · [Robotics & Embodied AI 43](#robotics)
 
-**Games and sport**<br>[Boards and puzzles 41](#watch-tabletop) · [Action and strategy 93](#watch-games) · [Sports and fitness 7](#watch-sports)
+**Games and sport**<br>[Boards and puzzles 41](#watch-tabletop) · [Action and strategy 94](#watch-games) · [Sports and fitness 7](#watch-sports)
 
 <a name="realtime"></a>
 
@@ -756,6 +756,11 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 - [▶ Redraw a profile picture from a reference](https://www.youtube.com/watch?v=p-o3cCNQhPc) · Profile photo · ⚪ Unclear · [`SD-149`](data/CASES-0001-0250.md#sd-149)
 - [▶ 7:29　Move the mouse during a video edit](https://www.youtube.com/watch?v=p-o3cCNQhPc&t=449s) · DaVinci Resolve · 🟡 Partial · [`SD-148`](data/CASES-0001-0250.md#sd-148)
 
+### [マイケル@WebとAIの仕組み図解](https://www.youtube.com/watch?v=vwXSEuzFVWE) · 13:36
+
+- [▶ Undo five file groups and sort the same nine files by date](https://www.youtube.com/watch?v=vwXSEuzFVWE) · [Account](https://note.com/michael_pwe/n/n6aa80e88061f) · File manager · 🟢 Reported done · [`SD-1461`](data/CASES-1251-1500.md#sd-1461)
+- [▶ Keep short pauses after silence trimming has begun](https://www.youtube.com/watch?v=vwXSEuzFVWE) · [Account](https://note.com/michael_pwe/n/n6aa80e88061f) · Final Cut Pro · 🟢 Reported done · [`SD-1462`](data/CASES-1251-1500.md#sd-1462)
+
 ### [Tim Maines](https://www.youtube.com/watch?v=DwIkADNk6Uo) · 13:55
 
 - [▶ 3:41　Sing a swing beat and watch it become MIDI drums](https://www.youtube.com/watch?v=DwIkADNk6Uo&t=221s) · REAPER + MIDI · 🟢 Reported done · [`SD-529`](data/CASES-0501-0750.md#sd-529)
@@ -896,6 +901,10 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 ### [Crypto Hustle](https://www.youtube.com/watch?v=JPbP1Cq4r1A) · 3:54
 
 - [▶ 1:00　Mark Fed decisions on a Bitcoin chart](https://www.youtube.com/watch?v=JPbP1Cq4r1A&t=60s) · Bitcoin chart · 🟢 Reported done · [`SD-468`](data/CASES-0251-0500.md#sd-468)
+
+### [GoodTechTV](https://www.youtube.com/watch?v=OqwpyWYxrHo) · 4:10
+
+- [▶ Give battle commands while the enemies keep moving](https://www.youtube.com/watch?v=OqwpyWYxrHo) · [Account](https://note.com/goodtechtv/n/n3f207a5d7588) · Mega Man Battle Network 4 + Windows · 🟢 Reported done · [`SD-1465`](data/CASES-1251-1500.md#sd-1465)
 
 ### [CivilGeniX](https://www.youtube.com/watch?v=Ei96KOETVSE) · 4:18
 
@@ -1048,6 +1057,10 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 ### [AionForge](https://www.youtube.com/watch?v=BV9s4I_IGqs) · 10:20
 
 - [▶ 2:50　Give Skydive Player 2 and take on the same enemies](https://www.youtube.com/watch?v=BV9s4I_IGqs&t=170s) · Last Light-Up · 🟢 Reported done · [`SD-1289`](data/CASES-1251-1500.md#sd-1289)
+
+### [安達恵利子](https://www.youtube.com/watch?v=vh_aF-_ox4w) · 10:50
+
+- [▶ Pick a passing template by saying “that one”](https://www.youtube.com/watch?v=vh_aF-_ox4w) · [Account](https://note.com/erikoadachi/n/n051d2204f41c) · Canva · 🟢 Reported done · [`SD-1479`](data/CASES-1251-1500.md#sd-1479)
 
 ### [漂向乌托邦](https://www.youtube.com/watch?v=rkZ6gQkMO2s) · 10:51
 
@@ -2386,12 +2399,14 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-media"></a>
 
-## Video production · 61
+## Video production · 63
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=media) · [All cases and outcomes](README.md#media) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 10:50 | [▶ Pick a passing template by saying “that one”](https://www.youtube.com/watch?v=vh_aF-_ox4w) · [Account](https://note.com/erikoadachi/n/n051d2204f41c) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1479)<br>YouTube · *安達恵利子* |
+| 13:36 | [▶ Keep short pauses after silence trimming has begun](https://www.youtube.com/watch?v=vwXSEuzFVWE) · [Account](https://note.com/michael_pwe/n/n6aa80e88061f) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1462)<br>YouTube · *マイケル@WebとAIの仕組み図解* |
 | 1:00 | [▶ Ask for cuts across more than twenty hours of streams](https://x.com/pittofaia/status/2138273051393569042) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1436)<br>X · *pittofaia* |
 | 2:20 | [▶ Edit a Premiere timeline by voice while wearing display glasses](https://x.com/simonleon_xr/status/2138730344518148250) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1434)<br>X · *simonleon\_xr* |
 | 7:12 | [▶ 1:32 Add a related video after asking to move on to the next Short](https://www.youtube.com/watch?v=xKuxMdbiSuE&t=92s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1337)<br>YouTube · *Dylan Haugen Business* |
@@ -2611,12 +2626,13 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-desktop"></a>
 
-## Desktop and IT · 20
+## Desktop and IT · 21
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=desktop) · [All cases and outcomes](README.md#desktop) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 13:36 | [▶ Undo five file groups and sort the same nine files by date](https://www.youtube.com/watch?v=vwXSEuzFVWE) · [Account](https://note.com/michael_pwe/n/n6aa80e88061f) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1461)<br>YouTube · *マイケル@WebとAIの仕組み図解* |
 | 19:08 | [▶ 4:33 Recover from a blank monitor by changing how a game launches](https://www.youtube.com/watch?v=j2lRc-CI130&t=273s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1359)<br>[▶ 6:57 Check cloud saves before reinstalling a frozen game](https://www.youtube.com/watch?v=j2lRc-CI130&t=417s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1360)<br>YouTube · *Amplified* |
 | 19:09 | [▶ 16:05 Narrow desktop cleanup to icons and windows](https://www.youtube.com/watch?v=Yy6e5E5hGIA&t=965s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1334)<br>YouTube · *小賴我想想* |
 | 7:03 | [▶ 4:19 Bring the earlier spreadsheet back beside the deck](https://www.youtube.com/watch?v=35ARnBYN8Y4&t=259s) · 🟢 [Reported done](data/CASES-1001-1250.md#sd-1194)<br>YouTube · *esor huang* |
@@ -2723,12 +2739,13 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-games"></a>
 
-## Action and strategy · 93
+## Action and strategy · 94
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=games) · [All cases and outcomes](README.md#games) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 4:10 | [▶ Give battle commands while the enemies keep moving](https://www.youtube.com/watch?v=OqwpyWYxrHo) · [Account](https://note.com/goodtechtv/n/n3f207a5d7588) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1465)<br>YouTube · *GoodTechTV* |
 | 5:43 | [▶ Let the assistant pick a game and try the opening level](https://x.com/Chrischen0617/status/2135302019191882137) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1452)<br>X · *Chrischen0617* |
 | 1:10 | [▶ Recover from four percent health in an agent match](https://x.com/KamalUtla/status/2138579400329408709) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1444)<br>X · *KamalUtla* |
 | 3:03 | [▶ Consult a guide while playing Sultan’s Game](https://x.com/MRSHDER/status/2133861509109580227) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1441)<br>X · *MRSHDER* |

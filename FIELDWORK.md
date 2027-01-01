@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [简体中文](FIELDWORK.zh-CN.md) · [Filter fieldwork ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)
 
-51 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
+52 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
 
 ## Dictation and translation · 1
 
@@ -92,7 +92,17 @@ Skydive opened iCloud while looking for CES invitations. Ulanoff redirected it t
 
 **Firsthand report**　The reporter describes screening his own work invitations. He questioned the short list and did not confirm coverage or bookings.
 
-## Documents and forms · 4
+## Documents and forms · 5
+
+<a name="sd-1466"></a>
+
+**[Turn an art school PDF into a fillable form and enlarge its checkboxes](https://note.com/akolamble/n/n50302b1cfff3)** · Reported done
+
+[Art school operator and teacher](https://note.com/akolamble) · *note · Ako (@akolamble)* · 2026-12-18 · [`SD-1466`](data/CASES-1251-1500.md#sd-1466)
+
+After a first PDF, the art school operator asked for fillable fields and then larger checkboxes. Ako says Skydive rebuilt the form, revised the boxes and replaced the website copy through Cyberduck. The PDF utility and a successful submission are unverified.
+
+**Firsthand report**　Ako describes revising the school’s application form and replacing the live copy. The report does not establish whether an applicant used it.
 
 <a name="sd-1254"></a>
 

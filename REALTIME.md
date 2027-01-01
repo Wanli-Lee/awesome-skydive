@@ -1,6 +1,6 @@
 # When does timing matter?
 
-[中文](REALTIME.zh-CN.md) · [Catalog](README.md) · [Interactive guide ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en) · [Tasks with X video · 159](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&medium=x#inspect) · [Shared control, memory and prediction](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=focus#inspect) · [Fieldwork · 9](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&track=field&result=match#inspect)
+[中文](REALTIME.zh-CN.md) · [Catalog](README.md) · [Interactive guide ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en) · [Tasks with X video · 159](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&medium=x#inspect) · [Shared control, memory and prediction](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=focus#inspect) · [Fieldwork · 10](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&track=field&result=match#inspect)
 
 A moving target can vanish. An undo button can expire. A person can change the goal mid-action. For each task, find the new signal, what changed next and what a delay would cost.
 
@@ -62,22 +62,22 @@ Endless Frontier ran GPT-6.1 Terra once per interface on each task. These are in
 
 ## Eight questions
 
-**474 tasks reviewed · 185 matches · 289 comparisons.** One primary skill per task, across all domains. Matches include failures and firsthand accounts. Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.
+**497 tasks reviewed · 196 matches · 301 comparisons.** One primary skill per task, across all domains. Matches include failures and firsthand accounts. Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.
 
-Of 82 cases filed under [Live reactions](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live), 80 were reviewed here and 31 met a rule. Another 154 matches came from other domains. Across all matches, [59 have visual evidence](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&result=match&evidence=visual).
+Of 83 cases filed under [Live reactions](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live), 81 were reviewed here and 31 met a rule. Another 165 matches came from other domains. Across all matches, [59 have visual evidence](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&result=match&evidence=visual).
 
 The evidence column refers to timing. A recording can show the result while the author supplies the trigger. Times are positions in the source, including edited clips. They are unsuitable for measuring system latency.
 
 | Skill | Matches | With visual evidence | In fieldwork | Comparisons |
 |---|---:|---:|---:|---:|
-| [Continuous perception](#monitor) | 36 | 21 | 0 | 24 |
-| [Event response](#event) | 33 | 8 | 1 | 26 |
-| [Simultaneous control](#together) | 5 | 3 | 0 | 69 |
-| [Mid-task redirection](#change) | 95 | 23 | 8 | 27 |
-| [Delayed conditions](#memory) | 0 | 0 | 0 | 38 |
+| [Continuous perception](#monitor) | 37 | 21 | 0 | 24 |
+| [Event response](#event) | 35 | 8 | 1 | 31 |
+| [Simultaneous control](#together) | 5 | 3 | 0 | 70 |
+| [Mid-task redirection](#change) | 101 | 23 | 9 | 31 |
+| [Delayed conditions](#memory) | 0 | 0 | 0 | 40 |
 | [Predictive actions](#predict) | 2 | 1 | 0 | 61 |
-| [Multimodal judgment](#fusion) | 11 | 3 | 0 | 26 |
-| [Proactive intervention](#intervene) | 3 | 0 | 0 | 18 |
+| [Multimodal judgment](#fusion) | 12 | 3 | 0 | 26 |
+| [Proactive intervention](#intervene) | 4 | 0 | 0 | 18 |
 
 <a name="monitor"></a>
 
@@ -91,10 +91,11 @@ When the simulation clock can pause, the arm hangs the mug. With the belt moving
 
 [Filter this skill ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=monitor)
 
-### Matches · 36
+### Matches · 37
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
+| [Give battle commands while the enemies keep moving](https://note.com/goodtechtv/n/n3f207a5d7588) · note · GoodTechTV · [`SD-1465`](data/CASES-1251-1500.md#sd-1465) | Described by author · [Full segment](https://www.youtube.com/watch?v=OqwpyWYxrHo) | The host reports about 0.7 s between the last throw cue and the throw, after earlier instructions to move and attack. The 16.33 s result excludes chip selection. Neither figure measures the whole interaction. |
 | [Annotate a live Counter-Strike match as the play unfolds](https://x.com/DDJCXX/status/2134562159757783353) · X · DDJCXX · [`SD-1432`](data/CASES-1251-1500.md#sd-1432) | Described by author · [0:00](https://x.com/DDJCXX/status/2134562159757783353) | Watch the changing cover and firing angles. The author describes commentary on a running broadcast. Marking the play and controlling a player are separate tasks. |
 | [Hold a moving dot for six seconds](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1402`](data/CASES-1251-1500.md#sd-1402) · [PC Place · Hard run log](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/hard.json) | Task log · Test data | The first recorded change in pointer position came 1.163 s after the press. Check the six-second hold separately from the initial click. The score allows a short look back along the target path. |
 | [Update a live death tally by cause while the game continues](https://www.youtube.com/watch?v=j2lRc-CI130) · YouTube · Amplified · [`SD-1363`](data/CASES-1251-1500.md#sd-1363) | Sampled frames · [14:00](https://www.youtube.com/watch?v=j2lRc-CI130&t=840s) | At 14:00 the count is four. At 16:00 it is eight and the list of causes has grown. The edit verifies distinct states without proving every intervening event was counted. |
@@ -165,7 +166,7 @@ When the simulation clock can pause, the arm hangs the mug. With the belt moving
 
 ## Event response
 
-Two simulated chats show a job joining a queue during an edit. A CAD user reports automatic recovery after crashes. A genuine incoming customer order handled without a reminder remains open.
+A folder appeared while a search was running. In a separate work test, progress sat at image 51 for about three minutes before the assistant flagged it. Neither account identifies a fresh prompt. A real order arriving and being accepted without a nudge remains unverified.
 
 **What counts**　While a task or rule is active, an event calls for a response. Look for a new instruction between signal and action. Distinguish deliberate signals, such as a snap, from surprises, such as an app crash or an incoming request.
 
@@ -173,12 +174,13 @@ Two simulated chats show a job joining a queue during an edit. A CAD user report
 
 [Filter this skill ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=event)
 
-### Matches · 33
+### Matches · 35
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
+| [Create the missing folder while the agent is already searching](https://toolnavira.com/news/chatgpt-skydive-windows/) · Toolnavira · Toolnavira · [`SD-1481`](data/CASES-1251-1500.md#sd-1481) | Described by author · Test data | The state changed after the first failed lookup. The testers report no new instruction before the rename. They do not say whether it was a repeated search or a notification that exposed the folder. |
 | [Use a sip of mate as the cue to forward recent posts](https://www.elobservador.com.uy/ciencia-y-tecnologia/comprar-asado-y-un-pasaje-punta-del-este-lo-que-hace-el-nuevo-chatgpt-la-voz-y-pocos-segundos-n6067910) · El Observador · Juan Pablo De Marco · [`SD-1417`](data/CASES-1251-1500.md#sd-1417) | Described by author | In the section on gestures, the reporter tried the drink cue himself. The clap example next to it belongs to another person. The elapsed time is an estimate for the task. |
-| [A batch stalls on image 51 and the assistant flags it](https://note.com/dalhi/n/ne9bdf28f8ffc?hl=en) · note · Dalhi · [`SD-1413`](data/CASES-1251-1500.md#sd-1413) | Described by author · Fieldwork | Dalhi asked for general warnings in advance, without naming a stall threshold. The account describes the alert before the log check. Neither the cause nor what restarted progress is known. |
+| [A batch stalls on image 51 and the assistant flags it](https://note.com/dalhi/n/ne9bdf28f8ffc?hl=en) · note · Dalhi · [`SD-1413`](data/CASES-1251-1500.md#sd-1413) | Described by author · Fieldwork | A general request to flag concerns preceded the stall. Dalhi puts the first completion screen at about 7:25 after launch, including the three-minute stall. The whole check took about 30 minutes. The cause and the reason for recovery remain unknown. |
 | [Hold an invoice email for two claps and show the first count](https://www.youtube.com/watch?v=gqTJZFbWuY8) · YouTube · Nico Frank · [`SD-1379`](data/CASES-1251-1500.md#sd-1379) · [ECOZA’s notes on the demo](https://www.ecoza.de/blog/chatgpt-skydive-im-e-commerce-routinearbeit-per-sprache) | Sampled frames · [9:43](https://www.youtube.com/watch?v=gqTJZFbWuY8&t=583s) | The first clap changes a visible counter without closing the draft. By 9:46 the composer is gone and a view-message option appears. No independent audio log or delivery confirmation is available. |
 | [Leave the marked tile before it cracks](https://quickgamebench.com/recordings/?id=20261215-111913-sinking-floor-558091) · QuickGameBench · Hui Kang Tong et al. · [`SD-1301`](data/CASES-1251-1500.md#sd-1301) · [Sinking Floor rules and scoring](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/sinking-floor/README.md) | Task log · Test data | The game gives 48 frames of warning. The dodge comes 22 frames after the mark and 26 frames before the scheduled crack. The danger is visible before the move. |
 | [Revise a video after a late brief change, then answer a second chat](https://github.com/octer-ai/skydive_worker) · GitHub · Octer · skydive\_worker · [`SD-1069`](data/CASES-1001-1250.md#sd-1069) | On screen · [0:39](https://github.com/octer-ai/skydive_worker) · Test data | A new chat interrupts an iMovie edit. At 0:52 the second job is queued. A date change comes in, the end card changes to Sep 19 by 1:21, and a price comparison appears at 2:30. The two chats are simulated and the workflow was guided. |
@@ -210,8 +212,9 @@ Two simulated chats show a job joining a queue during an edit. A CAD user report
 | [Press on green across three starts](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1409`](data/CASES-1251-1500.md#sd-1409) · [PC Place · Hard run log](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/hard.json) | Task log · Test data | These are cue-to-press times measured by a browser game on one machine. They do not isolate model latency. |
 | [Pick the six green dots and ignore the crosses](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1410`](data/CASES-1251-1500.md#sd-1410) · [PC Place · Hard run log](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/hard.json) | Task log · Test data | The accepted presses are on appearances 0, 2, 3, 4, 6 and 7. This checks selective response while the sequence advances. |
 | [Toggle a handheld review with each clap](https://medium.com/write-a-catalyst/i-let-chatgpt-control-my-laptop-without-touching-the-mouse-98b38a5117a2) · Medium · Tanzid Ahmed · [`SD-1425`](data/CASES-1251-1500.md#sd-1425) | Described by author | One sound has to produce opposite actions on successive occasions. The report does not establish a long gap or a change of task between claps. |
+| [A tester requests a new button, then checks it in preview](https://note.com/deft_iguana8217/n/n1498a112ecf5) · note · べにづき · [`SD-1459`](data/CASES-1251-1500.md#sd-1459) | Described by author · Test data | In section 2, the coding assistant finishes its work before Skydive starts testing the new control. The author describes no further instruction at that point. The wait length and the signal used to resume are unknown. |
 
-### Comparisons · 26
+### Comparisons · 31
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -241,6 +244,11 @@ Two simulated chats show a job joining a queue during an edit. A CAD user report
 | [Tell viewers how the stream started and report an unintended command](https://x.com/AlexFinn/status/2132576053243609191) · X · AlexFinn · [`SD-1286`](data/CASES-1251-1500.md#sd-1286) | Described by author · [25:35](https://x.com/AlexFinn/status/2132576053243609191) | The false start is the host’s account. A chart stays visible through the samples at 25:26–26:05. The switch after his own request is ambiguous. There is no evidence of a second broadcast. |
 | [Switch from scanning streets to zooming in on lettering](https://www.youtube.com/watch?v=ZH6XdXoZdec) · YouTube · xQc Gaming · [`SD-1369`](data/CASES-1251-1500.md#sd-1369) | Described by author · [2:20:30](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=8430s) | The host states the general rule and immediately points to a specific sign. This cannot separate detecting a new sign from following a direct cue. |
 | [Press six arrow keys against a visible clock](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1411`](data/CASES-1251-1500.md#sd-1411) · [PC Place · Medium run log](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/medium.json) | Task log · Test data | The timetable is known in advance. The small offset from a scheduled time cannot be compared with reaction time to an unexpected green light. |
+| [Recover the scheduling panel without attaching an image twice](https://note.com/ktakahiro/n/n09d0a86d769e) · note · コメ · [`SD-1469`](data/CASES-1251-1500.md#sd-1469) | Described by author | The assistant reacted to a visible validation error during its own submission attempt. The author verified the queue on December 21. Delivery was still pending. |
+| [Hand off verification when the trial ends after a bulk move](https://note.com/ktakahiro/n/na6b22910ac09) · note · コメ · [`SD-1470`](data/CASES-1251-1500.md#sd-1470) | Described by author | The limit appeared after the move, before verification. The user ran the next step. The account reports neither an automatic restart nor a permanent deletion. |
+| [Pause a model test while the artist picks the scene](https://note.com/agent_jissenki/n/ndb3180ba07e7) · note · AI実践記 · [`SD-1474`](data/CASES-1251-1500.md#sd-1474) · [Author’s account of the pause and restart](https://note.com/agent_jissenki/n/n8cbd45be37ff) | Described by author · Test data | The second article establishes the sequence of handoffs. It does not say whether a visible selection alone was enough to resume or another instruction followed. |
+| [Ignore the presenter’s narration while building slides](https://note.com/rumia_dev/n/nfd0b213700e5) · note · ルミア / Rumia · [`SD-1476`](data/CASES-1251-1500.md#sd-1476) | Described by author | The author had already explained which speech to ignore. The slides were ready when the author asked, but no unsolicited completion alert is documented. |
+| [Replay a Roblox build after Claude receives playtest notes](https://note.com/shirai_aka/n/n078bb4d7fe31) · note · しらい · [`SD-1477`](data/CASES-1251-1500.md#sd-1477) | Described by author | A second playtest followed a change by another assistant. The account does not isolate the restart signal or name a defect that the second test verified as fixed. |
 
 <a name="together"></a>
 
@@ -264,7 +272,7 @@ In Last Light-Up the host assigns the second fighter to Skydive. One jumps while
 | [Describe a repair while navigating a Blender mesh](https://x.com/emmanuel_2m/status/2132853217385955786) · X · emmanuel\_2m · [`SD-486`](data/CASES-0251-0500.md#sd-486) | Described by author | The designer navigates a mesh and speaks while the assistant takes screenshots along the way. The overlap is navigation and capture. The reported repair follows afterward. |
 | [Work on a second display remotely](https://x.com/DiamondEyesFox/status/2132740048349225122) · X · DiamondEyesFox · [`SD-063`](data/CASES-0001-0250.md#sd-063) | Described by author | The author kept using the primary display while the assistant worked through a stream of a virtual second display. This is a separate-input setup, with no evidence of two independent pointers in one window. |
 
-### Comparisons · 69
+### Comparisons · 70
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -337,6 +345,7 @@ In Last Light-Up the host assigns the second fighter to Skydive. One jumps while
 | [Collect the same clip’s metrics from three platforms during a podcast](https://www.youtube.com/watch?v=cOMi7dyTD-8) · YouTube · iampoom · [`SD-1383`](data/CASES-1251-1500.md#sd-1383) · [Poom’s walkthrough in Thai](https://iampoom.com/blog/skydive-demo-3-cases) | Sampled frames · [13:32](https://www.youtube.com/watch?v=cOMi7dyTD-8&t=812s) | The host keeps presenting while the note is compiled. Continued speech alone cannot establish separate simultaneous device inputs. |
 | [Try to keep working while Skydive uses the same desktop](https://x.com/niljoun/status/2135246371028599122) · X · niljoun · [`SD-1431`](data/CASES-1251-1500.md#sd-1431) | Described by author · [0:00](https://x.com/niljoun/status/2135246371028599122) | The user reports interference when taking input. The clip supplies no paired device trace that would show both streams continuing independently. |
 | [Hand off the mouse while narrating a software demonstration](https://x.com/itaysk/status/2137259273012785229) · X · itaysk · [`SD-1456`](data/CASES-1251-1500.md#sd-1456) | Described by author · [0:00](https://x.com/itaysk/status/2137259273012785229) | The host explicitly reports keeping both hands off the controls. Narration and agent input can overlap without two people steering separate controls. |
+| [The installer asks to borrow the shared mouse](https://note.com/taka_sas_1979/n/n1250867f647f) · note · 隆之 · [`SD-1473`](data/CASES-1251-1500.md#sd-1473) | Described by author | The jobs overlapped but access to the pointer was negotiated. No independent input streams or simultaneous cursor movements are shown. |
 
 <a name="change"></a>
 
@@ -350,7 +359,7 @@ A scrolling feed reverses on request and a like appears just before the clip end
 
 [Filter this skill ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=change)
 
-### Matches · 95
+### Matches · 101
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -449,8 +458,14 @@ A scrolling feed reverses on request and a like appears just before the clip end
 | [Correct both axes of a pivot analysis by voice](https://theaisidekick.substack.com/p/i-let-chatgpt-control-my-computer) · Substack · Chris · The AI Sidekick · [`SD-1415`](data/CASES-1251-1500.md#sd-1415) | Described by author · Test data | First look for one column per profit amount, then for the field swap. On the second pivot the row labels change while the totals stay put. Waiting was edited out. |
 | [Break up a text-heavy poster while it is being laid out](https://theaisidekick.substack.com/p/i-let-chatgpt-control-my-computer) · Substack · Chris · The AI Sidekick · [`SD-1416`](data/CASES-1251-1500.md#sd-1416) | Described by author · Test data | The initial brief specified the colors. The later complaint concerned the density of the text. The envelope was the assistant’s choice. |
 | [Add an aisle seat as the bus map opens](https://www.elobservador.com.uy/ciencia-y-tecnologia/comprar-asado-y-un-pasaje-punta-del-este-lo-que-hace-el-nuevo-chatgpt-la-voz-y-pocos-segundos-n6067910) · El Observador · Juan Pablo De Marco · [`SD-1418`](data/CASES-1251-1500.md#sd-1418) | Described by author | The route and departure were already set when the seat preference arrived. The author reports a selected aisle seat. Reaching the passenger form took another instruction. |
+| [Keep short pauses after silence trimming has begun](https://note.com/michael_pwe/n/n6aa80e88061f) · note · マイケル · [`SD-1462`](data/CASES-1251-1500.md#sd-1462) | Described by author · [Full segment](https://www.youtube.com/watch?v=vwXSEuzFVWE) | The third test changes the rule for subsequent cuts. The two durations describe the edited footage. There is no verified timecode for the spoken revision. |
+| [Switch an ongoing web search from Safari to Chrome](https://note.com/meg_log4659/n/n08ae29388828) · note · Meg · [`SD-1463`](data/CASES-1251-1500.md#sd-1463) | Described by author | The browser changes while the search goal stays the same. The author reports the switch without giving a measured response time. |
+| [Turn an art school PDF into a fillable form and enlarge its checkboxes](https://note.com/akolamble/n/n50302b1cfff3) · note · Ako (@akolamble) · [`SD-1466`](data/CASES-1251-1500.md#sd-1466) | Described by author · Fieldwork | The checkbox size changed while the fillable form was being prepared. Ako also reports twice having to ask for a completion notice when the screen stopped moving. |
+| [Turn an audience review into a live edit of a consultation page](https://note.com/hito_ai_note/n/nc58cb7db7243) · note · HITO · [`SD-1468`](data/CASES-1251-1500.md#sd-1468) | Described by author | The follow-up changed the job from reading to editing. The author reports a specific change to the page, with no evidence about subsequent sign-ups. |
+| [Reject a track by ear and restore the order of dinner photos](https://note.com/findmarking/n/n8a4bc5b19c30) · note · ほかっちゃ · [`SD-1471`](data/CASES-1251-1500.md#sd-1471) | Described by author | The diner supplied the judgment about which course came first. The revised sequence used image timestamps. The account does not establish whether Skydive could hear the preview audio. |
+| [Redirect a CSS search after spotting the wrong app](https://note.com/taka_sas_1979/n/n7de2a2f95f97) · note · 隆之 · [`SD-1472`](data/CASES-1251-1500.md#sd-1472) | Described by author | The user supplied the missing context after seeing the wrong search. The change of location is reported, with no timing data for the handoff. |
 
-### Comparisons · 27
+### Comparisons · 31
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -481,6 +496,10 @@ A scrolling feed reverses on request and a like appears just before the clip end
 | [Try another route after riding off a cliff](https://www.youtube.com/watch?v=d4UTo9SIm1w) · YouTube · taeyg · [`SD-1290`](data/CASES-1251-1500.md#sd-1290) · [Player’s timeline and notes on gliding](https://www.fmkorea.com/10678361995) | Described by author · [2:10](https://www.youtube.com/watch?v=d4UTo9SIm1w&t=130s) | The player marks a combat order after rerouting. The chapter alone cannot establish whether the new order interrupted an ongoing move or what happened to the original target. |
 | [Review a thumbnail and reject its yellow lettering](https://www.youtube.com/watch?v=gqTJZFbWuY8) · YouTube · Nico Frank · [`SD-1380`](data/CASES-1251-1500.md#sd-1380) | Sampled frames · [10:36](https://www.youtube.com/watch?v=gqTJZFbWuY8&t=636s) | The first design and the objection are clear. Further generation is discussed, but the exact replacement text color is not established. |
 | [Redirect a six-axis arm during a voice-control test](https://x.com/HTrobotics/status/2138588868727431408) · X · HTrobotics · [`SD-1446`](data/CASES-1251-1500.md#sd-1446) | Described by author · [0:00](https://x.com/HTrobotics/status/2138588868727431408) | The team reports a mid-task redirect but does not specify the old and new endpoints. The speech-to-motion transition is unmeasured. |
+| [Set the blade halfway between two earlier lengths](https://note.com/polysuke3000/n/n29428b267878) · note · PolyNyan · [`SD-1458`](data/CASES-1251-1500.md#sd-1458) | Described by author · Test data | The revision refers to two visible states without specifying a number. It follows the first edit, so there is no evidence that a command already in progress had to be cancelled. |
+| [Undo five file groups and sort the same nine files by date](https://note.com/michael_pwe/n/n6aa80e88061f) · note · マイケル · [`SD-1461`](data/CASES-1251-1500.md#sd-1461) | Described by author · [Full segment](https://www.youtube.com/watch?v=vwXSEuzFVWE) · Test data | In the first test, the earlier grouping has already finished when the instruction changes. The observable result is a complete re-sort of the same files. |
+| [Correct a coffee price and check whether the total follows](https://note.com/glossy_llama2528/n/nb4e561b5509b) · note · 谷口俊二 · [`SD-1464`](data/CASES-1251-1500.md#sd-1464) | Described by author · Test data | Section 02 checks that a correction reached both the item and its derived total. The account does not say whether the original note was still being written when the price changed. |
+| [Ask for a running explanation during a spreadsheet test](https://note.com/ai_jitsuyo_next/n/nf490dc1a30cc) · note · AI実用のつづき · [`SD-1467`](data/CASES-1251-1500.md#sd-1467) | Described by author | The author confirms an on-screen reply during the task but does not identify which operations changed after the corrections or how much proceeded without guidance. |
 
 <a name="memory"></a>
 
@@ -498,7 +517,7 @@ The filler marker returns 32:51 after the first acknowledgement. About 3:50 befo
 
 No entries in this review.
 
-### Comparisons · 38
+### Comparisons · 40
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -540,6 +559,8 @@ No entries in this review.
 | [Return to the hidden-number board and keep going](https://www.youtube.com/watch?v=s8nr9KEwslo) · YouTube · xQc Gaming · [`SD-1374`](data/CASES-1251-1500.md#sd-1374) | Sampled frames · [16:00](https://www.youtube.com/watch?v=s8nr9KEwslo&t=960s) | The digits must be retained within a short round. The number of squares is visible, but there is no delayed instruction spanning another task. |
 | [Ask for cuts across more than twenty hours of streams](https://x.com/pittofaia/status/2138273051393569042) · X · pittofaia · [`SD-1436`](data/CASES-1251-1500.md#sd-1436) | Described by author · [0:00](https://x.com/pittofaia/status/2138273051393569042) | Twenty hours describes the source material. There is no timed instruction followed by a later trigger after other work. |
 | [Find an earlier tutorial and try its method in Codex](https://x.com/Reportify_Xu/status/2133416748607037488) · X · Reportify\_Xu · [`SD-1437`](data/CASES-1251-1500.md#sd-1437) | Described by author · [0:00](https://x.com/Reportify_Xu/status/2133416748607037488) | This is a continuous tutorial-to-output assignment. The reported half hour gives no interval between a dormant rule and a separate event. |
+| [Show a dental model export once and reuse the sequence](https://note.com/dental_jitan/n/nc331a3fc32d0) · note · よしや · [`SD-1460`](data/CASES-1251-1500.md#sd-1460) · [Author’s professional background](https://note.com/dental_jitan) | Described by author | The author describes using the procedure again on request. No wait interval, unrelated task or later automatic trigger is documented. |
+| [Keep the calculator closed until the user says to proceed](https://note.com/yurura_life/n/n670756a69249) · note · ゆるら · [`SD-1475`](data/CASES-1251-1500.md#sd-1475) | Described by author · Test data | The instruction was repeated immediately before the test and the user explicitly released the hold. There is no long gap or intervening task. |
 
 <a name="predict"></a>
 
@@ -638,10 +659,11 @@ Watch what “between these two” refers to on an editing timeline. The example
 
 [Filter this skill ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=fusion)
 
-### Matches · 11
+### Matches · 12
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
+| [Pick a passing template by saying “that one”](https://note.com/erikoadachi/n/n051d2204f41c) · note · 安達恵利子 · [`SD-1479`](data/CASES-1251-1500.md#sd-1479) | Described by author · [1:00](https://www.youtube.com/watch?v=vh_aF-_ox4w&t=60s) | The author locates the spoken choice around 1:00. Identifying the intended option depends on the template visible as she speaks. The published clip is edited. |
 | [Follow the speaker across six slide cards, then change all outlines to red](https://www.youtube.com/watch?v=cOMi7dyTD-8) · YouTube · iampoom · [`SD-1382`](data/CASES-1251-1500.md#sd-1382) · [Poom’s walkthrough in Thai](https://iampoom.com/blog/skydive-demo-3-cases) | Sampled frames · [3:09](https://www.youtube.com/watch?v=cOMi7dyTD-8&t=189s) | The same slide remains visible. Match what the host says about continuous viewing, speed and early execution with the changing outline. The order alone cannot rule out sequential highlighting. |
 | [Point to two clips and ask for a transition between them](https://www.bilibili.com/video/BV1wYUMzYEzV) · Bilibili · iceleelikejay · [`SD-641`](data/CASES-0501-0750.md#sd-641) | Described by author · [0:00](https://www.bilibili.com/video/BV1wYUMzYEzV) | “Between these two” needs the location being indicated on the timeline. The author says the pair of clips was understood. Application of the transition remains unverified. |
 | [Point out a motion problem and stop before the sleeve tears](https://x.com/tokiwa_app_jp/status/2132772316195201065) · X · tokiwa\_app\_jp · [`SD-403`](data/CASES-0251-0500.md#sd-403) | Described by author | While an animation played, the developer asked to fix “here.” Skydive opened Blender, then stopped because raising the arm would tear the clothing. The post shows no finished repair. |
@@ -689,7 +711,7 @@ Watch what “between these two” refers to on an editing timeline. The example
 
 ## Proactive intervention
 
-A paper crane tutorial pauses as the learner falls behind. In another recording Lacy reports a warning before sharing his email. The camera shows his reaction. We cannot tell whether he shared it later.
+In Blender a learner deliberately entered 1.25 instead of 1.05. The assistant pointed to the field again and the learner fixed it. The author’s screenshots preserve the warning, but they cannot time it. In another test a tutorial paused when the learner fell behind.
 
 **What counts**　Look for a concrete sign that the user is struggling or going wrong. Did the assistant intervene without a fresh request for help? Distinguish help with pacing, correction of an actual error and a built-in prompt.
 
@@ -697,10 +719,11 @@ A paper crane tutorial pauses as the learner falls behind. In another recording 
 
 [Filter this skill ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=intervene)
 
-### Matches · 3
+### Matches · 4
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
+| [Catch a deliberate scaling mistake while teaching Blender](https://note.com/polysuke3000/n/n29428b267878) · note · PolyNyan · [`SD-1457`](data/CASES-1251-1500.md#sd-1457) · [Author’s figure 09 · Scale X](https://assets.st-note.com/img/1797757455-ePrJzQxInqulRAw678Mjhk9y.png?width=1200) | Described by author · Test data | The artist reports no fresh request for help between entering the wrong value and seeing the correction. Figure 09 shows both prompts and the field in a montage. It cannot establish timing or rule out an omitted exchange. |
 | [Ask for more volume when a voice message becomes hard to hear](https://pt.linkedin.com/posts/rapha-dyxklay_o-novo-lan%C3%A7amento-da-openai-que-%C3%A9-tipo-um-activity-7541085834922315776--p_n) · LinkedIn · Raphael Dyxklay · [`SD-1396`](data/CASES-1251-1500.md#sd-1396) | Described by author | The author reports a request to correct the sound level before he asked for help. The audio path, detection delay and what was ultimately retained are unknown. |
 | [Flag a request for the host’s email during a livestream](https://www.youtube.com/watch?v=H1mSIVUsCJ8) · YouTube · Lacy · [`SD-1320`](data/CASES-1251-1500.md#sd-1320) | Described by author · [20:58](https://www.youtube.com/watch?v=H1mSIVUsCJ8&t=1258s) | The excerpt’s captions contain no request for advice. The host reports receiving a warning. The offer’s authenticity and whether the warning prevented disclosure are unresolved. |
 | [Pause an origami lesson to let the learner catch up](https://x.com/annietma/status/2132561445179314680) · X · annietma · [`SD-268`](data/CASES-0251-0500.md#sd-268) · [Annie Ma on automatic pauses](https://x.com/annietma/status/2132596864444928159) | Described by author · [0:17](https://x.com/annietma/status/2132561445179314680) | The player is paused at two different positions and later resumes. Ma says the assistant noticed she was behind. The cause of the pauses comes from her account. Some footage runs at double speed. |

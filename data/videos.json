@@ -3667,5 +3667,33 @@
   "SD-1456": {
     "seconds": 329,
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2137259057018793984/img/t2osAbG9TRLFCaUH.jpg"
+  },
+  "SD-1461": {
+    "seconds": 816,
+    "poster": "https://i.ytimg.com/vi/vwXSEuzFVWE/mqdefault.jpg",
+    "chapters": {
+      "SD-1461": 0,
+      "SD-1462": 0
+    },
+    "credit": "マイケル@WebとAIの仕組み図解",
+    "url": "https://www.youtube.com/watch?v=vwXSEuzFVWE"
+  },
+  "SD-1465": {
+    "seconds": 250,
+    "poster": "https://i.ytimg.com/vi/OqwpyWYxrHo/mqdefault.jpg",
+    "chapters": {
+      "SD-1465": 0
+    },
+    "credit": "GoodTechTV",
+    "url": "https://www.youtube.com/watch?v=OqwpyWYxrHo"
+  },
+  "SD-1479": {
+    "seconds": 650,
+    "poster": "https://i.ytimg.com/vi/vh_aF-_ox4w/mqdefault.jpg",
+    "chapters": {
+      "SD-1479": 0
+    },
+    "credit": "安達恵利子",
+    "url": "https://www.youtube.com/watch?v=vh_aF-_ox4w"
   }
 }

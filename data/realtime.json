@@ -59,6 +59,14 @@
       ],
       "entries": [
         {
+          "id": "SD-1465",
+          "basis": "account",
+          "note": [
+            "The host reports about 0.7 s between the last throw cue and the throw, after earlier instructions to move and attack. The 16.33 s result excludes chip selection. Neither figure measures the whole interaction.",
+            "作者说先后喊过前进和投弹，最后一次喊扔后约 0.7 秒才掷出。结算的 16.33 秒不含选芯片用时。两个数字都不能代表整段交互时长。"
+          ]
+        },
+        {
           "id": "SD-1432",
           "basis": "account",
           "note": [
@@ -641,10 +649,18 @@
         "让另一项任务继续，在未知时刻送入一笔测试订单，再发无关通知。保留原声，记录首次正确响应、重复处理和误触。"
       ],
       "finding": [
-        "Two simulated chats show a job joining a queue during an edit. A CAD user reports automatic recovery after crashes. A genuine incoming customer order handled without a reminder remains open.",
-        "模拟会话里，剪辑进行到一半有新请求排进待办。另有 CAD 用户说每次崩溃都能自行重开。还缺真实客户新订单到达后，无需催促就接单的记录。"
+        "A folder appeared while a search was running. In a separate work test, progress sat at image 51 for about three minutes before the assistant flagged it. Neither account identifies a fresh prompt. A real order arriving and being accepted without a nudge remains unverified.",
+        "一次搜索途中，原本不存在的目录被人建了出来。另一次工作测试里，进度停在第 51 张约三分钟后，助手发出提醒。两位作者都没提到再次下令。仍缺真实新订单到达后无需催促就接单的记录。"
       ],
       "entries": [
+        {
+          "id": "SD-1481",
+          "basis": "account",
+          "note": [
+            "The state changed after the first failed lookup. The testers report no new instruction before the rename. They do not say whether it was a repeated search or a notification that exposed the folder.",
+            "第一次查找失败后，环境才发生变化。作者没提到再次下令，无法判断助手是重新查找发现了目录，还是收到了通知。"
+          ]
+        },
         {
           "id": "SD-1417",
           "basis": "account",
@@ -657,8 +673,8 @@
           "id": "SD-1413",
           "basis": "account",
           "note": [
-            "Dalhi asked for general warnings in advance, without naming a stall threshold. The account describes the alert before the log check. Neither the cause nor what restarted progress is known.",
-            "工程师事先只说留意异常，没指定卡多久该提醒。按本人记录，助手先提醒，再查日志。停滞原因和恢复原因都未知。"
+            "A general request to flag concerns preceded the stall. Dalhi puts the first completion screen at about 7:25 after launch, including the three-minute stall. The whole check took about 30 minutes. The cause and the reason for recovery remain unknown.",
+            "事前只要求留意异常。按 Dalhi 的记录，从启动读取到首次看到完成画面约 7 分 25 秒，包含停滞的约三分钟。完整测试约半小时，卡住和恢复的原因均未查明。"
           ]
         },
         {
@@ -1218,6 +1234,59 @@
             "One sound has to produce opposite actions on successive occasions. The report does not establish a long gap or a change of task between claps.",
             "同一种声音连续出现时，要根据当时的播放状态做相反的动作。原文没说两次拍手之间隔了多久或换过任务。"
           ]
+        },
+        {
+          "id": "SD-1459",
+          "basis": "account",
+          "note": [
+            "In section 2, the coding assistant finishes its work before Skydive starts testing the new control. The author describes no further instruction at that point. The wait length and the signal used to resume are unknown.",
+            "第 2 节里，开发助手完成工作后，Skydive 才去测试新控件。作者没提到此处另有口令，等待时长和恢复操作的具体信号都不清楚。"
+          ]
+        },
+        {
+          "id": "SD-1469",
+          "basis": "account",
+          "note": [
+            "The assistant reacted to a visible validation error during its own submission attempt. The author verified the queue on December 21. Delivery was still pending.",
+            "触发操作调整的是本轮提交遇到的界面报错。12 月 21 日核对的是排期列表，实际发布还有待确认。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1470",
+          "basis": "account",
+          "note": [
+            "The limit appeared after the move, before verification. The user ran the next step. The account reports neither an automatic restart nor a permanent deletion.",
+            "文件移动后、验证前出现了额度提示。下一步由用户亲自执行。原文没说助手自动恢复，也没有永久删除的结果。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1474",
+          "basis": "account",
+          "note": [
+            "The second article establishes the sequence of handoffs. It does not say whether a visible selection alone was enough to resume or another instruction followed.",
+            "第二篇补清了交接先后。仅凭选图完成的画面是否足以让助手继续，还是人又发了口令，原文没有交代。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1476",
+          "basis": "account",
+          "note": [
+            "The author had already explained which speech to ignore. The slides were ready when the author asked, but no unsolicited completion alert is documented.",
+            "用户已经说明哪些话不用理会。问起来时幻灯片已做好，原文没有记录助手先主动报完工。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1477",
+          "basis": "account",
+          "note": [
+            "A second playtest followed a change by another assistant. The account does not isolate the restart signal or name a defect that the second test verified as fixed.",
+            "另一位助手改完后确实又试玩了一轮。是什么信号触发复测、具体哪项问题已验证修好，原文都没说清。"
+          ],
+          "comparison": true
         }
       ]
     },
@@ -1974,6 +2043,15 @@
             "讲解者明确说全程没碰键鼠。人说话、助手操作可以同时发生，这段没展示两方分别控制设备。"
           ],
           "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1473",
+          "basis": "account",
+          "note": [
+            "The jobs overlapped but access to the pointer was negotiated. No independent input streams or simultaneous cursor movements are shown.",
+            "两项工作同时进行，鼠标却需要协商轮用。没有看到两套独立输入或同时移动的光标。"
+          ],
           "comparison": true
         }
       ]
@@ -3159,6 +3237,90 @@
           ],
           "cue": 0,
           "comparison": true
+        },
+        {
+          "id": "SD-1458",
+          "basis": "account",
+          "note": [
+            "The revision refers to two visible states without specifying a number. It follows the first edit, so there is no evidence that a command already in progress had to be cancelled.",
+            "修改指令只提到前后两个状态，没给数值。第一次调整已经完成，看不出需要中断正在执行的动作。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1461",
+          "basis": "account",
+          "note": [
+            "In the first test, the earlier grouping has already finished when the instruction changes. The observable result is a complete re-sort of the same files.",
+            "第一项测试中，用户改口时第一轮归类已完成。能核对的是同一批文件是否全部按照新规则重新归类。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1462",
+          "basis": "account",
+          "note": [
+            "The third test changes the rule for subsequent cuts. The two durations describe the edited footage. There is no verified timecode for the spoken revision.",
+            "第三项测试改变了后续下刀的规则。两个时长指被剪素材的前后片长，口头改令在示范片中的精确位置未核实。"
+          ]
+        },
+        {
+          "id": "SD-1463",
+          "basis": "account",
+          "note": [
+            "The browser changes while the search goal stays the same. The author reports the switch without giving a measured response time.",
+            "搜索目标没变，操作中的浏览器换了。作者描述了切换过程，未计量响应时间。"
+          ]
+        },
+        {
+          "id": "SD-1464",
+          "basis": "account",
+          "note": [
+            "Section 02 checks that a correction reached both the item and its derived total. The account does not say whether the original note was still being written when the price changed.",
+            "第 02 节可核对明细和派生合计是否都改了。价格改口时，原来的记事本条目是否已经写完并不清楚。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1466",
+          "basis": "account",
+          "note": [
+            "The checkbox size changed while the fillable form was being prepared. Ako also reports twice having to ask for a completion notice when the screen stopped moving.",
+            "助手在做可填写版本时接到放大勾选框的要求。Ako 还说有两次屏幕停下后看不出是否完成，需要自己提出做完后通知。"
+          ]
+        },
+        {
+          "id": "SD-1467",
+          "basis": "account",
+          "note": [
+            "The author confirms an on-screen reply during the task but does not identify which operations changed after the corrections or how much proceeded without guidance.",
+            "原文确认任务中途出现了屏幕回复。具体改了哪一步、有多少操作不需要人再指示，作者都没有说明。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1468",
+          "basis": "account",
+          "note": [
+            "The follow-up changed the job from reading to editing. The author reports a specific change to the page, with no evidence about subsequent sign-ups.",
+            "追加要求把只读分析变成了改稿。作者说明了页面上实际增加的文字，未报告后续有多少人填表。"
+          ]
+        },
+        {
+          "id": "SD-1471",
+          "basis": "account",
+          "note": [
+            "The diner supplied the judgment about which course came first. The revised sequence used image timestamps. The account does not establish whether Skydive could hear the preview audio.",
+            "哪道菜先上是用户看回放时判断的。重排用到了拍摄时间。原文无法证明助手能听到试听音频。"
+          ]
+        },
+        {
+          "id": "SD-1472",
+          "basis": "account",
+          "note": [
+            "The user supplied the missing context after seeing the wrong search. The change of location is reported, with no timing data for the handoff.",
+            "看到助手找错地方后，用户才补上幻灯片这一限定。作者明确说查找位置变了，没有给出切换耗时。"
+          ]
         }
       ]
     },
@@ -3576,6 +3738,24 @@
             "半小时是从找教程到做出成片的耗时。没有在别的任务中搁置一条规则，再等信号触发。"
           ],
           "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1460",
+          "basis": "account",
+          "note": [
+            "The author describes using the procedure again on request. No wait interval, unrelated task or later automatic trigger is documented.",
+            "后一次是人再下达同类任务。原帖未交代相隔多久、中间是否做过别的事，也没记录后来自动触发的条件。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1475",
+          "basis": "account",
+          "note": [
+            "The instruction was repeated immediately before the test and the user explicitly released the hold. There is no long gap or intervening task.",
+            "等待要求在测试前刚刚重申，恢复时也有明确许可。没有长时间间隔或中间任务。"
+          ],
           "comparison": true
         }
       ]
@@ -4263,6 +4443,15 @@
       ],
       "entries": [
         {
+          "id": "SD-1479",
+          "basis": "account",
+          "note": [
+            "The author locates the spoken choice around 1:00. Identifying the intended option depends on the template visible as she speaks. The published clip is edited.",
+            "作者把这句指代定位在约 1:00。要选对，就得知道说出这句话时正展示哪款模板。公开的是剪过的成片。"
+          ],
+          "cue": 60
+        },
+        {
           "id": "SD-1435",
           "basis": "account",
           "note": [
@@ -4628,10 +4817,18 @@
         "在测试环境分别做一次无害的错误选择和一次正确选择。保留最初指令，记录警告相对错误出现的时点，核对人有没有先求助。"
       ],
       "finding": [
-        "A paper crane tutorial pauses as the learner falls behind. In another recording Lacy reports a warning before sharing his email. The camera shows his reaction. We cannot tell whether he shared it later.",
-        "折纸者跟不上时，教程停下来等她。另一段直播里，Lacy 说助手提醒他给邮箱前先核实对方。画面记录了他的反应，后来是否给出邮箱仍不清楚。"
+        "In Blender a learner deliberately entered 1.25 instead of 1.05. The assistant pointed to the field again and the learner fixed it. The author’s screenshots preserve the warning, but they cannot time it. In another test a tutorial paused when the learner fell behind.",
+        "学习者故意把 Blender 缩放值 1.05 输成 1.25，助手重新圈出该栏，由人改正。作者的截图保留了提醒，无法测量反应时间。另一次，折纸者跟不上时教程停下来等她。"
       ],
       "entries": [
+        {
+          "id": "SD-1457",
+          "basis": "account",
+          "note": [
+            "The artist reports no fresh request for help between entering the wrong value and seeing the correction. Figure 09 shows both prompts and the field in a montage. It cannot establish timing or rule out an omitted exchange.",
+            "按作者叙述，输错后没再求助就收到了纠正提示。图 09 拼出了前后两条提示和输入栏，无法计时，也不能排除其间有未展示的对话。"
+          ]
+        },
         {
           "id": "SD-1396",
           "basis": "account",
