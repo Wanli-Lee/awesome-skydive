@@ -1749,5 +1749,38 @@
       "SD-1384",
       "SD-1385"
     ]
+  },
+  {
+    "url": "https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/endless.json",
+    "en": "PC Place · Endless run log",
+    "zh": "PC Place · Endless 原始记录",
+    "cases": [
+      "SD-1401"
+    ]
+  },
+  {
+    "url": "https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/hard.json",
+    "en": "PC Place · Hard run log",
+    "zh": "PC Place · Hard 原始记录",
+    "cases": [
+      "SD-1402",
+      "SD-1403",
+      "SD-1405",
+      "SD-1406",
+      "SD-1407",
+      "SD-1408",
+      "SD-1409",
+      "SD-1410"
+    ]
+  },
+  {
+    "url": "https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/medium.json",
+    "en": "PC Place · Medium run log",
+    "zh": "PC Place · Medium 原始记录",
+    "cases": [
+      "SD-1404",
+      "SD-1411",
+      "SD-1412"
+    ]
   }
 ]

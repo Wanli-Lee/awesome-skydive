@@ -4,9 +4,9 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[1400 cases](#topics)** · **[547 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [65 failures](#blocked) · [Latest](data/CASES-1251-1500.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[1412 cases](#topics)** · **[547 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [67 failures](#blocked) · [Latest](data/CASES-1251-1500.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
-**[Public demos · 1250](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 50](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 100](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
+**[Public demos · 1262](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 50](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 100](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
 
 Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
 
@@ -57,7 +57,7 @@ X · <code>0:37</code>
 
 Counts show cases by main goal. Open a title for the source or a case ID for the outcome.
 
-**Interaction**<br>[Live reactions 73](#live) · [Dictation and translation 21](#voice) · [Task switching 56](#multitasking) · [On-screen help 43](#guidance) · [Accessibility 13](#accessibility)
+**Interaction**<br>[Live reactions 79](#live) · [Dictation and translation 21](#voice) · [Task switching 56](#multitasking) · [On-screen help 43](#guidance) · [Accessibility 13](#accessibility)
 
 **Daily life**<br>[Travel 27](#travel) · [Shopping 24](#shopping) · [Food and dining 13](#food) · [Tickets and support 15](#services) · [Family and care 5](#care) · [Public services 6](#civic)
 
@@ -69,7 +69,7 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Tech**<br>[Development 18](#development) · [Testing and debugging 27](#testing) · [AI collaboration 37](#agents) · [Engineering and print 23](#engineering) · [Desktop and IT 76](#desktop) · [Connected devices 40](#devices) · [Robotics & Embodied AI 52](#robotics)
 
-**Games and sport**<br>[Boards and puzzles 58](#tabletop) · [Action and strategy 159](#games) · [Sports and fitness 9](#sports)
+**Games and sport**<br>[Boards and puzzles 58](#tabletop) · [Action and strategy 165](#games) · [Sports and fitness 9](#sports)
 
 <a name="work"></a>
 
@@ -274,10 +274,12 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[▶ A red snake approaches moving traffic and disappears](https://x.com/mattsteele/status/2133793684995051779)** · At 0:07 the red snake turns beneath a long yellow one. Around 0:16 its body breaks into dots near blue and green snakes. The end screen shows the name Skydive and a final length of 124. · *X · mattsteele*
 - **[Enter a match and lose pointer control even outside the game](https://github.com/openai/codex/issues/69953)** · The reporter could use Skydive’s pointer on the desktop before a windowed match. In the match, keyboard input and capture still worked, but even desktop clicks by Skydive failed. Closing the game restored control. No cause was established. · *GitHub · wangdihong96-cmd*
 - **[▶ Hand the mouse back when the hammer will not move reliably](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=2760s)** · A message at 47:53 reports continued errors in windowed mode. At 48:12 the streamer switches to demonstrating with his mouse and asks what the agent sees. The clip does not confirm successful autonomous climbing. · *YouTube · xQc Gaming*
+- **[Hold a moving dot for six seconds](https://pc.place/articles/skydive-moving-targets)** · The Hard follow task requires 80% contact. Skydive scored 11%. Replaying the path with the test’s tolerance yields 13 qualifying samples out of 119. Eight came while the recorded pointer was still at its starting position. · *PC Place · Kay*
+- **[Find the ball after the cups trade places](https://pc.place/articles/skydive-moving-targets)** · The Hard cups station hides a ball and shuffles the cups before allowing a pick. Skydive chose the wrong cup in both rounds. · *PC Place · Kay*
 
 <a name="live"></a>
 
-## Live reactions · 73
+## Live reactions · 79
 
 [▶ Watch 44 videos](VIDEOS.md#watch-live) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live) · [All categories](#topics)
 
@@ -286,8 +288,11 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[▶ Control Bilibili playback with four hand gestures](https://x.com/AlchainHust/status/2132725733269348396)** · 🟢 Reported done<br>At 0:15 the overlay lists four gestures. Spread two fingers to enter full screen and pinch to exit. At 0:29 an open palm pauses the night scene. After a fist, it moves again by 0:32. The player is windowed at 0:34 and full screen again by 0:38. The creator reports a slight delay.<br>Webcam + Bilibili · *X · AlchainHust* · [`SD-547`](data/CASES-0501-0750.md#sd-547)
 
 <details>
-<summary><strong>Sound and speech cues · 33 more</strong></summary>
+<summary><strong>Sound and speech cues · 36 more</strong></summary>
 
+- **[Press six arrow keys against a visible clock](https://pc.place/articles/skydive-moving-targets)** · 🟢 Reported done · *PC Place · Kay* · [`SD-1411`](data/CASES-1251-1500.md#sd-1411)
+- **[Pick the six green dots and ignore the crosses](https://pc.place/articles/skydive-moving-targets)** · 🟢 Reported done · *PC Place · Kay* · [`SD-1410`](data/CASES-1251-1500.md#sd-1410)
+- **[Press on green across three starts](https://pc.place/articles/skydive-moving-targets)** · 🟢 Reported done · *PC Place · Kay* · [`SD-1409`](data/CASES-1251-1500.md#sd-1409)
 - **[▶ Choose a name to separate commands from stream commentary](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=219s)** · 🟡 Partial · *YouTube · xQc Gaming* · [`SD-1365`](data/CASES-1251-1500.md#sd-1365)
 - **[▶ Slip one search request into a conversation with viewers](https://www.youtube.com/watch?v=j2lRc-CI130&t=50s)** · 🟢 Reported done · *YouTube · Amplified* · [`SD-1356`](data/CASES-1251-1500.md#sd-1356)
 - **[▶ Use successive snaps to toggle Chrome](https://www.youtube.com/watch?v=LMPo_oh-T1U&t=600s)** · 🟢 Reported done · *YouTube · Matt Wolfe* · [`SD-1326`](data/CASES-1251-1500.md#sd-1326)
@@ -349,8 +354,11 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Following a changing screen · 19 more</strong></summary>
+<summary><strong>Following a changing screen · 22 more</strong></summary>
 
+- **[Release a button as the water rises faster](https://pc.place/articles/skydive-moving-targets)** · 🟢 Reported done · *PC Place · Kay* · [`SD-1412`](data/CASES-1251-1500.md#sd-1412)
+- **[Find the ball after the cups trade places](https://pc.place/articles/skydive-moving-targets)** · 🔴 Blocked · *PC Place · Kay* · [`SD-1408`](data/CASES-1251-1500.md#sd-1408)
+- **[Hold a moving dot for six seconds](https://pc.place/articles/skydive-moving-targets)** · 🔴 Blocked · *PC Place · Kay* · [`SD-1402`](data/CASES-1251-1500.md#sd-1402)
 - **[▶ Read a bullet-hell replay and comment on play](https://x.com/onaka_yuruyuri/status/2134227058540867859)** · 🟢 Reported done · *X · onaka\_yuruyuri* · [`SD-1228`](data/CASES-1001-1250.md#sd-1228)
 - **[Mark a bingo card while a company call continues](https://www.reddit.com/r/OpenAI/comments/1yl9yx5/comment/19u86b5b4dj0g/)** · 🟢 Reported done · *Reddit · u/lawrence\_n* · [`SD-1223`](data/CASES-1001-1250.md#sd-1223)
 - **[▶ Switch slides while the overlay still names the previous app](https://x.com/marulimoai/status/2133145054340657612)** · 🟡 Partial · *X · marulimoai* · [`SD-1107`](data/CASES-1001-1250.md#sd-1107)
@@ -2413,7 +2421,7 @@ X · <code>1:00</code><br>Simulation
 
 <a name="games"></a>
 
-## Action and strategy · 159
+## Action and strategy · 165
 
 [▶ Watch 86 videos](VIDEOS.md#watch-games) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=games) · [All categories](#topics)
 
@@ -2509,8 +2517,14 @@ X · <code>1:00</code><br>Simulation
 </details>
 
 <details>
-<summary><strong>Timing and precision · 81 more</strong></summary>
+<summary><strong>Timing and precision · 87 more</strong></summary>
 
+- **[Stop a needle as it crosses a green zone](https://pc.place/articles/skydive-moving-targets)** · 🟡 Partial · *PC Place · Kay* · [`SD-1407`](data/CASES-1251-1500.md#sd-1407)
+- **[Catch three falling letters in order](https://pc.place/articles/skydive-moving-targets)** · 🟢 Reported done · *PC Place · Kay* · [`SD-1406`](data/CASES-1251-1500.md#sd-1406)
+- **[Let go of a parcel over a moving basket](https://pc.place/articles/skydive-moving-targets)** · 🟡 Partial · *PC Place · Kay* · [`SD-1405`](data/CASES-1251-1500.md#sd-1405)
+- **[Take one shot at each swinging ball](https://pc.place/articles/skydive-moving-targets)** · 🟢 Reported done · *PC Place · Kay* · [`SD-1404`](data/CASES-1251-1500.md#sd-1404)
+- **[Chase three balls that keep changing direction](https://pc.place/articles/skydive-moving-targets)** · 🟡 Partial · *PC Place · Kay* · [`SD-1403`](data/CASES-1251-1500.md#sd-1403)
+- **[Click where a letter was heading before it turned](https://pc.place/articles/skydive-moving-targets)** · 🟡 Partial · *PC Place · Kay* · [`SD-1401`](data/CASES-1251-1500.md#sd-1401)
 - **[The second player’s input interrupts the first player’s movement](https://community.openai.com/t/skydive-faster-screen-perception-and-simultaneous-user-input/1443901)** · 🟡 Partial · *OpenAI Community · ardelex* · [`SD-1400`](data/CASES-1251-1500.md#sd-1400)
 - **[▶ Try starting the runner before waiting for visual feedback](https://www.youtube.com/watch?v=s8nr9KEwslo&t=1643s)** · 🟡 Partial · *YouTube · xQc Gaming* · [`SD-1376`](data/CASES-1251-1500.md#sd-1376)
 - **[▶ Click when the test panel turns green](https://www.youtube.com/watch?v=s8nr9KEwslo&t=839s)** · 🟢 Reported done · *YouTube · xQc Gaming* · [`SD-1373`](data/CASES-1251-1500.md#sd-1373)
@@ -2637,7 +2651,7 @@ X · <code>1:00</code><br>Simulation
 
 ## How we select cases
 
-We collect first-person accounts and attributed demonstrations of specific tasks. The sources span 2026-12-14 to 2026-12-24. We skip wish lists, general announcements and reposts without new observations.
+We collect first-person accounts and attributed demonstrations of specific tasks. The sources span 2026-12-14 to 2026-12-27. We skip wish lists, general announcements and reposts without new observations.
 
 Titles link to the original source or a video chapter. Where the only evidence is a description or chapter title, we limit the claim to what it states. Official demos and press sessions are identified in the summaries. We have not independently repeated the tasks.
 

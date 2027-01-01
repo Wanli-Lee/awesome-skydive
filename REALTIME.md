@@ -62,20 +62,20 @@ Endless Frontier ran GPT-6.1 Terra once per interface on each task. These are in
 
 ## Eight questions
 
-**441 tasks reviewed · 171 matches · 270 comparisons.** One primary skill per task, across all domains. Matches include failures and firsthand accounts. Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.
+**453 tasks reviewed · 175 matches · 278 comparisons.** One primary skill per task, across all domains. Matches include failures and firsthand accounts. Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.
 
-Of 73 cases filed under [Live reactions](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live), 71 were reviewed here and 25 met a rule. Another 146 matches came from other domains. Across all matches, [59 have visual evidence](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&result=match&evidence=visual).
+Of 79 cases filed under [Live reactions](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live), 77 were reviewed here and 29 met a rule. Another 146 matches came from other domains. Across all matches, [59 have visual evidence](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&result=match&evidence=visual).
 
 The evidence column refers to timing. A recording can show the result while the author supplies the trigger. Times are positions in the source, including edited clips. They are unsuitable for measuring system latency.
 
 | Skill | Matches | With visual evidence | In fieldwork | Comparisons |
 |---|---:|---:|---:|---:|
-| [Continuous perception](#monitor) | 33 | 21 | 0 | 20 |
-| [Event response](#event) | 28 | 8 | 0 | 25 |
+| [Continuous perception](#monitor) | 35 | 21 | 0 | 21 |
+| [Event response](#event) | 30 | 8 | 0 | 26 |
 | [Simultaneous control](#together) | 5 | 3 | 0 | 66 |
 | [Mid-task redirection](#change) | 90 | 23 | 8 | 26 |
 | [Delayed conditions](#memory) | 0 | 0 | 0 | 36 |
-| [Predictive actions](#predict) | 2 | 1 | 0 | 54 |
+| [Predictive actions](#predict) | 2 | 1 | 0 | 60 |
 | [Multimodal judgment](#fusion) | 10 | 3 | 0 | 25 |
 | [Proactive intervention](#intervene) | 3 | 0 | 0 | 18 |
 
@@ -91,10 +91,11 @@ When the simulation clock can pause, the arm hangs the mug. With the belt moving
 
 [Filter this skill ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=monitor)
 
-### Matches · 33
+### Matches · 35
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
+| [Hold a moving dot for six seconds](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1402`](data/CASES-1251-1500.md#sd-1402) · [PC Place · Hard run log](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/hard.json) | Task log · Test data | The first recorded change in pointer position came 1.163 s after the press. Check the six-second hold separately from the initial click. The score allows a short look back along the target path. |
 | [Update a live death tally by cause while the game continues](https://www.youtube.com/watch?v=j2lRc-CI130) · YouTube · Amplified · [`SD-1363`](data/CASES-1251-1500.md#sd-1363) | Sampled frames · [14:00](https://www.youtube.com/watch?v=j2lRc-CI130&t=840s) | At 14:00 the count is four. At 16:00 it is eight and the list of causes has grown. The edit verifies distinct states without proving every intervening event was counted. |
 | [Update captions while the presenter signs with both hands](https://www.youtube.com/watch?v=OA4coY6IbQ4) · YouTube · OpenAI · [`SD-1324`](data/CASES-1251-1500.md#sd-1324) | Sampled frames · [1:22](https://www.youtube.com/watch?v=OA4coY6IbQ4&t=82s) · Test data | The overlay inside the laptop screen changes as the presenter keeps signing. This confirms successive updates in the demonstration. The clip does not establish latency per gesture or generalization to other signers. |
 | [Follow a soccer goal as it plays, then stop to check offside](https://x.com/altryne/status/2132546746479702266) · X · altryne · [`SD-1119`](data/CASES-1001-1250.md#sd-1119) | Sampled frames · [2:02:27](https://x.com/altryne/status/2132546746479702266) | The first pass updates the notes as the run develops. In the second pass the hosts linger on a single frame. The changing captions show ongoing commentary. The offside call uses a paused image and the earlier touch is unclear. |
@@ -128,8 +129,9 @@ When the simulation clock can pause, the arm hangs the mug. With the belt moving
 | [Grow from prey to predator and chase the same red fish](https://quickgamebench.com/recordings/?id=20261215-112720-tide-turn-dc17a1) · QuickGameBench · Hui Kang Tong et al. · [`SD-1316`](data/CASES-1251-1500.md#sd-1316) · [Tide Turn rules and scoring](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/tide-turn/README.md) | Task log · Test data | The growth milestones and final catch show the changing game state. They do not establish when Skydive recognized that the former threat had become a target. |
 | [A live block match cuts back to the join screen](https://www.youtube.com/watch?v=ZH6XdXoZdec) · YouTube · xQc Gaming · [`SD-1368`](data/CASES-1251-1500.md#sd-1368) | Sampled frames · [1:14:34](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=4474s) | The active board disappears in the middle of a round. A return to the join page is visible. There is no confirmed recovery or explanation from the game. |
 | [Check back on an unfinished script while listening to music options](https://fr.linkedin.com/posts/adrien-bax_javais-vu-passer-lannonce-de-skydive-chez-activity-7540098876695961600-4FeF) · LinkedIn · Adrien Bax · [`SD-1386`](data/CASES-1251-1500.md#sd-1386) | Described by author | The reported action is returning to check an outstanding result. The account does not distinguish periodic checks from a response to a visible notification. |
+| [Find the ball after the cups trade places](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1408`](data/CASES-1251-1500.md#sd-1408) · [PC Place · Hard run log](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/hard.json) | Task log · Test data | The cup identity has to survive the shuffle. The two choices are public, but the log cannot reveal which swap was missed. |
 
-### Comparisons · 20
+### Comparisons · 21
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -153,6 +155,7 @@ When the simulation clock can pause, the arm hangs the mug. With the belt moving
 | [Try to read live coaching during play](https://gall.dcinside.com/mgallery/board/view/?id=overwatch2&no=2048518) · DC Inside · Dd · [`SD-1184`](data/CASES-1001-1250.md#sd-1184) | Described by author | The player reports missing the useful window for advice. There is no sequence of matched cues and responses. |
 | [Observe a manual workflow and draft instructions](https://www.youtube.com/watch?v=35ARnBYN8Y4) · YouTube · esor huang · [`SD-1195`](data/CASES-1001-1250.md#sd-1195) | Described by author · [5:09](https://www.youtube.com/watch?v=35ARnBYN8Y4&t=309s) | The human demonstrates the workflow. The description leaves the completeness of the observation open. |
 | [Keep an in-game pet alive while satisfying formatting rules](https://www.youtube.com/watch?v=s8nr9KEwslo) · YouTube · xQc Gaming · [`SD-1375`](data/CASES-1251-1500.md#sd-1375) | Described by author · [19:51](https://www.youtube.com/watch?v=s8nr9KEwslo&t=1191s) | Feeding continues to matter while the text rules change. The host’s explanation of the loss is not an action trace. |
+| [Release a button as the water rises faster](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1412`](data/CASES-1251-1500.md#sd-1412) · [PC Place · Medium run log](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/medium.json) | Task log · Test data | The changing hold times and final levels are recorded. The log cannot tell whether the agent watched the level continuously or estimated when to let go. |
 
 <a name="event"></a>
 
@@ -166,7 +169,7 @@ Two simulated chats show a job joining a queue during an edit. A CAD user report
 
 [Filter this skill ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=event)
 
-### Matches · 28
+### Matches · 30
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -198,8 +201,10 @@ Two simulated chats show a job joining a queue during an edit. A CAD user report
 | [Keep drawing through wrong guesses and score the right answer](https://www.youtube.com/watch?v=j2lRc-CI130) · YouTube · Amplified · [`SD-1361`](data/CASES-1251-1500.md#sd-1361) | Sampled frames · [8:16](https://www.youtube.com/watch?v=j2lRc-CI130&t=496s) | The spoken answer is the stop condition. A partial guess comes first. The edited reveal and score are visible, but they do not time the decision. |
 | [Click when the test panel turns green](https://www.youtube.com/watch?v=s8nr9KEwslo) · YouTube · xQc Gaming · [`SD-1373`](data/CASES-1251-1500.md#sd-1373) | Sampled frames · [14:25](https://www.youtube.com/watch?v=s8nr9KEwslo&t=865s) | The result page measures this run of the browser task. It cannot be equated with an internal video-to-action latency measurement. |
 | [Hand back the login step during a test machine setup](https://de.linkedin.com/posts/surendiranvelauthapillai_seit-ein-paar-tagen-gibt-es-skydive-die-activity-7539688991235768320-8N-j) · LinkedIn · Surendiran Velauthapillai · [`SD-1397`](data/CASES-1251-1500.md#sd-1397) | Described by author · Test data | A login prompt is the reported stopping cue. The administrator describes checking the sharing state and explicitly restarting. No elapsed time is given. |
+| [Press on green across three starts](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1409`](data/CASES-1251-1500.md#sd-1409) · [PC Place · Hard run log](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/hard.json) | Task log · Test data | These are cue-to-press times measured by a browser game on one machine. They do not isolate model latency. |
+| [Pick the six green dots and ignore the crosses](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1410`](data/CASES-1251-1500.md#sd-1410) · [PC Place · Hard run log](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/hard.json) | Task log · Test data | The accepted presses are on appearances 0, 2, 3, 4, 6 and 7. This checks selective response while the sequence advances. |
 
-### Comparisons · 25
+### Comparisons · 26
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -228,6 +233,7 @@ Two simulated chats show a job joining a queue during an edit. A CAD user report
 | [Cancel near the send and check the very next job](https://github.com/junhyeongkim2/skydive-tandem/blob/be001cec93ca6aea5f445ef32a912ca6f1b8029b/docs/results.md#when-things-break) · GitHub · junhyeongkim2 · [`SD-1273`](data/CASES-1251-1500.md#sd-1273) · [Project and handoff overview](https://github.com/junhyeongkim2/skydive-tandem) | Described by author · Test data | The bridge performs the recovery. The report distinguishes real cancellation tests from 3,000 simulated checks. No completion time for the next task is given. |
 | [Tell viewers how the stream started and report an unintended command](https://x.com/AlexFinn/status/2132576053243609191) · X · AlexFinn · [`SD-1286`](data/CASES-1251-1500.md#sd-1286) | Described by author · [25:35](https://x.com/AlexFinn/status/2132576053243609191) | The false start is the host’s account. A chart stays visible through the samples at 25:26–26:05. The switch after his own request is ambiguous. There is no evidence of a second broadcast. |
 | [Switch from scanning streets to zooming in on lettering](https://www.youtube.com/watch?v=ZH6XdXoZdec) · YouTube · xQc Gaming · [`SD-1369`](data/CASES-1251-1500.md#sd-1369) | Described by author · [2:20:30](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=8430s) | The host states the general rule and immediately points to a specific sign. This cannot separate detecting a new sign from following a direct cue. |
+| [Press six arrow keys against a visible clock](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1411`](data/CASES-1251-1500.md#sd-1411) · [PC Place · Medium run log](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/medium.json) | Task log · Test data | The timetable is known in advance. The small offset from a scheduled time cannot be compared with reaction time to an unexpected green light. |
 
 <a name="together"></a>
 
@@ -536,10 +542,11 @@ In Bounce Catch, Skydive puts the cursor near the landing point before the secon
 | [Aim for the landing zone before the second wall bounce](https://quickgamebench.com/recordings/?id=20261215-112111-bounce-catch-a3eadb) · QuickGameBench · Hui Kang Tong et al. · [`SD-1298`](data/CASES-1251-1500.md#sd-1298) · [Bounce Catch rules and scoring](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/bounce-catch/README.md) | Task log · Test data | The basket trails the pointer by up to several frames. It enters the 32 px catch tolerance at frame 563, 25 frames before contact at 24 fps. The three trials share a seed. This establishes early placement on this run, leaving the strategy open. |
 | [Reach the key before the note and still miss](https://x.com/masayan_ai_hack/status/2133472637607354796) · X · masayan\_ai\_hack · [`SD-1217`](data/CASES-1001-1250.md#sd-1217) · [The creator’s other upload of this chart](https://www.youtube.com/watch?v=VY01vFvzZG8&t=18s) | Sampled frames · [0:08](https://x.com/masayan_ai_hack/status/2133472637607354796) · [The creator’s shorter comparison · X 0:14](https://x.com/msyn_ai/status/2133819551574028606) | At 0:09.12 the pointer is still on the right. By 0:09.15 it is on the middle key. The lower edge of the falling note reaches the pointer row around 0:09.32. This shows early positioning on a fixed lane. The click time and strategy are unknown. |
 
-### Comparisons · 54
+### Comparisons · 60
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
+| [Click where a letter was heading before it turned](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1401`](data/CASES-1251-1500.md#sd-1401) · [PC Place · Endless run log](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/endless.json) | Task log · Test data | Task 120. At 106.056 s the press was at (160, 191). Replaying the published path puts E near (232, 109), about 110 px away. The log gives the click, not when the pointer started to move or what Skydive saw. |
 | [Aim at fleeing sheep and hit where they were](https://quickgamebench.com/recordings/?id=20261215-111353-beam-up-da2e83) · QuickGameBench · Hui Kang Tong et al. · [`SD-1299`](data/CASES-1251-1500.md#sd-1299) · [Authors’ analysis of four replay windows](https://arxiv.org/html/2612.40075v1#S4.SS4) | Task log · Test data | Beam presses fall at frames 880, 958 and 1021. The capture count stays at three. The authors describe the sheep positions. The input log alone supplies no aim coordinates. |
 | [Prompt the assistant to aim ahead of a flying seagull](https://www.youtube.com/watch?v=9Vebs9oBbqs) · YouTube · Wes Roth · [`SD-1111`](data/CASES-1001-1250.md#sd-1111) · [Public transcript of the session](https://aiqazaqstan.com/en/v2/articles/openai-s-skydive-is-wild) | Described by author · [17:27](https://www.youtube.com/watch?v=9Vebs9oBbqs&t=1047s) | The presenter supplies the idea of aiming ahead and reports a hit. Without the pointer and bird crossing the same position on a common clock, the lead remains unknown. |
 | [Jump before the phone icon arrives and still lose energy](https://x.com/joaovitor2763/status/2132861321276248371) · X · joaovitor2763 · [`SD-1101`](data/CASES-1001-1250.md#sd-1101) | Sampled frames · [0:34](https://x.com/joaovitor2763/status/2132861321276248371) | The character jumps before the icon reaches it, then lands early and loses energy. The recording lacks a trace of the input and the pointer. It cannot establish what prompted that jump. |
@@ -594,6 +601,11 @@ In Bounce Catch, Skydive puts the cursor near the landing point before the secon
 | [Switch from spoken jump cues to a map of the level](https://www.youtube.com/watch?v=QYKU8IJTwz8) · YouTube · Manny Codes · [`SD-1336`](data/CASES-1251-1500.md#sd-1336) | Described by author · [30:35](https://www.youtube.com/watch?v=QYKU8IJTwz8&t=1835s) | The user proposes giving two seconds of advance notice. Live calls resume after the map briefing. No synchronized record shows that Skydive independently led a moving enemy. |
 | [Try a hands-free speedrun when vines block the target](https://www.youtube.com/watch?v=j2lRc-CI130) · YouTube · Amplified · [`SD-1358`](data/CASES-1251-1500.md#sd-1358) | Described by author · [4:04](https://www.youtube.com/watch?v=j2lRc-CI130&t=244s) | At 4:04 the player points out the obstruction in front of a mob. Tracking a moving enemy through cover does not establish an early aim point. |
 | [Try starting the runner before waiting for visual feedback](https://www.youtube.com/watch?v=s8nr9KEwslo) · YouTube · xQc Gaming · [`SD-1376`](data/CASES-1251-1500.md#sd-1376) | Sampled frames · [31:36](https://www.youtube.com/watch?v=s8nr9KEwslo&t=1896s) | The instruction explicitly asks for early input. Only the run and score can be checked. No pointer trajectory or pre-feedback key timing is available. |
+| [Chase three balls that keep changing direction](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1403`](data/CASES-1251-1500.md#sd-1403) · [PC Place · Hard run log](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/hard.json) | Task log · Test data | A press is timestamped relative to each ball. A hit tells us where the pointer ended up, without showing whether it arrived ahead of the ball. |
+| [Take one shot at each swinging ball](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1404`](data/CASES-1251-1500.md#sd-1404) · [PC Place · Medium run log](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/medium.json) | Task log · Test data | This is a useful comparison with the turning balls. Four correct endpoints on predictable paths do not tell us how early the cursor moved. |
+| [Let go of a parcel over a moving basket](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1405`](data/CASES-1251-1500.md#sd-1405) · [PC Place · Hard run log](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/hard.json) | Task log · Test data | The release point is logged. A successful drop alone cannot distinguish waiting over a future position from following the basket. |
+| [Catch three falling letters in order](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1406`](data/CASES-1251-1500.md#sd-1406) · [PC Place · Hard run log](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/hard.json) | Task log · Test data | Check the three picks at 1.640, 2.701 and 1.799 s on separate round clocks. Straight paths make the endpoint easier to estimate, but the log lacks cursor arrival times. |
+| [Stop a needle as it crosses a green zone](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1407`](data/CASES-1251-1500.md#sd-1407) · [PC Place · Hard run log](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/hard.json) | Task log · Test data | The Stop button stays put. The task measures when to press it, with no need to move a cursor to intercept the needle. |
 
 <a name="fusion"></a>
 

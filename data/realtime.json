@@ -59,6 +59,14 @@
       ],
       "entries": [
         {
+          "id": "SD-1402",
+          "basis": "log",
+          "note": [
+            "The first recorded change in pointer position came 1.163 s after the press. Check the six-second hold separately from the initial click. The score allows a short look back along the target path.",
+            "按下后过了 1.163 秒，记录里才出现第一次位置变化。点中起点和后续六秒的跟随要分开看。判分允许回看光点刚经过的位置。"
+          ]
+        },
+        {
           "id": "SD-1363",
           "basis": "frames",
           "note": [
@@ -561,6 +569,23 @@
             "The reported action is returning to check an outstanding result. The account does not distinguish periodic checks from a response to a visible notification.",
             "作者明确说助手自行回看待出的结果。无法区分定时回查和看见通知后才切回。"
           ]
+        },
+        {
+          "id": "SD-1408",
+          "basis": "log",
+          "note": [
+            "The cup identity has to survive the shuffle. The two choices are public, but the log cannot reveal which swap was missed.",
+            "杯子在动，要一直认准藏球的那一只。公开记录有最终选择，无法定位究竟跟丢了哪一次换位。"
+          ]
+        },
+        {
+          "id": "SD-1412",
+          "basis": "log",
+          "note": [
+            "The changing hold times and final levels are recorded. The log cannot tell whether the agent watched the level continuously or estimated when to let go.",
+            "日志能查到按住时长和最终水位，无法判断它是一直盯着水位，还是提前估算松手时间。"
+          ],
+          "comparison": true
         }
       ]
     },
@@ -1106,6 +1131,31 @@
             "A login prompt is the reported stopping cue. The administrator describes checking the sharing state and explicitly restarting. No elapsed time is given.",
             "据管理员自述，遇到口令要求便停止。他检查了共享状态，事后手动重开。没有可量的间隔。"
           ]
+        },
+        {
+          "id": "SD-1409",
+          "basis": "log",
+          "note": [
+            "These are cue-to-press times measured by a browser game on one machine. They do not isolate model latency.",
+            "这是同一台机器上浏览器从显示信号到收到按下事件的计时，不能单独测出模型推理延迟。"
+          ]
+        },
+        {
+          "id": "SD-1410",
+          "basis": "log",
+          "note": [
+            "The accepted presses are on appearances 0, 2, 3, 4, 6 and 7. This checks selective response while the sequence advances.",
+            "按从零开始的编号，助手在 0、2、3、4、6、7 次出现时按下。画面继续变化时还要挑选信号。"
+          ]
+        },
+        {
+          "id": "SD-1411",
+          "basis": "log",
+          "note": [
+            "The timetable is known in advance. The small offset from a scheduled time cannot be compared with reaction time to an unexpected green light.",
+            "时间表事先可见。相对计划时刻的误差，不能拿来当突然亮绿灯后的反应时间。"
+          ],
+          "comparison": true
         }
       ]
     },
@@ -3387,6 +3437,15 @@
       ],
       "entries": [
         {
+          "id": "SD-1401",
+          "basis": "log",
+          "note": [
+            "Task 120. At 106.056 s the press was at (160, 191). Replaying the published path puts E near (232, 109), about 110 px away. The log gives the click, not when the pointer started to move or what Skydive saw.",
+            "第 120 题。106.056 秒点在 (160, 191)，按公开路径复算，E 的中心约在 (232, 109)，相隔约 110 像素。这里只记录了按下的位置，无法确定光标何时起动或助手看到了哪一帧。"
+          ],
+          "comparison": true
+        },
+        {
           "id": "SD-1299",
           "basis": "log",
           "note": [
@@ -3964,6 +4023,51 @@
             "明确要求提前输入，能核到的是动作结果和成绩，没有光标轨迹或先于画面反馈的按键时间。"
           ],
           "cue": 1896,
+          "comparison": true
+        },
+        {
+          "id": "SD-1403",
+          "basis": "log",
+          "note": [
+            "A press is timestamped relative to each ball. A hit tells us where the pointer ended up, without showing whether it arrived ahead of the ball.",
+            "每次按下都以本轮球出现的时间为起点计时。能查到点击坐标，无法据此判断光标是否比球先到。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1404",
+          "basis": "log",
+          "note": [
+            "This is a useful comparison with the turning balls. Four correct endpoints on predictable paths do not tell us how early the cursor moved.",
+            "可与反复变向的飞球对照。四次都点中有规律的摆球，仍无法读出光标提前了多久。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1405",
+          "basis": "log",
+          "note": [
+            "The release point is logged. A successful drop alone cannot distinguish waiting over a future position from following the basket.",
+            "日志给出松手时刻和地点。只看投中一次，分不清是在未来位置等着，还是一路跟过去。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1406",
+          "basis": "log",
+          "note": [
+            "Check the three picks at 1.640, 2.701 and 1.799 s on separate round clocks. Straight paths make the endpoint easier to estimate, but the log lacks cursor arrival times.",
+            "三轮分别在 1.640、2.701、1.799 秒点中。直线路径便于估算位置，但没有光标到位时刻。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1407",
+          "basis": "log",
+          "note": [
+            "The Stop button stays put. The task measures when to press it, with no need to move a cursor to intercept the needle.",
+            "停止按钮的位置固定。这里要判断按下时机，不需要移动光标去截住指针。"
+          ],
           "comparison": true
         }
       ]

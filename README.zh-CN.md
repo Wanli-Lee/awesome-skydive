@@ -4,9 +4,9 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 1400](#topics)** · **[视频 547](VIDEOS.zh-CN.md)** · **[文章 41](READING.zh-CN.md)** · [遇阻 65](#blocked) · [最新收录](data/CASES-1251-1500.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 1412](#topics)** · **[视频 547](VIDEOS.zh-CN.md)** · **[文章 41](READING.zh-CN.md)** · [遇阻 67](#blocked) · [最新收录](data/CASES-1251-1500.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
-**[公开 Demo · 1250](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 50](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 100](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
+**[公开 Demo · 1262](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 50](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 100](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
 
 公开 Demo 收录可照着尝试的操作，允许测试数据。业务实测要求本人经办、任务真实、结果明确。每项任务只计一次，证据不足的记录保留在待核区。
 
@@ -57,7 +57,7 @@ X · <code>0:37</code>
 
 数字为案例数，每条按主要目标归入一个场景。点标题看原帖，点编号看结果。
 
-**人机互动**<br>[实时响应 73](#live) · [听写与翻译 21](#voice) · [多任务与接管 56](#multitasking) · [指点与教学 43](#guidance) · [辅助功能 13](#accessibility)
+**人机互动**<br>[实时响应 79](#live) · [听写与翻译 21](#voice) · [多任务与接管 56](#multitasking) · [指点与教学 43](#guidance) · [辅助功能 13](#accessibility)
 
 **生活服务**<br>[差旅出行 27](#travel) · [购物与退换 24](#shopping) · [餐饮与食谱 13](#food) · [票务与客服 15](#services) · [家庭与照护 5](#care) · [政务与公共服务 6](#civic)
 
@@ -69,7 +69,7 @@ X · <code>0:37</code>
 
 **技术与设备**<br>[软件开发 18](#development) · [测试与排错 27](#testing) · [多助手协作 37](#agents) · [工程设计与印前 23](#engineering) · [桌面与运维 76](#desktop) · [跨设备与智能家居 40](#devices) · [机器人与具身智能 52](#robotics)
 
-**游戏与运动**<br>[棋牌与解谜 58](#tabletop) · [动作与策略游戏 159](#games) · [运动与健身 9](#sports)
+**游戏与运动**<br>[棋牌与解谜 58](#tabletop) · [动作与策略游戏 165](#games) · [运动与健身 9](#sports)
 
 <a name="work"></a>
 
@@ -274,10 +274,12 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 红蛇接近另外两条蛇后散成光点](https://x.com/mattsteele/status/2133793684995051779)** · 0:07 红蛇在一条长黄蛇下方转向。约 0:16，红蛇在蓝蛇和绿蛇旁散成光点。结算页显示玩家名 Skydive，最终长度 124。 · *X · mattsteele*
 - **[进入对局后，助手连游戏外的鼠标也动不了](https://github.com/openai/codex/issues/69953)** · 报告者开局前能让助手操作桌面。窗口模式进入对局后，画面采集和键盘仍可用，助手连游戏外的桌面也点不了。关闭游戏后鼠标恢复。原因未明。 · *GitHub · wangdihong96-cmd*
 - **[▶ 锤子控制失灵，主播改用自己的鼠标示范](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=2760s)** · 47:53 画面提示窗口模式下仍报错。48:12 主播说要用自己的鼠标示范，接着让助手观察。未确认助手能自行攀爬。 · *YouTube · xQc Gaming*
+- **[按住光点，跟着它移动六秒](https://pc.place/articles/skydive-moving-targets)** · Hard 的 follow 关要求跟住光点至少 80% 的时间，得分为 11%。按判分容差复算，119 次采样中只有 13 次达标，其中 8 次记录的光标还在起点。 · *PC Place · Kay*
+- **[杯子换位后找出球在哪只杯下](https://pc.place/articles/skydive-moving-targets)** · Hard 的 cups 关先藏球，再让杯子交换位置，最后才允许选。Skydive 两轮都选错了杯子。 · *PC Place · Kay*
 
 <a name="live"></a>
 
-## 实时响应 · 73
+## 实时响应 · 79
 
 [▶ 看本类的 44 条原片](VIDEOS.zh-CN.md#watch-live) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live) · [返回分类](#topics)
 
@@ -286,8 +288,11 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 用四种手势控制 B 站播放器](https://x.com/AlchainHust/status/2132725733269348396)** · 🟢 自述完成<br>0:15 屏幕列出四种手势。双指张开进入全屏，捏合退出。0:29 作者张掌，夜景停住。握拳后，0:32 画面继续播放。0:34 已回到窗口，约 0:38 又回到全屏。作者说略有延迟。<br>Webcam + Bilibili · *X · AlchainHust* · [`SD-547`](data/CASES-0501-0750.zh-CN.md#sd-547)
 
 <details>
-<summary><strong>声音触发与误听 · 另 33 条</strong></summary>
+<summary><strong>声音触发与误听 · 另 36 条</strong></summary>
 
+- **[看着计时器按六次方向键](https://pc.place/articles/skydive-moving-targets)** · 🟢 自述完成 · *PC Place · Kay* · [`SD-1411`](data/CASES-1251-1500.zh-CN.md#sd-1411)
+- **[只点六次绿点，跳过带叉的方块](https://pc.place/articles/skydive-moving-targets)** · 🟢 自述完成 · *PC Place · Kay* · [`SD-1410`](data/CASES-1251-1500.zh-CN.md#sd-1410)
+- **[三轮等绿灯亮起再按](https://pc.place/articles/skydive-moving-targets)** · 🟢 自述完成 · *PC Place · Kay* · [`SD-1409`](data/CASES-1251-1500.zh-CN.md#sd-1409)
 - **[▶ 给助手起名，试图区分指令和对观众说的话](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=219s)** · 🟡 部分完成 · *YouTube · xQc Gaming* · [`SD-1365`](data/CASES-1251-1500.zh-CN.md#sd-1365)
 - **[▶ 跟观众闲聊时，夹进一句查询指令](https://www.youtube.com/watch?v=j2lRc-CI130&t=50s)** · 🟢 自述完成 · *YouTube · Amplified* · [`SD-1356`](data/CASES-1251-1500.zh-CN.md#sd-1356)
 - **[▶ 连续打响指，让 Chrome 打开再最小化](https://www.youtube.com/watch?v=LMPo_oh-T1U&t=600s)** · 🟢 自述完成 · *YouTube · Matt Wolfe* · [`SD-1326`](data/CASES-1251-1500.zh-CN.md#sd-1326)
@@ -349,8 +354,11 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>追踪画面变化 · 另 19 条</strong></summary>
+<summary><strong>追踪画面变化 · 另 22 条</strong></summary>
 
+- **[水位越升越快，在两条线之间松手](https://pc.place/articles/skydive-moving-targets)** · 🟢 自述完成 · *PC Place · Kay* · [`SD-1412`](data/CASES-1251-1500.zh-CN.md#sd-1412)
+- **[杯子换位后找出球在哪只杯下](https://pc.place/articles/skydive-moving-targets)** · 🔴 遇阻 · *PC Place · Kay* · [`SD-1408`](data/CASES-1251-1500.zh-CN.md#sd-1408)
+- **[按住光点，跟着它移动六秒](https://pc.place/articles/skydive-moving-targets)** · 🔴 遇阻 · *PC Place · Kay* · [`SD-1402`](data/CASES-1251-1500.zh-CN.md#sd-1402)
 - **[▶ 给弹幕游戏回放配现场解说](https://x.com/onaka_yuruyuri/status/2134227058540867859)** · 🟢 自述完成 · *X · onaka\_yuruyuri* · [`SD-1228`](data/CASES-1001-1250.zh-CN.md#sd-1228)
 - **[公司视频会上，一边工作一边让助手填宾果卡](https://www.reddit.com/r/OpenAI/comments/1yl9yx5/comment/19u86b5b4dj0g/)** · 🟢 自述完成 · *Reddit · u/lawrence\_n* · [`SD-1223`](data/CASES-1001-1250.zh-CN.md#sd-1223)
 - **[▶ 幻灯片已经出来，标注还停在上一个应用](https://x.com/marulimoai/status/2133145054340657612)** · 🟡 部分完成 · *X · marulimoai* · [`SD-1107`](data/CASES-1001-1250.zh-CN.md#sd-1107)
@@ -2413,7 +2421,7 @@ X · <code>1:00</code><br>仿真
 
 <a name="games"></a>
 
-## 动作与策略游戏 · 159
+## 动作与策略游戏 · 165
 
 [▶ 看本类的 86 条原片](VIDEOS.zh-CN.md#watch-games) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=games) · [返回分类](#topics)
 
@@ -2509,8 +2517,14 @@ X · <code>1:00</code><br>仿真
 </details>
 
 <details>
-<summary><strong>时机与精细操控 · 另 81 条</strong></summary>
+<summary><strong>时机与精细操控 · 另 87 条</strong></summary>
 
+- **[指针进入绿区时按停](https://pc.place/articles/skydive-moving-targets)** · 🟡 部分完成 · *PC Place · Kay* · [`SD-1407`](data/CASES-1251-1500.zh-CN.md#sd-1407)
+- **[依次点中三块下落的字母牌](https://pc.place/articles/skydive-moving-targets)** · 🟢 自述完成 · *PC Place · Kay* · [`SD-1406`](data/CASES-1251-1500.zh-CN.md#sd-1406)
+- **[篮筐还在移动，何时松手](https://pc.place/articles/skydive-moving-targets)** · 🟡 部分完成 · *PC Place · Kay* · [`SD-1405`](data/CASES-1251-1500.zh-CN.md#sd-1405)
+- **[摆球两端慢、中间快，每颗只给一次机会](https://pc.place/articles/skydive-moving-targets)** · 🟢 自述完成 · *PC Place · Kay* · [`SD-1404`](data/CASES-1251-1500.zh-CN.md#sd-1404)
+- **[追点三颗反复变向的球](https://pc.place/articles/skydive-moving-targets)** · 🟡 部分完成 · *PC Place · Kay* · [`SD-1403`](data/CASES-1251-1500.zh-CN.md#sd-1403)
+- **[字母已经拐弯，鼠标仍点在原方向上](https://pc.place/articles/skydive-moving-targets)** · 🟡 部分完成 · *PC Place · Kay* · [`SD-1401`](data/CASES-1251-1500.zh-CN.md#sd-1401)
 - **[想一起玩森林冰火人，人一操作助手就停](https://community.openai.com/t/skydive-faster-screen-perception-and-simultaneous-user-input/1443901)** · 🟡 部分完成 · *OpenAI Community · ardelex* · [`SD-1400`](data/CASES-1251-1500.zh-CN.md#sd-1400)
 - **[▶ 跑步屡次摔倒，改口要求重开后别等画面再动](https://www.youtube.com/watch?v=s8nr9KEwslo&t=1643s)** · 🟡 部分完成 · *YouTube · xQc Gaming* · [`SD-1376`](data/CASES-1251-1500.zh-CN.md#sd-1376)
 - **[▶ 看到面板变绿才点击](https://www.youtube.com/watch?v=s8nr9KEwslo&t=839s)** · 🟢 自述完成 · *YouTube · xQc Gaming* · [`SD-1373`](data/CASES-1251-1500.zh-CN.md#sd-1373)
@@ -2637,7 +2651,7 @@ X · <code>1:00</code><br>仿真
 
 ## 收录方法
 
-我们收录有具体任务的亲历记录与具名演示。当前材料来自 2026-12-14 至 2026-12-24。使用愿望、单纯发布消息和没有新增观察的转述均不计入。
+我们收录有具体任务的亲历记录与具名演示。当前材料来自 2026-12-14 至 2026-12-27。使用愿望、单纯发布消息和没有新增观察的转述均不计入。
 
 标题指向原帖或视频章节。只有作者简介和章节信息时，摘要只写其中明确提到的操作与结果。官方演示和媒体体验在摘要中注明。维护者未逐条独立复测。
 
