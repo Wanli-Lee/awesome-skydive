@@ -2,9 +2,9 @@
 
 **[▶ 打开视频筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**647 条原片** · [YouTube · 226](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 143](#short) · [X 长视频 · 189](#long) · [文内录屏 · 39](#embedded)
+**660 条原片** · [YouTube · 228](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 148](#short) · [X 长视频 · 189](#long) · [文内录屏 · 45](#embedded)
 
-[🤖 跨平台机器人演示 · 43](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
+[🤖 跨平台机器人演示 · 54](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
 
 YouTube 和 B 站链接有章节时可直达对应操作。X 和文内录屏请打开原帖，按标注时间手动定位。时长为整段原片或所链接分集的长度。点案例编号可读实测结果。
 
@@ -24,9 +24,9 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 和文内录屏请�
 
 **内容创作**<br>[绘图与设计 69](#watch-design) · [照片处理 12](#watch-photo) · [三维与动画 20](#watch-modeling) · [视频制作 69](#watch-media) · [音乐与音频 29](#watch-music) · [直播与播客 20](#watch-streaming)
 
-**技术与设备**<br>[软件开发 10](#watch-development) · [测试与排错 16](#watch-testing) · [多助手协作 25](#watch-agents) · [工程设计与印前 17](#watch-engineering) · [桌面与运维 21](#watch-desktop) · [跨设备与智能家居 27](#watch-devices) · [机器人与具身智能 43](#robotics)
+**技术与设备**<br>[软件开发 10](#watch-development) · [测试与排错 17](#watch-testing) · [多助手协作 25](#watch-agents) · [工程设计与印前 17](#watch-engineering) · [桌面与运维 21](#watch-desktop) · [跨设备与智能家居 27](#watch-devices) · [机器人与具身智能 54](#robotics)
 
-**游戏与运动**<br>[棋牌与解谜 44](#watch-tabletop) · [动作与策略游戏 111](#watch-games) · [运动与健身 8](#watch-sports)
+**游戏与运动**<br>[棋牌与解谜 44](#watch-tabletop) · [动作与策略游戏 112](#watch-games) · [运动与健身 8](#watch-sports)
 
 <a name="realtime"></a>
 
@@ -84,14 +84,17 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 和文内录屏请�
 
 <a name="robotics"></a>
 
-## 机器人与具身智能 · 43
+## 机器人与具身智能 · 54
 
 [真机 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=robotics&env=hardware) · [仿真 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=robotics&env=simulation) · [查看机器人案例与结果](README.zh-CN.md#robotics)
 
-### 真机 · 19
+### 真机 · 22
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 0:29 | [▶ 让人形机器人试着套圈](https://x.com/boosterobotics/status/2135680997341684206) · ⚪ [结果未明](data/CASES-1501-1750.zh-CN.md#sd-1701)<br>X · *boosterobotics* |
+| 0:13 | [▶ 机械臂拿水果放进篮子，卡住时可以口头指方向](https://x.com/oggata/status/2135683978866958575) · 🟢 [自述完成](data/CASES-1501-1750.zh-CN.md#sd-1699)<br>X · *oggata* |
+| 0:13 | [▶ 用键盘控制机械臂拿杯子，过程中给了七次提示](https://x.com/mzhao1599/status/2133684753454739841) · 🟡 [部分完成](data/CASES-1501-1750.zh-CN.md#sd-1697)<br>X · *mzhao1599* |
 | 0:27 | [▶ 配置并操控一台 Micro Duck](https://x.com/Kaiwen66lc/status/2137786234798002271) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1448)<br>X · *Kaiwen66lc* |
 | 0:56 | [▶ 参考两路画面，把绿积木夹进盒子](https://x.com/UFACTORY_UF/status/2138114555402387796) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1447)<br>X · *UFACTORY\_UF* |
 | 1:42 | [▶ 六轴机械臂执行中途改口](https://x.com/HTrobotics/status/2138588868727431408) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1446)<br>X · *HTrobotics* |
@@ -112,10 +115,18 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 和文内录屏请�
 | 2:00 | [▶ 用两条机械臂装圣诞礼盒](https://x.com/nikhilabm/status/2132725993974743377) · 🟢 [自述完成](data/CASES-0001-0250.zh-CN.md#sd-226)<br>X · *nikhilabm* |
 | 1:06 | [▶ 松开夹爪，让橙色积木落进纸盒](https://x.com/joshgruenstein/status/2132690652102037679) · 🟢 [自述完成](data/CASES-0001-0250.zh-CN.md#sd-219)<br>X · *joshgruenstein* |
 
-### 仿真 · 24
+### 仿真 · 32
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 0:07 | [▶ 同一模型换控制工具，六次抓取从一次到五次](https://x.com/rudymonga/status/2137226242495521180) · 🟢 [自述完成](data/CASES-1501-1750.zh-CN.md#sd-1700)<br>X · *rudymonga* |
+| 0:20 | [▶ 在仿真里让配送车开快一点](https://x.com/zachrash/status/2136911368297349495) · 🟡 [部分完成](data/CASES-1501-1750.zh-CN.md#sd-1698)<br>X · *zachrash* |
+| 6:55 | [▶ 喷瓶举到植物旁，手指没能扣住扳机](https://junha-l.github.io/post/skydive-dexjoco/) · 🟡 [部分完成](data/CASES-1501-1750.zh-CN.md#sd-1696)<br>Junha Lee · *Junha Lee* · 第 9 段 |
+| 9:08 | [▶ 眼镜最终入盒，折镜腿却靠撞桌面](https://junha-l.github.io/post/skydive-dexjoco/) · 🟢 [自述完成](data/CASES-1501-1750.zh-CN.md#sd-1695)<br>Junha Lee · *Junha Lee* · 第 7 段 |
+| 3:07 | [▶ 用桌面托住夹子，避免松手时掉落](https://junha-l.github.io/post/skydive-dexjoco/) · 🟡 [部分完成](data/CASES-1501-1750.zh-CN.md#sd-1694)<br>Junha Lee · *Junha Lee* · 第 6 段 |
+| 1:10 | [▶ 前两次抓空，第三次把手伸得更低](https://junha-l.github.io/post/skydive-dexjoco/) · 🟢 [自述完成](data/CASES-1501-1750.zh-CN.md#sd-1693)<br>Junha Lee · *Junha Lee* · 第 5 段 |
+| 6:02 | [▶ 先捏住鼠标挪到垫上，再换手型点击](https://junha-l.github.io/post/skydive-dexjoco/) · 🟢 [自述完成](data/CASES-1501-1750.zh-CN.md#sd-1692)<br>Junha Lee · *Junha Lee* · 第 4 段 |
+| 1:33 | [▶ 下锤前先看俯视，再转到侧面看距离](https://junha-l.github.io/post/skydive-dexjoco/) · 🟢 [自述完成](data/CASES-1501-1750.zh-CN.md#sd-1691)<br>Junha Lee · *Junha Lee* · 第 2 段 |
 | 1:40 | [▶ 0:31 仿真暂停时能挂上杯子，传送带不停时呢](https://x.com/ChaoYuTHU/status/2132852964607844609) · 🟡 [部分完成](data/CASES-1001-1250.zh-CN.md#sd-1099)<br>X · *ChaoYuTHU* |
 | 1:40 | [▶ 尝试用三角尺把三块积木推齐](https://by-luckk.github.io/skydive-robot-harness/#align_blocks) · 🔴 [遇阻](data/CASES-0751-1000.zh-CN.md#sd-878)<br>GitHub Pages · *by-luckk* |
 | 2:48 | [▶ 随机摆放的物品要全部朝左装箱](https://by-luckk.github.io/skydive-robot-harness/#pack_objects_into_box_random) · 🟡 [部分完成](data/CASES-0751-1000.zh-CN.md#sd-877)<br>GitHub Pages · *by-luckk* |
@@ -1320,6 +1331,10 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 - [▶ 在代理公司演示账套中途口头纠正电商分析](https://www.youtube.com/watch?v=Jg2SC95jRUk) · [原文](https://it.linkedin.com/posts/ivan-mosetti_ho-fatto-fare-a-skydive-il-nuovo-agente-activity-7540680521346080768-6YAz) · Agency OS · 🟡 部分完成 · [`SD-1502`](data/CASES-1501-1750.zh-CN.md#sd-1502)
 
+### [ViruSs Reaction](https://www.youtube.com/watch?v=64T2ASb2paE) · 35:20
+
+- [▶ 21:15　自己操盘，让助手从三个强化符文里选一个](https://www.youtube.com/watch?v=64T2ASb2paE&t=1275s) · Teamfight Tactics · 🟢 自述完成 · [`SD-1690`](data/CASES-1501-1750.zh-CN.md#sd-1690)
+
 ### [Dot CSV Lab](https://www.youtube.com/watch?v=bdr2ttnrrq8) · 41:32
 
 - [▶ 4:49　找回离线素材，分拣中途改插模板](https://www.youtube.com/watch?v=bdr2ttnrrq8&t=289s) · Premiere Pro · 🟢 自述完成 · [`SD-1169`](data/CASES-1001-1250.zh-CN.md#sd-1169)
@@ -1367,6 +1382,10 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 ### [EDteam](https://www.youtube.com/watch?v=X16RodZiQBw) · 2:49:47
 
 - [▶ 1:53:27　口述改版 Figma 海报，暂停后继续创建组件](https://www.youtube.com/watch?v=X16RodZiQBw&t=6807s) · Figma · 🟢 自述完成 · [`SD-950`](data/CASES-0751-1000.zh-CN.md#sd-950)
+
+### [Ray Fernando](https://www.youtube.com/watch?v=WC-uUTZ4SB4) · 4:20:52
+
+- [▶ 2:19:45　试玩打不过第一个敌人，转去写缩短开场的建议](https://www.youtube.com/watch?v=WC-uUTZ4SB4&t=8385s) · Moon Goons + Factory · 🟢 自述完成 · [`SD-1689`](data/CASES-1501-1750.zh-CN.md#sd-1689)
 
 <a name="bilibili"></a>
 
@@ -1470,6 +1489,12 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 1:05 | [▶ Tank Battle · 中弹后，刚拿到的击毁数又掉了](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/lose-tank-battle.mp4) · [`SD-1585`](data/CASES-1501-1750.zh-CN.md#sd-1585)<br>*waple0820* · [动作与策略游戏](README.zh-CN.md#games) |
 | 1:26 | [▶ Pool · 盯住最后一颗彩球入袋的瞬间](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/win-pool.mp4) · [`SD-1603`](data/CASES-1501-1750.zh-CN.md#sd-1603)<br>*waple0820* · [动作与策略游戏](README.zh-CN.md#games) |
 | 7:52:05 | [▶ 3:36:34 改过一次告别暗号，两个多小时后再试切片尾](https://www.twitch.tv/videos/2965240304?t=3h36m34s) · [`SD-1661`](data/CASES-1501-1750.zh-CN.md#sd-1661)<br>*StableRonaldo* · [直播与播客](README.zh-CN.md#streaming) |
+| 1:33 | [▶ 下锤前先看俯视，再转到侧面看距离](https://junha-l.github.io/post/skydive-dexjoco/)<br>*Junha Lee* · 第 2 段 · [`SD-1691`](data/CASES-1501-1750.zh-CN.md#sd-1691) · [机器人与具身智能](README.zh-CN.md#robotics) |
+| 6:02 | [▶ 先捏住鼠标挪到垫上，再换手型点击](https://junha-l.github.io/post/skydive-dexjoco/)<br>*Junha Lee* · 第 4 段 · [`SD-1692`](data/CASES-1501-1750.zh-CN.md#sd-1692) · [机器人与具身智能](README.zh-CN.md#robotics) |
+| 1:10 | [▶ 前两次抓空，第三次把手伸得更低](https://junha-l.github.io/post/skydive-dexjoco/)<br>*Junha Lee* · 第 5 段 · [`SD-1693`](data/CASES-1501-1750.zh-CN.md#sd-1693) · [机器人与具身智能](README.zh-CN.md#robotics) |
+| 3:07 | [▶ 用桌面托住夹子，避免松手时掉落](https://junha-l.github.io/post/skydive-dexjoco/)<br>*Junha Lee* · 第 6 段 · [`SD-1694`](data/CASES-1501-1750.zh-CN.md#sd-1694) · [机器人与具身智能](README.zh-CN.md#robotics) |
+| 9:08 | [▶ 眼镜最终入盒，折镜腿却靠撞桌面](https://junha-l.github.io/post/skydive-dexjoco/)<br>*Junha Lee* · 第 7 段 · [`SD-1695`](data/CASES-1501-1750.zh-CN.md#sd-1695) · [机器人与具身智能](README.zh-CN.md#robotics) |
+| 6:55 | [▶ 喷瓶举到植物旁，手指没能扣住扳机](https://junha-l.github.io/post/skydive-dexjoco/)<br>*Junha Lee* · 第 9 段 · [`SD-1696`](data/CASES-1501-1750.zh-CN.md#sd-1696) · [机器人与具身智能](README.zh-CN.md#robotics) |
 
 <a name="short"></a>
 
@@ -1478,12 +1503,15 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 时长 | 视频与作者 |
 |---:|---|
 | 0:07 | [▶ 在地形变化时寻找钻石](https://x.com/EthanClinick/status/2132602105131311249)<br>*EthanClinick* · [`SD-076`](data/CASES-0001-0250.zh-CN.md#sd-076) · [动作与策略游戏](README.zh-CN.md#games) |
+| 0:07 | [▶ 同一模型换控制工具，六次抓取从一次到五次](https://x.com/rudymonga/status/2137226242495521180)<br>*rudymonga* · [`SD-1700`](data/CASES-1501-1750.zh-CN.md#sd-1700) · [机器人与具身智能](README.zh-CN.md#robotics) |
 | 0:09 | [▶ 试着让 Skydive 制作一段演示视频](https://x.com/u23ken/status/2132683789486989362)<br>*u23ken* · [`SD-750`](data/CASES-0501-0750.zh-CN.md#sd-750) · [视频制作](README.zh-CN.md#media) |
 | 0:10 | [▶ 九宫格里哪一点变绿，就点哪一点](https://x.com/csparks1919/status/2132942884378972233) · [`SD-1043`](data/CASES-1001-1250.zh-CN.md#sd-1043)<br>[▶ 同样一秒，闪过 5 个数和 10 个数能各记住几个](https://x.com/csparks1919/status/2132942884378972233) · [`SD-1044`](data/CASES-1001-1250.zh-CN.md#sd-1044)<br>*csparks1919* · [实时响应](README.zh-CN.md#live) |
 | 0:10 | [▶ 0:04 通过 Discord 通话远程指挥 Figma 设计](https://x.com/jorgcimperman/status/2132812987589066817) · [`SD-1094`](data/CASES-1001-1250.zh-CN.md#sd-1094)<br>*jorgcimperman* · [跨设备与智能家居](README.zh-CN.md#devices) |
 | 0:11 | [▶ 查完一个测试报错，把三条条件路径画出来](https://x.com/Atsushi07311/status/2132688399241036231)<br>*Atsushi07311* · [`SD-374`](data/CASES-0251-0500.zh-CN.md#sd-374) · [测试与排错](README.zh-CN.md#testing) |
 | 0:13 | [▶ 补货流程停摆，试着把它修回来](https://x.com/ArtiKenCEO/status/2138405603839967711)<br>*ArtiKenCEO* · [`SD-1626`](data/CASES-1501-1750.zh-CN.md#sd-1626) · [测试与排错](README.zh-CN.md#testing) |
 | 0:13 | [▶ 从录好的画面里去掉麦克风](https://x.com/lenadroid/status/2133307301297819740)<br>*lenadroid* · [`SD-1640`](data/CASES-1501-1750.zh-CN.md#sd-1640) · [视频制作](README.zh-CN.md#media) |
+| 0:13 | [▶ 用键盘控制机械臂拿杯子，过程中给了七次提示](https://x.com/mzhao1599/status/2133684753454739841)<br>*mzhao1599* · [`SD-1697`](data/CASES-1501-1750.zh-CN.md#sd-1697) · [机器人与具身智能](README.zh-CN.md#robotics) |
+| 0:13 | [▶ 机械臂拿水果放进篮子，卡住时可以口头指方向](https://x.com/oggata/status/2135683978866958575)<br>*oggata* · [`SD-1699`](data/CASES-1501-1750.zh-CN.md#sd-1699) · [机器人与具身智能](README.zh-CN.md#robotics) |
 | 0:14 | [▶ 0:12 结算页已是第一，排行榜还显示第四](https://x.com/Av1dlive/status/2133318962842829116) · [`SD-1268`](data/CASES-1251-1500.zh-CN.md#sd-1268)<br>*Av1dlive* · [棋牌与解谜](README.zh-CN.md#tabletop) |
 | 0:15 | [▶ 读发布讨论后起草点评](https://x.com/dhruvprad/status/2132737772356243653)<br>*dhruvprad* · [`SD-044`](data/CASES-0001-0250.zh-CN.md#sd-044) · [编辑与发布](README.zh-CN.md#publishing) |
 | 0:15 | [▶ 通话中一起画双足机器人的 CAD 模型](https://x.com/kevinjosethomas/status/2132670350932545668)<br>*kevinjosethomas* · [`SD-255`](data/CASES-0251-0500.zh-CN.md#sd-255) · [工程设计与印前](README.zh-CN.md#engineering) |
@@ -1501,6 +1529,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 0:19 | [▶ 0:07 红蛇接近另外两条蛇后散成光点](https://x.com/mattsteele/status/2133793684995051779) · [`SD-1246`](data/CASES-1001-1250.zh-CN.md#sd-1246)<br>*mattsteele* · [动作与策略游戏](README.zh-CN.md#games) |
 | 0:20 | [▶ 通过 Dots 试用 3D 打印机](https://x.com/tomiyasu16/status/2133000147122712967)<br>*tomiyasu16* · [`SD-491`](data/CASES-0251-0500.zh-CN.md#sd-491) · [工程设计与印前](README.zh-CN.md#engineering) |
 | 0:20 | [▶ 盘前准备反复打开同一批窗口，用户接手](https://x.com/manudotdev/status/2133053559004713165)<br>*manudotdev* · [`SD-1085`](data/CASES-1001-1250.zh-CN.md#sd-1085) · [财务与行情](README.zh-CN.md#finance) |
+| 0:20 | [▶ 在仿真里让配送车开快一点](https://x.com/zachrash/status/2136911368297349495)<br>*zachrash* · [`SD-1698`](data/CASES-1501-1750.zh-CN.md#sd-1698) · [机器人与具身智能](README.zh-CN.md#robotics) |
 | 0:21 | [▶ 随画面逐步成形修正猜测](https://x.com/altryne/status/2132623125582164135)<br>*altryne* · [`SD-073`](data/CASES-0001-0250.zh-CN.md#sd-073) · [棋牌与解谜](README.zh-CN.md#tabletop) |
 | 0:21 | [▶ 0:04 球已经折返，球拍还停在左边](https://x.com/lef237/status/2133143972860362925) · [`SD-1245`](data/CASES-1001-1250.zh-CN.md#sd-1245)<br>*lef237* · [动作与策略游戏](README.zh-CN.md#games) |
 | 0:22 | [▶ 用 iPhone 镜像检查移动端网页](https://x.com/vanveluwen/status/2132731455478563033)<br>*vanveluwen* · [`SD-258`](data/CASES-0251-0500.zh-CN.md#sd-258) · [测试与排错](README.zh-CN.md#testing) |
@@ -1528,6 +1557,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 0:29 | [▶ 0:02 幻灯片已经出来，标注还停在上一个应用](https://x.com/marulimoai/status/2133145054340657612) · [`SD-1107`](data/CASES-1001-1250.zh-CN.md#sd-1107)<br>*marulimoai* · [实时响应](README.zh-CN.md#live) |
 | 0:29 | [▶ 0:07 飞行游戏里刚说往上飞，又改口让它别再升高](https://x.com/oran_ge/status/2132628132104745428) · [`SD-1127`](data/CASES-1001-1250.zh-CN.md#sd-1127)<br>*oran\_ge* · [动作与策略游戏](README.zh-CN.md#games) |
 | 0:29 | [▶ 看见对手到瞄准，哪一步显得快](https://x.com/L98808Lju/status/2134898788603150349)<br>*L98808Lju* · [`SD-1439`](data/CASES-1251-1500.zh-CN.md#sd-1439) · [动作与策略游戏](README.zh-CN.md#games) |
+| 0:29 | [▶ 让人形机器人试着套圈](https://x.com/boosterobotics/status/2135680997341684206)<br>*boosterobotics* · [`SD-1701`](data/CASES-1501-1750.zh-CN.md#sd-1701) · [机器人与具身智能](README.zh-CN.md#robotics) |
 | 0:30 | [▶ 画肖像并返工表情](https://x.com/pathikghugare/status/2132732674460815730)<br>*pathikghugare* · [`SD-019`](data/CASES-0001-0250.zh-CN.md#sd-019) · [绘图与设计](README.zh-CN.md#design) |
 | 0:30 | [▶ 识别找不齐的文件](https://x.com/xixi122098/status/2132656397666103351)<br>*xixi122098* · [`SD-042`](data/CASES-0001-0250.zh-CN.md#sd-042) · [检索与核实](README.zh-CN.md#research) |
 | 0:30 | [▶ 真人表演口技，桌面上画出音响](https://x.com/DaichiBeatboxer/status/2132806569326936331)<br>*DaichiBeatboxer* · [`SD-424`](data/CASES-0251-0500.zh-CN.md#sd-424) · [实时响应](README.zh-CN.md#live) |
@@ -2806,12 +2836,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-testing"></a>
 
-## 测试与排错 · 16
+## 测试与排错 · 17
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=testing) · [本类全部案例和结果](README.zh-CN.md#testing) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 4:20:52 | [▶ 2:19:45 试玩打不过第一个敌人，转去写缩短开场的建议](https://www.youtube.com/watch?v=WC-uUTZ4SB4&t=8385s) · 🟢 [自述完成](data/CASES-1501-1750.zh-CN.md#sd-1689)<br>YouTube · *Ray Fernando* |
 | 0:50 | [▶ 机架估价出来后，先查是不是自带搁板](https://x.com/Vosikkk/status/2135340355943809292) · 🟢 [自述完成](data/CASES-1501-1750.zh-CN.md#sd-1650)<br>X · *Vosikkk* |
 | 0:13 | [▶ 补货流程停摆，试着把它修回来](https://x.com/ArtiKenCEO/status/2138405603839967711) · 🟢 [自述完成](data/CASES-1501-1750.zh-CN.md#sd-1626)<br>X · *ArtiKenCEO* |
 | 0:55 | [▶ 把合成等级不足当成游戏故障](https://x.com/nanacojima/status/2134807788958401023) · 🟡 [部分完成](data/CASES-1251-1500.zh-CN.md#sd-1442)<br>X · *nanacojima* |
@@ -3010,12 +3041,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-games"></a>
 
-## 动作与策略游戏 · 111
+## 动作与策略游戏 · 112
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=games) · [本类全部案例和结果](README.zh-CN.md#games) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 35:20 | [▶ 21:15 自己操盘，让助手从三个强化符文里选一个](https://www.youtube.com/watch?v=64T2ASb2paE&t=1275s) · 🟢 [自述完成](data/CASES-1501-1750.zh-CN.md#sd-1690)<br>YouTube · *ViruSs Reaction* |
 | 1:39 | [▶ 学会没教过的攻击，却反复处理错原料](https://x.com/neetrabbit_/status/2135639090427289985) · 🟡 [部分完成](data/CASES-1501-1750.zh-CN.md#sd-1647)<br>X · *neetrabbit\_* |
 | 1:01 | [▶ 等颜色变化再点，作者报出 490 毫秒](https://x.com/pallavmac/status/2133753731065741409) · 🟢 [自述完成](data/CASES-1501-1750.zh-CN.md#sd-1641)<br>X · *pallavmac* |
 | 4:55 | [▶ 把空间站送进轨道，再让载人飞船对接](https://x.com/LukeLeisher/status/2135210125476635115) · 🟢 [自述完成](data/CASES-1501-1750.zh-CN.md#sd-1638)<br>X · *LukeLeisher* |

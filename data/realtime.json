@@ -701,6 +701,16 @@
             "作者说计数要随两位拳手各自的动作更新。素材是比赛回放，没有逐拳标注和播放速度实测。"
           ],
           "cue": 221
+        },
+        {
+          "id": "SD-1691",
+          "basis": "account",
+          "note": [
+            "Lee disclosed the camera control but left the choice of viewpoint to Skydive. The author points out two view changes. The three conditions have one run each, so variation and practice could account for part of the timing gap.",
+            "作者只提示可以拖动视角，助手自己选了两个角度。每个条件仅测一轮，练习和随机差异都可能影响耗时。"
+          ],
+          "cue": 68,
+          "comparison": true
         }
       ]
     },
@@ -1419,6 +1429,16 @@
             "下载出错后找到了替代来源。作者说自己一直用语音指导，无法排除他在失败和换源之间又下了指令。"
           ],
           "cue": 322,
+          "comparison": true
+        },
+        {
+          "id": "SD-1693",
+          "basis": "account",
+          "note": [
+            "The changing input follows two visible misses in one simulated task. Retrying an expected substep is different from resuming after an outside interruption.",
+            "同一次仿真任务中，两次抓空之后动作有变化。这里能观察重试，不能据此判断外部事件打断后的恢复。"
+          ],
+          "cue": 0,
           "comparison": true
         }
       ]
@@ -3826,6 +3846,26 @@
           ],
           "cue": 41,
           "comparison": true
+        },
+        {
+          "id": "SD-1689",
+          "basis": "account",
+          "note": [
+            "The 2:19:45 chapter starts the playtest. The creator describes switching to a report after getting stuck. He gives no exact interruption time and does not credit Skydive with changing the game code.",
+            "2:19:45 是试玩章节起点。作者说卡住后改让助手写报告，没标明插话的准确时点，也没说是 Skydive 修改了游戏代码。"
+          ],
+          "cue": 8385,
+          "comparison": true
+        },
+        {
+          "id": "SD-1698",
+          "basis": "account",
+          "note": [
+            "There is a spoken request to accelerate during the drive. No speed readout or timed comparison establishes a change.",
+            "行进中有人喊加速。没有速度读数或计时对照，无法确认是否真的提速。"
+          ],
+          "cue": 0,
+          "comparison": true
         }
       ]
     },
@@ -4281,6 +4321,16 @@
             "45 分钟是给任务的时限。作者没有记录先约定一条规则，过一段时间再遇到触发事件的过程。"
           ],
           "cue": 132,
+          "comparison": true
+        },
+        {
+          "id": "SD-1697",
+          "basis": "account",
+          "note": [
+            "The 35-minute duration describes repeated attempts with human guidance. No specific cue lay dormant across a different task.",
+            "35 分钟包含反复试抓和人的提示，没有具体条件跨过其他任务后再被唤起。"
+          ],
+          "cue": 0,
           "comparison": true
         }
       ]

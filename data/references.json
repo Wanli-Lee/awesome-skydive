@@ -2521,5 +2521,21 @@
     "cases": [
       "SD-1671"
     ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=p3eKFuyqNp4",
+    "en": "Fernando’s December 31 account of the playtest and report",
+    "zh": "Fernando 12 月 31 日讲述试玩和反馈过程的短版",
+    "cases": [
+      "SD-1689"
+    ]
+  },
+  {
+    "url": "https://x.com/junha__lee/status/2135372321615728694",
+    "en": "Lee’s 53-second X clip of the four-view trial",
+    "zh": "Lee 在 X 发布的四视角试验片段，长 53 秒",
+    "cases": [
+      "SD-1691"
+    ]
   }
 ]

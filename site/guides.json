@@ -1182,5 +1182,12 @@
       [322, "The original download fails.", "第一次下载奥兰多街道数据失败。"],
       [390, "The presenter marks the switch to Geofabrik.", "作者标出通过 Geofabrik 查找路网的段落。"]
     ]
+  },
+  "SD-1691": {
+    "title": ["Trial two · move the camera", "第 2 段 · 拖动镜头"],
+    "steps": [
+      [68, "Lee marks an overhead check of the hammer position.", "据作者标注，切到俯视，对准锤头和钉子。"],
+      [83, "The side view exposes the gap above the nail.", "从侧面看锤头和钉子之间的距离。"]
+    ]
   }
 }

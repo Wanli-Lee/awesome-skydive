@@ -682,6 +682,9 @@
         "ARX X5",
         "ARXbot",
         "BiGym 2.0",
+        "Booster T2",
+        "Coco Sim",
+        "DexJoCo",
         "Digital twin",
         "Drone app",
         "Dual-Arm Dexterous Piano Robot",
@@ -722,7 +725,8 @@
         "Unitree G1",
         "Unitree G1-D",
         "Voxel",
-        "Wheeled quadruped"
+        "Wheeled quadruped",
+        "XLeRobot"
       ]
     ],
     "desktop": [

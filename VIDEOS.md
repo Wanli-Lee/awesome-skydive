@@ -2,9 +2,9 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**647 original videos** · [YouTube · 226](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 143](#short) · [Longer X clips · 189](#long) · [In posts · 39](#embedded)
+**660 original videos** · [YouTube · 228](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 148](#short) · [Longer X clips · 189](#long) · [In posts · 45](#embedded)
 
-[🤖 Robotics across platforms · 43](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
+[🤖 Robotics across platforms · 54](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
 YouTube and Bilibili links include chapter times where available. For X and embedded videos, open the original post and seek to the listed time. Durations cover the recording or the linked part of a series. Case IDs open the notes.
 
@@ -24,9 +24,9 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 **Creative work**<br>[Drawing and design 69](#watch-design) · [Photo editing 12](#watch-photo) · [3D and animation 20](#watch-modeling) · [Video production 69](#watch-media) · [Music and audio 29](#watch-music) · [Streaming and podcasts 20](#watch-streaming)
 
-**Tech**<br>[Development 10](#watch-development) · [Testing and debugging 16](#watch-testing) · [AI collaboration 25](#watch-agents) · [Engineering and print 17](#watch-engineering) · [Desktop and IT 21](#watch-desktop) · [Connected devices 27](#watch-devices) · [Robotics & Embodied AI 43](#robotics)
+**Tech**<br>[Development 10](#watch-development) · [Testing and debugging 17](#watch-testing) · [AI collaboration 25](#watch-agents) · [Engineering and print 17](#watch-engineering) · [Desktop and IT 21](#watch-desktop) · [Connected devices 27](#watch-devices) · [Robotics & Embodied AI 54](#robotics)
 
-**Games and sport**<br>[Boards and puzzles 44](#watch-tabletop) · [Action and strategy 111](#watch-games) · [Sports and fitness 8](#watch-sports)
+**Games and sport**<br>[Boards and puzzles 44](#watch-tabletop) · [Action and strategy 112](#watch-games) · [Sports and fitness 8](#watch-sports)
 
 <a name="realtime"></a>
 
@@ -84,14 +84,17 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 <a name="robotics"></a>
 
-## Robotics & Embodied AI · 43
+## Robotics & Embodied AI · 54
 
 [Real robots ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=robotics&env=hardware) · [Simulation ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=robotics&env=simulation) · [All robot cases and outcomes](README.md#robotics)
 
-### Real robots · 19
+### Real robots · 22
 
 | Length | Video and creator |
 |---:|---|
+| 0:29 | [▶ Try ring toss with a humanoid robot](https://x.com/boosterobotics/status/2135680997341684206) · ⚪ [Unclear](data/CASES-1501-1750.md#sd-1701)<br>X · *boosterobotics* |
+| 0:13 | [▶ Move fruit into a basket with optional spoken hints](https://x.com/oggata/status/2135683978866958575) · 🟢 [Reported done](data/CASES-1501-1750.md#sd-1699)<br>X · *oggata* |
+| 0:13 | [▶ Try to lift a cup through a keyboard interface](https://x.com/mzhao1599/status/2133684753454739841) · 🟡 [Partial](data/CASES-1501-1750.md#sd-1697)<br>X · *mzhao1599* |
 | 0:27 | [▶ Set up and control a small walking robot](https://x.com/Kaiwen66lc/status/2137786234798002271) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1448)<br>X · *Kaiwen66lc* |
 | 0:56 | [▶ Use two camera views to move a green block into a box](https://x.com/UFACTORY_UF/status/2138114555402387796) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1447)<br>X · *UFACTORY\_UF* |
 | 1:42 | [▶ Redirect a six-axis arm during a voice-control test](https://x.com/HTrobotics/status/2138588868727431408) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1446)<br>X · *HTrobotics* |
@@ -112,10 +115,18 @@ Counts show original videos. A video can span several tasks. Each section shows 
 | 2:00 | [▶ Pack a Christmas gift box with two arms](https://x.com/nikhilabm/status/2132725993974743377) · 🟢 [Reported done](data/CASES-0001-0250.md#sd-226)<br>X · *nikhilabm* |
 | 1:06 | [▶ Drop an orange block into a cardboard box](https://x.com/joshgruenstein/status/2132690652102037679) · 🟢 [Reported done](data/CASES-0001-0250.md#sd-219)<br>X · *joshgruenstein* |
 
-### Simulation · 24
+### Simulation · 32
 
 | Length | Video and creator |
 |---:|---|
+| 0:07 | [▶ Compare small arm movements with a pickup helper](https://x.com/rudymonga/status/2137226242495521180) · 🟢 [Reported done](data/CASES-1501-1750.md#sd-1700)<br>X · *rudymonga* |
+| 0:20 | [▶ Ask delivery robots to speed up in a simulator](https://x.com/zachrash/status/2136911368297349495) · 🟡 [Partial](data/CASES-1501-1750.md#sd-1698)<br>X · *zachrash* |
+| 6:55 | [▶ Lift the spray bottle but miss the trigger](https://junha-l.github.io/post/skydive-dexjoco/) · 🟡 [Partial](data/CASES-1501-1750.md#sd-1696)<br>Junha Lee · *Junha Lee* · Clip 9 |
+| 9:08 | [▶ Pass the glasses test with a rough fold](https://junha-l.github.io/post/skydive-dexjoco/) · 🟢 [Reported done](data/CASES-1501-1750.md#sd-1695)<br>Junha Lee · *Junha Lee* · Clip 7 |
+| 3:07 | [▶ Use the table to keep tongs from falling](https://junha-l.github.io/post/skydive-dexjoco/) · 🟡 [Partial](data/CASES-1501-1750.md#sd-1694)<br>Junha Lee · *Junha Lee* · Clip 6 |
+| 1:10 | [▶ Reach farther after twice missing the bucket handle](https://junha-l.github.io/post/skydive-dexjoco/) · 🟢 [Reported done](data/CASES-1501-1750.md#sd-1693)<br>Junha Lee · *Junha Lee* · Clip 5 |
+| 6:02 | [▶ Move a computer mouse and change grips for a click](https://junha-l.github.io/post/skydive-dexjoco/) · 🟢 [Reported done](data/CASES-1501-1750.md#sd-1692)<br>Junha Lee · *Junha Lee* · Clip 4 |
+| 1:33 | [▶ Switch from an overhead view to a side view before striking](https://junha-l.github.io/post/skydive-dexjoco/) · 🟢 [Reported done](data/CASES-1501-1750.md#sd-1691)<br>Junha Lee · *Junha Lee* · Clip 2 |
 | 1:40 | [▶ 0:31 Hang a mug while the conveyor keeps moving](https://x.com/ChaoYuTHU/status/2132852964607844609) · 🟡 [Partial](data/CASES-1001-1250.md#sd-1099)<br>X · *ChaoYuTHU* |
 | 1:40 | [▶ Use a set square to line up three blocks](https://by-luckk.github.io/skydive-robot-harness/#align_blocks) · 🔴 [Blocked](data/CASES-0751-1000.md#sd-878)<br>GitHub Pages · *by-luckk* |
 | 2:48 | [▶ Pack a random layout with every item facing left](https://by-luckk.github.io/skydive-robot-harness/#pack_objects_into_box_random) · 🟡 [Partial](data/CASES-0751-1000.md#sd-877)<br>GitHub Pages · *by-luckk* |
@@ -1320,6 +1331,10 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 - [▶ Redirect an e-commerce review by voice in an agency sandbox](https://www.youtube.com/watch?v=Jg2SC95jRUk) · [Account](https://it.linkedin.com/posts/ivan-mosetti_ho-fatto-fare-a-skydive-il-nuovo-agente-activity-7540680521346080768-6YAz) · Agency OS · 🟡 Partial · [`SD-1502`](data/CASES-1501-1750.md#sd-1502)
 
+### [ViruSs Reaction](https://www.youtube.com/watch?v=64T2ASb2paE) · 35:20
+
+- [▶ 21:15　Ask for one augment from a choice of three while playing](https://www.youtube.com/watch?v=64T2ASb2paE&t=1275s) · Teamfight Tactics · 🟢 Reported done · [`SD-1690`](data/CASES-1501-1750.md#sd-1690)
+
 ### [Dot CSV Lab](https://www.youtube.com/watch?v=bdr2ttnrrq8) · 41:32
 
 - [▶ 4:49　Relink missing footage and interrupt the sort](https://www.youtube.com/watch?v=bdr2ttnrrq8&t=289s) · Premiere Pro · 🟢 Reported done · [`SD-1169`](data/CASES-1001-1250.md#sd-1169)
@@ -1367,6 +1382,10 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 ### [EDteam](https://www.youtube.com/watch?v=X16RodZiQBw) · 2:49:47
 
 - [▶ 1:53:27　Redesign a Figma poster by voice and resume after a pause](https://www.youtube.com/watch?v=X16RodZiQBw&t=6807s) · Figma · 🟢 Reported done · [`SD-950`](data/CASES-0751-1000.md#sd-950)
+
+### [Ray Fernando](https://www.youtube.com/watch?v=WC-uUTZ4SB4) · 4:20:52
+
+- [▶ 2:19:45　Turn a failed playtest into a request to shorten the opening](https://www.youtube.com/watch?v=WC-uUTZ4SB4&t=8385s) · Moon Goons + Factory · 🟢 Reported done · [`SD-1689`](data/CASES-1501-1750.md#sd-1689)
 
 <a name="bilibili"></a>
 
@@ -1470,6 +1489,12 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 | 1:05 | [▶ Tank Battle · Watch a hit undo a takedown](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/lose-tank-battle.mp4) · [`SD-1585`](data/CASES-1501-1750.md#sd-1585)<br>*waple0820* · [Action and strategy](README.md#games) |
 | 1:26 | [▶ Pool · Follow the last colored ball into the pocket](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/win-pool.mp4) · [`SD-1603`](data/CASES-1501-1750.md#sd-1603)<br>*waple0820* · [Action and strategy](README.md#games) |
 | 7:52:05 | [▶ 3:36:34 Change a sign-off cue, then try it again hours later](https://www.twitch.tv/videos/2965240304?t=3h36m34s) · [`SD-1661`](data/CASES-1501-1750.md#sd-1661)<br>*StableRonaldo* · [Streaming and podcasts](README.md#streaming) |
+| 1:33 | [▶ Switch from an overhead view to a side view before striking](https://junha-l.github.io/post/skydive-dexjoco/)<br>*Junha Lee* · Clip 2 · [`SD-1691`](data/CASES-1501-1750.md#sd-1691) · [Robotics & Embodied AI](README.md#robotics) |
+| 6:02 | [▶ Move a computer mouse and change grips for a click](https://junha-l.github.io/post/skydive-dexjoco/)<br>*Junha Lee* · Clip 4 · [`SD-1692`](data/CASES-1501-1750.md#sd-1692) · [Robotics & Embodied AI](README.md#robotics) |
+| 1:10 | [▶ Reach farther after twice missing the bucket handle](https://junha-l.github.io/post/skydive-dexjoco/)<br>*Junha Lee* · Clip 5 · [`SD-1693`](data/CASES-1501-1750.md#sd-1693) · [Robotics & Embodied AI](README.md#robotics) |
+| 3:07 | [▶ Use the table to keep tongs from falling](https://junha-l.github.io/post/skydive-dexjoco/)<br>*Junha Lee* · Clip 6 · [`SD-1694`](data/CASES-1501-1750.md#sd-1694) · [Robotics & Embodied AI](README.md#robotics) |
+| 9:08 | [▶ Pass the glasses test with a rough fold](https://junha-l.github.io/post/skydive-dexjoco/)<br>*Junha Lee* · Clip 7 · [`SD-1695`](data/CASES-1501-1750.md#sd-1695) · [Robotics & Embodied AI](README.md#robotics) |
+| 6:55 | [▶ Lift the spray bottle but miss the trigger](https://junha-l.github.io/post/skydive-dexjoco/)<br>*Junha Lee* · Clip 9 · [`SD-1696`](data/CASES-1501-1750.md#sd-1696) · [Robotics & Embodied AI](README.md#robotics) |
 
 <a name="short"></a>
 
@@ -1478,12 +1503,15 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 | Length | Video and creator |
 |---:|---|
 | 0:07 | [▶ Search for diamonds](https://x.com/EthanClinick/status/2132602105131311249)<br>*EthanClinick* · [`SD-076`](data/CASES-0001-0250.md#sd-076) · [Action and strategy](README.md#games) |
+| 0:07 | [▶ Compare small arm movements with a pickup helper](https://x.com/rudymonga/status/2137226242495521180)<br>*rudymonga* · [`SD-1700`](data/CASES-1501-1750.md#sd-1700) · [Robotics & Embodied AI](README.md#robotics) |
 | 0:09 | [▶ Ask Skydive to make a demo video](https://x.com/u23ken/status/2132683789486989362)<br>*u23ken* · [`SD-750`](data/CASES-0501-0750.md#sd-750) · [Video production](README.md#media) |
 | 0:10 | [▶ Wait for one of nine dots to turn green](https://x.com/csparks1919/status/2132942884378972233) · [`SD-1043`](data/CASES-1001-1250.md#sd-1043)<br>[▶ Recall five or ten numbers flashed in one second](https://x.com/csparks1919/status/2132942884378972233) · [`SD-1044`](data/CASES-1001-1250.md#sd-1044)<br>*csparks1919* · [Live reactions](README.md#live) |
 | 0:10 | [▶ 0:04 Direct a Figma experiment through a Discord call](https://x.com/jorgcimperman/status/2132812987589066817) · [`SD-1094`](data/CASES-1001-1250.md#sd-1094)<br>*jorgcimperman* · [Connected devices](README.md#devices) |
 | 0:11 | [▶ Sketch three paths through a test error](https://x.com/Atsushi07311/status/2132688399241036231)<br>*Atsushi07311* · [`SD-374`](data/CASES-0251-0500.md#sd-374) · [Testing and debugging](README.md#testing) |
 | 0:13 | [▶ Restore a broken inventory reorder workflow](https://x.com/ArtiKenCEO/status/2138405603839967711)<br>*ArtiKenCEO* · [`SD-1626`](data/CASES-1501-1750.md#sd-1626) · [Testing and debugging](README.md#testing) |
 | 0:13 | [▶ Remove a microphone from a recorded shot](https://x.com/lenadroid/status/2133307301297819740)<br>*lenadroid* · [`SD-1640`](data/CASES-1501-1750.md#sd-1640) · [Video production](README.md#media) |
+| 0:13 | [▶ Try to lift a cup through a keyboard interface](https://x.com/mzhao1599/status/2133684753454739841)<br>*mzhao1599* · [`SD-1697`](data/CASES-1501-1750.md#sd-1697) · [Robotics & Embodied AI](README.md#robotics) |
+| 0:13 | [▶ Move fruit into a basket with optional spoken hints](https://x.com/oggata/status/2135683978866958575)<br>*oggata* · [`SD-1699`](data/CASES-1501-1750.md#sd-1699) · [Robotics & Embodied AI](README.md#robotics) |
 | 0:14 | [▶ 0:12 The new score appears before the leaderboard catches up](https://x.com/Av1dlive/status/2133318962842829116) · [`SD-1268`](data/CASES-1251-1500.md#sd-1268)<br>*Av1dlive* · [Boards and puzzles](README.md#tabletop) |
 | 0:15 | [▶ Read a launch discussion before writing](https://x.com/dhruvprad/status/2132737772356243653)<br>*dhruvprad* · [`SD-044`](data/CASES-0001-0250.md#sd-044) · [Writing and publishing](README.md#publishing) |
 | 0:15 | [▶ Co-design a biped on a call](https://x.com/kevinjosethomas/status/2132670350932545668)<br>*kevinjosethomas* · [`SD-255`](data/CASES-0251-0500.md#sd-255) · [Engineering and print](README.md#engineering) |
@@ -1501,6 +1529,7 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 | 0:19 | [▶ 0:07 A red snake approaches moving traffic and disappears](https://x.com/mattsteele/status/2133793684995051779) · [`SD-1246`](data/CASES-1001-1250.md#sd-1246)<br>*mattsteele* · [Action and strategy](README.md#games) |
 | 0:20 | [▶ Try a 3D print through Dots](https://x.com/tomiyasu16/status/2133000147122712967)<br>*tomiyasu16* · [`SD-491`](data/CASES-0251-0500.md#sd-491) · [Engineering and print](README.md#engineering) |
 | 0:20 | [▶ Stop a pre-open routine after repeated window changes](https://x.com/manudotdev/status/2133053559004713165)<br>*manudotdev* · [`SD-1085`](data/CASES-1001-1250.md#sd-1085) · [Finance](README.md#finance) |
+| 0:20 | [▶ Ask delivery robots to speed up in a simulator](https://x.com/zachrash/status/2136911368297349495)<br>*zachrash* · [`SD-1698`](data/CASES-1501-1750.md#sd-1698) · [Robotics & Embodied AI](README.md#robotics) |
 | 0:21 | [▶ Guess as a sketch develops](https://x.com/altryne/status/2132623125582164135)<br>*altryne* · [`SD-073`](data/CASES-0001-0250.md#sd-073) · [Boards and puzzles](README.md#tabletop) |
 | 0:21 | [▶ 0:04 The puck comes back while the mallet stays left](https://x.com/lef237/status/2133143972860362925) · [`SD-1245`](data/CASES-1001-1250.md#sd-1245)<br>*lef237* · [Action and strategy](README.md#games) |
 | 0:22 | [▶ Inspect a mobile site through iPhone Mirroring](https://x.com/vanveluwen/status/2132731455478563033)<br>*vanveluwen* · [`SD-258`](data/CASES-0251-0500.md#sd-258) · [Testing and debugging](README.md#testing) |
@@ -1528,6 +1557,7 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 | 0:29 | [▶ 0:02 Switch slides while the overlay still names the previous app](https://x.com/marulimoai/status/2133145054340657612) · [`SD-1107`](data/CASES-1001-1250.md#sd-1107)<br>*marulimoai* · [Live reactions](README.md#live) |
 | 0:29 | [▶ 0:07 Reverse a climb request while the flight game keeps moving](https://x.com/oran_ge/status/2132628132104745428) · [`SD-1127`](data/CASES-1001-1250.md#sd-1127)<br>*oran\_ge* · [Action and strategy](README.md#games) |
 | 0:29 | [▶ Separate spotting a player from the last aim adjustment](https://x.com/L98808Lju/status/2134898788603150349)<br>*L98808Lju* · [`SD-1439`](data/CASES-1251-1500.md#sd-1439) · [Action and strategy](README.md#games) |
+| 0:29 | [▶ Try ring toss with a humanoid robot](https://x.com/boosterobotics/status/2135680997341684206)<br>*boosterobotics* · [`SD-1701`](data/CASES-1501-1750.md#sd-1701) · [Robotics & Embodied AI](README.md#robotics) |
 | 0:30 | [▶ Rework the expression in a portrait](https://x.com/pathikghugare/status/2132732674460815730)<br>*pathikghugare* · [`SD-019`](data/CASES-0001-0250.md#sd-019) · [Drawing and design](README.md#design) |
 | 0:30 | [▶ Find four files in a trick task](https://x.com/xixi122098/status/2132656397666103351)<br>*xixi122098* · [`SD-042`](data/CASES-0001-0250.md#sd-042) · [Research](README.md#research) |
 | 0:30 | [▶ Beatbox into the mic and watch a speaker take shape](https://x.com/DaichiBeatboxer/status/2132806569326936331)<br>*DaichiBeatboxer* · [`SD-424`](data/CASES-0251-0500.md#sd-424) · [Live reactions](README.md#live) |
@@ -2806,12 +2836,13 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-testing"></a>
 
-## Testing and debugging · 16
+## Testing and debugging · 17
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=testing) · [All cases and outcomes](README.md#testing) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 4:20:52 | [▶ 2:19:45 Turn a failed playtest into a request to shorten the opening](https://www.youtube.com/watch?v=WC-uUTZ4SB4&t=8385s) · 🟢 [Reported done](data/CASES-1501-1750.md#sd-1689)<br>YouTube · *Ray Fernando* |
 | 0:50 | [▶ Check for an included shelf before buying a rack](https://x.com/Vosikkk/status/2135340355943809292) · 🟢 [Reported done](data/CASES-1501-1750.md#sd-1650)<br>X · *Vosikkk* |
 | 0:13 | [▶ Restore a broken inventory reorder workflow](https://x.com/ArtiKenCEO/status/2138405603839967711) · 🟢 [Reported done](data/CASES-1501-1750.md#sd-1626)<br>X · *ArtiKenCEO* |
 | 0:55 | [▶ Mistake a required level for a game bug](https://x.com/nanacojima/status/2134807788958401023) · 🟡 [Partial](data/CASES-1251-1500.md#sd-1442)<br>X · *nanacojima* |
@@ -3010,12 +3041,13 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-games"></a>
 
-## Action and strategy · 111
+## Action and strategy · 112
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=games) · [All cases and outcomes](README.md#games) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 35:20 | [▶ 21:15 Ask for one augment from a choice of three while playing](https://www.youtube.com/watch?v=64T2ASb2paE&t=1275s) · 🟢 [Reported done](data/CASES-1501-1750.md#sd-1690)<br>YouTube · *ViruSs Reaction* |
 | 1:39 | [▶ Learn an attack from the tutorial but misread the recipe](https://x.com/neetrabbit_/status/2135639090427289985) · 🟡 [Partial](data/CASES-1501-1750.md#sd-1647)<br>X · *neetrabbit\_* |
 | 1:01 | [▶ Click on the color change and report a 490 ms result](https://x.com/pallavmac/status/2133753731065741409) · 🟢 [Reported done](data/CASES-1501-1750.md#sd-1641)<br>X · *pallavmac* |
 | 4:55 | [▶ Rendezvous with a station in Kerbin orbit](https://x.com/LukeLeisher/status/2135210125476635115) · 🟢 [Reported done](data/CASES-1501-1750.md#sd-1638)<br>X · *LukeLeisher* |

@@ -4,9 +4,9 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[1688 cases](#topics)** · **[647 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [84 failures](#blocked) · [Latest](data/CASES-1501-1750.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[1701 cases](#topics)** · **[660 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [84 failures](#blocked) · [Latest](data/CASES-1501-1750.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
-**[Public demos · 1525](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 61](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 102](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
+**[Public demos · 1537](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 61](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 103](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
 
 Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
 
@@ -67,9 +67,9 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Creative work**<br>[Drawing and design 101](#design) · [Photo editing 23](#photo) · [3D and animation 32](#modeling) · [Video production 102](#media) · [Music and audio 39](#music) · [Streaming and podcasts 33](#streaming)
 
-**Tech**<br>[Development 20](#development) · [Testing and debugging 34](#testing) · [AI collaboration 46](#agents) · [Engineering and print 26](#engineering) · [Desktop and IT 82](#desktop) · [Connected devices 47](#devices) · [Robotics & Embodied AI 55](#robotics)
+**Tech**<br>[Development 20](#development) · [Testing and debugging 35](#testing) · [AI collaboration 46](#agents) · [Engineering and print 26](#engineering) · [Desktop and IT 82](#desktop) · [Connected devices 47](#devices) · [Robotics & Embodied AI 66](#robotics)
 
-**Games and sport**<br>[Boards and puzzles 77](#tabletop) · [Action and strategy 245](#games) · [Sports and fitness 11](#sports)
+**Games and sport**<br>[Boards and puzzles 77](#tabletop) · [Action and strategy 246](#games) · [Sports and fitness 11](#sports)
 
 <a name="work"></a>
 
@@ -2039,16 +2039,17 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="testing"></a>
 
-## Testing and debugging · 34
+## Testing and debugging · 35
 
-[▶ Watch 16 videos](VIDEOS.md#watch-testing) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=testing) · [All categories](#topics)
+[▶ Watch 17 videos](VIDEOS.md#watch-testing) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=testing) · [All categories](#topics)
 
 - **[▶ All 41 unit tests passed. Where is the Stop button?](https://x.com/VaibhavSisinty/status/2132872081692098583)** · 🟢 Reported done<br>Claude Code reports 41 passing tests. When a ten-second timer rings, Skydive sees a dark strip and reports that Esc does nothing. At 0:28 it asks for a fix. Repeat and Stop appear at 0:39. At 0:40 the dialog is gone. The sped-up clip does not verify that the sound stopped.<br>Claude Code + Clock Replica · *X · VaibhavSisinty* · [`SD-420`](data/CASES-0251-0500.md#sd-420)
 - **[▶ Notice the old scroll position after switching settings](https://x.com/shinshin86/status/2132667225958158672)** · 🟢 Reported done<br>At 0:53 four groups of UI notes flank the virtual presenter. At 1:50 an overlay flags that changing categories can leave the new page scrolled past its heading. The walkthrough does not test sending messages or connecting to a live service.<br>AITuber OnAir + Chrome · *X · shinshin86* · [`SD-402`](data/CASES-0251-0500.md#sd-402)
 
 <details>
-<summary><strong>Usability and app checks · 22 more</strong></summary>
+<summary><strong>Usability and app checks · 23 more</strong></summary>
 
+- **[▶ Turn a failed playtest into a request to shorten the opening](https://www.youtube.com/watch?v=WC-uUTZ4SB4&t=8385s)** · 🟢 Reported done · *YouTube · Ray Fernando* · [`SD-1689`](data/CASES-1501-1750.md#sd-1689)
 - **[▶ Check for an included shelf before buying a rack](https://x.com/Vosikkk/status/2135340355943809292)** · 🟢 Reported done · *X · Vosikkk* · [`SD-1650`](data/CASES-1501-1750.md#sd-1650)
 - **[Ask for a running explanation during a spreadsheet test](https://note.com/ai_jitsuyo_next/n/nf490dc1a30cc)** · 🟢 Reported done · *note · AI実用のつづき* · [`SD-1467`](data/CASES-1251-1500.md#sd-1467)
 - **[A tester requests a new button, then checks it in preview](https://note.com/deft_iguana8217/n/n1498a112ecf5)** · 🟡 Partial · *note · べにづき* · [`SD-1459`](data/CASES-1251-1500.md#sd-1459)
@@ -2409,9 +2410,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="robotics"></a>
 
-## Robotics & Embodied AI · 55
+## Robotics & Embodied AI · 66
 
-[▶ Watch 43 videos](VIDEOS.md#robotics) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=robotics) · [All categories](#topics)
+[▶ Watch 54 videos](VIDEOS.md#robotics) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=robotics) · [All categories](#topics)
 
 <table>
 <tr>
@@ -2433,15 +2434,17 @@ X · <code>1:00</code><br>Simulation
 </tr>
 </table>
 
-### Real robots · 19
+### Real robots · 22
 
 - **[▶ Stand a pen in a holder and return the arm home](https://x.com/zhoudaquan21/status/2133024259069083917)** · 🟢 Reported done<br>Watch the right column. The gripper approaches the pen at 0:11 and brings it over the holder at 0:22. By 0:28.5 the display reports success with the arm back home. The 28.23 s timer covers this one hardware run using PyRUA movement primitives.<br>PyRUA · *X · zhoudaquan21* · [`SD-558`](data/CASES-0501-0750.md#sd-558)
 - **[▶ Move a paper ball between dishes after two misses](https://x.com/xiang_rou67389/status/2132892583198347608)** · 🟢 Reported done<br>The creator reports one instruction, two camera views, six sliders and two failed attempts. At 0:23 the ball is still in the far dish. At 0:29 the SO-101 holds it between the dishes. By 0:35 it is in the nearer dish. The recording runs at 5×.<br>RUA Axis + SO-101 · *X · xiang\_rou67389* · [`SD-559`](data/CASES-0501-0750.md#sd-559)
 - **[▶ Pack a Christmas gift box with two arms](https://x.com/nikhilabm/status/2132725993974743377)** · 🟢 Reported done<br>At 0:53 a wrist camera shows candy just ahead of the gripper. At 1:44 the arms reach for the lid. By 1:58 the lid is on the box. Nikhil Abraham says Skydive corrected a mistake along the way.<br>Dual-arm robot · *X · nikhilabm* · [`SD-226`](data/CASES-0001-0250.md#sd-226)
 
 <details>
-<summary><strong>Grasp and move · 4 more</strong></summary>
+<summary><strong>Grasp and move · 6 more</strong></summary>
 
+- **[▶ Move fruit into a basket with optional spoken hints](https://x.com/oggata/status/2135683978866958575)** · 🟢 Reported done · *X · oggata* · [`SD-1699`](data/CASES-1501-1750.md#sd-1699)
+- **[▶ Try to lift a cup through a keyboard interface](https://x.com/mzhao1599/status/2133684753454739841)** · 🟡 Partial · *X · mzhao1599* · [`SD-1697`](data/CASES-1501-1750.md#sd-1697)
 - **[▶ Use two camera views to move a green block into a box](https://x.com/UFACTORY_UF/status/2138114555402387796)** · 🟢 Reported done · *X · UFACTORY\_UF* · [`SD-1447`](data/CASES-1251-1500.md#sd-1447)
 - **[▶ Approach a green package using head and wrist views](https://www.bilibili.com/video/BV1nwUGzgEHS?t=81)** · 🟡 Partial · *Bilibili · 猪百岁儿* · [`SD-868`](data/CASES-0751-1000.md#sd-868)
 - **[▶ Try to pick up a yellow cube with a dexterous hand](https://x.com/HaoZhe1451/status/2132894316800647406)** · 🔴 Blocked · *X · HaoZhe1451* · [`SD-561`](data/CASES-0501-0750.md#sd-561)
@@ -2460,8 +2463,9 @@ X · <code>1:00</code><br>Simulation
 </details>
 
 <details>
-<summary><strong>Tools and mechanisms · 5 more</strong></summary>
+<summary><strong>Tools and mechanisms · 6 more</strong></summary>
 
+- **[▶ Try ring toss with a humanoid robot](https://x.com/boosterobotics/status/2135680997341684206)** · ⚪ Unclear · *X · boosterobotics* · [`SD-1701`](data/CASES-1501-1750.md#sd-1701)
 - **[▶ Redirect a six-axis arm during a voice-control test](https://x.com/HTrobotics/status/2138588868727431408)** · 🟡 Partial · *X · HTrobotics* · [`SD-1446`](data/CASES-1251-1500.md#sd-1446)
 - **[▶ Reach the ball with arrow buttons or a tactical map](https://x.com/AngchenXie/status/2133955458192789746)** · 🟢 Reported done · *X · AngchenXie* · [`SD-1232`](data/CASES-1001-1250.md#sd-1232)
 - **[▶ Two arms play table football for an hour](https://x.com/AngchenXie/status/2133955457114947918)** · 🟢 Reported done · *X · AngchenXie* · [`SD-1227`](data/CASES-1001-1250.md#sd-1227)
@@ -2479,7 +2483,7 @@ X · <code>1:00</code><br>Simulation
 
 </details>
 
-### Simulation · 36
+### Simulation · 44
 
 - **[Switch from red and blue to yellow and green mid-motion](https://github.com/Roboparty/skydive-RUA/blob/5e46a81c79d4e45299a443f65b309224b4fd960b/docs/transport.md#development-evidence)** · 🟡 Partial<br>RoboParty used a custom client. In simulation seed 77, a script changed red and blue to yellow and green mid-motion. The client canceled the old action. Both new pads registered contact. Eight decisions took 19.62 simulated seconds. Three of nine development runs passed across two layouts and multiple versions.<br>RUA 0.3 + MuJoCo · *GitHub · RoboParty* · [`SD-840`](data/CASES-0751-1000.md#sd-840) · [Simulation replay file](https://github.com/Roboparty/skydive-RUA/blob/5e46a81c79d4e45299a443f65b309224b4fd960b/docs/steer.mp4)
 - **[▶ Drive to a red ball, then point out a bookshelf in RoomPilot](https://x.com/hm0429/status/2132888993708818762)** · 🟢 Reported done<br>At 0:37, the simulated car stops at the red ball and RoomPilot displays “Goal reached.” Asked to find a bookshelf, Skydive switches to the front camera at 0:56. At 1:35 the shelf is circled on screen while the car is still by the table.<br>RoomPilot · *X · hm0429* · [`SD-803`](data/CASES-0751-1000.md#sd-803)
@@ -2487,8 +2491,10 @@ X · <code>1:00</code><br>Simulation
 - **[▶ Recover from a failed server boot](https://x.com/YusenTheBot/status/2132692381476753865)** · 🟢 Reported done<br>The simulator offers preset assembly actions. At 0:50 the power-on test flags a disconnected lead. Both connections register at 0:54. At 0:59 all 17 checks pass and the GPU is online.<br>Robot Use · Server assembly · *X · YusenTheBot* · [`SD-229`](data/CASES-0001-0250.md#sd-229)
 
 <details>
-<summary><strong>Grasp and move · 8 more</strong></summary>
+<summary><strong>Grasp and move · 10 more</strong></summary>
 
+- **[▶ Compare small arm movements with a pickup helper](https://x.com/rudymonga/status/2137226242495521180)** · 🟢 Reported done · *X · rudymonga* · [`SD-1700`](data/CASES-1501-1750.md#sd-1700)
+- **[▶ Reach farther after twice missing the bucket handle](https://junha-l.github.io/post/skydive-dexjoco/)** · Clip 5 · 🟢 Reported done · *Junha Lee · Junha Lee* · [`SD-1693`](data/CASES-1501-1750.md#sd-1693)
 - **[▶ Hang a mug while the conveyor keeps moving](https://x.com/ChaoYuTHU/status/2132852964607844609)** · 🟡 Partial · *X · ChaoYuTHU* · [`SD-1099`](data/CASES-1001-1250.md#sd-1099)
 - **[▶ Recreate a fruit table and move an orange over a plate](https://x.com/ARXrobotics/status/2132931639974273124)** · 🟡 Partial · *X · ARXrobotics* · [`SD-872`](data/CASES-0751-1000.md#sd-872)
 - **[▶ Ask a simulated gripper to pick up a pen](https://www.bilibili.com/video/BV1iJUTzWEhP?t=2251)** · ⚪ Unclear · *Bilibili · 盒子桥* · [`SD-869`](data/CASES-0751-1000.md#sd-869)
@@ -2522,8 +2528,13 @@ X · <code>1:00</code><br>Simulation
 </details>
 
 <details>
-<summary><strong>Tools and mechanisms · 9 more</strong></summary>
+<summary><strong>Tools and mechanisms · 14 more</strong></summary>
 
+- **[▶ Lift the spray bottle but miss the trigger](https://junha-l.github.io/post/skydive-dexjoco/)** · Clip 9 · 🟡 Partial · *Junha Lee · Junha Lee* · [`SD-1696`](data/CASES-1501-1750.md#sd-1696)
+- **[▶ Pass the glasses test with a rough fold](https://junha-l.github.io/post/skydive-dexjoco/)** · Clip 7 · 🟢 Reported done · *Junha Lee · Junha Lee* · [`SD-1695`](data/CASES-1501-1750.md#sd-1695)
+- **[▶ Use the table to keep tongs from falling](https://junha-l.github.io/post/skydive-dexjoco/)** · Clip 6 · 🟡 Partial · *Junha Lee · Junha Lee* · [`SD-1694`](data/CASES-1501-1750.md#sd-1694)
+- **[▶ Move a computer mouse and change grips for a click](https://junha-l.github.io/post/skydive-dexjoco/)** · Clip 4 · 🟢 Reported done · *Junha Lee · Junha Lee* · [`SD-1692`](data/CASES-1501-1750.md#sd-1692)
+- **[▶ Switch from an overhead view to a side view before striking](https://junha-l.github.io/post/skydive-dexjoco/)** · Clip 2 · 🟢 Reported done · *Junha Lee · Junha Lee* · [`SD-1691`](data/CASES-1501-1750.md#sd-1691)
 - **[▶ Use a set square to line up three blocks](https://by-luckk.github.io/skydive-robot-harness/#align_blocks)** · 🔴 Blocked · *GitHub Pages · by-luckk* · [`SD-878`](data/CASES-0751-1000.md#sd-878)
 - **[Read a number and have a simulated arm tap nine times](https://github.com/by-luckk/skydive-robot-harness/blob/072c5001f63f32ecae0e04af49aff2e846c6b4a0/reference/press_by_number/turns.csv)** · 🟢 Reported done · *GitHub · by-luckk* · [`SD-798`](data/CASES-0751-1000.md#sd-798)
 - **[▶ Attempt a workpiece insertion with a simulated wheeled quadruped](https://www.bilibili.com/video/BV1dSUgzbEgo)** · ⚪ Unclear · *Bilibili · \_拉普拉斯兽\_* · [`SD-639`](data/CASES-0501-0750.md#sd-639)
@@ -2533,6 +2544,13 @@ X · <code>1:00</code><br>Simulation
 - **[▶ Play Country Roads with ten simulated fingers](https://x.com/huxiao93612565/status/2132895861688488004)** · 🟢 Reported done · *X · huxiao93612565* · [`SD-560`](data/CASES-0501-0750.md#sd-560)
 - **[▶ Close a drawer from three camera views](https://x.com/Nag1ovo/status/2133007888306049083)** · 🟢 Reported done · *X · Nag1ovo* · [`SD-557`](data/CASES-0501-0750.md#sd-557)
 - **[▶ Put the can in the drawer, then keep reaching for it](https://www.bilibili.com/video/BV1mKU3zmEcN)** · 🟡 Partial · *Bilibili · AaaaAbcdefggg* · [`SD-542`](data/CASES-0501-0750.md#sd-542)
+
+</details>
+
+<details>
+<summary><strong>Driving and flight · 1 more</strong></summary>
+
+- **[▶ Ask delivery robots to speed up in a simulator](https://x.com/zachrash/status/2136911368297349495)** · 🟡 Partial · *X · zachrash* · [`SD-1698`](data/CASES-1501-1750.md#sd-1698)
 
 </details>
 
@@ -2638,17 +2656,18 @@ X · <code>1:00</code><br>Simulation
 
 <a name="games"></a>
 
-## Action and strategy · 245
+## Action and strategy · 246
 
-[▶ Watch 111 videos](VIDEOS.md#watch-games) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=games) · [All categories](#topics)
+[▶ Watch 112 videos](VIDEOS.md#watch-games) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=games) · [All categories](#topics)
 
 - **[▶ Put out a lava fire with two hearts left](https://x.com/ValsAI/status/2132620448202637597)** · 🟢 Reported done<br>The screen is on fire by 0:04. At 0:05 the selected slot switches to a water bucket. Before 0:06 water spreads and the flames disappear with two hearts left. Health begins recovering by 0:09. These are timestamps in a clip, not a response-time measurement.<br>Minecraft · *X · ValsAI* · [`SD-448`](data/CASES-0251-0500.md#sd-448)
 - **[Play StarCraft II against the computer](https://x.com/petergyang/status/2132709803478905193)** · [▶ Watch](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · 🟡 Partial<br>Peter Yang’s StarCraft II chapter starts at 0:40. He reports beating Easy opponents and losing on Hard, where controlling individual units was a struggle. His comparison comes from follow-up matches.<br>StarCraft II · *X · petergyang* · [`SD-074`](data/CASES-0001-0250.md#sd-074)
 - **[▶ Cross a field of moving dots](https://x.com/sir_lemmings/status/2132713458151903379)** · 🔴 Blocked<br>The task is to steer the red square between moving obstacles. The failure count reaches five by 1:06. The creator says the agent never cleared level one.<br>The World’s Hardest Game · *X · sir\_lemmings* · [`SD-129`](data/CASES-0001-0250.md#sd-129) · [A new run with pauses reaches level 6 at 7:08](https://x.com/sir_lemmings/status/2133235458645836033)
 
 <details>
-<summary><strong>Strategy and team play · 50 more</strong></summary>
+<summary><strong>Strategy and team play · 51 more</strong></summary>
 
+- **[▶ Ask for one augment from a choice of three while playing](https://www.youtube.com/watch?v=64T2ASb2paE&t=1275s)** · 🟢 Reported done · *YouTube · ViruSs Reaction* · [`SD-1690`](data/CASES-1501-1750.md#sd-1690)
 - **[▶ Learn an attack from the tutorial but misread the recipe](https://x.com/neetrabbit_/status/2135639090427289985)** · 🟡 Partial · *X · neetrabbit\_* · [`SD-1647`](data/CASES-1501-1750.md#sd-1647)
 - **[▶ Teach a repeatable combat sequence on a mirrored phone](https://x.com/FgoAca/status/2135272081634087208)** · 🟢 Reported done · *X · FgoAca* · [`SD-1636`](data/CASES-1501-1750.md#sd-1636)
 - **[▶ Give live hints against a hard Red Alert opponent](https://x.com/WIngenieur/status/2135403211271921804)** · 🔴 Blocked · *X · WIngenieur* · [`SD-1635`](data/CASES-1501-1750.md#sd-1635)
