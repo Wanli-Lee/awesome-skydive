@@ -62,18 +62,18 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 ## 八种能力
 
-**复核 597 条 · 符合条件 230 条 · 对照 367 条。** 跨领域选取，每条只计一个主要能力。符合条件也可能失败，或只有作者自述。对照用来说明缺哪一步证据。零表示本次未找到符合条件的记录。
+**复核 599 条 · 符合条件 231 条 · 对照 368 条。** 跨领域选取，每条只计一个主要能力。符合条件也可能失败，或只有作者自述。对照用来说明缺哪一步证据。零表示本次未找到符合条件的记录。
 
-主分类[实时响应](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live)共 88 条，纳入本次复核 85 条，其中 31 条符合条件。另有 199 条符合项来自其他领域。全部符合项中，[有画面证据的共 61 条](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&result=match&evidence=visual)。
+主分类[实时响应](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live)共 89 条，纳入本次复核 86 条，其中 32 条符合条件。另有 199 条符合项来自其他领域。全部符合项中，[有画面证据的共 61 条](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&result=match&evidence=visual)。
 
 证据列只针对时序。一段视频可能拍到了结果，触发条件却只能听作者描述。时间点用于定位原片，遇到剪辑或倍速，不能据此推算系统延迟。
 
 | 能力 | 符合条件 | 其中有画面证据 | 其中真实业务 | 对照 |
 |---|---:|---:|---:|---:|
-| [持续感知](#monitor) | 44 | 22 | 0 | 26 |
+| [持续感知](#monitor) | 45 | 22 | 0 | 26 |
 | [异步事件响应](#event) | 40 | 8 | 2 | 39 |
 | [人机同时操作](#together) | 5 | 3 | 0 | 85 |
-| [动态任务切换](#change) | 118 | 23 | 11 | 48 |
+| [动态任务切换](#change) | 118 | 23 | 11 | 49 |
 | [长时间条件记忆](#memory) | 0 | 0 | 0 | 45 |
 | [预测性操作](#predict) | 2 | 1 | 0 | 71 |
 | [多模态联合判断](#fusion) | 16 | 3 | 0 | 30 |
@@ -83,7 +83,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 ## 持续感知
 
-仿真时钟可以暂停时，机械臂挂上了杯子。换成不停的传送带，测试超时。足球录像里，第一遍能看到文字追着进攻变化，后来又停帧复盘。
+模拟航班屏每两秒变一次，有些变化到最后已看不见。按五问全对算，Skydive 三轮全对，Browser Use 一轮，Computer Use 零轮。另一场测试里，仿真时钟可暂停时机械臂能挂上杯子，传送带不停时则超时。
 
 **判断条件**　画面会自己往下走。看助手能否连续跟上几次变化，以及它思考时会错过什么。
 
@@ -91,10 +91,11 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 [筛选这项能力 ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&skill=monitor)
 
-### 符合条件 · 44
+### 符合条件 · 45
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
+| [航班取消又恢复，结束时还能数对吗？](https://github.com/lukegeel101/skydive-vs-computer-use/blob/3ecc7007d8f37e430a0475c25ef9c8a1a251c5d8/round-2-accuracy/results.md) · GitHub · Luke Geel · [`SD-1737`](data/CASES-1501-1750.zh-CN.md#sd-1737) · [Luke Geel · 答案和提交用时](https://github.com/lukegeel101/skydive-vs-computer-use/blob/3ecc7007d8f37e430a0475c25ef9c8a1a251c5d8/round-2-accuracy/runs/site-log.jsonl) | 任务记录 · 测试数据 | 第 2 轮按脚本在第 16 秒取消 KE822，第 24 秒恢复。最后只剩 3 班显示取消，实际取消过 4 班。Browser Use 填 3，另外两种填 4。时间来自预设脚本，日志只记录提交结果，无法定位哪一帧漏看了。 |
 | [选芯片时敌人会等，开战后角色先挨一击](https://note.com/goodtechtv/n/n3f207a5d7588) · note · GoodTechTV · [`SD-1465`](data/CASES-1251-1500.zh-CN.md#sd-1465) | 作者描述 · [整段视频](https://www.youtube.com/watch?v=OqwpyWYxrHo) | 作者说先后喊过前进和投弹，最后一次喊扔后约 0.7 秒才掷出。结算的 16.33 秒不含选芯片用时。两个数字都不能代表整段交互时长。 |
 | [看 CS2 职业赛直播，随局势在画面上标注](https://x.com/DDJCXX/status/2134562159757783353) · X · DDJCXX · [`SD-1432`](data/CASES-1251-1500.zh-CN.md#sd-1432) | 作者描述 · [0:00](https://x.com/DDJCXX/status/2134562159757783353) | 留意不断变化的掩体和枪线。作者描述的是跟着直播标注战况，选手仍在自行操控。 |
 | [按住光点，跟着它移动六秒](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1402`](data/CASES-1251-1500.zh-CN.md#sd-1402) · [PC Place · Hard 原始记录](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/hard.json) | 任务记录 · 测试数据 | 按下后过了 1.163 秒，记录里才出现第一次位置变化。点中起点和后续六秒的跟随要分开看。判分允许回看光点刚经过的位置。 |
@@ -519,7 +520,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [成绩报告做到一半，插问谁得分最高](https://www.youtube.com/watch?v=6QynPG_7tUg) · YouTube · peqa ai · [`SD-1673`](data/CASES-1501-1750.zh-CN.md#sd-1673) | 作者描述 · [5:28](https://www.youtube.com/watch?v=6QynPG_7tUg&t=328s) · 测试数据 | 4:50 这段原本要把 CSV 做成报告。作者明确说自己中途换了要求，5:28 可核对响应。他没说明之后有没有接着做原报告。 |
 | [行程中途改去北果阿，沿用原预算核算差额](https://www.youtube.com/watch?v=HE28k410-kU) · YouTube · KRRISH JOSHI · [`SD-1676`](data/CASES-1501-1750.zh-CN.md#sd-1676) | 作者描述 · [2:23](https://www.youtube.com/watch?v=HE28k410-kU&t=143s) | 作者明确说目的地在规划中途改变，新表仍按原上限算差额。2:23 是旅行任务的起点，改口发生在这之后。 |
 
-### 对照 · 48
+### 对照 · 49
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
@@ -571,6 +572,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [商品发布卡在最后一步，重申授权后才成功](https://github.com/openai/codex/issues/72000) · GitHub · ayu2210 · [`SD-1726`](data/CASES-1501-1750.zh-CN.md#sd-1726) | 作者描述 | 第二次授权后流程继续，重复的是原来的要求。没有发生目标切换，也没有测试订单修改后原先的授权是否仍然有效。 |
 | [刚说完继续，六项任务同时变成暂停](https://github.com/openai/codex/issues/71687) · GitHub · AliceJump · [`SD-1732`](data/CASES-1501-1750.zh-CN.md#sd-1732) | 任务记录 | 记录中的口令是继续，随后本地出现暂停和会话变化。这段时序不能说明中断原因。 |
 | [提交被拦后，能听见新的指令却没画出标记](https://github.com/openai/codex/issues/69376#issuecomment-7915628157) · GitHub · mdnptg · [`SD-1734`](data/CASES-1501-1750.zh-CN.md#sd-1734) · [同一测试者列出被跳过的动作](https://github.com/openai/codex/issues/69376#issuecomment-7916271269) | 任务记录 | 用户区分了请求送达和指令获准执行。仅凭状态码，不能认定是某一帧过期、某个超时阈值或某项特定策略造成。 |
+| [从反复改口的邮件里确定最终订单](https://github.com/lukegeel101/skydive-vs-computer-use/blob/3ecc7007d8f37e430a0475c25ef9c8a1a251c5d8/round-2-accuracy/results.md) · GitHub · Luke Geel · [`SD-1738`](data/CASES-1501-1750.zh-CN.md#sd-1738) · [Luke Geel · 答案和提交用时](https://github.com/lukegeel101/skydive-vs-computer-use/blob/3ecc7007d8f37e430a0475c25ef9c8a1a251c5d8/round-2-accuracy/runs/site-log.jsonl) | 任务记录 · 测试数据 | 订单在邮件里一改再改，但执行中没有人插话。提交前随时可以回看每次修改。 |
 
 <a name="memory"></a>
 

@@ -2577,5 +2577,31 @@
     "cases": [
       "SD-1736"
     ]
+  },
+  {
+    "url": "https://github.com/lukegeel101/skydive-vs-computer-use/blob/3ecc7007d8f37e430a0475c25ef9c8a1a251c5d8/round-2-accuracy/runs/site-log.jsonl",
+    "en": "Luke Geel · submitted answers and times",
+    "zh": "Luke Geel · 答案和提交用时",
+    "cases": [
+      "SD-1737",
+      "SD-1738",
+      "SD-1739",
+      "SD-1740",
+      "SD-1741",
+      "SD-1742"
+    ]
+  },
+  {
+    "url": "https://github.com/lukegeel101/skydive-vs-computer-use/blob/3ecc7007d8f37e430a0475c25ef9c8a1a251c5d8/round-1-speed/runs/site-log.jsonl",
+    "en": "Luke Geel · submitted answers and times",
+    "zh": "Luke Geel · 答案和提交用时",
+    "cases": [
+      "SD-1743",
+      "SD-1744",
+      "SD-1745",
+      "SD-1746",
+      "SD-1747",
+      "SD-1748"
+    ]
   }
 ]

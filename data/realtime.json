@@ -54,10 +54,18 @@
         "同一段变化放慢和加速各测一次，分开数漏掉几次、多报几次。注明来源是现场镜头、游戏时钟还是录像回放。"
       ],
       "finding": [
-        "When the simulation clock can pause, the arm hangs the mug. With the belt moving, the test times out. A soccer replay shows commentary updating during a run, followed by a separate review on paused frames.",
-        "仿真时钟可以暂停时，机械臂挂上了杯子。换成不停的传送带，测试超时。足球录像里，第一遍能看到文字追着进攻变化，后来又停帧复盘。"
+        "On a simulated departures board that changes every two seconds, Skydive got all five answers right in three rounds, Browser Use in one and Computer Use in none. The task rewards remembering events that are no longer visible. In a different test, the arm hangs a mug when the clock can pause but times out on a moving belt.",
+        "模拟航班屏每两秒变一次，有些变化到最后已看不见。按五问全对算，Skydive 三轮全对，Browser Use 一轮，Computer Use 零轮。另一场测试里，仿真时钟可暂停时机械臂能挂上杯子，传送带不停时则超时。"
       ],
       "entries": [
+        {
+          "id": "SD-1737",
+          "basis": "log",
+          "note": [
+            "Round 2 schedules KE822 to cancel at 16 s and return at 24 s. Four flights had been cancelled, but only three still showed it at the end. Browser Use answered three, the other two answered four. The logs show final answers, so we cannot identify a missed frame.",
+            "第 2 轮按脚本在第 16 秒取消 KE822，第 24 秒恢复。最后只剩 3 班显示取消，实际取消过 4 班。Browser Use 填 3，另外两种填 4。时间来自预设脚本，日志只记录提交结果，无法定位哪一帧漏看了。"
+          ]
+        },
         {
           "id": "SD-1465",
           "basis": "account",
@@ -3966,6 +3974,15 @@
           "note": [
             "The tester distinguishes a request arriving from a command being accepted for execution. A stale-context status alone does not identify which frame, time budget or policy led to it.",
             "用户区分了请求送达和指令获准执行。仅凭状态码，不能认定是某一帧过期、某个超时阈值或某项特定策略造成。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1738",
+          "basis": "log",
+          "note": [
+            "The order changes repeatedly in the correspondence, but the user never interrupts an action. A reader can revisit every revision before submitting.",
+            "订单在邮件里一改再改，但执行中没有人插话。提交前随时可以回看每次修改。"
           ],
           "comparison": true
         }

@@ -62,18 +62,18 @@ Endless Frontier ran GPT-6.1 Terra once per interface on each task. These are in
 
 ## Eight questions
 
-**597 tasks reviewed · 230 matches · 367 comparisons.** One primary skill per task, across all domains. Matches include failures and firsthand accounts. Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.
+**599 tasks reviewed · 231 matches · 368 comparisons.** One primary skill per task, across all domains. Matches include failures and firsthand accounts. Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.
 
-Of 88 cases filed under [Live reactions](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live), 85 were reviewed here and 31 met a rule. Another 199 matches came from other domains. Across all matches, [61 have visual evidence](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&result=match&evidence=visual).
+Of 89 cases filed under [Live reactions](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live), 86 were reviewed here and 32 met a rule. Another 199 matches came from other domains. Across all matches, [61 have visual evidence](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&result=match&evidence=visual).
 
 The evidence column refers to timing. A recording can show the result while the author supplies the trigger. Times are positions in the source, including edited clips. They are unsuitable for measuring system latency.
 
 | Skill | Matches | With visual evidence | In fieldwork | Comparisons |
 |---|---:|---:|---:|---:|
-| [Continuous perception](#monitor) | 44 | 22 | 0 | 26 |
+| [Continuous perception](#monitor) | 45 | 22 | 0 | 26 |
 | [Event response](#event) | 40 | 8 | 2 | 39 |
 | [Simultaneous control](#together) | 5 | 3 | 0 | 85 |
-| [Mid-task redirection](#change) | 118 | 23 | 11 | 48 |
+| [Mid-task redirection](#change) | 118 | 23 | 11 | 49 |
 | [Delayed conditions](#memory) | 0 | 0 | 0 | 45 |
 | [Predictive actions](#predict) | 2 | 1 | 0 | 71 |
 | [Multimodal judgment](#fusion) | 16 | 3 | 0 | 30 |
@@ -83,7 +83,7 @@ The evidence column refers to timing. A recording can show the result while the 
 
 ## Continuous perception
 
-When the simulation clock can pause, the arm hangs the mug. With the belt moving, the test times out. A soccer replay shows commentary updating during a run, followed by a separate review on paused frames.
+On a simulated departures board that changes every two seconds, Skydive got all five answers right in three rounds, Browser Use in one and Computer Use in none. The task rewards remembering events that are no longer visible. In a different test, the arm hangs a mug when the clock can pause but times out on a moving belt.
 
 **What counts**　Look for successive changes that arrive on their own. Could the agent miss a turn, a frame or a moving object while deciding what to do?
 
@@ -91,10 +91,11 @@ When the simulation clock can pause, the arm hangs the mug. With the belt moving
 
 [Filter this skill ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=monitor)
 
-### Matches · 44
+### Matches · 45
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
+| [Count cancelled flights even when one comes back](https://github.com/lukegeel101/skydive-vs-computer-use/blob/3ecc7007d8f37e430a0475c25ef9c8a1a251c5d8/round-2-accuracy/results.md) · GitHub · Luke Geel · [`SD-1737`](data/CASES-1501-1750.md#sd-1737) · [Luke Geel · submitted answers and times](https://github.com/lukegeel101/skydive-vs-computer-use/blob/3ecc7007d8f37e430a0475c25ef9c8a1a251c5d8/round-2-accuracy/runs/site-log.jsonl) | Task log · Test data | Round 2 schedules KE822 to cancel at 16 s and return at 24 s. Four flights had been cancelled, but only three still showed it at the end. Browser Use answered three, the other two answered four. The logs show final answers, so we cannot identify a missed frame. |
 | [Give battle commands while the enemies keep moving](https://note.com/goodtechtv/n/n3f207a5d7588) · note · GoodTechTV · [`SD-1465`](data/CASES-1251-1500.md#sd-1465) | Described by author · [Full segment](https://www.youtube.com/watch?v=OqwpyWYxrHo) | The host reports about 0.7 s between the last throw cue and the throw, after earlier instructions to move and attack. The 16.33 s result excludes chip selection. Neither figure measures the whole interaction. |
 | [Annotate a live Counter-Strike match as the play unfolds](https://x.com/DDJCXX/status/2134562159757783353) · X · DDJCXX · [`SD-1432`](data/CASES-1251-1500.md#sd-1432) | Described by author · [0:00](https://x.com/DDJCXX/status/2134562159757783353) | Watch the changing cover and firing angles. The author describes commentary on a running broadcast. Marking the play and controlling a player are separate tasks. |
 | [Hold a moving dot for six seconds](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1402`](data/CASES-1251-1500.md#sd-1402) · [PC Place · Hard run log](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/hard.json) | Task log · Test data | The first recorded change in pointer position came 1.163 s after the press. Check the six-second hold separately from the initial click. The score allows a short look back along the target path. |
@@ -519,7 +520,7 @@ A scrolling feed reverses on request and a like appears just before the clip end
 | [Interrupt a grade report to ask who scored highest](https://www.youtube.com/watch?v=6QynPG_7tUg) · YouTube · peqa ai · [`SD-1673`](data/CASES-1501-1750.md#sd-1673) | Described by author · [5:28](https://www.youtube.com/watch?v=6QynPG_7tUg&t=328s) · Test data | At 4:50 the planned task runs from a CSV to a report. The author describes redirecting it midway and marks 5:28 for the response. He does not say whether it resumed the report. |
 | [Switch the trip to North Goa and keep the original budget in view](https://www.youtube.com/watch?v=HE28k410-kU) · YouTube · KRRISH JOSHI · [`SD-1676`](data/CASES-1501-1750.md#sd-1676) | Described by author · [2:23](https://www.youtube.com/watch?v=HE28k410-kU&t=143s) | Joshi describes a mid-plan change of destination. The revised sheet still reports a difference against the original limit. The chapter starts with the travel task, before the change. |
 
-### Comparisons · 48
+### Comparisons · 49
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -571,6 +572,7 @@ A scrolling feed reverses on request and a like appears just before the clip end
 | [Repeat an approval after the final publish action stops](https://github.com/openai/codex/issues/72000) · GitHub · ayu2210 · [`SD-1726`](data/CASES-1501-1750.md#sd-1726) | Described by author | The second instruction restored progress after a pause. It repeated the original goal. This does not test a switch to a different goal or authorization under a changed order. |
 | [Lose the session after a spoken follow-up](https://github.com/openai/codex/issues/71687) · GitHub · AliceJump · [`SD-1732`](data/CASES-1501-1750.md#sd-1732) | Task log | The recorded words asked for continuation. The local record shows a pause, followed by a new session. The ordering cannot establish what caused the interruption. |
 | [Ask for an annotation after a separate submission is blocked](https://github.com/openai/codex/issues/69376#issuecomment-7915628157) · GitHub · mdnptg · [`SD-1734`](data/CASES-1501-1750.md#sd-1734) · [Same tester lists the skipped actions](https://github.com/openai/codex/issues/69376#issuecomment-7916271269) | Task log | The tester distinguishes a request arriving from a command being accepted for execution. A stale-context status alone does not identify which frame, time budget or policy led to it. |
+| [Resolve reversals in a long email thread before filling an order](https://github.com/lukegeel101/skydive-vs-computer-use/blob/3ecc7007d8f37e430a0475c25ef9c8a1a251c5d8/round-2-accuracy/results.md) · GitHub · Luke Geel · [`SD-1738`](data/CASES-1501-1750.md#sd-1738) · [Luke Geel · submitted answers and times](https://github.com/lukegeel101/skydive-vs-computer-use/blob/3ecc7007d8f37e430a0475c25ef9c8a1a251c5d8/round-2-accuracy/runs/site-log.jsonl) | Task log · Test data | The order changes repeatedly in the correspondence, but the user never interrupts an action. A reader can revisit every revision before submitting. |
 
 <a name="memory"></a>
 
