@@ -59,6 +59,15 @@
       ],
       "entries": [
         {
+          "id": "SD-1432",
+          "basis": "account",
+          "note": [
+            "Watch the changing cover and firing angles. The author describes commentary on a running broadcast. Marking the play and controlling a player are separate tasks.",
+            "留意不断变化的掩体和枪线。作者描述的是跟着直播标注战况，选手仍在自行操控。"
+          ],
+          "cue": 0
+        },
+        {
           "id": "SD-1426",
           "basis": "account",
           "note": [
@@ -594,6 +603,26 @@
             "The changing hold times and final levels are recorded. The log cannot tell whether the agent watched the level continuously or estimated when to let go.",
             "日志能查到按住时长和最终水位，无法判断它是一直盯着水位，还是提前估算松手时间。"
           ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1433",
+          "basis": "account",
+          "note": [
+            "The reported build time exceeds the duration of the clip. The post does not measure how far the notes trailed the speaker after the replacement.",
+            "自述制作时间长于片段时长。换白板后，笔记落后讲话多少，原帖没测。"
+          ],
+          "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1453",
+          "basis": "account",
+          "note": [
+            "The broadcast keeps moving. The author does not document the words missed when speakers or scenes changed.",
+            "直播一直在往下播。原帖没记录换人或切镜头时哪些词跟上了、哪些词漏掉了。"
+          ],
+          "cue": 0,
           "comparison": true
         }
       ]
@@ -1210,6 +1239,16 @@
         "《Last Light-Up》里主播把二号角色交给助手，一个人跳起，另一个在地面出腿。《双人成行》里两人同挂一根拉杆。《Bomb Party》里双方连续 12 帧沿不同行移动。三段都能看到同时动作，均未附同步设备日志。"
       ],
       "entries": [
+        {
+          "id": "SD-1430",
+          "basis": "frames",
+          "note": [
+            "At 1:54 the field, score strip and host inset are visible. The author describes a human matchup, but the frame cannot separate the two inputs or the contribution of the macros.",
+            "1:54 能看到比赛、比分栏和主播小窗。作者提到人机交手，单帧无法区分双方的输入或宏的作用。"
+          ],
+          "cue": 114,
+          "comparison": true
+        },
         {
           "id": "SD-1400",
           "basis": "account",
@@ -1915,6 +1954,26 @@
             "笔记整理期间主持人仍在讲解，未核到两套输入同时改变界面。"
           ],
           "cue": 812,
+          "comparison": true
+        },
+        {
+          "id": "SD-1431",
+          "basis": "account",
+          "note": [
+            "The user reports interference when taking input. The clip supplies no paired device trace that would show both streams continuing independently.",
+            "作者描述自己输入时助手被打断。没有两路输入记录能证明双方持续独立操作。"
+          ],
+          "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1456",
+          "basis": "account",
+          "note": [
+            "The host explicitly reports keeping both hands off the controls. Narration and agent input can overlap without two people steering separate controls.",
+            "讲解者明确说全程没碰键鼠。人说话、助手操作可以同时发生，这段没展示两方分别控制设备。"
+          ],
+          "cue": 0,
           "comparison": true
         }
       ]
@@ -3090,6 +3149,16 @@
             "The route and departure were already set when the seat preference arrived. The author reports a selected aisle seat. Reaching the passenger form took another instruction.",
             "查好班次后才追加座位偏好。作者说过道座确实被选中，进入乘客信息页还要另催一次。"
           ]
+        },
+        {
+          "id": "SD-1446",
+          "basis": "account",
+          "note": [
+            "The team reports a mid-task redirect but does not specify the old and new endpoints. The speech-to-motion transition is unmeasured.",
+            "团队提到中途改令，没有给出原定终点和新终点，语音到动作转换也未计时。"
+          ],
+          "cue": 0,
+          "comparison": true
         }
       ]
     },
@@ -3487,6 +3556,26 @@
             "题内要短暂记住数字。画面可见格子数，没有跨任务延后触发的条件。"
           ],
           "cue": 960,
+          "comparison": true
+        },
+        {
+          "id": "SD-1436",
+          "basis": "account",
+          "note": [
+            "Twenty hours describes the source material. There is no timed instruction followed by a later trigger after other work.",
+            "二十多小时指素材总长。没有先约定条件、切到别的工作、再由事件触发的时间记录。"
+          ],
+          "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1437",
+          "basis": "account",
+          "note": [
+            "This is a continuous tutorial-to-output assignment. The reported half hour gives no interval between a dormant rule and a separate event.",
+            "半小时是从找教程到做出成片的耗时。没有在别的任务中搁置一条规则，再等信号触发。"
+          ],
+          "cue": 0,
           "comparison": true
         }
       ]
@@ -4142,6 +4231,16 @@
             "停止按钮的位置固定。这里要判断按下时机，不需要移动光标去截住指针。"
           ],
           "comparison": true
+        },
+        {
+          "id": "SD-1439",
+          "basis": "account",
+          "note": [
+            "A fast adjustment after a target appears is consistent with reacting to it. There is no comparison between cursor arrival and the target’s later position.",
+            "目标出现后的快速修正可以来自反应。没有把光标到达时刻与目标之后的位置配对。"
+          ],
+          "cue": 0,
+          "comparison": true
         }
       ]
     },
@@ -4163,6 +4262,16 @@
         "注意剪辑时间线上的“这两段中间”具体指哪里。例子能说明助手如何回应，不能据此推断模型内部怎样融合各路输入。"
       ],
       "entries": [
+        {
+          "id": "SD-1435",
+          "basis": "account",
+          "note": [
+            "Compare the first readable instruction with the end of the spoken sentence. Earlier text could explain an apparently early response. This trial does not show that both signals were needed.",
+            "把文字首次可读的时刻和语音结束放在一起看。先出现的文字就可能解释动作为什么这么早，尚未证明必须结合两种信号。"
+          ],
+          "cue": 0,
+          "comparison": true
+        },
         {
           "id": "SD-1382",
           "basis": "frames",
