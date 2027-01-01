@@ -1440,6 +1440,44 @@
           ],
           "cue": 0,
           "comparison": true
+        },
+        {
+          "id": "SD-1703",
+          "basis": "account",
+          "note": [
+            "The post describes turns on a reaction test. The reported 303 ms belongs to the person, so it cannot be used as a Skydive response time.",
+            "轮流参加变色测试。正文的 303 毫秒是人的成绩，助手的响应时间要另找证据。"
+          ],
+          "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1704",
+          "basis": "account",
+          "note": [
+            "The player links a full-board message to a unit swap and reports giving no further instructions after setup. The written account does not time the response.",
+            "作者把满员提示和换人连起来描述，并说开局后全程没再下令。正文没有逐步计时。"
+          ],
+          "cue": 0
+        },
+        {
+          "id": "SD-1722",
+          "basis": "account",
+          "note": [
+            "The desired drawing app was unavailable. The author describes a browser fallback without a new instruction. The post does not time the check or switch.",
+            "原本要用的画图软件缺失。按作者描述，助手不等再次发令就改用网页。没有检查或切换耗时。"
+          ],
+          "cue": 0
+        },
+        {
+          "id": "SD-1724",
+          "basis": "account",
+          "note": [
+            "The interruption was a request to the developer at a consent step. There is no evidence of an unsolicited external event or of approval by the store.",
+            "助手在需要同意条款时叫回开发者。这是流程里的确认步骤，未见突发外部事件，也没有商店获批证据。"
+          ],
+          "cue": 0,
+          "comparison": true
         }
       ]
     },
@@ -2321,6 +2359,16 @@
             "重叠的是讲解和作图。主持人明确说自己没动鼠标，无法据此证明双方同时操作画布。"
           ],
           "cue": 65,
+          "comparison": true
+        },
+        {
+          "id": "SD-1707",
+          "basis": "account",
+          "note": [
+            "The source describes an exchange during editing. It gives no separate keyboard or pointer actions by the human that can be aligned with the assistant’s inputs.",
+            "有制作过程中的来回交流，未见能够与助手操作对齐的第二路人工键鼠输入。"
+          ],
+          "cue": 0,
           "comparison": true
         }
       ]
@@ -4332,6 +4380,16 @@
           ],
           "cue": 0,
           "comparison": true
+        },
+        {
+          "id": "SD-1720",
+          "basis": "account",
+          "note": [
+            "Four hours describes the source interview. More than a day describes the reported editing period. Neither supplies a delayed conditional cue or a reminder-free response.",
+            "四小时是采访素材长度，一天多是作者描述的编辑跨度。没有能核对的延迟触发条件或无提醒响应。"
+          ],
+          "cue": 0,
+          "comparison": true
         }
       ]
     },
@@ -5081,6 +5139,16 @@
           ],
           "cue": 0,
           "comparison": true
+        },
+        {
+          "id": "SD-1706",
+          "basis": "account",
+          "note": [
+            "A request to finish phrases sets a meaningful deadline in continuous playback. The excerpt has no paired timestamps for the input and the phrase boundary.",
+            "持续播放时，乐句终点是清楚的时间约束。没有对齐操作与乐句边界的时间戳，无法证明提前量。"
+          ],
+          "cue": 0,
+          "comparison": true
         }
       ]
     },
@@ -5523,6 +5591,16 @@
           ],
           "cue": 0,
           "comparison": true
+        },
+        {
+          "id": "SD-1710",
+          "basis": "account",
+          "note": [
+            "The author describes a camera signal and work on the sound in the same session. The source does not isolate what one hand motion changed or separate it from spoken direction.",
+            "能确认作者描述了同一场制作中的手势和调音。单个手势改变了什么参数、能否与口述的影响分开，还缺证据。"
+          ],
+          "cue": 0,
+          "comparison": true
         }
       ]
     },
@@ -5544,6 +5622,15 @@
         "学习者故意把 Blender 缩放值 1.05 输成 1.25，助手重新圈出该栏，由人改正。作者的截图保留了提醒，无法测量反应时间。另一次，折纸者跟不上时教程停下来等她。"
       ],
       "entries": [
+        {
+          "id": "SD-1702",
+          "basis": "frames",
+          "note": [
+            "The author acknowledges the slip. The assistant flags the discrepancy before the user asks for help. The early preview repeats the question, so use the later caption and response to check order, not to estimate latency.",
+            "作者确认说错列名。人还没开口求助，助手就指出不符。片头预告已展示追问，应对照后面的字幕与回应判断顺序，不能拿两帧的间隔估算响应延迟。"
+          ],
+          "cue": 10
+        },
         {
           "id": "SD-1457",
           "basis": "account",
@@ -5775,6 +5862,26 @@
             "The assistant noticed its own input error after it happened and waited. This account gives no example of preventing a human mistake or successfully resuming.",
             "助手发现的是自己已经造成的误输入。没有拦住人的错误，也没有顺利恢复操作。"
           ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1705",
+          "basis": "account",
+          "note": [
+            "The author credits an unsolicited privacy edit. The post does not identify a user mistake in progress, a timely warning or whether every sensitive region was covered.",
+            "作者说助手主动打了码。未指出人当时正在做错哪一步，也没有明确的实时提醒或完整覆盖证据。"
+          ],
+          "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1719",
+          "basis": "account",
+          "note": [
+            "The assistant criticized its own output. The source does not describe a mistaken action by the user or a user-initiated publish attempt that was stopped.",
+            "助手指出的是自身产出问题。原帖没有用户操作出错、或点击发布前被拦下的证据。"
+          ],
+          "cue": 0,
           "comparison": true
         }
       ]

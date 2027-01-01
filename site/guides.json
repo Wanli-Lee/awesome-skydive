@@ -1189,5 +1189,13 @@
       [68, "Lee marks an overhead check of the hammer position.", "据作者标注，切到俯视，对准锤头和钉子。"],
       [83, "The side view exposes the gap above the nail.", "从侧面看锤头和钉子之间的距离。"]
     ]
+  },
+  "SD-1702": {
+    "title": ["A different ID in SharePoint", "列名只差一个词"],
+    "steps": [
+      [2, "The edit opens with a preview of the question.", "片头预告先展示了追问。"],
+      [11, "The speaker’s caption specifies Contract ID.", "口述字幕要求使用 Contract ID。"],
+      [16, "Skydive identifies Supplier ID and asks before adding a column.", "提示已有 Supplier ID，询问是否要加列。"]
+    ]
   }
 }
