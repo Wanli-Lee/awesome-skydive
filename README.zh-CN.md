@@ -274,7 +274,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 红蛇接近另外两条蛇后散成光点](https://x.com/mattsteele/status/2133793684995051779)** · 0:07 红蛇在一条长黄蛇下方转向。约 0:16，红蛇在蓝蛇和绿蛇旁散成光点。结算页显示玩家名 Skydive，最终长度 124。 · *X · mattsteele*
 - **[进入对局后，助手连游戏外的鼠标也动不了](https://github.com/openai/codex/issues/69953)** · 报告者开局前能让助手操作桌面。窗口模式进入对局后，画面采集和键盘仍可用，助手连游戏外的桌面也点不了。关闭游戏后鼠标恢复。原因未明。 · *GitHub · wangdihong96-cmd*
 - **[▶ 锤子控制失灵，主播改用自己的鼠标示范](https://www.youtube.com/watch?v=ZH6XdXoZdec&t=2760s)** · 47:53 画面提示窗口模式下仍报错。48:12 主播说要用自己的鼠标示范，接着让助手观察。未确认助手能自行攀爬。 · *YouTube · xQc Gaming*
-- **[按住光点，跟着它移动六秒](https://pc.place/articles/skydive-moving-targets)** · Hard 的 follow 关要求跟住光点至少 80% 的时间，得分为 11%。按判分容差复算，119 次采样中只有 13 次达标，其中 8 次记录的光标还在起点。 · *PC Place · Kay*
+- **[按住光点，跟着它移动六秒](https://pc.place/articles/skydive-moving-targets)** · Hard 的 follow 关要跟住光点至少 80% 的时间才能拿满分。实际接触时间占比约 11%，该关得 0 分。按判分规则复算，119 次采样中只有 13 次达标，其中 8 次记录的光标还在起点。 · *PC Place · Kay*
 - **[杯子换位后找出球在哪只杯下](https://pc.place/articles/skydive-moving-targets)** · Hard 的 cups 关先藏球，再让杯子交换位置，最后才允许选。Skydive 两轮都选错了杯子。 · *PC Place · Kay*
 - **[接上耳机继续说，助手却没听见](https://paulodearaujo.com/blog/skydive-review/)** · de Araujo 中途接上耳机继续讲话，过后才发现助手听不到了。文章没有确认音频走的是哪一路，也没有测中断时长。 · *Blog · Paulo de Araujo*
 
