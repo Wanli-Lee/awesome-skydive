@@ -2545,5 +2545,37 @@
     "cases": [
       "SD-1710"
     ]
+  },
+  {
+    "url": "https://github.com/openai/codex/issues/71514#issuecomment-8177493193",
+    "en": "Author separates a later Computer Use test",
+    "zh": "作者另列后来的 Computer Use 测试",
+    "cases": [
+      "SD-1727"
+    ]
+  },
+  {
+    "url": "https://github.com/openai/codex/issues/71808#issuecomment-8229479469",
+    "en": "Author’s comparison with desktop reconnect times",
+    "zh": "作者对照桌面重连时间的补充",
+    "cases": [
+      "SD-1733"
+    ]
+  },
+  {
+    "url": "https://github.com/openai/codex/issues/69376#issuecomment-7916271269",
+    "en": "Same tester lists the skipped actions",
+    "zh": "同一测试者列出被跳过的动作",
+    "cases": [
+      "SD-1734"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=-LbwgBzV7BU",
+    "en": "Same channel’s longer NBA 2K broadcast",
+    "zh": "同一频道的篮球对战长直播",
+    "cases": [
+      "SD-1736"
+    ]
   }
 ]

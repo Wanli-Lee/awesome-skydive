@@ -4,9 +4,9 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 1725](#topics)** · **[视频 684](VIDEOS.zh-CN.md)** · **[文章 41](READING.zh-CN.md)** · [遇阻 84](#blocked) · [最新收录](data/CASES-1501-1750.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 1736](#topics)** · **[视频 685](VIDEOS.zh-CN.md)** · **[文章 41](READING.zh-CN.md)** · [遇阻 87](#blocked) · [最新收录](data/CASES-1501-1750.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
-**[公开 Demo · 1561](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 61](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 103](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
+**[公开 Demo · 1571](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 61](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 104](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
 
 公开 Demo 收录可照着尝试的操作，允许测试数据。业务实测要求本人经办、任务真实、结果明确。每项任务只计一次，证据不足的记录保留在待核区。
 
@@ -57,19 +57,19 @@ X · <code>0:37</code>
 
 数字为案例数，每条按主要目标归入一个场景。点标题看原帖，点编号看结果。
 
-**人机互动**<br>[实时响应 87](#live) · [听写与翻译 22](#voice) · [多任务与接管 64](#multitasking) · [指点与教学 49](#guidance) · [辅助功能 14](#accessibility)
+**人机互动**<br>[实时响应 88](#live) · [听写与翻译 22](#voice) · [多任务与接管 65](#multitasking) · [指点与教学 50](#guidance) · [辅助功能 16](#accessibility)
 
 **生活服务**<br>[差旅出行 29](#travel) · [购物与退换 28](#shopping) · [餐饮与食谱 15](#food) · [票务与客服 17](#services) · [家庭与照护 5](#care) · [政务与公共服务 7](#civic)
 
-**办公与经营**<br>[沟通与日程 69](#office) · [文档与表单 41](#documents) · [财务与行情 52](#finance) · [销售、广告与招聘 27](#business) · [编辑与发布 45](#publishing) · [房产与建筑 12](#property)
+**办公与经营**<br>[沟通与日程 69](#office) · [文档与表单 41](#documents) · [财务与行情 52](#finance) · [销售、广告与招聘 28](#business) · [编辑与发布 45](#publishing) · [房产与建筑 12](#property)
 
 **学习与研究**<br>[教育学习 14](#education) · [检索与核实 53](#research) · [查图与审片 21](#visual) · [数据分析 49](#data)
 
 **内容创作**<br>[绘图与设计 103](#design) · [照片处理 23](#photo) · [三维与动画 32](#modeling) · [视频制作 105](#media) · [音乐与音频 44](#music) · [直播与播客 33](#streaming)
 
-**技术与设备**<br>[软件开发 21](#development) · [测试与排错 35](#testing) · [多助手协作 46](#agents) · [工程设计与印前 26](#engineering) · [桌面与运维 84](#desktop) · [跨设备与智能家居 49](#devices) · [机器人与具身智能 67](#robotics)
+**技术与设备**<br>[软件开发 21](#development) · [测试与排错 35](#testing) · [多助手协作 46](#agents) · [工程设计与印前 26](#engineering) · [桌面与运维 84](#desktop) · [跨设备与智能家居 51](#devices) · [机器人与具身智能 67](#robotics)
 
-**游戏与运动**<br>[棋牌与解谜 77](#tabletop) · [动作与策略游戏 249](#games) · [运动与健身 11](#sports)
+**游戏与运动**<br>[棋牌与解谜 77](#tabletop) · [动作与策略游戏 252](#games) · [运动与健身 11](#sports)
 
 <a name="work"></a>
 
@@ -293,10 +293,13 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 遇到法语口语题，没能打开麦克风](https://x.com/monrother_harry/status/2137951497501778134)** · 作者说这轮 Duolingo 法语测试没通过，归因为助手没能开启麦克风。未给单独的语言能力成绩。 · *X · monrother\_harry*
 - **[▶ 临场给提示，还是打不过红警困难电脑](https://x.com/WIngenieur/status/2135403211271921804)** · 作者说给了提示，助手仍输给困难模式的电脑。没有胜率，也无法分辨每次提示对操作的影响。 · *X · WIngenieur*
 - **[▶ 查无车家庭分布时，试用额度用完了](https://www.youtube.com/watch?v=QvecfNjWa_Y&t=790s)** · Estrada 让助手在 ArcGIS Online 查找无车家庭较多的街区。14:21 开始橙县测试，15:54 试用额度用尽。作者明确说第二个项目没做完。 · *YouTube · Juan Estrada*
+- **[开启桌面操作后，对比两款游戏的卡顿](https://github.com/openai/codex/issues/70867)** · 玩家报告开启助手后，《只狼》出现卡顿，操作很难执行。《艾尔登法环》有时因低帧率警告进不去。没有帧时间记录，未隔离原因。 · *GitHub · shengyaoyang*
+- **[同一个输入光标，两种键盘把文字送到不同窗口](https://github.com/openai/codex/issues/69935)** · 测试者说，实体键盘的文字进入了 Skydive。保持可见输入光标，换用基于 iPad 的辅助键盘后，文字却进了底下的 ChatGPT 输入框。两种设备粘贴的表现也不同。 · *GitHub · Jacobdcu*
+- **[提交被拦后，能听见新的指令却没画出标记](https://github.com/openai/codex/issues/69376#issuecomment-7915628157)** · 测试者在公开跟帖中说，一项提交被拦后，语音仍能到达助手，但随后的查看和标注被跳过，记录里出现 stale_context。无法由跟帖确定原因。 · *GitHub · mdnptg*
 
 <a name="live"></a>
 
-## 实时响应 · 87
+## 实时响应 · 88
 
 [▶ 看本类的 46 条原片](VIDEOS.zh-CN.md#watch-live) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live) · [返回分类](#topics)
 
@@ -377,8 +380,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>追踪画面变化 · 另 24 条</strong></summary>
+<summary><strong>追踪画面变化 · 另 25 条</strong></summary>
 
+- **[停止监看进程后，核对随后十多个小时的记录](https://github.com/openai/codex/issues/71808)** · 🟡 部分完成 · *GitHub · 3esmit* · [`SD-1733`](data/CASES-1501-1750.zh-CN.md#sd-1733)
 - **[让直播中的手绘标记跟着胡子移动](https://limitededitionjonathan.substack.com/p/skydive-openai-has-solved-ai-for)** · ⚪ 结果未明 · *Substack · Limited Edition Jonathan* · [`SD-1668`](data/CASES-1501-1750.zh-CN.md#sd-1668)
 - **[改用动画让助手数画面变化](https://paulodearaujo.com/blog/skydive-review/)** · 🟢 自述完成 · *Blog · Paulo de Araujo* · [`SD-1426`](data/CASES-1251-1500.zh-CN.md#sd-1426)
 - **[水位越升越快，在两条线之间松手](https://pc.place/articles/skydive-moving-targets)** · 🟢 自述完成 · *PC Place · Kay* · [`SD-1412`](data/CASES-1251-1500.zh-CN.md#sd-1412)
@@ -453,7 +457,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="multitasking"></a>
 
-## 多任务与接管 · 64
+## 多任务与接管 · 65
 
 [▶ 看本类的 34 条原片](VIDEOS.zh-CN.md#watch-multitasking) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=multitasking) · [返回分类](#topics)
 
@@ -496,8 +500,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>插话、暂停与接手 · 另 33 条</strong></summary>
+<summary><strong>插话、暂停与接手 · 另 34 条</strong></summary>
 
+- **[刚说完继续，六项任务同时变成暂停](https://github.com/openai/codex/issues/71687)** · 🟡 部分完成 · *GitHub · AliceJump* · [`SD-1732`](data/CASES-1501-1750.zh-CN.md#sd-1732)
 - **[▶ 成绩报告做到一半，插问谁得分最高](https://www.youtube.com/watch?v=6QynPG_7tUg&t=254s)** · 🟢 自述完成 · *YouTube · peqa ai* · [`SD-1673`](data/CASES-1501-1750.zh-CN.md#sd-1673)
 - **[▶ 剪辑时插入下载 Illustrator 的任务，再回去剪完](https://www.youtube.com/watch?v=3piIePQhCgU&t=169s)** · 🟢 自述完成 · *YouTube · Chris Rawlings* · [`SD-1494`](data/CASES-1251-1500.zh-CN.md#sd-1494)
 - **[测试模型时先让作者挑好场景图，再继续](https://note.com/agent_jissenki/n/ndb3180ba07e7)** · 🟢 自述完成 · *note · AI実践記* · [`SD-1474`](data/CASES-1251-1500.zh-CN.md#sd-1474)
@@ -538,7 +543,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="guidance"></a>
 
-## 指点与教学 · 49
+## 指点与教学 · 50
 
 [▶ 看本类的 25 条原片](VIDEOS.zh-CN.md#watch-guidance) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=guidance) · [返回分类](#topics)
 
@@ -591,8 +596,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>画线与图解 · 另 14 条</strong></summary>
+<summary><strong>画线与图解 · 另 15 条</strong></summary>
 
+- **[提交被拦后，能听见新的指令却没画出标记](https://github.com/openai/codex/issues/69376#issuecomment-7915628157)** · 🔴 遇阻 · *GitHub · mdnptg* · [`SD-1734`](data/CASES-1501-1750.zh-CN.md#sd-1734)
 - **[在选定的一排里圈出看演出的位置](https://englishwomaninnewyork.substack.com/p/openai-skydive-review)** · 🟢 自述完成 · *Substack · Tanya Sadoughi* · [`SD-1663`](data/CASES-1501-1750.zh-CN.md#sd-1663)
 - **[跑完 Python 脚本，用箭头指出求和结果](https://liteink.tw/notes/skydive-windows-test/)** · 🟢 自述完成 · *淡墨數位 · Scott · LiteInk* · [`SD-1552`](data/CASES-1501-1750.zh-CN.md#sd-1552)
 - **[▶ 在白板上边画边教，让箭头跟着图形移动](https://www.youtube.com/watch?v=xrMzo-4nUh8&t=453s)** · 🟢 自述完成 · *YouTube · Chris Alarcon* · [`SD-1519`](data/CASES-1501-1750.zh-CN.md#sd-1519)
@@ -614,7 +620,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="accessibility"></a>
 
-## 辅助功能 · 14
+## 辅助功能 · 16
 
 [▶ 看本类的 7 条原片](VIDEOS.zh-CN.md#watch-accessibility) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=accessibility) · [返回分类](#topics)
 
@@ -634,8 +640,10 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>替代输入 · 另 6 条</strong></summary>
+<summary><strong>替代输入 · 另 8 条</strong></summary>
 
+- **[同一支麦克风从四声道切到双声道，语音才被识别](https://github.com/openai/codex/issues/71462)** · 🟢 自述完成 · *GitHub · aameen951* · [`SD-1735`](data/CASES-1501-1750.zh-CN.md#sd-1735)
+- **[同一个输入光标，两种键盘把文字送到不同窗口](https://github.com/openai/codex/issues/69935)** · 🔴 遇阻 · *GitHub · Jacobdcu* · [`SD-1730`](data/CASES-1501-1750.zh-CN.md#sd-1730)
 - **[▶ 通过语音只录当前浏览器窗口](https://x.com/Nickorific_Nick/status/2134388724226208033)** · 🟢 自述完成 · *X · Nickorific\_Nick* · [`SD-1721`](data/CASES-1501-1750.zh-CN.md#sd-1721)
 - **[没碰鼠标却被要求停手，翻转鼠标后恢复](https://github.com/openai/codex/issues/69324)** · 🟡 部分完成 · *GitHub · MelVorthos* · [`SD-1137`](data/CASES-1001-1250.zh-CN.md#sd-1137)
 - **[无声查找 AI 新闻，再用 Blender 渲染土星](https://fortune.com/2026/12/16/openai-skydive-voice-computing-earbuds-headphone/)** · 🟢 自述完成 · *Fortune · Marco Quiroz-Gutierrez* · [`SD-934`](data/CASES-0751-1000.zh-CN.md#sd-934)
@@ -1125,7 +1133,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="business"></a>
 
-## 销售、广告与招聘 · 27
+## 销售、广告与招聘 · 28
 
 [▶ 看本类的 19 条原片](VIDEOS.zh-CN.md#watch-business) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=business) · [返回分类](#topics)
 
@@ -1134,8 +1142,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[用语音在领英发布 OpenAI 韩国团队的招聘帖](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj)** · 🟢 自述完成<br>Kim 说自己全程用语音让 Skydive 发布了这条领英动态。帖子列出应用 AI 架构师团队经理一职，并附有申请链接。Kim 只明确提到了发帖这一步。<br>LinkedIn · *LinkedIn · Yongwoo (Kevin) Kim* · [`SD-748`](data/CASES-0501-0750.zh-CN.md#sd-748) · [首尔岗位](https://openai.com/careers/manager-applied-ai-architects-seoul-south-korea/)
 
 <details>
-<summary><strong>客户开发与报价 · 另 12 条</strong></summary>
+<summary><strong>客户开发与报价 · 另 13 条</strong></summary>
 
+- **[商品发布卡在最后一步，重申授权后才成功](https://github.com/openai/codex/issues/72000)** · 🟢 自述完成 · *GitHub · ayu2210* · [`SD-1726`](data/CASES-1501-1750.zh-CN.md#sd-1726)
 - **[▶ 把自提单改成四地配送，重算报价](https://www.youtube.com/watch?v=nvrmRJpIbu8&t=87s)** · 🟢 自述完成 · *YouTube · Edward Technology* · [`SD-1671`](data/CASES-1501-1750.zh-CN.md#sd-1671)
 - **[▶ 查完目标客户，私信草稿留给本人重写](https://www.youtube.com/watch?v=db8C-vR0_ZI&t=1072s)** · 🟡 部分完成 · *YouTube · Matt Gray* · [`SD-1501`](data/CASES-1501-1750.zh-CN.md#sd-1501)
 - **[在企业 ERP 制作报价，保存到桌面待发](https://de.linkedin.com/posts/leeb-guenter-42a6b485_ki-chatgpt-skydive-activity-7541381466690330624-jABs)** · 🟢 自述完成 · *LinkedIn · Leeb Guenter* · [`SD-1429`](data/CASES-1251-1500.zh-CN.md#sd-1429)
@@ -2348,7 +2357,7 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 
 <a name="devices"></a>
 
-## 跨设备与智能家居 · 49
+## 跨设备与智能家居 · 51
 
 [▶ 看本类的 29 条原片](VIDEOS.zh-CN.md#watch-devices) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=devices) · [返回分类](#topics)
 
@@ -2357,8 +2366,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 隔着 iPhone 镜像，把五个通信应用归进同一文件夹](https://x.com/heystefan_/status/2132701670610215242)** · 🟢 自述完成<br>0:13 在镜像主屏长按 Viber，0:20 拖动 Slack。0:25 打开的文件夹里能看到 WhatsApp、Viber、Messenger、Slack 和信息共五个图标。<br>iPhone Mirroring · *X · heystefan\_* · [`SD-355`](data/CASES-0251-0500.zh-CN.md#sd-355)
 
 <details>
-<summary><strong>手机镜像 · 另 13 条</strong></summary>
+<summary><strong>手机镜像 · 另 14 条</strong></summary>
 
+- **[主屏图标拖完弹回，重连后本人手动挪动](https://github.com/openai/codex/issues/71514)** · 🟡 部分完成 · *GitHub · iamhectorlopez* · [`SD-1727`](data/CASES-1501-1750.zh-CN.md#sd-1727)
 - **[▶ 通过镜像把五页手机主屏整理成两页](https://x.com/daniallqureshi/status/2134722901370720703)** · 🟢 自述完成 · *X · daniallqureshi* · [`SD-1716`](data/CASES-1501-1750.zh-CN.md#sd-1716)
 - **[▶ 在 MacBook 的投屏窗口里玩手游](https://x.com/FEF_AI/status/2138159488486305817)** · 🟡 部分完成 · *X · FEF\_AI* · [`SD-1454`](data/CASES-1251-1500.zh-CN.md#sd-1454)
 - **[▶ 通过镜像读出 iPhone 系统数据占用](https://x.com/alam_ailine/status/2138470200551116887)** · 🟢 自述完成 · *X · alam\_ailine* · [`SD-1445`](data/CASES-1251-1500.zh-CN.md#sd-1445)
@@ -2398,8 +2408,9 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 </details>
 
 <details>
-<summary><strong>外设与语音控制 · 另 14 条</strong></summary>
+<summary><strong>外设与语音控制 · 另 15 条</strong></summary>
 
+- **[会话中插拔开发板，突然回到屏幕访问检查](https://github.com/openai/codex/issues/69768)** · 🟡 部分完成 · *GitHub · Alooswr* · [`SD-1731`](data/CASES-1501-1750.zh-CN.md#sd-1731)
 - **[▶ 走跑步机时按蓝牙快门说话，让电脑画火箭](https://x.com/FedeZimer/status/2134447209752228345)** · 🟢 自述完成 · *X · FedeZimer* · [`SD-1711`](data/CASES-1501-1750.zh-CN.md#sd-1711)
 - **[▶ 说一句顺时针转动，地图就做双指旋转](https://x.com/eatrabbi/status/2135786997478494424)** · 🟢 自述完成 · *X · eatrabbi* · [`SD-1645`](data/CASES-1501-1750.zh-CN.md#sd-1645)
 - **[接上耳机继续说，助手却没听见](https://paulodearaujo.com/blog/skydive-review/)** · 🔴 遇阻 · *Blog · Paulo de Araujo* · [`SD-1428`](data/CASES-1251-1500.zh-CN.md#sd-1428)
@@ -2677,9 +2688,9 @@ X · <code>1:00</code><br>仿真
 
 <a name="games"></a>
 
-## 动作与策略游戏 · 249
+## 动作与策略游戏 · 252
 
-[▶ 看本类的 115 条原片](VIDEOS.zh-CN.md#watch-games) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=games) · [返回分类](#topics)
+[▶ 看本类的 116 条原片](VIDEOS.zh-CN.md#watch-games) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=games) · [返回分类](#topics)
 
 - **[▶ 只剩两颗心，切水桶灭火](https://x.com/ValsAI/status/2132620448202637597)** · 🟢 自述完成<br>0:04 画面已起火，0:05 快捷栏切到水桶。还没到 0:06 水就铺开，火消失时只剩两颗心。0:09 血量开始恢复。这是片内时间，不能当作模型延迟。<br>Minecraft · *X · ValsAI* · [`SD-448`](data/CASES-0251-0500.zh-CN.md#sd-448)
 - **[星际争霸 II，简单和困难难度表现如何](https://x.com/petergyang/status/2132709803478905193)** · [▶ 视频](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · 🟡 部分完成<br>Peter Yang 的视频从 0:40 开始演示《星际争霸 II》。他在后续对局后发帖说，Skydive 能赢简单难度的电脑，打不过困难难度，弱点是单个单位的微操。<br>StarCraft II · *X · petergyang* · [`SD-074`](data/CASES-0001-0250.zh-CN.md#sd-074)
@@ -2804,8 +2815,11 @@ X · <code>1:00</code><br>仿真
 </details>
 
 <details>
-<summary><strong>时机与精细操控 · 另 140 条</strong></summary>
+<summary><strong>时机与精细操控 · 另 143 条</strong></summary>
 
+- **[▶ 在篮球游戏里和 Skydive 做对手](https://www.youtube.com/watch?v=shcqbOGes98)** · ⚪ 结果未明 · *YouTube · AionForge* · [`SD-1736`](data/CASES-1501-1750.zh-CN.md#sd-1736)
+- **[开启桌面操作后，对比两款游戏的卡顿](https://github.com/openai/codex/issues/70867)** · 🔴 遇阻 · *GitHub · shengyaoyang* · [`SD-1729`](data/CASES-1501-1750.zh-CN.md#sd-1729)
+- **[同一场景能开菜单，却转不了镜头](https://github.com/openai/codex/issues/70917)** · 🟡 部分完成 · *GitHub · MinhDuc2207* · [`SD-1728`](data/CASES-1501-1750.zh-CN.md#sd-1728)
 - **[▶ 玩家不碰键鼠，让助手打通一关](https://x.com/maneetks/status/2135423117942280411)** · 🟢 自述完成 · *X · maneetks* · [`SD-1725`](data/CASES-1501-1750.zh-CN.md#sd-1725)
 - **[▶ 人和助手各抢三次绿灯，谁更快](https://x.com/altryne/status/2134525307021652090)** · 🟡 部分完成 · *X · altryne* · [`SD-1703`](data/CASES-1501-1750.zh-CN.md#sd-1703)
 - **[▶ 等颜色变化再点，作者报出 490 毫秒](https://x.com/pallavmac/status/2133753731065741409)** · 🟢 自述完成 · *X · pallavmac* · [`SD-1641`](data/CASES-1501-1750.zh-CN.md#sd-1641)
@@ -2993,7 +3007,7 @@ X · <code>1:00</code><br>仿真
 
 ## 收录方法
 
-我们收录有具体任务的亲历记录与具名演示。当前材料来自 2026-12-14 至 2026-12-31。使用愿望、单纯发布消息和没有新增观察的转述均不计入。
+我们收录有具体任务的亲历记录与具名演示。当前材料来自 2026-12-14 至 2027-01-01。使用愿望、单纯发布消息和没有新增观察的转述均不计入。
 
 标题指向原帖或视频章节。只有作者简介和章节信息时，摘要只写其中明确提到的操作与结果。官方演示和媒体体验在摘要中注明。维护者未逐条独立复测。
 

@@ -2,7 +2,7 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**684 original videos** · [YouTube · 228](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 162](#short) · [Longer X clips · 199](#long) · [In posts · 45](#embedded)
+**685 original videos** · [YouTube · 229](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 162](#short) · [Longer X clips · 199](#long) · [In posts · 45](#embedded)
 
 [🤖 Robotics across platforms · 55](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -26,7 +26,7 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 **Tech**<br>[Development 11](#watch-development) · [Testing and debugging 17](#watch-testing) · [AI collaboration 25](#watch-agents) · [Engineering and print 17](#watch-engineering) · [Desktop and IT 23](#watch-desktop) · [Connected devices 29](#watch-devices) · [Robotics & Embodied AI 55](#robotics)
 
-**Games and sport**<br>[Boards and puzzles 44](#watch-tabletop) · [Action and strategy 115](#watch-games) · [Sports and fitness 8](#watch-sports)
+**Games and sport**<br>[Boards and puzzles 44](#watch-tabletop) · [Action and strategy 116](#watch-games) · [Sports and fitness 8](#watch-sports)
 
 <a name="realtime"></a>
 
@@ -1255,6 +1255,10 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 ### [Orbit by Nilesh](https://www.youtube.com/watch?v=QL5nAOzJG-4) · 14:01
 
 - [▶ 4:20　Compare cinema seating and pause for payment approval](https://www.youtube.com/watch?v=QL5nAOzJG-4&t=260s) · BookMyShow · 🟢 Reported done · [`SD-1148`](data/CASES-1001-1250.md#sd-1148)
+
+### [AionForge](https://www.youtube.com/watch?v=shcqbOGes98) · 14:06
+
+- [▶ Face Skydive in a basketball game](https://www.youtube.com/watch?v=shcqbOGes98) · NBA 2K · ⚪ Unclear · [`SD-1736`](data/CASES-1501-1750.md#sd-1736)
 
 ### [Jasper Aiken](https://www.youtube.com/watch?v=Gpf4VRoFqdE) · 14:57 · times from footage
 
@@ -3091,12 +3095,13 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-games"></a>
 
-## Action and strategy · 115
+## Action and strategy · 116
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=games) · [All cases and outcomes](README.md#games) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 14:06 | [▶ Face Skydive in a basketball game](https://www.youtube.com/watch?v=shcqbOGes98) · ⚪ [Unclear](data/CASES-1501-1750.md#sd-1736)<br>YouTube · *AionForge* |
 | 1:28 | [▶ Finish a level with the player off the controls](https://x.com/maneetks/status/2135423117942280411) · 🟢 [Reported done](data/CASES-1501-1750.md#sd-1725)<br>X · *maneetks* |
 | 1:25 | [▶ React to a full board while following a pre-match plan](https://x.com/xiaojimaifx/status/2134624617813946387) · 🟢 [Reported done](data/CASES-1501-1750.md#sd-1704)<br>X · *xiaojimaifx* |
 | 0:35 | [▶ Race the host over three green-light trials each](https://x.com/altryne/status/2134525307021652090) · 🟡 [Partial](data/CASES-1501-1750.md#sd-1703)<br>X · *altryne* |

@@ -2,7 +2,7 @@
 
 **[▶ 打开视频筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**684 条原片** · [YouTube · 228](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 162](#short) · [X 长视频 · 199](#long) · [文内录屏 · 45](#embedded)
+**685 条原片** · [YouTube · 229](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 162](#short) · [X 长视频 · 199](#long) · [文内录屏 · 45](#embedded)
 
 [🤖 跨平台机器人演示 · 55](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
 
@@ -26,7 +26,7 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 和文内录屏请�
 
 **技术与设备**<br>[软件开发 11](#watch-development) · [测试与排错 17](#watch-testing) · [多助手协作 25](#watch-agents) · [工程设计与印前 17](#watch-engineering) · [桌面与运维 23](#watch-desktop) · [跨设备与智能家居 29](#watch-devices) · [机器人与具身智能 55](#robotics)
 
-**游戏与运动**<br>[棋牌与解谜 44](#watch-tabletop) · [动作与策略游戏 115](#watch-games) · [运动与健身 8](#watch-sports)
+**游戏与运动**<br>[棋牌与解谜 44](#watch-tabletop) · [动作与策略游戏 116](#watch-games) · [运动与健身 8](#watch-sports)
 
 <a name="realtime"></a>
 
@@ -1255,6 +1255,10 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 ### [Orbit by Nilesh](https://www.youtube.com/watch?v=QL5nAOzJG-4) · 14:01
 
 - [▶ 4:20　比较影院座位图，付款前先问人](https://www.youtube.com/watch?v=QL5nAOzJG-4&t=260s) · BookMyShow · 🟢 自述完成 · [`SD-1148`](data/CASES-1001-1250.zh-CN.md#sd-1148)
+
+### [AionForge](https://www.youtube.com/watch?v=shcqbOGes98) · 14:06
+
+- [▶ 在篮球游戏里和 Skydive 做对手](https://www.youtube.com/watch?v=shcqbOGes98) · NBA 2K · ⚪ 结果未明 · [`SD-1736`](data/CASES-1501-1750.zh-CN.md#sd-1736)
 
 ### [Jasper Aiken](https://www.youtube.com/watch?v=Gpf4VRoFqdE) · 14:57 · 按画面定位
 
@@ -3091,12 +3095,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-games"></a>
 
-## 动作与策略游戏 · 115
+## 动作与策略游戏 · 116
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=games) · [本类全部案例和结果](README.zh-CN.md#games) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 14:06 | [▶ 在篮球游戏里和 Skydive 做对手](https://www.youtube.com/watch?v=shcqbOGes98) · ⚪ [结果未明](data/CASES-1501-1750.zh-CN.md#sd-1736)<br>YouTube · *AionForge* |
 | 1:28 | [▶ 玩家不碰键鼠，让助手打通一关](https://x.com/maneetks/status/2135423117942280411) · 🟢 [自述完成](data/CASES-1501-1750.zh-CN.md#sd-1725)<br>X · *maneetks* |
 | 1:25 | [▶ 棋盘满员时自己换人，继续凑开局选定的阵容](https://x.com/xiaojimaifx/status/2134624617813946387) · 🟢 [自述完成](data/CASES-1501-1750.zh-CN.md#sd-1704)<br>X · *xiaojimaifx* |
 | 0:35 | [▶ 人和助手各抢三次绿灯，谁更快](https://x.com/altryne/status/2134525307021652090) · 🟡 [部分完成](data/CASES-1501-1750.zh-CN.md#sd-1703)<br>X · *altryne* |

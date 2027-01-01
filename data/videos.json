@@ -4287,5 +4287,12 @@
   "SD-1725": {
     "seconds": 88,
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2135212855096131584/img/Tgyik3JskfMzCjmP.jpg"
+  },
+  "SD-1736": {
+    "seconds": 846,
+    "poster": "https://i.ytimg.com/vi/shcqbOGes98/mqdefault.jpg",
+    "chapters": {
+      "SD-1736": 0
+    }
   }
 }

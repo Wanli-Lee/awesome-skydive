@@ -4,9 +4,9 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[1725 cases](#topics)** · **[684 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [84 failures](#blocked) · [Latest](data/CASES-1501-1750.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[1736 cases](#topics)** · **[685 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [87 failures](#blocked) · [Latest](data/CASES-1501-1750.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
-**[Public demos · 1561](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 61](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 103](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
+**[Public demos · 1571](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 61](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 104](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
 
 Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
 
@@ -57,19 +57,19 @@ X · <code>0:37</code>
 
 Counts show cases by main goal. Open a title for the source or a case ID for the outcome.
 
-**Interaction**<br>[Live reactions 87](#live) · [Dictation and translation 22](#voice) · [Task switching 64](#multitasking) · [On-screen help 49](#guidance) · [Accessibility 14](#accessibility)
+**Interaction**<br>[Live reactions 88](#live) · [Dictation and translation 22](#voice) · [Task switching 65](#multitasking) · [On-screen help 50](#guidance) · [Accessibility 16](#accessibility)
 
 **Daily life**<br>[Travel 29](#travel) · [Shopping 28](#shopping) · [Food and dining 15](#food) · [Tickets and support 17](#services) · [Family and care 5](#care) · [Public services 7](#civic)
 
-**Work**<br>[Mail and meetings 69](#office) · [Documents and forms 41](#documents) · [Finance 52](#finance) · [Sales, ads and hiring 27](#business) · [Writing and publishing 45](#publishing) · [Property and construction 12](#property)
+**Work**<br>[Mail and meetings 69](#office) · [Documents and forms 41](#documents) · [Finance 52](#finance) · [Sales, ads and hiring 28](#business) · [Writing and publishing 45](#publishing) · [Property and construction 12](#property)
 
 **Learning and research**<br>[Education 14](#education) · [Research 53](#research) · [Visual search and review 21](#visual) · [Data analysis 49](#data)
 
 **Creative work**<br>[Drawing and design 103](#design) · [Photo editing 23](#photo) · [3D and animation 32](#modeling) · [Video production 105](#media) · [Music and audio 44](#music) · [Streaming and podcasts 33](#streaming)
 
-**Tech**<br>[Development 21](#development) · [Testing and debugging 35](#testing) · [AI collaboration 46](#agents) · [Engineering and print 26](#engineering) · [Desktop and IT 84](#desktop) · [Connected devices 49](#devices) · [Robotics & Embodied AI 67](#robotics)
+**Tech**<br>[Development 21](#development) · [Testing and debugging 35](#testing) · [AI collaboration 46](#agents) · [Engineering and print 26](#engineering) · [Desktop and IT 84](#desktop) · [Connected devices 51](#devices) · [Robotics & Embodied AI 67](#robotics)
 
-**Games and sport**<br>[Boards and puzzles 77](#tabletop) · [Action and strategy 249](#games) · [Sports and fitness 11](#sports)
+**Games and sport**<br>[Boards and puzzles 77](#tabletop) · [Action and strategy 252](#games) · [Sports and fitness 11](#sports)
 
 <a name="work"></a>
 
@@ -293,10 +293,13 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[▶ Try a French lesson that needs a microphone](https://x.com/monrother_harry/status/2137951497501778134)** · The poster reports a failed French test in Duolingo and attributes it to Skydive being unable to activate the microphone. The post gives no separate language score. · *X · monrother\_harry*
 - **[▶ Give live hints against a hard Red Alert opponent](https://x.com/WIngenieur/status/2135403211271921804)** · The player reports that the built-in opponent on hard won despite tips during the game. The description gives no win rate or breakdown of how the tips affected play. · *X · WIngenieur*
 - **[▶ Run out of trial time while looking for households without cars](https://www.youtube.com/watch?v=QvecfNjWa_Y&t=790s)** · Estrada asks Skydive to locate neighborhoods with many car-free households in ArcGIS Online. He labels the Orange County test at 14:21 and the trial cutoff at 15:54. He says this second project remained unfinished. · *YouTube · Juan Estrada*
+- **[Compare two games while desktop control is active](https://github.com/openai/codex/issues/70867)** · The player reports stuttering that made it hard for Skydive to act in Sekiro. In Elden Ring a low frame-rate warning sometimes prevented entry. The report does not provide frame traces or isolate a cause. · *GitHub · shengyaoyang*
+- **[Type with two keyboards while the same caret is visible](https://github.com/openai/codex/issues/69935)** · The tester reports that a physical keyboard entered text in Skydive. The iPad-based assistive keyboard sent text to the ChatGPT composer underneath, despite the visible caret. Switching input devices also changed the paste result. · *GitHub · Jacobdcu*
+- **[Ask for an annotation after a separate submission is blocked](https://github.com/openai/codex/issues/69376#issuecomment-7915628157)** · In a public follow-up, the tester reports that spoken requests were still reaching Skydive after an unrelated submission was blocked. Later inspection and annotation commands were skipped with stale_context. The comments do not establish the cause. · *GitHub · mdnptg*
 
 <a name="live"></a>
 
-## Live reactions · 87
+## Live reactions · 88
 
 [▶ Watch 46 videos](VIDEOS.md#watch-live) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live) · [All categories](#topics)
 
@@ -377,8 +380,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Following a changing screen · 24 more</strong></summary>
+<summary><strong>Following a changing screen · 25 more</strong></summary>
 
+- **[Check task history after stopping a process monitor](https://github.com/openai/codex/issues/71808)** · 🟡 Partial · *GitHub · 3esmit* · [`SD-1733`](data/CASES-1501-1750.md#sd-1733)
 - **[Ask for an on-air annotation to follow a moving face](https://limitededitionjonathan.substack.com/p/skydive-openai-has-solved-ai-for)** · ⚪ Unclear · *Substack · Limited Edition Jonathan* · [`SD-1668`](data/CASES-1501-1750.md#sd-1668)
 - **[Count distinct changes on an animated display](https://paulodearaujo.com/blog/skydive-review/)** · 🟢 Reported done · *Blog · Paulo de Araujo* · [`SD-1426`](data/CASES-1251-1500.md#sd-1426)
 - **[Release a button as the water rises faster](https://pc.place/articles/skydive-moving-targets)** · 🟢 Reported done · *PC Place · Kay* · [`SD-1412`](data/CASES-1251-1500.md#sd-1412)
@@ -453,7 +457,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="multitasking"></a>
 
-## Task switching · 64
+## Task switching · 65
 
 [▶ Watch 34 videos](VIDEOS.md#watch-multitasking) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=multitasking) · [All categories](#topics)
 
@@ -496,8 +500,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Interruption and handoff · 33 more</strong></summary>
+<summary><strong>Interruption and handoff · 34 more</strong></summary>
 
+- **[Lose the session after a spoken follow-up](https://github.com/openai/codex/issues/71687)** · 🟡 Partial · *GitHub · AliceJump* · [`SD-1732`](data/CASES-1501-1750.md#sd-1732)
 - **[▶ Interrupt a grade report to ask who scored highest](https://www.youtube.com/watch?v=6QynPG_7tUg&t=254s)** · 🟢 Reported done · *YouTube · peqa ai* · [`SD-1673`](data/CASES-1501-1750.md#sd-1673)
 - **[▶ Pause a video edit for an Illustrator download, then return to the cut](https://www.youtube.com/watch?v=3piIePQhCgU&t=169s)** · 🟢 Reported done · *YouTube · Chris Rawlings* · [`SD-1494`](data/CASES-1251-1500.md#sd-1494)
 - **[Pause a model test while the artist picks the scene](https://note.com/agent_jissenki/n/ndb3180ba07e7)** · 🟢 Reported done · *note · AI実践記* · [`SD-1474`](data/CASES-1251-1500.md#sd-1474)
@@ -538,7 +543,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="guidance"></a>
 
-## On-screen help · 49
+## On-screen help · 50
 
 [▶ Watch 25 videos](VIDEOS.md#watch-guidance) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=guidance) · [All categories](#topics)
 
@@ -591,8 +596,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Explain with annotations · 14 more</strong></summary>
+<summary><strong>Explain with annotations · 15 more</strong></summary>
 
+- **[Ask for an annotation after a separate submission is blocked](https://github.com/openai/codex/issues/69376#issuecomment-7915628157)** · 🔴 Blocked · *GitHub · mdnptg* · [`SD-1734`](data/CASES-1501-1750.md#sd-1734)
 - **[Circle seats in a particular row on the seating plan](https://englishwomaninnewyork.substack.com/p/openai-skydive-review)** · 🟢 Reported done · *Substack · Tanya Sadoughi* · [`SD-1663`](data/CASES-1501-1750.md#sd-1663)
 - **[Point to the output of a Python script after running it](https://liteink.tw/notes/skydive-windows-test/)** · 🟢 Reported done · *淡墨數位 · Scott · LiteInk* · [`SD-1552`](data/CASES-1501-1750.md#sd-1552)
 - **[▶ Teach a moving connector with an example on the board](https://www.youtube.com/watch?v=xrMzo-4nUh8&t=453s)** · 🟢 Reported done · *YouTube · Chris Alarcon* · [`SD-1519`](data/CASES-1501-1750.md#sd-1519)
@@ -614,7 +620,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="accessibility"></a>
 
-## Accessibility · 14
+## Accessibility · 16
 
 [▶ Watch 7 videos](VIDEOS.md#watch-accessibility) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=accessibility) · [All categories](#topics)
 
@@ -634,8 +640,10 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Alternative input · 6 more</strong></summary>
+<summary><strong>Alternative input · 8 more</strong></summary>
 
+- **[Change channel count without changing microphones](https://github.com/openai/codex/issues/71462)** · 🟢 Reported done · *GitHub · aameen951* · [`SD-1735`](data/CASES-1501-1750.md#sd-1735)
+- **[Type with two keyboards while the same caret is visible](https://github.com/openai/codex/issues/69935)** · 🔴 Blocked · *GitHub · Jacobdcu* · [`SD-1730`](data/CASES-1501-1750.md#sd-1730)
 - **[▶ Set up a recording of just the active browser window](https://x.com/Nickorific_Nick/status/2134388724226208033)** · 🟢 Reported done · *X · Nickorific\_Nick* · [`SD-1721`](data/CASES-1501-1750.md#sd-1721)
 - **[Turn over a mouse after a false takeover warning](https://github.com/openai/codex/issues/69324)** · 🟡 Partial · *GitHub · MelVorthos* · [`SD-1137`](data/CASES-1001-1250.md#sd-1137)
 - **[Find AI news and render Saturn without speaking aloud](https://fortune.com/2026/12/16/openai-skydive-voice-computing-earbuds-headphone/)** · 🟢 Reported done · *Fortune · Marco Quiroz-Gutierrez* · [`SD-934`](data/CASES-0751-1000.md#sd-934)
@@ -1125,7 +1133,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="business"></a>
 
-## Sales, ads and hiring · 27
+## Sales, ads and hiring · 28
 
 [▶ Watch 19 videos](VIDEOS.md#watch-business) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=business) · [All categories](#topics)
 
@@ -1134,8 +1142,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[Publish a LinkedIn hiring post for OpenAI Korea by voice](https://kr.linkedin.com/posts/yongwoo-kevin-kim-3875836a_manager-applied-ai-architects-activity-7538579728664870912-K2bj)** · 🟢 Reported done<br>Kim says he used only his voice and Skydive to publish this LinkedIn post. It names the Manager, Applied AI Architects role and links to the job application. Kim only credits Skydive with publishing the post.<br>LinkedIn · *LinkedIn · Yongwoo (Kevin) Kim* · [`SD-748`](data/CASES-0501-0750.md#sd-748) · [Position in Seoul](https://openai.com/careers/manager-applied-ai-architects-seoul-south-korea/)
 
 <details>
-<summary><strong>Leads and quotes · 12 more</strong></summary>
+<summary><strong>Leads and quotes · 13 more</strong></summary>
 
+- **[Repeat an approval after the final publish action stops](https://github.com/openai/codex/issues/72000)** · 🟢 Reported done · *GitHub · ayu2210* · [`SD-1726`](data/CASES-1501-1750.md#sd-1726)
 - **[▶ Reprice a pickup order for delivery to four addresses](https://www.youtube.com/watch?v=nvrmRJpIbu8&t=87s)** · 🟢 Reported done · *YouTube · Edward Technology* · [`SD-1671`](data/CASES-1501-1750.md#sd-1671)
 - **[▶ Keep prospect research but rewrite the outreach drafts](https://www.youtube.com/watch?v=db8C-vR0_ZI&t=1072s)** · 🟡 Partial · *YouTube · Matt Gray* · [`SD-1501`](data/CASES-1501-1750.md#sd-1501)
 - **[Prepare an ERP quotation for email](https://de.linkedin.com/posts/leeb-guenter-42a6b485_ki-chatgpt-skydive-activity-7541381466690330624-jABs)** · 🟢 Reported done · *LinkedIn · Leeb Guenter* · [`SD-1429`](data/CASES-1251-1500.md#sd-1429)
@@ -2348,7 +2357,7 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 
 <a name="devices"></a>
 
-## Connected devices · 49
+## Connected devices · 51
 
 [▶ Watch 29 videos](VIDEOS.md#watch-devices) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=devices) · [All categories](#topics)
 
@@ -2357,8 +2366,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[▶ Put five messaging apps in one iPhone folder](https://x.com/heystefan_/status/2132701670610215242)** · 🟢 Reported done<br>At 0:13 Skydive holds Viber on the mirrored home screen. At 0:20 it drags Slack. At 0:25 the open folder contains WhatsApp, Viber, Messenger, Slack and Messages.<br>iPhone Mirroring · *X · heystefan\_* · [`SD-355`](data/CASES-0251-0500.md#sd-355)
 
 <details>
-<summary><strong>Phone mirroring · 13 more</strong></summary>
+<summary><strong>Phone mirroring · 14 more</strong></summary>
 
+- **[Compare icon drags before and after reconnecting a phone](https://github.com/openai/codex/issues/71514)** · 🟡 Partial · *GitHub · iamhectorlopez* · [`SD-1727`](data/CASES-1501-1750.md#sd-1727)
 - **[▶ Condense five home screens to two](https://x.com/daniallqureshi/status/2134722901370720703)** · 🟢 Reported done · *X · daniallqureshi* · [`SD-1716`](data/CASES-1501-1750.md#sd-1716)
 - **[▶ Operate a phone game from a mirrored MacBook window](https://x.com/FEF_AI/status/2138159488486305817)** · 🟡 Partial · *X · FEF\_AI* · [`SD-1454`](data/CASES-1251-1500.md#sd-1454)
 - **[▶ Read the storage used by iPhone system data](https://x.com/alam_ailine/status/2138470200551116887)** · 🟢 Reported done · *X · alam\_ailine* · [`SD-1445`](data/CASES-1251-1500.md#sd-1445)
@@ -2398,8 +2408,9 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 </details>
 
 <details>
-<summary><strong>Accessories and voice controls · 14 more</strong></summary>
+<summary><strong>Accessories and voice controls · 15 more</strong></summary>
 
+- **[Reconnect a development board during an active session](https://github.com/openai/codex/issues/69768)** · 🟡 Partial · *GitHub · Alooswr* · [`SD-1731`](data/CASES-1501-1750.md#sd-1731)
 - **[▶ Use a camera shutter as push-to-talk while walking](https://x.com/FedeZimer/status/2134447209752228345)** · 🟢 Reported done · *X · FedeZimer* · [`SD-1711`](data/CASES-1501-1750.md#sd-1711)
 - **[▶ Turn the map with a spoken two-finger gesture](https://x.com/eatrabbi/status/2135786997478494424)** · 🟢 Reported done · *X · eatrabbi* · [`SD-1645`](data/CASES-1501-1750.md#sd-1645)
 - **[Keep dictating through a headphone switch](https://paulodearaujo.com/blog/skydive-review/)** · 🔴 Blocked · *Blog · Paulo de Araujo* · [`SD-1428`](data/CASES-1251-1500.md#sd-1428)
@@ -2677,9 +2688,9 @@ X · <code>1:00</code><br>Simulation
 
 <a name="games"></a>
 
-## Action and strategy · 249
+## Action and strategy · 252
 
-[▶ Watch 115 videos](VIDEOS.md#watch-games) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=games) · [All categories](#topics)
+[▶ Watch 116 videos](VIDEOS.md#watch-games) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=games) · [All categories](#topics)
 
 - **[▶ Put out a lava fire with two hearts left](https://x.com/ValsAI/status/2132620448202637597)** · 🟢 Reported done<br>The screen is on fire by 0:04. At 0:05 the selected slot switches to a water bucket. Before 0:06 water spreads and the flames disappear with two hearts left. Health begins recovering by 0:09. These are timestamps in a clip, not a response-time measurement.<br>Minecraft · *X · ValsAI* · [`SD-448`](data/CASES-0251-0500.md#sd-448)
 - **[Play StarCraft II against the computer](https://x.com/petergyang/status/2132709803478905193)** · [▶ Watch](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · 🟡 Partial<br>Peter Yang’s StarCraft II chapter starts at 0:40. He reports beating Easy opponents and losing on Hard, where controlling individual units was a struggle. His comparison comes from follow-up matches.<br>StarCraft II · *X · petergyang* · [`SD-074`](data/CASES-0001-0250.md#sd-074)
@@ -2804,8 +2815,11 @@ X · <code>1:00</code><br>Simulation
 </details>
 
 <details>
-<summary><strong>Timing and precision · 140 more</strong></summary>
+<summary><strong>Timing and precision · 143 more</strong></summary>
 
+- **[▶ Face Skydive in a basketball game](https://www.youtube.com/watch?v=shcqbOGes98)** · ⚪ Unclear · *YouTube · AionForge* · [`SD-1736`](data/CASES-1501-1750.md#sd-1736)
+- **[Compare two games while desktop control is active](https://github.com/openai/codex/issues/70867)** · 🔴 Blocked · *GitHub · shengyaoyang* · [`SD-1729`](data/CASES-1501-1750.md#sd-1729)
+- **[Open a game menu but fail to turn the camera](https://github.com/openai/codex/issues/70917)** · 🟡 Partial · *GitHub · MinhDuc2207* · [`SD-1728`](data/CASES-1501-1750.md#sd-1728)
 - **[▶ Finish a level with the player off the controls](https://x.com/maneetks/status/2135423117942280411)** · 🟢 Reported done · *X · maneetks* · [`SD-1725`](data/CASES-1501-1750.md#sd-1725)
 - **[▶ Race the host over three green-light trials each](https://x.com/altryne/status/2134525307021652090)** · 🟡 Partial · *X · altryne* · [`SD-1703`](data/CASES-1501-1750.md#sd-1703)
 - **[▶ Click on the color change and report a 490 ms result](https://x.com/pallavmac/status/2133753731065741409)** · 🟢 Reported done · *X · pallavmac* · [`SD-1641`](data/CASES-1501-1750.md#sd-1641)
@@ -2993,7 +3007,7 @@ X · <code>1:00</code><br>Simulation
 
 ## How we select cases
 
-We collect first-person accounts and attributed demonstrations of specific tasks. The sources span 2026-12-14 to 2026-12-31. We skip wish lists, general announcements and reposts without new observations.
+We collect first-person accounts and attributed demonstrations of specific tasks. The sources span 2026-12-14 to 2027-01-01. We skip wish lists, general announcements and reposts without new observations.
 
 Titles link to the original source or a video chapter. Where the only evidence is a description or chapter title, we limit the claim to what it states. Official demos and press sessions are identified in the summaries. We have not independently repeated the tasks.
 

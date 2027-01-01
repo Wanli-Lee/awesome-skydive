@@ -62,19 +62,19 @@ Endless Frontier ran GPT-6.1 Terra once per interface on each task. These are in
 
 ## Eight questions
 
-**590 tasks reviewed · 230 matches · 360 comparisons.** One primary skill per task, across all domains. Matches include failures and firsthand accounts. Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.
+**597 tasks reviewed · 230 matches · 367 comparisons.** One primary skill per task, across all domains. Matches include failures and firsthand accounts. Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.
 
-Of 87 cases filed under [Live reactions](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live), 84 were reviewed here and 31 met a rule. Another 199 matches came from other domains. Across all matches, [61 have visual evidence](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&result=match&evidence=visual).
+Of 88 cases filed under [Live reactions](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live), 85 were reviewed here and 31 met a rule. Another 199 matches came from other domains. Across all matches, [61 have visual evidence](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&result=match&evidence=visual).
 
 The evidence column refers to timing. A recording can show the result while the author supplies the trigger. Times are positions in the source, including edited clips. They are unsuitable for measuring system latency.
 
 | Skill | Matches | With visual evidence | In fieldwork | Comparisons |
 |---|---:|---:|---:|---:|
 | [Continuous perception](#monitor) | 44 | 22 | 0 | 26 |
-| [Event response](#event) | 40 | 8 | 2 | 38 |
-| [Simultaneous control](#together) | 5 | 3 | 0 | 83 |
-| [Mid-task redirection](#change) | 118 | 23 | 11 | 45 |
-| [Delayed conditions](#memory) | 0 | 0 | 0 | 44 |
+| [Event response](#event) | 40 | 8 | 2 | 39 |
+| [Simultaneous control](#together) | 5 | 3 | 0 | 85 |
+| [Mid-task redirection](#change) | 118 | 23 | 11 | 48 |
+| [Delayed conditions](#memory) | 0 | 0 | 0 | 45 |
 | [Predictive actions](#predict) | 2 | 1 | 0 | 71 |
 | [Multimodal judgment](#fusion) | 16 | 3 | 0 | 30 |
 | [Proactive intervention](#intervene) | 5 | 1 | 0 | 23 |
@@ -228,7 +228,7 @@ A folder appeared while a search was running. In a separate work test, progress 
 | [React to a full board while following a pre-match plan](https://x.com/xiaojimaifx/status/2134624617813946387) · X · xiaojimaifx · [`SD-1704`](data/CASES-1501-1750.md#sd-1704) | Described by author · [0:00](https://x.com/xiaojimaifx/status/2134624617813946387) | The player links a full-board message to a unit swap and reports giving no further instructions after setup. The written account does not time the response. |
 | [Substitute a browser drawing app for missing Paint](https://x.com/yasiten/status/2135057568154407119) · X · yasiten · [`SD-1722`](data/CASES-1501-1750.md#sd-1722) | Described by author · [0:00](https://x.com/yasiten/status/2135057568154407119) | The desired drawing app was unavailable. The author describes a browser fallback without a new instruction. The post does not time the check or switch. |
 
-### Comparisons · 38
+### Comparisons · 39
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -270,6 +270,7 @@ A folder appeared while a search was running. In a separate work test, progress 
 | [Reach farther after twice missing the bucket handle](https://junha-l.github.io/post/skydive-dexjoco/) · Junha Lee · Junha Lee · [`SD-1693`](data/CASES-1501-1750.md#sd-1693) | Described by author · [0:00](https://junha-l.github.io/post/skydive-dexjoco/) · Test data | The changing input follows two visible misses in one simulated task. Retrying an expected substep is different from resuming after an outside interruption. |
 | [Race the host over three green-light trials each](https://x.com/altryne/status/2134525307021652090) · X · altryne · [`SD-1703`](data/CASES-1501-1750.md#sd-1703) | Described by author · [0:00](https://x.com/altryne/status/2134525307021652090) · Test data | The post describes turns on a reaction test. The reported 303 ms belongs to the person, so it cannot be used as a Skydive response time. |
 | [Prepare an app for the store and pause at the legal terms](https://x.com/lovish888/status/2134668492154798171) · X · lovish888 · [`SD-1724`](data/CASES-1501-1750.md#sd-1724) | Described by author · [0:00](https://x.com/lovish888/status/2134668492154798171) | The interruption was a request to the developer at a consent step. There is no evidence of an unsolicited external event or of approval by the store. |
+| [Reconnect a development board during an active session](https://github.com/openai/codex/issues/69768) · GitHub · Alooswr · [`SD-1731`](data/CASES-1501-1750.md#sd-1731) | Described by author | The device change precedes the interruption in the user’s repeated test. The person clicked Retry. Restoring control did not establish automatic recovery of the original job. |
 
 <a name="together"></a>
 
@@ -293,7 +294,7 @@ In Last Light-Up the host assigns the second fighter to Skydive. One jumps while
 | [Describe a repair while navigating a Blender mesh](https://x.com/emmanuel_2m/status/2132853217385955786) · X · emmanuel\_2m · [`SD-486`](data/CASES-0251-0500.md#sd-486) | Described by author | The designer navigates a mesh and speaks while the assistant takes screenshots along the way. The overlap is navigation and capture. The reported repair follows afterward. |
 | [Work on a second display remotely](https://x.com/DiamondEyesFox/status/2132740048349225122) · X · DiamondEyesFox · [`SD-063`](data/CASES-0001-0250.md#sd-063) | Described by author | The author kept using the primary display while the assistant worked through a stream of a virtual second display. This is a separate-input setup, with no evidence of two independent pointers in one window. |
 
-### Comparisons · 83
+### Comparisons · 85
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -380,6 +381,8 @@ In Last Light-Up the host assigns the second fighter to Skydive. One jumps while
 | [Review a supply agreement while Skydive checks a separate closing](https://www.youtube.com/watch?v=ariCCRrM69s) · YouTube · Edward Technology · [`SD-1670`](data/CASES-1501-1750.md#sd-1670) | Described by author · [1:34](https://www.youtube.com/watch?v=ariCCRrM69s&t=94s) · Test data | The author places the two separate assignments at 1:34. Refreshing Clio at 2:00 checks for a task. It cannot establish when both devices received input. |
 | [Build a whiteboard as the presenter speaks and return for live edits](https://www.youtube.com/watch?v=ErIX4bB_wGY) · YouTube · ScaleGG · [`SD-1687`](data/CASES-1501-1750.md#sd-1687) | Described by author · [1:05](https://www.youtube.com/watch?v=ErIX4bB_wGY&t=65s) | The overlapping actions are narration and drawing. The presenter explicitly ruled out using his own pointer, so the clip does not establish two simultaneous editing inputs. |
 | [Talk through mix choices while the session continues](https://x.com/alicejchang/status/2134407885912216015) · X · alicejchang · [`SD-1707`](data/CASES-1501-1750.md#sd-1707) | Described by author · [0:00](https://x.com/alicejchang/status/2134407885912216015) | The source describes an exchange during editing. It gives no separate keyboard or pointer actions by the human that can be aligned with the assistant’s inputs. |
+| [Compare icon drags before and after reconnecting a phone](https://github.com/openai/codex/issues/71514) · GitHub · iamhectorlopez · [`SD-1727`](data/CASES-1501-1750.md#sd-1727) · [Author separates a later Computer Use test](https://github.com/openai/codex/issues/71514#issuecomment-8177493193) | Described by author | A person later succeeded after a reconnect. The actor and connection state both changed. There was no independent simultaneous input, and success cannot be attributed to either change alone. |
+| [Type with two keyboards while the same caret is visible](https://github.com/openai/codex/issues/69935) · GitHub · Jacobdcu · [`SD-1730`](data/CASES-1501-1750.md#sd-1730) | Described by author | The same visible insertion point led to different destinations after an input-device switch. Both inputs came from the person, one after the other. This isolates a handoff problem rather than simultaneous control. |
 
 <a name="change"></a>
 
@@ -516,7 +519,7 @@ A scrolling feed reverses on request and a like appears just before the clip end
 | [Interrupt a grade report to ask who scored highest](https://www.youtube.com/watch?v=6QynPG_7tUg) · YouTube · peqa ai · [`SD-1673`](data/CASES-1501-1750.md#sd-1673) | Described by author · [5:28](https://www.youtube.com/watch?v=6QynPG_7tUg&t=328s) · Test data | At 4:50 the planned task runs from a CSV to a report. The author describes redirecting it midway and marks 5:28 for the response. He does not say whether it resumed the report. |
 | [Switch the trip to North Goa and keep the original budget in view](https://www.youtube.com/watch?v=HE28k410-kU) · YouTube · KRRISH JOSHI · [`SD-1676`](data/CASES-1501-1750.md#sd-1676) | Described by author · [2:23](https://www.youtube.com/watch?v=HE28k410-kU&t=143s) | Joshi describes a mid-plan change of destination. The revised sheet still reports a difference against the original limit. The chapter starts with the travel task, before the change. |
 
-### Comparisons · 45
+### Comparisons · 48
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -565,6 +568,9 @@ A scrolling feed reverses on request and a like appears just before the clip end
 | [Undo a queen move after asking to capture the knight on d7](https://www.youtube.com/watch?v=pcE8TlqIsuA) · YouTube · Danial Roshanfekr • AI · [`SD-1681`](data/CASES-1501-1750.md#sd-1681) | Described by author · [0:41](https://www.youtube.com/watch?v=pcE8TlqIsuA&t=41s) | The correction comes after the move. Undoing an action cannot establish that a spoken interruption would have stopped it before the piece moved. |
 | [Turn a failed playtest into a request to shorten the opening](https://www.youtube.com/watch?v=WC-uUTZ4SB4) · YouTube · Ray Fernando · [`SD-1689`](data/CASES-1501-1750.md#sd-1689) · [Fernando’s December 31 account of the playtest and report](https://www.youtube.com/watch?v=p3eKFuyqNp4) | Described by author · [2:19:45](https://www.youtube.com/watch?v=WC-uUTZ4SB4&t=8385s) | The 2:19:45 chapter starts the playtest. The creator describes switching to a report after getting stuck. He gives no exact interruption time and does not credit Skydive with changing the game code. |
 | [Ask delivery robots to speed up in a simulator](https://x.com/zachrash/status/2136911368297349495) · X · zachrash · [`SD-1698`](data/CASES-1501-1750.md#sd-1698) | Described by author · [0:00](https://x.com/zachrash/status/2136911368297349495) · Test data | There is a spoken request to accelerate during the drive. No speed readout or timed comparison establishes a change. |
+| [Repeat an approval after the final publish action stops](https://github.com/openai/codex/issues/72000) · GitHub · ayu2210 · [`SD-1726`](data/CASES-1501-1750.md#sd-1726) | Described by author | The second instruction restored progress after a pause. It repeated the original goal. This does not test a switch to a different goal or authorization under a changed order. |
+| [Lose the session after a spoken follow-up](https://github.com/openai/codex/issues/71687) · GitHub · AliceJump · [`SD-1732`](data/CASES-1501-1750.md#sd-1732) | Task log | The recorded words asked for continuation. The local record shows a pause, followed by a new session. The ordering cannot establish what caused the interruption. |
+| [Ask for an annotation after a separate submission is blocked](https://github.com/openai/codex/issues/69376#issuecomment-7915628157) · GitHub · mdnptg · [`SD-1734`](data/CASES-1501-1750.md#sd-1734) · [Same tester lists the skipped actions](https://github.com/openai/codex/issues/69376#issuecomment-7916271269) | Task log | The tester distinguishes a request arriving from a command being accepted for execution. A stale-context status alone does not identify which frame, time budget or policy led to it. |
 
 <a name="memory"></a>
 
@@ -582,7 +588,7 @@ The filler marker returns 32:51 after the first acknowledgement. About 3:50 befo
 
 No entries in this review.
 
-### Comparisons · 44
+### Comparisons · 45
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -630,6 +636,7 @@ No entries in this review.
 | [Give Skydive 20 stems and compare its master with the release](https://www.youtube.com/watch?v=_w0q61PZ4OA) · YouTube · MMV · [`SD-1525`](data/CASES-1501-1750.md#sd-1525) | Described by author · [2:12](https://www.youtube.com/watch?v=_w0q61PZ4OA&t=132s) | A 45-minute budget says how long the agent could work. The creator gives no earlier conditional rule followed by a later trigger. |
 | [Try to lift a cup through a keyboard interface](https://x.com/mzhao1599/status/2133684753454739841) · X · mzhao1599 · [`SD-1697`](data/CASES-1501-1750.md#sd-1697) | Described by author · [0:00](https://x.com/mzhao1599/status/2133684753454739841) · Test data | The 35-minute duration describes repeated attempts with human guidance. No specific cue lay dormant across a different task. |
 | [Work through a four-hour family interview](https://x.com/sidyadav/status/2135148400941420892) · X · sidyadav · [`SD-1720`](data/CASES-1501-1750.md#sd-1720) | Described by author · [0:00](https://x.com/sidyadav/status/2135148400941420892) | Four hours describes the source interview. More than a day describes the reported editing period. Neither supplies a delayed conditional cue or a reminder-free response. |
+| [Check task history after stopping a process monitor](https://github.com/openai/codex/issues/71808) · GitHub · 3esmit · [`SD-1733`](data/CASES-1501-1750.md#sd-1733) · [Author’s comparison with desktop reconnect times](https://github.com/openai/codex/issues/71808#issuecomment-8229479469) | Task log | An empty task ID cannot connect the later entries to the stopped monitor. There is no new qualifying signal and no verified action tied to the old rule. |
 
 <a name="predict"></a>
 

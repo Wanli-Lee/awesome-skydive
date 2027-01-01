@@ -1478,6 +1478,15 @@
           ],
           "cue": 0,
           "comparison": true
+        },
+        {
+          "id": "SD-1731",
+          "basis": "account",
+          "note": [
+            "The device change precedes the interruption in the user’s repeated test. The person clicked Retry. Restoring control did not establish automatic recovery of the original job.",
+            "作者多次观察到设备变化在中断前发生。重试由本人点击。操作恢复不代表原任务已经自行接续。"
+          ],
+          "comparison": true
         }
       ]
     },
@@ -2369,6 +2378,24 @@
             "有制作过程中的来回交流，未见能够与助手操作对齐的第二路人工键鼠输入。"
           ],
           "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1727",
+          "basis": "account",
+          "note": [
+            "A person later succeeded after a reconnect. The actor and connection state both changed. There was no independent simultaneous input, and success cannot be attributed to either change alone.",
+            "重连后换人操作成功，操作者和连接状态都变了。没有两路同时输入，也不能只把恢复归因于其中一项。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1730",
+          "basis": "account",
+          "note": [
+            "The same visible insertion point led to different destinations after an input-device switch. Both inputs came from the person, one after the other. This isolates a handoff problem rather than simultaneous control.",
+            "可见插入点相同，换设备后文字去向不同。两次输入都来自人，并且先后发生。这里能检验输入交接，未测试人机同时控制。"
+          ],
           "comparison": true
         }
       ]
@@ -3914,6 +3941,33 @@
           ],
           "cue": 0,
           "comparison": true
+        },
+        {
+          "id": "SD-1726",
+          "basis": "account",
+          "note": [
+            "The second instruction restored progress after a pause. It repeated the original goal. This does not test a switch to a different goal or authorization under a changed order.",
+            "第二次授权后流程继续，重复的是原来的要求。没有发生目标切换，也没有测试订单修改后原先的授权是否仍然有效。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1732",
+          "basis": "log",
+          "note": [
+            "The recorded words asked for continuation. The local record shows a pause, followed by a new session. The ordering cannot establish what caused the interruption.",
+            "记录中的口令是继续，随后本地出现暂停和会话变化。这段时序不能说明中断原因。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1734",
+          "basis": "log",
+          "note": [
+            "The tester distinguishes a request arriving from a command being accepted for execution. A stale-context status alone does not identify which frame, time budget or policy led to it.",
+            "用户区分了请求送达和指令获准执行。仅凭状态码，不能认定是某一帧过期、某个超时阈值或某项特定策略造成。"
+          ],
+          "comparison": true
         }
       ]
     },
@@ -4389,6 +4443,15 @@
             "四小时是采访素材长度，一天多是作者描述的编辑跨度。没有能核对的延迟触发条件或无提醒响应。"
           ],
           "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1733",
+          "basis": "log",
+          "note": [
+            "An empty task ID cannot connect the later entries to the stopped monitor. There is no new qualifying signal and no verified action tied to the old rule.",
+            "后续活动的任务编号为空，无法接回已停止的监看任务。没有后来再次出现的触发信号，也没有可归于旧规则的动作。"
+          ],
           "comparison": true
         }
       ]
