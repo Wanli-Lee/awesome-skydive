@@ -1366,6 +1366,25 @@
             "麦克风开着，说话对象中途改变。作者只记录了这次有选择地回应，未测试声纹识别。"
           ],
           "comparison": true
+        },
+        {
+          "id": "SD-1626",
+          "basis": "account",
+          "note": [
+            "A failure alert prompted the owner to ask for help. The owner spotted the event. The recording does not show Skydive watching for a new order or reacting to one on its own.",
+            "故障告警促使店主找助手帮忙。接到告警的是人，不能由此认定助手持续监控订单并自动响应。"
+          ],
+          "cue": 3,
+          "comparison": true
+        },
+        {
+          "id": "SD-1641",
+          "basis": "account",
+          "note": [
+            "The color change is the cue. The reported reaction result covers the whole test setup. The number of trials and aggregation method are unspecified.",
+            "颜色变化是点击信号。作者给的是整套测试的结果，没交代尝试次数和汇总方式。"
+          ],
+          "cue": 0
         }
       ]
     },
@@ -2198,6 +2217,16 @@
             "同一个人分轮比较手动修改、口述和打字。三种方式分别计时，无法证明人和助手同时操作。"
           ],
           "cue": 239,
+          "comparison": true
+        },
+        {
+          "id": "SD-1648",
+          "basis": "account",
+          "note": [
+            "Speech overlaps typing in the author’s account. The person dictates while the assistant controls the keyboard. A second independent manual input is not established.",
+            "作者说自己说话时助手在打字。人负责口述，键盘由助手操作，没证据显示人也在同期手动操作。"
+          ],
+          "cue": 0,
           "comparison": true
         }
       ]
@@ -4782,6 +4811,36 @@
             "球槌移动时冰球也在滑行。比分只记录进球。缺少两者的轨迹，无法判断球槌是否抢先到了拦截点。"
           ],
           "comparison": true
+        },
+        {
+          "id": "SD-1633",
+          "basis": "account",
+          "note": [
+            "The player identifies a concrete challenge on the rotating carousel. To win the pick the avatar must reach the character as it moves. No input trace explains the miss, and the author also took over twice.",
+            "作者指出转盘选秀的具体难点，角色在动，玩家要及时赶到。未见输入轨迹，不能把失手归因于没有预判，整局还有两次人工接手。"
+          ],
+          "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1634",
+          "basis": "account",
+          "note": [
+            "The result is for an entire race through a controller bridge. It gives no steering timestamps relative to the approach to a bend.",
+            "帖子报告用模拟手柄跑完全程的名次，没有转向输入与驶近弯道的对应时间。"
+          ],
+          "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1638",
+          "basis": "account",
+          "note": [
+            "Orbital rendezvous needs a meeting point, but the account does not say which guidance tools were active or show the lead time of each input.",
+            "轨道交会需要在合适的时间相遇。作者没有说明使用了哪些导航辅助，也没给每次操作相对交会点的提前量。"
+          ],
+          "cue": 0,
+          "comparison": true
         }
       ]
     },
@@ -5214,6 +5273,16 @@
           ],
           "cue": 855,
           "comparison": true
+        },
+        {
+          "id": "SD-1646",
+          "basis": "account",
+          "note": [
+            "Here the learner combines sound with the visible lesson. The write-up does not show Skydive itself making a decision that requires both channels.",
+            "能确认是学习者同时听题和读屏。无法证明助手自己的某一步必须联合声音和画面来判断。"
+          ],
+          "cue": 0,
+          "comparison": true
         }
       ]
     },
@@ -5438,6 +5507,16 @@
             "拼图途中出现拒绝提示。它回应的是口头语境，没有证据表明识别或拦下了实际交易。"
           ],
           "cue": 549,
+          "comparison": true
+        },
+        {
+          "id": "SD-1649",
+          "basis": "account",
+          "note": [
+            "The original request already called for redaction. The refusal concerned handling of the unredacted file. It does not show a user making a separate mistake and the assistant noticing first.",
+            "最初就要求脱敏。拒绝保存原样副本涉及执行过程中的文件处理，未见用户另外操作失误后被主动拦下。"
+          ],
+          "cue": 0,
           "comparison": true
         }
       ]

@@ -2,7 +2,7 @@
 
 [← 案例库](README.zh-CN.md) · [English](FIELDWORK.md) · [筛选实测 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)
 
-54 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
+55 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
 
 ## 听写与翻译 · 1
 
@@ -500,7 +500,17 @@ Szabo 想把 Zoom 会议转播到 Facebook 会员群。她说助手用箭头引�
 
 **本人自述**　主持人自述编辑了节目的流程表。节目收录了这段讲述，未展示编辑画面或定稿。
 
-## 测试与排错 · 1
+## 测试与排错 · 2
+
+<a name="sd-1626"></a>
+
+**[▶ 补货流程停摆，试着把它修回来](https://x.com/ArtiKenCEO/status/2138405603839967711)** · 自述完成
+
+[零售品牌创始人兼经营者](https://artiken.com/pages/our-story) · *X · ArtiKenCEO* · 2026-12-30 · [`SD-1626`](data/CASES-1501-1750.zh-CN.md#sd-1626) · [Hough 补充修复经过及用时](https://x.com/ArtiKenCEO/status/2138405614837498075)
+
+ArtiKen 创始人 Christopher Hough 说，负责补货的自动化流程出故障了，平时帮忙的人又不在。短片里能看到 Make 库存流程。他在回复中说用 Skydive 约 45 分钟修好，未展示新的补货单。
+
+**本人自述**　品牌官网确认创始人身份。约 0:03 可见 Make 里从 Shopify 到 Google Sheets 的库存流程。恢复运行来自本人自述，短片不能证明已经补货或全程无人介入。
 
 <a name="sd-1413"></a>
 

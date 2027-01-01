@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [简体中文](FIELDWORK.zh-CN.md) · [Filter fieldwork ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)
 
-54 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
+55 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
 
 ## Dictation and translation · 1
 
@@ -500,7 +500,17 @@ In episode 5414, around 8:15, Tom Merritt describes dictating into his regular t
 
 **Firsthand report**　Merritt describes editing the rundown for his show. The episode captures his account. The screen edits and the final rundown are unavailable.
 
-## Testing and debugging · 1
+## Testing and debugging · 2
+
+<a name="sd-1626"></a>
+
+**[▶ Restore a broken inventory reorder workflow](https://x.com/ArtiKenCEO/status/2138405603839967711)** · Reported done
+
+[Retail founder and operator](https://artiken.com/pages/our-story) · *X · ArtiKenCEO* · 2026-12-30 · [`SD-1626`](data/CASES-1501-1750.md#sd-1626) · [Hough’s follow-up on restoring the workflow](https://x.com/ArtiKenCEO/status/2138405614837498075)
+
+ArtiKen founder Christopher Hough says his reorder automation broke while his usual contact was away. The short clip shows the inventory workflow in Make. In a reply he reports getting it working with Skydive in about 45 minutes. No new order is shown.
+
+**Firsthand report**　The brand identifies Hough as founder. Around 0:03 the clip shows a Shopify to Google Sheets inventory workflow in Make. The recovery is his account. The clip does not show a live reorder or establish uninterrupted autonomous work.
 
 <a name="sd-1413"></a>
 

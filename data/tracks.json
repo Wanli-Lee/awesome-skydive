@@ -604,6 +604,18 @@
         "印度苏拉特的经营者复盘本人运营的网站。Skydive 巡查后台，Codex 看代码，Claude Code 复核和修正。六项发现来自联合检查，不能都归给 Skydive。"
       ],
       "role_url": "https://linkinseconds.com/about"
+    },
+    "SD-1626": {
+      "role": [
+        "Retail founder and operator",
+        "零售品牌创始人兼经营者"
+      ],
+      "basis": "account",
+      "scope": [
+        "The brand identifies Hough as founder. Around 0:03 the clip shows a Shopify to Google Sheets inventory workflow in Make. The recovery is his account. The clip does not show a live reorder or establish uninterrupted autonomous work.",
+        "品牌官网确认创始人身份。约 0:03 可见 Make 里从 Shopify 到 Google Sheets 的库存流程。恢复运行来自本人自述，短片不能证明已经补货或全程无人介入。"
+      ],
+      "role_url": "https://artiken.com/pages/our-story"
     }
   },
   "sample": [
@@ -835,7 +847,10 @@
     "SD-1622",
     "SD-1623",
     "SD-1624",
-    "SD-1625"
+    "SD-1625",
+    "SD-1641",
+    "SD-1649",
+    "SD-1650"
   ],
   "hold": [
     "SD-004",

@@ -2481,5 +2481,21 @@
     "cases": [
       "SD-1625"
     ]
+  },
+  {
+    "url": "https://x.com/ArtiKenCEO/status/2138405614837498075",
+    "en": "Hough’s follow-up on restoring the workflow",
+    "zh": "Hough 补充修复经过及用时",
+    "cases": [
+      "SD-1626"
+    ]
+  },
+  {
+    "url": "https://x.com/JacqBots/status/2138342508597748163",
+    "en": "Same author on the translated comment",
+    "zh": "同一作者补充原文语言",
+    "cases": [
+      "SD-1627"
+    ]
   }
 ]
