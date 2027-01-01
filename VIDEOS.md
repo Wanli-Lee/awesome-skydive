@@ -2,7 +2,7 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**632 original videos** · [YouTube · 212](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 143](#short) · [Longer X clips · 189](#long) · [In posts · 38](#embedded)
+**633 original videos** · [YouTube · 212](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 143](#short) · [Longer X clips · 189](#long) · [In posts · 39](#embedded)
 
 [🤖 Robotics across platforms · 43](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -22,7 +22,7 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 **Learning and research**<br>[Education 9](#watch-education) · [Research 25](#watch-research) · [Visual search and review 13](#watch-visual) · [Data analysis 27](#watch-data)
 
-**Creative work**<br>[Drawing and design 67](#watch-design) · [Photo editing 12](#watch-photo) · [3D and animation 20](#watch-modeling) · [Video production 66](#watch-media) · [Music and audio 29](#watch-music) · [Streaming and podcasts 18](#watch-streaming)
+**Creative work**<br>[Drawing and design 67](#watch-design) · [Photo editing 12](#watch-photo) · [3D and animation 20](#watch-modeling) · [Video production 66](#watch-media) · [Music and audio 29](#watch-music) · [Streaming and podcasts 19](#watch-streaming)
 
 **Tech**<br>[Development 10](#watch-development) · [Testing and debugging 16](#watch-testing) · [AI collaboration 25](#watch-agents) · [Engineering and print 17](#watch-engineering) · [Desktop and IT 21](#watch-desktop) · [Connected devices 27](#watch-devices) · [Robotics & Embodied AI 43](#robotics)
 
@@ -1407,6 +1407,7 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 | 18:39 | [▶ 13:59 Raise one finger and let a phone call out which button to click](https://jingxuan.douyin.com/m/video/7722445037170167090) · [`SD-1529`](data/CASES-1501-1750.md#sd-1529)<br>*灵姐说AI · Ling Talk AI* · [Live reactions](README.md#live) |
 | 1:05 | [▶ Tank Battle · Watch a hit undo a takedown](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/lose-tank-battle.mp4) · [`SD-1585`](data/CASES-1501-1750.md#sd-1585)<br>*waple0820* · [Action and strategy](README.md#games) |
 | 1:26 | [▶ Pool · Follow the last colored ball into the pocket](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/win-pool.mp4) · [`SD-1603`](data/CASES-1501-1750.md#sd-1603)<br>*waple0820* · [Action and strategy](README.md#games) |
+| 7:52:05 | [▶ 3:36:34 Change a sign-off cue, then try it again hours later](https://www.twitch.tv/videos/2965240304?t=3h36m34s) · [`SD-1661`](data/CASES-1501-1750.md#sd-1661)<br>*StableRonaldo* · [Streaming and podcasts](README.md#streaming) |
 
 <a name="short"></a>
 
@@ -2680,12 +2681,13 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-streaming"></a>
 
-## Streaming and podcasts · 18
+## Streaming and podcasts · 19
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=streaming) · [All cases and outcomes](README.md#streaming) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 7:52:05 | [▶ 3:36:34 Change a sign-off cue, then try it again hours later](https://www.twitch.tv/videos/2965240304?t=3h36m34s) · 🟡 [Partial](data/CASES-1501-1750.md#sd-1661)<br>Twitch · *StableRonaldo* |
 | 1:01:29 | [▶ 33:49 Take questions and a drawing request between two matches](https://www.youtube.com/watch?v=a6-o5GogBLU&t=2029s) · 🟢 [Reported done](data/CASES-1501-1750.md#sd-1523)<br>YouTube · *ViruSs Reaction* |
 | 0:48 | [▶ Replace a whiteboard that cannot keep up with a live host](https://x.com/theshaneemoret/status/2135125734108651971) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1433)<br>X · *theshaneemoret* |
 | 19:08 | [▶ 2:01 Switch the Twitch category mid-game and return to play](https://www.youtube.com/watch?v=j2lRc-CI130&t=121s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1357)<br>[▶ 11:35 Update a live death tally by cause while the game continues](https://www.youtube.com/watch?v=j2lRc-CI130&t=695s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1363)<br>[▶ 16:04 Redraw the last death as a sketch when the cause changes](https://www.youtube.com/watch?v=j2lRc-CI130&t=964s) · 🟢 [Reported done](data/CASES-1251-1500.md#sd-1364)<br>YouTube · *Amplified* |

@@ -590,9 +590,9 @@
     ]
   },
   {
-    "url": "https://x.com/Helenfan8837111/status/2133116045204570484",
-    "en": "Same exercise on X",
-    "zh": "作者在 X 发布的同次演练",
+    "url": "https://helenfan1.substack.com/p/what-is-openais-skydive-and-what",
+    "en": "Fan describes a second stop while choosing a contact",
+    "zh": "Fan 复盘选择联系人时的第二次叫停",
     "cases": [
       "SD-994"
     ]
@@ -2496,6 +2496,22 @@
     "zh": "同一作者补充原文语言",
     "cases": [
       "SD-1627"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=jHm21nxhEmU&t=12994s",
+    "en": "Unofficial full replay for the spoken cues · approximate times",
+    "zh": "非官方整场存档，供核对口令 · 时间近似",
+    "cases": [
+      "SD-1661"
+    ]
+  },
+  {
+    "url": "https://richontech.tv/p/you-can-now-control-your-computer",
+    "en": "DeMuro’s account of the router handoff",
+    "zh": "主持人另文谈路由器操作交接",
+    "cases": [
+      "SD-1665"
     ]
   }
 ]

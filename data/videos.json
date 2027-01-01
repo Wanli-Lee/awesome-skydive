@@ -4016,5 +4016,12 @@
   "SD-1651": {
     "seconds": 82,
     "poster": "https://pbs.twimg.com/amplify_video_thumb/2135187108176551936/img/ax8ey-vNUj-v0hvU.jpg"
+  },
+  "SD-1661": {
+    "seconds": 28325,
+    "embedded": true,
+    "chapters": {
+      "SD-1661": 12994
+    }
   }
 }

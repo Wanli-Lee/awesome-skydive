@@ -1385,6 +1385,22 @@
             "颜色变化是点击信号。作者给的是整套测试的结果，没交代尝试次数和汇总方式。"
           ],
           "cue": 0
+        },
+        {
+          "id": "SD-1652",
+          "basis": "account",
+          "note": [
+            "The post at 14:57:24 describes a visible wait and a reply arriving before checkout. The author mentions no second instruction. The estimate of 25 seconds concerns the initial search. The wait itself is untimed.",
+            "14:57:24 发布的原帖明确写到等待提示和随后出现的回信通知，没提到人再下令。作者估计的 25 秒指前面查找场次，等回复用了多久没有记录。"
+          ]
+        },
+        {
+          "id": "SD-1656",
+          "basis": "account",
+          "note": [
+            "The identity check interrupted an active batch. The author says a separate assistant could not relay a message to the Mac and describes no new instruction to switch channels.",
+            "一批更新做到一半遇到身份验证。作者称另一个助手无法向 Mac 转达消息，未提到另行下令切换渠道。"
+          ]
         }
       ]
     },
@@ -2227,6 +2243,15 @@
             "作者说自己说话时助手在打字。人负责口述，键盘由助手操作，没证据显示人也在同期手动操作。"
           ],
           "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1667",
+          "basis": "account",
+          "note": [
+            "The host briefly took the mouse during recovery. He does not identify another input stream that kept operating alongside him.",
+            "恢复直播过程中，主播短暂接手鼠标。没有证据显示此时助手也在独立操作。"
+          ],
           "comparison": true
         }
       ]
@@ -3646,6 +3671,74 @@
             "The stop command arrives during work. The author reports a halt, with no timing or check of the last edit. The input setup used prerecorded audio.",
             "停止指令在操作中途进入。作者确认停下，未计时或检查最后一笔修改。测试使用预录语音。"
           ]
+        },
+        {
+          "id": "SD-1653",
+          "basis": "account",
+          "note": [
+            "The request interrupted an ongoing review. The action changed direction at once in the reporter’s account, with no measured latency.",
+            "中途叫停的是正在进行的行程核对，记者称助手随即改变方向。没有计时。"
+          ]
+        },
+        {
+          "id": "SD-1654",
+          "basis": "account",
+          "note": [
+            "The warning came too late to prevent the save. There is no account of a second attempt to test the promise to wait.",
+            "记者叫停时保存已发生，下一次能否按约等待没有复测。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1658",
+          "basis": "account",
+          "note": [
+            "The cue changed while the same deck was being made. The author does not say whether a clap was tried again after the switch, or how long either cue went unused.",
+            "同一份课件还在制作，触发动作就换了。作者没说改完是否再拍手测试旧规则，也没有记录任一规则闲置了多久。"
+          ]
+        },
+        {
+          "id": "SD-1659",
+          "basis": "account",
+          "note": [
+            "The host caught the typo before asking for a chart. The article’s timestamps document successive commands, without showing an unfinished action being cancelled.",
+            "主播先纠正错字再叫它画图。时间点来自文章里的分步记录，不能证明中断了尚未完成的动作。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1660",
+          "basis": "account",
+          "note": [
+            "The author reports an explicit switch from extending the original diagram to erasing it and starting again. The article shows the replacement with illustrative probabilities.",
+            "作者称原图才开始展开，人一改要求，助手就清掉重画。文中展示了新版图，概率数字是教学示例。"
+          ]
+        },
+        {
+          "id": "SD-1662",
+          "basis": "account",
+          "note": [
+            "The request arrived after the first unwanted visit. It is too late to prevent that visit, but the account does not establish how quickly browsing stopped after the warning.",
+            "第一处不希望的访问已发生，口头制止没赶上。无法从原文推知出声之后多久才停止浏览。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1664",
+          "basis": "account",
+          "note": [
+            "A new stopping point replaced the open-ended instruction to insert an effect. The times locate his account of the change in the podcast. They do not measure editing time or audio alignment.",
+            "先要求插入音效，后指定跟人声衔接的结束点。节目时间用于定位主持人的复述，不能测剪辑耗时或音效对齐误差。"
+          ]
+        },
+        {
+          "id": "SD-1666",
+          "basis": "account",
+          "note": [
+            "There was little time for the writer to revise. The stated request included sending and the host does not describe giving a stop signal before the click.",
+            "留给人修改的时间很短。原话包括发信，主持人没说自己在点击前已经叫停。"
+          ],
+          "comparison": true
         }
       ]
     },
@@ -3667,6 +3760,16 @@
         "首次确认规则 32 分 51 秒后，口头禅标记再次出现。主播在这之前约 3 分 50 秒重述过规则，仍缺少连续 30 分钟无提醒的确证。"
       ],
       "entries": [
+        {
+          "id": "SD-1661",
+          "basis": "frames",
+          "note": [
+            "During the later test the screen moves from chat with an inset at 6:25:42 to the full camera at 6:25:49. The host explicitly prompts again at roughly 6:25:59. A changed cue, repeated requests and uncertain session continuity prevent a no-reminder verdict.",
+            "后一次测试中，6:25:42 是带小窗的聊天区，6:25:49 变为全屏摄像头。约 6:25:59 主播又明确要求切场景。口令改过、期间反复提醒，也不确定会话是否连续，不能判定为无提醒触发。"
+          ],
+          "cue": 23142,
+          "comparison": true
+        },
         {
           "id": "SD-1328",
           "basis": "account",
@@ -4814,12 +4917,12 @@
         },
         {
           "id": "SD-1633",
-          "basis": "account",
+          "basis": "frames",
           "note": [
-            "The player identifies a concrete challenge on the rotating carousel. To win the pick the avatar must reach the character as it moves. No input trace explains the miss, and the author also took over twice.",
-            "作者指出转盘选秀的具体难点，角色在动，玩家要及时赶到。未见输入轨迹，不能把失手归因于没有预判，整局还有两次人工接手。"
+            "Round 2-4 shows the player turn prompt at 3:37, the avatar near the lower edge at 3:40 and automatic selection at 3:42. These are playback times. The intended character and the input path are unknown, so the miss cannot diagnose prediction.",
+            "2-4 选秀，3:37 提示轮到玩家，3:40 角色仍在下缘，3:42 已超时自动选择。时间来自播放器，未认出想抢的英雄，也没有输入轨迹，无法判定失手原因。"
           ],
-          "cue": 0,
+          "cue": 217,
           "comparison": true
         },
         {
@@ -5517,6 +5620,24 @@
             "最初就要求脱敏。拒绝保存原样副本涉及执行过程中的文件处理，未见用户另外操作失误后被主动拦下。"
           ],
           "cue": 0,
+          "comparison": true
+        },
+        {
+          "id": "SD-1655",
+          "basis": "account",
+          "note": [
+            "At 14:34 a missing-field indicator prompted the question about Slack. It was the marketer who first noticed that a public search would miss the company rules.",
+            "14:34 表格已提示缺项，助手随后追问 Slack 链接。更早发现公开搜索找不到公司规则的是人。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1657",
+          "basis": "account",
+          "note": [
+            "The assistant noticed its own input error after it happened and waited. This account gives no example of preventing a human mistake or successfully resuming.",
+            "助手发现的是自己已经造成的误输入。没有拦住人的错误，也没有顺利恢复操作。"
+          ],
           "comparison": true
         }
       ]

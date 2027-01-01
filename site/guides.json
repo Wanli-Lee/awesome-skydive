@@ -1129,5 +1129,21 @@
       [64, "The fifth ball brings the total to 5/6.", "第 5 颗入袋，计数变为 5/6。"],
       [84, "The display reaches 6/6 and shows Passed at 84.90 s.", "84.90 秒，计数变为 6/6，屏幕显示通过。"]
     ]
+  },
+  "SD-1633": {
+    "title": ["A missed turn on the carousel · playback times", "转盘选秀超时 · 按录像定位"],
+    "steps": [
+      [217, "The game announces the player’s turn in round 2-4.", "2-4 选秀，提示轮到玩家。"],
+      [222, "Automatic selection appears under the ChatGPT control banner.", "顶部仍显示 ChatGPT 在操作，中央出现超时自动选择提示。"],
+      [445, "Compare another carousel in round 3-4.", "对照 3-4 的又一轮选秀。"]
+    ]
+  },
+  "SD-1661": {
+    "title": ["Three scene checks on the original stream", "原直播里三次核对画面"],
+    "steps": [
+      [13031, "An animated outro is on screen after the first setup.", "第一次约定后，屏幕已显示片尾动画。"],
+      [14711, "A trophy animation is visible after the cue changes.", "口令修改后，画面出现奖杯动画。"],
+      [23170, "The chat view is visible again after the host corrects the scene.", "主播纠正场景后，聊天画面重新出现。"]
+    ]
   }
 }

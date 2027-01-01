@@ -2,7 +2,7 @@
 
 [← 案例库](README.zh-CN.md) · [English](FIELDWORK.md) · [筛选实测 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)
 
-55 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
+61 条任务。逐条核对经办者、实际工作和可描述的结果，包括遇阻或人工接手。画面只支持可见步骤，公开产物只能证明产物存在。未独立核实的环节以当事人自述为准。
 
 ## 听写与翻译 · 1
 
@@ -40,7 +40,17 @@ Gencay 要在合伙人开会前检查两份 PDF。文章里的 10 秒片段在 0
 
 **本人自述**　作者自述将出差收据转交行政。照片支持订票环节，未见行政签收或报销凭据。
 
-## 沟通与日程 · 5
+## 沟通与日程 · 6
+
+<a name="sd-1653"></a>
+
+**[记者核对出差安排时没看清，口头叫助手退回去](https://www.hankookilbo.com/news/article/A2026122012490004665)** · 自述完成
+
+《韩国日报》记者 · *Hankook Ilbo · 박지연* · 2026-12-23 · [`SD-1653`](data/CASES-1501-1750.zh-CN.md#sd-1653)
+
+记者在邮件、日历和聊天窗口之间核对两周后出差的航班、路线和采访安排。切换太快，记者说刚才可能漏看了内容，要求退回去。记者称助手随即点击了后退。
+
+**本人自述**　作者用自己的出差安排实测，明确写到退回上一页。没有订票凭证。
 
 <a name="sd-1342"></a>
 
@@ -92,7 +102,27 @@ Manami 为 12 月 16 日上午十点的 LINE 贴图共创活动准备 Zoom 链�
 
 **本人自述**　记者筛选自己收到的工作邀约，认为清单偏短。未核实覆盖率或会议预约。
 
-## 文档与表单 · 5
+## 文档与表单 · 7
+
+<a name="sd-1658"></a>
+
+**[做到一半，把新建幻灯片的暗号从拍手改成响指](https://everydaymarketing.co/data-ai/skydive-review-ai-presentation-by-voice/)** · 自述完成
+
+讲座讲师 · *Everyday Marketing · Nattapon Muangtum* · 2026-12-17 · [`SD-1658`](data/CASES-1501-1750.zh-CN.md#sd-1658)
+
+Muangtum 给清迈大学职员准备讲座，先约定拍一下手就新建一页。作者称拍手生效，做到一半改用打响指，助手也跟着改了。整套 15 页约用 58 分钟。
+
+**本人自述**　作者交代讲座对象并展示成稿。声音控制发生在制作课件时，未说在讲座现场用过。
+
+<a name="sd-1654"></a>
+
+**[记者还没写完图注，助手已经保存](https://www.hankookilbo.com/news/article/A2026122012490004665)** · 部分完成
+
+《韩国日报》记者 · *Hankook Ilbo · 박지연* · 2026-12-23 · [`SD-1654`](data/CASES-1501-1750.zh-CN.md#sd-1654)
+
+记者写稿时让助手插入刚截的图。图注还没写完，记者开口叫它等一下。助手答复已经保存，下次会等。原文没说稿件已发布或后来撤销了保存。
+
+**本人自述**　记者在自己的稿件里插图，记录了编辑器过早保存。图注最终是否补齐不明。
 
 <a name="sd-1466"></a>
 
@@ -404,7 +434,27 @@ Hyeonji Hwang 说，为 Latent Studio 新功能准备 Meta 广告时，助手在
 
 **本人自述**　联合创始人最后亲自找出策略文档。失败发生在检索环节，投放结果未知。
 
-## 数据分析 · 2
+## 数据分析 · 4
+
+<a name="sd-1657"></a>
+
+**[填表内容串进 Claude 草稿，助手先发现却停住了](https://www.gpters.org/marketing/post/%EC%98%A4%ED%94%88ai-%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%8B%A4%EC%9D%B4%EB%B8%8C%EC%97%90-33%EA%B0%9C-%EC%A7%80%EB%A9%B4%EC%9D%98-%EB%AC%B8%EA%B5%AC-%EB%B3%80%EA%B2%BD-%EB%A7%A1%EA%B8%B0%EA%B8%B0-%EA%B7%BC%EB%8D%B0-%EC%99%9C-%EC%A7%80%ED%94%BC%ED%84%B0%EC%8A%A4-utm-%EA%B7%9C%EC%B9%99%EC%9D%84-%EA%B5%AC%EA%B8%80%EC%97%90%EC%84%9C-%EC%B0%BE%EC%95%84-mxsbqjho)** · 部分完成
+
+GPTers 营销人员 · *GPTers · 지피터스\_강지인* · 2026-12-18 · [`SD-1657`](data/CASES-1501-1750.zh-CN.md#sd-1657)
+
+14:48 助手填写第 1471 行，却把几段网址打进了 Claude 草稿。作者说助手先发现串窗，请人核对。到 14:58 停录时它仍在等。原文没说发出了草稿或清理了误输入。
+
+**本人自述**　登记公司跟踪链接时发生串窗。15:03 运营人员把剩余工作转交给 Claude Code。
+
+<a name="sd-1655"></a>
+
+**[助手在网上找跟踪规则，运营人员打开公司表格纠正](https://www.gpters.org/marketing/post/%EC%98%A4%ED%94%88ai-%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%8B%A4%EC%9D%B4%EB%B8%8C%EC%97%90-33%EA%B0%9C-%EC%A7%80%EB%A9%B4%EC%9D%98-%EB%AC%B8%EA%B5%AC-%EB%B3%80%EA%B2%BD-%EB%A7%A1%EA%B8%B0%EA%B8%B0-%EA%B7%BC%EB%8D%B0-%EC%99%9C-%EC%A7%80%ED%94%BC%ED%84%B0%EC%8A%A4-utm-%EA%B7%9C%EC%B9%99%EC%9D%84-%EA%B5%AC%EA%B8%80%EC%97%90%EC%84%9C-%EC%B0%BE%EC%95%84-mxsbqjho)** · 自述完成
+
+GPTers 营销人员 · *GPTers · 지피터스\_강지인* · 2026-12-18 · [`SD-1655`](data/CASES-1501-1750.zh-CN.md#sd-1655)
+
+14:32 助手上网查邮件订阅链接的追踪规则。运营人员打开公司 UTM 表，助手照旧记录填新行，遇到缺项提示就询问对应的 Slack 申请链接。作者称到 14:37 已填两行，并改了 Threads 和 Littly 上的链接。
+
+**本人自述**　作者更新公司渠道的过期文案和链接。后来 Claude Code 又改了订阅链接的目标页。
 
 <a name="sd-1256"></a>
 
@@ -426,7 +476,17 @@ Griffin Thomas 在 1:03 要求检查 Search Console。2:15 讲到两个 28 天�
 
 **本人自述**　业主用达拉斯地区自家公司的真实流量做排查。两个统计周期和耗时来自本人说明，未独立核验报告。
 
-## 视频制作 · 4
+## 视频制作 · 5
+
+<a name="sd-1656"></a>
+
+**[一个渠道卡在身份验证，先去另一个渠道发帖置顶](https://www.gpters.org/marketing/post/%EC%98%A4%ED%94%88ai-%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%8B%A4%EC%9D%B4%EB%B8%8C%EC%97%90-33%EA%B0%9C-%EC%A7%80%EB%A9%B4%EC%9D%98-%EB%AC%B8%EA%B5%AC-%EB%B3%80%EA%B2%BD-%EB%A7%A1%EA%B8%B0%EA%B8%B0-%EA%B7%BC%EB%8D%B0-%EC%99%9C-%EC%A7%80%ED%94%BC%ED%84%B0%EC%8A%A4-utm-%EA%B7%9C%EC%B9%99%EC%9D%84-%EA%B5%AC%EA%B8%80%EC%97%90%EC%84%9C-%EC%B0%BE%EC%95%84-mxsbqjho)** · 部分完成
+
+GPTers 营销人员 · *GPTers · 지피터스\_강지인* · 2026-12-18 · [`SD-1656`](data/CASES-1501-1750.zh-CN.md#sd-1656)
+
+14:38 更新 YouTube 链接时遇到 Google 身份验证，运营人员正好不在电脑旁。助手搁置这一项，转做 Facebook，到 14:43 已发布并置顶订阅通知。后来由 Claude Code 处理 YouTube 更新。
+
+**本人自述**　作者记录了公司账号的置顶帖。33 项计划中，Skydive 完成 7 项，Claude Code 另完成 4 项。
 
 <a name="sd-1339"></a>
 

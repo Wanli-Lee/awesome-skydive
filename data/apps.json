@@ -67,6 +67,7 @@
         "Reply draft",
         "Simulated inbox",
         "Slack",
+        "SMS",
         "Tasks",
         "Tencent Meeting",
         "To-do list",
@@ -275,6 +276,7 @@
       [
         "Airbnb",
         "Apple Maps",
+        "Cinema booking",
         "Concert ticketing",
         "COT",
         "Ctrip",
@@ -803,6 +805,7 @@
         "Eye tracking",
         "Fovea",
         "Headphones",
+        "Home router",
         "iPhone Duo",
         "iPhone Mirroring",
         "macOS Screen Sharing",

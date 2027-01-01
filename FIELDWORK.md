@@ -2,7 +2,7 @@
 
 [← All cases](README.md) · [简体中文](FIELDWORK.zh-CN.md) · [Filter fieldwork ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)
 
-55 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
+61 tasks with an identified practitioner, a real work assignment and a documented result. This includes failures and human handoffs. Footage supports visible steps only. A public output confirms its existence. Other claims are attributed to the practitioner.
 
 ## Dictation and translation · 1
 
@@ -40,7 +40,17 @@ The company director reports booking transport, lodging and a rental car for a w
 
 **Firsthand report**　The author reports forwarding work travel receipts to administration. A booking photo supports the trip, with no confirmation of receipt or reimbursement.
 
-## Mail and meetings · 5
+## Mail and meetings · 6
+
+<a name="sd-1653"></a>
+
+**[Go back when a reporter misses a screen during trip planning](https://www.hankookilbo.com/news/article/A2026122012490004665)** · Reported done
+
+Hankook Ilbo correspondent · *Hankook Ilbo · 박지연* · 2026-12-23 · [`SD-1653`](data/CASES-1501-1750.md#sd-1653)
+
+A reporter was checking flights, routes and reporting appointments for an upcoming work trip across email, calendar and chat. When the screens changed too fast, the reporter asked to go back and says Skydive immediately clicked Back.
+
+**Firsthand report**　The correspondent describes checking an upcoming assignment. The observed result was going back one screen. No flight booking is documented.
 
 <a name="sd-1342"></a>
 
@@ -92,7 +102,27 @@ Skydive opened iCloud while looking for CES invitations. Ulanoff redirected it t
 
 **Firsthand report**　The reporter describes screening his own work invitations. He questioned the short list and did not confirm coverage or bookings.
 
-## Documents and forms · 5
+## Documents and forms · 7
+
+<a name="sd-1658"></a>
+
+**[Switch the new-slide cue from a clap to a finger snap](https://everydaymarketing.co/data-ai/skydive-review-ai-presentation-by-voice/)** · Reported done
+
+Guest lecturer · *Everyday Marketing · Nattapon Muangtum* · 2026-12-17 · [`SD-1658`](data/CASES-1501-1750.md#sd-1658)
+
+While preparing a talk for staff at Chiang Mai University, Muangtum set one clap to start a new slide. He says a clap worked and the assistant switched to finger snaps halfway through. He finished 15 slides in about 58 minutes.
+
+**Firsthand report**　The author identifies the lecture and audience and shows the deck. The report concerns preparation, with no claim of live cueing during the lecture.
+
+<a name="sd-1654"></a>
+
+**[Try to stop a save before finishing a photo caption](https://www.hankookilbo.com/news/article/A2026122012490004665)** · Partial
+
+Hankook Ilbo correspondent · *Hankook Ilbo · 박지연* · 2026-12-23 · [`SD-1654`](data/CASES-1501-1750.md#sd-1654)
+
+While drafting an article, the reporter asked Skydive to insert a new screenshot. Before the caption was finished, the reporter asked it to wait. Skydive replied that it had already saved and would wait next time. The account does not establish publication or an undo.
+
+**Firsthand report**　The reporter was working on an article and described the editor saving early. The caption’s final state is unknown.
 
 <a name="sd-1466"></a>
 
@@ -404,7 +434,27 @@ Hyeonji Hwang says Skydive failed to find a Notion strategy document for a Laten
 
 **Firsthand report**　The founder had to locate the campaign strategy herself. The outcome concerns document retrieval alone.
 
-## Data analysis · 2
+## Data analysis · 4
+
+<a name="sd-1657"></a>
+
+**[Notice spreadsheet text going into the wrong draft](https://www.gpters.org/marketing/post/%EC%98%A4%ED%94%88ai-%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%8B%A4%EC%9D%B4%EB%B8%8C%EC%97%90-33%EA%B0%9C-%EC%A7%80%EB%A9%B4%EC%9D%98-%EB%AC%B8%EA%B5%AC-%EB%B3%80%EA%B2%BD-%EB%A7%A1%EA%B8%B0%EA%B8%B0-%EA%B7%BC%EB%8D%B0-%EC%99%9C-%EC%A7%80%ED%94%BC%ED%84%B0%EC%8A%A4-utm-%EA%B7%9C%EC%B9%99%EC%9D%84-%EA%B5%AC%EA%B8%80%EC%97%90%EC%84%9C-%EC%B0%BE%EC%95%84-mxsbqjho)** · Partial
+
+GPTers marketer · *GPTers · 지피터스\_강지인* · 2026-12-18 · [`SD-1657`](data/CASES-1501-1750.md#sd-1657)
+
+At 14:48, while filling row 1471, Skydive typed pieces of links into a Claude draft. The author says Skydive flagged the mix-up first and asked for a check. It was still waiting when recording stopped at 14:58. No sending or cleanup is reported.
+
+**Firsthand report**　The wrong-window input occurred while logging company tracking links. The marketer handed remaining work to Claude Code at 15:03.
+
+<a name="sd-1655"></a>
+
+**[Redirect a tracking-link lookup to the team sheet](https://www.gpters.org/marketing/post/%EC%98%A4%ED%94%88ai-%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%8B%A4%EC%9D%B4%EB%B8%8C%EC%97%90-33%EA%B0%9C-%EC%A7%80%EB%A9%B4%EC%9D%98-%EB%AC%B8%EA%B5%AC-%EB%B3%80%EA%B2%BD-%EB%A7%A1%EA%B8%B0%EA%B8%B0-%EA%B7%BC%EB%8D%B0-%EC%99%9C-%EC%A7%80%ED%94%BC%ED%84%B0%EC%8A%A4-utm-%EA%B7%9C%EC%B9%99%EC%9D%84-%EA%B5%AC%EA%B8%80%EC%97%90%EC%84%9C-%EC%B0%BE%EC%95%84-mxsbqjho)** · Reported done
+
+GPTers marketer · *GPTers · 지피터스\_강지인* · 2026-12-18 · [`SD-1655`](data/CASES-1501-1750.md#sd-1655)
+
+At 14:32 Skydive searched the web for newsletter tracking rules. The marketer opened the internal UTM sheet. Skydive read earlier entries, filled a row and asked for the missing Slack request link. By 14:37 the author reports two rows filled and links changed on Threads and Littly.
+
+**Firsthand report**　The author was replacing outdated copy and links on company channels. Claude Code later changed the newsletter destination.
 
 <a name="sd-1256"></a>
 
@@ -426,7 +476,17 @@ Griffin Thomas asks Skydive to inspect Search Console at 1:03. At 2:15 he discus
 
 **Firsthand report**　The owner describes reviewing traffic for his Dallas-area business. The two time windows and claimed turnaround come from his description. No independent report audit.
 
-## Video production · 4
+## Video production · 5
+
+<a name="sd-1656"></a>
+
+**[Leave one channel pending and pin a post on another](https://www.gpters.org/marketing/post/%EC%98%A4%ED%94%88ai-%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%8B%A4%EC%9D%B4%EB%B8%8C%EC%97%90-33%EA%B0%9C-%EC%A7%80%EB%A9%B4%EC%9D%98-%EB%AC%B8%EA%B5%AC-%EB%B3%80%EA%B2%BD-%EB%A7%A1%EA%B8%B0%EA%B8%B0-%EA%B7%BC%EB%8D%B0-%EC%99%9C-%EC%A7%80%ED%94%BC%ED%84%B0%EC%8A%A4-utm-%EA%B7%9C%EC%B9%99%EC%9D%84-%EA%B5%AC%EA%B8%80%EC%97%90%EC%84%9C-%EC%B0%BE%EC%95%84-mxsbqjho)** · Partial
+
+GPTers marketer · *GPTers · 지피터스\_강지인* · 2026-12-18 · [`SD-1656`](data/CASES-1501-1750.md#sd-1656)
+
+At 14:38 Google requested identity verification during a YouTube link update. The marketer was away from the Mac. Skydive left that item pending and, by 14:43, had posted and pinned a newsletter notice on Facebook. Claude Code later handled the YouTube update.
+
+**Firsthand report**　The author reports a pinned company post. Of 33 planned updates, seven were attributed to Skydive and another four to Claude Code.
 
 <a name="sd-1339"></a>
 

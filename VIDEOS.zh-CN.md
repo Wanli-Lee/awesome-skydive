@@ -2,7 +2,7 @@
 
 **[▶ 打开视频筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**632 条原片** · [YouTube · 212](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 143](#short) · [X 长视频 · 189](#long) · [文内录屏 · 38](#embedded)
+**633 条原片** · [YouTube · 212](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 143](#short) · [X 长视频 · 189](#long) · [文内录屏 · 39](#embedded)
 
 [🤖 跨平台机器人演示 · 43](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
 
@@ -22,7 +22,7 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 和文内录屏请�
 
 **学习与研究**<br>[教育学习 9](#watch-education) · [检索与核实 25](#watch-research) · [查图与审片 13](#watch-visual) · [数据分析 27](#watch-data)
 
-**内容创作**<br>[绘图与设计 67](#watch-design) · [照片处理 12](#watch-photo) · [三维与动画 20](#watch-modeling) · [视频制作 66](#watch-media) · [音乐与音频 29](#watch-music) · [直播与播客 18](#watch-streaming)
+**内容创作**<br>[绘图与设计 67](#watch-design) · [照片处理 12](#watch-photo) · [三维与动画 20](#watch-modeling) · [视频制作 66](#watch-media) · [音乐与音频 29](#watch-music) · [直播与播客 19](#watch-streaming)
 
 **技术与设备**<br>[软件开发 10](#watch-development) · [测试与排错 16](#watch-testing) · [多助手协作 25](#watch-agents) · [工程设计与印前 17](#watch-engineering) · [桌面与运维 21](#watch-desktop) · [跨设备与智能家居 27](#watch-devices) · [机器人与具身智能 43](#robotics)
 
@@ -1407,6 +1407,7 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 18:39 | [▶ 13:59 举一根手指，让手机报数、电脑点出烟花](https://jingxuan.douyin.com/m/video/7722445037170167090) · [`SD-1529`](data/CASES-1501-1750.zh-CN.md#sd-1529)<br>*灵姐说AI · Ling Talk AI* · [实时响应](README.zh-CN.md#live) |
 | 1:05 | [▶ Tank Battle · 中弹后，刚拿到的击毁数又掉了](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/lose-tank-battle.mp4) · [`SD-1585`](data/CASES-1501-1750.zh-CN.md#sd-1585)<br>*waple0820* · [动作与策略游戏](README.zh-CN.md#games) |
 | 1:26 | [▶ Pool · 盯住最后一颗彩球入袋的瞬间](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/win-pool.mp4) · [`SD-1603`](data/CASES-1501-1750.zh-CN.md#sd-1603)<br>*waple0820* · [动作与策略游戏](README.zh-CN.md#games) |
+| 7:52:05 | [▶ 3:36:34 改过一次告别暗号，两个多小时后再试切片尾](https://www.twitch.tv/videos/2965240304?t=3h36m34s) · [`SD-1661`](data/CASES-1501-1750.zh-CN.md#sd-1661)<br>*StableRonaldo* · [直播与播客](README.zh-CN.md#streaming) |
 
 <a name="short"></a>
 
@@ -2680,12 +2681,13 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-streaming"></a>
 
-## 直播与播客 · 18
+## 直播与播客 · 19
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=streaming) · [本类全部案例和结果](README.zh-CN.md#streaming) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 7:52:05 | [▶ 3:36:34 改过一次告别暗号，两个多小时后再试切片尾](https://www.twitch.tv/videos/2965240304?t=3h36m34s) · 🟡 [部分完成](data/CASES-1501-1750.zh-CN.md#sd-1661)<br>Twitch · *StableRonaldo* |
 | 1:01:29 | [▶ 33:49 两局之间回应弹幕质疑，再按要求画图](https://www.youtube.com/watch?v=a6-o5GogBLU&t=2029s) · 🟢 [自述完成](data/CASES-1501-1750.zh-CN.md#sd-1523)<br>YouTube · *ViruSs Reaction* |
 | 0:48 | [▶ 直播白板跟不上，临场换成自己做的](https://x.com/theshaneemoret/status/2135125734108651971) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1433)<br>X · *theshaneemoret* |
 | 19:08 | [▶ 2:01 游戏中途切去改 Twitch 分类，再回到游戏](https://www.youtube.com/watch?v=j2lRc-CI130&t=121s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1357)<br>[▶ 11:35 边玩边更新死亡计数，还要按死因拆开](https://www.youtube.com/watch?v=j2lRc-CI130&t=695s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1363)<br>[▶ 16:04 上一回是坠崖，这一回改画鼠群夹击](https://www.youtube.com/watch?v=j2lRc-CI130&t=964s) · 🟢 [自述完成](data/CASES-1251-1500.zh-CN.md#sd-1364)<br>YouTube · *Amplified* |
