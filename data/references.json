@@ -1961,5 +1961,525 @@
     "cases": [
       "SD-1549"
     ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L7-L15",
+    "en": "Mole Patrol · Game rules",
+    "zh": "Mole Patrol · 玩法与判定",
+    "cases": [
+      "SD-1561"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L17-L28",
+    "en": "Fruit Slicer · Game rules",
+    "zh": "Fruit Slicer · 玩法与判定",
+    "cases": [
+      "SD-1562"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L127-L132",
+    "en": "Falling Notes · Game rules",
+    "zh": "Falling Notes · 玩法与判定",
+    "cases": [
+      "SD-1563"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games.js#L65-L73",
+    "en": "Road Crossing · Game rules",
+    "zh": "Road Crossing · 玩法与判定",
+    "cases": [
+      "SD-1564"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games.js#L52-L63",
+    "en": "Dusk Runner · Game rules",
+    "zh": "Dusk Runner · 玩法与判定",
+    "cases": [
+      "SD-1565"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L30-L36",
+    "en": "Canyon Glider · Game rules",
+    "zh": "Canyon Glider · 玩法与判定",
+    "cases": [
+      "SD-1566"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L38-L48",
+    "en": "Star Dodge · Game rules",
+    "zh": "Star Dodge · 玩法与判定",
+    "cases": [
+      "SD-1567"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games.js#L35-L50",
+    "en": "Space Squadron · Game rules",
+    "zh": "Space Squadron · 玩法与判定",
+    "cases": [
+      "SD-1568"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L105-L114",
+    "en": "Big Fish, Small Fish · Game rules",
+    "zh": "Big Fish, Small Fish · 玩法与判定",
+    "cases": [
+      "SD-1569"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L141-L147",
+    "en": "Knife Wheel · Game rules",
+    "zh": "Knife Wheel · 玩法与判定",
+    "cases": [
+      "SD-1570"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games.js#L20-L33",
+    "en": "Snake · Game rules",
+    "zh": "Snake · 玩法与判定",
+    "cases": [
+      "SD-1571"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games.js#L7-L18",
+    "en": "Brick Breaker · Game rules",
+    "zh": "Brick Breaker · 玩法与判定",
+    "cases": [
+      "SD-1572"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L93-L103",
+    "en": "Table Tennis · Game rules",
+    "zh": "Table Tennis · 玩法与判定",
+    "cases": [
+      "SD-1573"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L74-L80",
+    "en": "Slalom · Game rules",
+    "zh": "Slalom · 玩法与判定",
+    "cases": [
+      "SD-1574"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L82-L91",
+    "en": "Race Track · Game rules",
+    "zh": "Race Track · 玩法与判定",
+    "cases": [
+      "SD-1575"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games.js#L116-L135",
+    "en": "Platform Dash · Game rules",
+    "zh": "Platform Dash · 玩法与判定",
+    "cases": [
+      "SD-1576"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L116-L125",
+    "en": "Sky Hopper · Game rules",
+    "zh": "Sky Hopper · 玩法与判定",
+    "cases": [
+      "SD-1577"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games3.js#L18-L25",
+    "en": "Marble Maze · Game rules",
+    "zh": "Marble Maze · 玩法与判定",
+    "cases": [
+      "SD-1578"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games.js#L261-L270",
+    "en": "Moon Landing · Game rules",
+    "zh": "Moon Landing · 玩法与判定",
+    "cases": [
+      "SD-1579"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L50-L60",
+    "en": "Meteor Belt · Game rules",
+    "zh": "Meteor Belt · 玩法与判定",
+    "cases": [
+      "SD-1580"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L150-L160",
+    "en": "Traffic Control · Game rules",
+    "zh": "Traffic Control · 玩法与判定",
+    "cases": [
+      "SD-1581"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L162-L168",
+    "en": "Train Switch · Game rules",
+    "zh": "Train Switch · 玩法与判定",
+    "cases": [
+      "SD-1582"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L170-L181",
+    "en": "Control Tower · Game rules",
+    "zh": "Control Tower · 玩法与判定",
+    "cases": [
+      "SD-1583"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games.js#L137-L151",
+    "en": "Tower Defense · Game rules",
+    "zh": "Tower Defense · 玩法与判定",
+    "cases": [
+      "SD-1584"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L213-L218",
+    "en": "Tank Battle · Separate December 23 result",
+    "zh": "Tank Battle · 12 月 23 日的另一次成绩",
+    "cases": [
+      "SD-1585"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games3.js#L2-L16",
+    "en": "Bomb Hunter · Game rules",
+    "zh": "Bomb Hunter · 玩法与判定",
+    "cases": [
+      "SD-1586"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games.js#L216-L230",
+    "en": "Maze Heist · Game rules",
+    "zh": "Maze Heist · 玩法与判定",
+    "cases": [
+      "SD-1587"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games3.js#L31-L38",
+    "en": "Block Drop · Game rules",
+    "zh": "Block Drop · 玩法与判定",
+    "cases": [
+      "SD-1588"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games.js#L175-L180",
+    "en": "Gem Match · Game rules",
+    "zh": "Gem Match · 玩法与判定",
+    "cases": [
+      "SD-1589"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games.js#L209-L214",
+    "en": "Box Pusher · Game rules",
+    "zh": "Box Pusher · 玩法与判定",
+    "cases": [
+      "SD-1590"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games.js#L186-L191",
+    "en": "Five in a Row · Game rules",
+    "zh": "Five in a Row · 玩法与判定",
+    "cases": [
+      "SD-1591"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games3.js#L112-L117",
+    "en": "Four in a Row · Game rules",
+    "zh": "Four in a Row · 玩法与判定",
+    "cases": [
+      "SD-1592"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games3.js#L72-L82",
+    "en": "Free Cell Seven · Game rules",
+    "zh": "Free Cell Seven · 玩法与判定",
+    "cases": [
+      "SD-1593"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games3.js#L88-L92",
+    "en": "Pair Link · Game rules",
+    "zh": "Pair Link · 玩法与判定",
+    "cases": [
+      "SD-1594"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games3.js#L96-L104",
+    "en": "Car Escape · Game rules",
+    "zh": "Car Escape · 玩法与判定",
+    "cases": [
+      "SD-1595"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games3.js#L144-L148",
+    "en": "Number Merge · Game rules",
+    "zh": "Number Merge · 玩法与判定",
+    "cases": [
+      "SD-1596"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games3.js#L119-L129",
+    "en": "Tactics · Game rules",
+    "zh": "Tactics · 玩法与判定",
+    "cases": [
+      "SD-1597"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games3.js#L150-L157",
+    "en": "Dark Maze · Game rules",
+    "zh": "Dark Maze · 玩法与判定",
+    "cases": [
+      "SD-1598"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games.js#L249-L259",
+    "en": "Dungeon Crawl · Game rules",
+    "zh": "Dungeon Crawl · 玩法与判定",
+    "cases": [
+      "SD-1599"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games3.js#L131-L140",
+    "en": "Trade Route · Game rules",
+    "zh": "Trade Route · 玩法与判定",
+    "cases": [
+      "SD-1600"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games.js#L272-L278",
+    "en": "Tower Stack · Game rules",
+    "zh": "Tower Stack · 玩法与判定",
+    "cases": [
+      "SD-1601"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games.js#L80-L87",
+    "en": "Mini Golf · Game rules",
+    "zh": "Mini Golf · 玩法与判定",
+    "cases": [
+      "SD-1602"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L357-L362",
+    "en": "Pool · Separate December 23 result",
+    "zh": "Pool · 12 月 23 日的另一次成绩",
+    "cases": [
+      "SD-1603"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games3.js#L45-L52",
+    "en": "Bowling · Game rules",
+    "zh": "Bowling · 玩法与判定",
+    "cases": [
+      "SD-1604"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games.js#L107-L114",
+    "en": "Catapult · Game rules",
+    "zh": "Catapult · 玩法与判定",
+    "cases": [
+      "SD-1605"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games.js#L159-L170",
+    "en": "Bubble Shooter · Game rules",
+    "zh": "Bubble Shooter · 玩法与判定",
+    "cases": [
+      "SD-1606"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L62-L72",
+    "en": "Missile Defense · Game rules",
+    "zh": "Missile Defense · 玩法与判定",
+    "cases": [
+      "SD-1607"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games3.js#L60-L64",
+    "en": "Parking · Game rules",
+    "zh": "Parking · 玩法与判定",
+    "cases": [
+      "SD-1608"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L134-L139",
+    "en": "Typing Defense · Game rules",
+    "zh": "Typing Defense · 玩法与判定",
+    "cases": [
+      "SD-1609"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/jig.js#L16-L43",
+    "en": "100-Piece Jigsaw · Game rules",
+    "zh": "100-Piece Jigsaw · 玩法与判定",
+    "cases": [
+      "SD-1610"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/race.js#L81-L96",
+    "en": "Coast Race · Game rules",
+    "zh": "Coast Race · 玩法与判定",
+    "cases": [
+      "SD-1611"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/glider.js#L24-L31",
+    "en": "Paper Plane · Game rules",
+    "zh": "Paper Plane · 玩法与判定",
+    "cases": [
+      "SD-1612"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/rail.js#L32-L49",
+    "en": "Rail Runner · Game rules",
+    "zh": "Rail Runner · 玩法与判定",
+    "cases": [
+      "SD-1613"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/marble.js#L30-L43",
+    "en": "Sky Marble · Game rules",
+    "zh": "Sky Marble · 玩法与判定",
+    "cases": [
+      "SD-1614"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/lander.js#L27-L31",
+    "en": "Lunar Hop · Game rules",
+    "zh": "Lunar Hop · 玩法与判定",
+    "cases": [
+      "SD-1615"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/drone.js#L55-L73",
+    "en": "Drone Delivery · Game rules",
+    "zh": "Drone Delivery · 玩法与判定",
+    "cases": [
+      "SD-1616"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/forklift.js#L28-L37",
+    "en": "Forklift · Game rules",
+    "zh": "Forklift · 玩法与判定",
+    "cases": [
+      "SD-1617"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/claw.js#L40-L60",
+    "en": "Claw Machine · Game rules",
+    "zh": "Claw Machine · 玩法与判定",
+    "cases": [
+      "SD-1618"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/kick.js#L29-L43",
+    "en": "Free Kick · Game rules",
+    "zh": "Free Kick · 玩法与判定",
+    "cases": [
+      "SD-1619"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/fruit.js#L14-L28",
+    "en": "Fruit Storm · Game rules",
+    "zh": "Fruit Storm · 玩法与判定",
+    "cases": [
+      "SD-1620"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/shield.js#L20-L36",
+    "en": "City Shield · Game rules",
+    "zh": "City Shield · 玩法与判定",
+    "cases": [
+      "SD-1621"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/hockey.js#L21-L30",
+    "en": "Air Hockey · Game rules",
+    "zh": "Air Hockey · 玩法与判定",
+    "cases": [
+      "SD-1622"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/maze.js#L27-L39",
+    "en": "Crystal Maze · Game rules",
+    "zh": "Crystal Maze · 玩法与判定",
+    "cases": [
+      "SD-1623"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/well.js#L4-L27",
+    "en": "Block Well · Game rules",
+    "zh": "Block Well · 玩法与判定",
+    "cases": [
+      "SD-1624"
+    ]
+  },
+  {
+    "url": "https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/beads.js#L20-L33",
+    "en": "Bead Towers · Game rules",
+    "zh": "Bead Towers · 玩法与判定",
+    "cases": [
+      "SD-1625"
+    ]
   }
 ]

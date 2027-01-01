@@ -62,20 +62,20 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 ## 八种能力
 
-**复核 534 条 · 符合条件 213 条 · 对照 321 条。** 跨领域选取，每条只计一个主要能力。符合条件也可能失败，或只有作者自述。对照用来说明缺哪一步证据。零表示本次未找到符合条件的记录。
+**复核 543 条 · 符合条件 217 条 · 对照 326 条。** 跨领域选取，每条只计一个主要能力。符合条件也可能失败，或只有作者自述。对照用来说明缺哪一步证据。零表示本次未找到符合条件的记录。
 
-主分类[实时响应](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live)共 86 条，纳入本次复核 84 条，其中 31 条符合条件。另有 182 条符合项来自其他领域。全部符合项中，[有画面证据的共 59 条](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&result=match&evidence=visual)。
+主分类[实时响应](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=live)共 86 条，纳入本次复核 84 条，其中 31 条符合条件。另有 186 条符合项来自其他领域。全部符合项中，[有画面证据的共 60 条](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&result=match&evidence=visual)。
 
 证据列只针对时序。一段视频可能拍到了结果，触发条件却只能听作者描述。时间点用于定位原片，遇到剪辑或倍速，不能据此推算系统延迟。
 
 | 能力 | 符合条件 | 其中有画面证据 | 其中真实业务 | 对照 |
 |---|---:|---:|---:|---:|
-| [持续感知](#monitor) | 39 | 21 | 0 | 25 |
+| [持续感知](#monitor) | 43 | 22 | 0 | 25 |
 | [异步事件响应](#event) | 35 | 8 | 1 | 33 |
 | [人机同时操作](#together) | 5 | 3 | 0 | 77 |
 | [动态任务切换](#change) | 112 | 23 | 9 | 37 |
 | [长时间条件记忆](#memory) | 0 | 0 | 0 | 41 |
-| [预测性操作](#predict) | 2 | 1 | 0 | 62 |
+| [预测性操作](#predict) | 2 | 1 | 0 | 67 |
 | [多模态联合判断](#fusion) | 16 | 3 | 0 | 28 |
 | [主动干预](#intervene) | 4 | 0 | 0 | 18 |
 
@@ -91,7 +91,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 
 [筛选这项能力 ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=zh&skill=monitor)
 
-### 符合条件 · 39
+### 符合条件 · 43
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
@@ -134,6 +134,10 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [杯子换位后找出球在哪只杯下](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1408`](data/CASES-1251-1500.zh-CN.md#sd-1408) · [PC Place · Hard 原始记录](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/hard.json) | 任务记录 · 测试数据 | 杯子在动，要一直认准藏球的那一只。公开记录有最终选择，无法定位究竟跟丢了哪一次换位。 |
 | [主播继续说话，助手在镜像手机上打到加时](https://www.youtube.com/watch?v=iWIXC3vrWkM) · YouTube · Jacob Medford · [`SD-1521`](data/CASES-1501-1750.zh-CN.md#sd-1521) | 作者描述 · [2:52](https://www.youtube.com/watch?v=iWIXC3vrWkM&t=172s) | 主播说话时，对手也在继续出牌。作者交代了谁选牌、自己提醒过什么，没有逐次出牌的响应时间。 |
 | [正在交战，问操盘的助手打到哪了](https://jingxuan.douyin.com/m/video/7719893644454497571) · Douyin · 灵姐说AI · Ling Talk AI · [`SD-1530`](data/CASES-1501-1750.zh-CN.md#sd-1530) | 作者描述 · [15:44](https://www.youtube.com/watch?v=2aDi5urblSo&t=944s) | 把左上角的回答与右侧树林、桥边的变化放在一起看。作者说它边打边解说，章节时间不能说明回复落后画面多久。 |
+| [Falling Notes · 四条轨道，按键要踩准拍子](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L37-L42) · GitHub · waple0820 · [`SD-1563`](data/CASES-1501-1750.zh-CN.md#sd-1563) · [Falling Notes · 玩法与判定](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L127-L132) | 任务记录 · 测试数据 | 音符每秒下落 320 像素，判定线前后各 52 像素，每个音符的有效窗口约 0.325 秒。按错一次会记失误，漏掉的音符滑出判定区时还可能再记一次。 |
+| [Traffic Control · 切换四盏信号灯，别让车流堵住](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L181-L186) · GitHub · waple0820 · [`SD-1581`](data/CASES-1501-1750.zh-CN.md#sd-1581) · [Traffic Control · 玩法与判定](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L150-L160) | 任务记录 · 测试数据 | 绿灯放行太早会与横向车辆相撞，红灯留得太久又会堵住新来的车。两种情况都扣 4 辆车的进度。 |
+| [Control Tower · 给十架飞机画出降落路线](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L197-L202) · GitHub · waple0820 · [`SD-1583`](data/CASES-1501-1750.zh-CN.md#sd-1583) · [Control Tower · 玩法与判定](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L170-L181) | 任务记录 · 测试数据 | 在空中少于四架飞机时，游戏每隔 4.5 秒就有机会再加入一架。画新路线时，先前的飞机还在飞。结果统计碰撞次数，没有保留航线。 |
+| [Tank Battle · 中弹后，刚拿到的击毁数又掉了](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/lose-tank-battle.mp4) · GitHub · waple0820 · [`SD-1585`](data/CASES-1501-1750.zh-CN.md#sd-1585) · [Tank Battle · 12 月 23 日的另一次成绩](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L213-L218) | 抽样静帧 · [0:54](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/lose-tank-battle.mp4) · 测试数据 | 看最后一次得分如何消失。0:54.60 至 0:56.27，击毁计数刚增加就回退。1:03.80 出现放弃提示，计时仍有剩余。画面没有拍到结束操作的按钮。 |
 
 ### 对照 · 25
 
@@ -611,7 +615,7 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [球还没第二次撞墙，鼠标已经移向落点](https://quickgamebench.com/recordings/?id=20261215-112111-bounce-catch-a3eadb) · QuickGameBench · Hui Kang Tong et al. · [`SD-1298`](data/CASES-1251-1500.zh-CN.md#sd-1298) · [Bounce Catch 游戏规则与计分](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/bounce-catch/README.md) | 任务记录 · 测试数据 | 篮筐每帧最多走 12 像素。第 563 帧篮心首次进入落点左右 32 像素的有效区，比接球早 25 帧，约 1.04 秒。三局使用相同种子。能核实提前到位，无法确定用了什么策略。 |
 | [光标先到，音符后到，这一拍却漏了](https://x.com/masayan_ai_hack/status/2133472637607354796) · X · masayan\_ai\_hack · [`SD-1217`](data/CASES-1001-1250.zh-CN.md#sd-1217) · [作者在 YouTube 发布的同一轮音游对比](https://www.youtube.com/watch?v=VY01vFvzZG8&t=18s) | 抽样静帧 · [0:08](https://x.com/masayan_ai_hack/status/2133472637607354796) · [作者的左右分屏剪辑 · X 0:14](https://x.com/msyn_ai/status/2133819551574028606) | 0:09.12 指针仍在右侧，0:09.15 已到中键。约 0:09.32 下落音符的下缘才到指针所在行。能确认固定轨道上提前就位，无法确认实际点击时刻和决策方法。 |
 
-### 对照 · 62
+### 对照 · 67
 
 | 任务与来源 | 时序证据 | 发生了什么，还有哪一步没法验证 |
 |---|---|
@@ -677,6 +681,11 @@ Endless Frontier 在每个任务里用两种界面各跑了一次 GPT-6.1 Terra�
 | [指针进入绿区时按停](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1407`](data/CASES-1251-1500.zh-CN.md#sd-1407) · [PC Place · Hard 原始记录](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/hard.json) | 任务记录 · 测试数据 | 停止按钮的位置固定。这里要判断按下时机，不需要移动光标去截住指针。 |
 | [看见对手到瞄准，哪一步显得快](https://x.com/L98808Lju/status/2134898788603150349) · X · L98808Lju · [`SD-1439`](data/CASES-1251-1500.zh-CN.md#sd-1439) | 作者描述 · [0:00](https://x.com/L98808Lju/status/2134898788603150349) | 目标出现后的快速修正可以来自反应。没有把光标到达时刻与目标之后的位置配对。 |
 | [人不碰键鼠，让助手自己瞄准开火](https://www.youtube.com/watch?v=1mMQyJGu5Ro) · YouTube · Terry Chen 泰瑞 · [`SD-1532`](data/CASES-1501-1750.zh-CN.md#sd-1532) · [YTGet 看片笔记与截图](https://ytget.cc/entry/openai-skydive-computer-control-test) | 作者描述 · [3:12](https://www.youtube.com/watch?v=1mMQyJGu5Ro&t=192s) | 对照视角变化和准星位置。作者说助手开了枪，章节说明不足以判断准星有没有提前到位。 |
+| [Missile Defense · 选定空中拦截点，等待炮弹飞到](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L389-L394) · GitHub · waple0820 · [`SD-1607`](data/CASES-1501-1750.zh-CN.md#sd-1607) · [Missile Defense · 玩法与判定](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L62-L72) | 任务记录 · 测试数据 | 选定拦截点后，炮弹要飞一段时间才会炸开。空爆扣 1 分，漏防扣 2 分。记录没有瞄准坐标，也看不出是否提前开火。 |
+| [Drone Delivery · 五次空投中，有两个平台在移动](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L461-L466) · GitHub · waple0820 · [`SD-1616`](data/CASES-1501-1750.zh-CN.md#sd-1616) · [Drone Delivery · 玩法与判定](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/drone.js#L55-L73) | 任务记录 · 测试数据 | 游戏会预测包裹落点，还会计算平台在这段时间里的移动。玩家可以等提示变绿再投递。仅凭送达结果，无法判断助手是否独立预判了落点。 |
+| [Claw Machine · 抓爪下落时，玩具还在转](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L477-L482) · GitHub · waple0820 · [`SD-1618`](data/CASES-1501-1750.zh-CN.md#sd-1618) · [Claw Machine · 玩法与判定](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/claw.js#L40-L60) | 任务记录 · 测试数据 | 抓爪到底时才判断哪件玩具最近，下落期间转台一直在动。两次抓对的结果都没给出按下空格那一刻玩具的位置。 |
+| [City Shield · 弹药有限，守住五波空袭](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L501-L506) · GitHub · waple0820 · [`SD-1621`](data/CASES-1501-1750.zh-CN.md#sd-1621) · [City Shield · 玩法与判定](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/shield.js#L20-L36) | 任务记录 · 测试数据 | 发射后要等一段时间，爆炸还会覆盖一片范围。这一关只把漏防算作失误，单纯空爆不计。不能凭零漏防断定光标次次提前到了目标前方。 |
+| [Air Hockey · 守住近端球门，再攻进五球](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L509-L514) · GitHub · waple0820 · [`SD-1622`](data/CASES-1501-1750.zh-CN.md#sd-1622) · [Air Hockey · 玩法与判定](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/hockey.js#L21-L30) | 任务记录 · 测试数据 | 球槌移动时冰球也在滑行。比分只记录进球。缺少两者的轨迹，无法判断球槌是否抢先到了拦截点。 |
 
 <a name="fusion"></a>
 

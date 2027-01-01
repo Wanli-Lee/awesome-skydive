@@ -62,20 +62,20 @@ Endless Frontier ran GPT-6.1 Terra once per interface on each task. These are in
 
 ## Eight questions
 
-**534 tasks reviewed · 213 matches · 321 comparisons.** One primary skill per task, across all domains. Matches include failures and firsthand accounts. Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.
+**543 tasks reviewed · 217 matches · 326 comparisons.** One primary skill per task, across all domains. Matches include failures and firsthand accounts. Comparisons show where a stronger claim would need more evidence. Zero means no match in this review.
 
-Of 86 cases filed under [Live reactions](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live), 84 were reviewed here and 31 met a rule. Another 182 matches came from other domains. Across all matches, [59 have visual evidence](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&result=match&evidence=visual).
+Of 86 cases filed under [Live reactions](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=live), 84 were reviewed here and 31 met a rule. Another 186 matches came from other domains. Across all matches, [60 have visual evidence](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&result=match&evidence=visual).
 
 The evidence column refers to timing. A recording can show the result while the author supplies the trigger. Times are positions in the source, including edited clips. They are unsuitable for measuring system latency.
 
 | Skill | Matches | With visual evidence | In fieldwork | Comparisons |
 |---|---:|---:|---:|---:|
-| [Continuous perception](#monitor) | 39 | 21 | 0 | 25 |
+| [Continuous perception](#monitor) | 43 | 22 | 0 | 25 |
 | [Event response](#event) | 35 | 8 | 1 | 33 |
 | [Simultaneous control](#together) | 5 | 3 | 0 | 77 |
 | [Mid-task redirection](#change) | 112 | 23 | 9 | 37 |
 | [Delayed conditions](#memory) | 0 | 0 | 0 | 41 |
-| [Predictive actions](#predict) | 2 | 1 | 0 | 62 |
+| [Predictive actions](#predict) | 2 | 1 | 0 | 67 |
 | [Multimodal judgment](#fusion) | 16 | 3 | 0 | 28 |
 | [Proactive intervention](#intervene) | 4 | 0 | 0 | 18 |
 
@@ -91,7 +91,7 @@ When the simulation clock can pause, the arm hangs the mug. With the belt moving
 
 [Filter this skill ↗](https://wanli-lee.github.io/awesome-skydive/realtime.html?lang=en&skill=monitor)
 
-### Matches · 39
+### Matches · 43
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -134,6 +134,10 @@ When the simulation clock can pause, the arm hangs the mug. With the belt moving
 | [Find the ball after the cups trade places](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1408`](data/CASES-1251-1500.md#sd-1408) · [PC Place · Hard run log](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/hard.json) | Task log · Test data | The cup identity has to survive the shuffle. The two choices are public, but the log cannot reveal which swap was missed. |
 | [Play a second mirrored match through overtime while the host talks](https://www.youtube.com/watch?v=iWIXC3vrWkM) · YouTube · Jacob Medford · [`SD-1521`](data/CASES-1501-1750.md#sd-1521) | Described by author · [2:52](https://www.youtube.com/watch?v=iWIXC3vrWkM&t=172s) | The opponent keeps playing as the host talks. The author identifies the card decisions and his one reminder, but gives no per-card reaction times. |
 | [Ask for a battle update while the agent is still playing](https://jingxuan.douyin.com/m/video/7719893644454497571) · Douyin · 灵姐说AI · Ling Talk AI · [`SD-1530`](data/CASES-1501-1750.md#sd-1530) | Described by author · [15:44](https://www.youtube.com/watch?v=2aDi5urblSo&t=944s) | Compare the upper-left answer with the changing scene near the trees and bridge. Ling describes concurrent play and commentary. Her chapter markers do not measure how current the answer was. |
+| [Falling Notes · Hit four lanes on the beat](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L37-L42) · GitHub · waple0820 · [`SD-1563`](data/CASES-1501-1750.md#sd-1563) · [Falling Notes · Game rules](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L127-L132) | Task log · Test data | At 320 pixels per second, the ±52-pixel scoring band gives roughly 0.325 seconds per note. A wrong press can count once and the unplayed note can count again when it falls past the band. |
+| [Traffic Control · Keep four traffic lights in sync](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L181-L186) · GitHub · waple0820 · [`SD-1581`](data/CASES-1501-1750.md#sd-1581) · [Traffic Control · Game rules](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L150-L160) | Task log · Test data | A green light can release a queue into cross traffic. Leaving it red can block the next arrival. Both failures cost four cars, so simply waiting is risky. |
+| [Control Tower · Draw safe paths to matching runways](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L197-L202) · GitHub · waple0820 · [`SD-1583`](data/CASES-1501-1750.md#sd-1583) · [Control Tower · Game rules](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L170-L181) | Task log · Test data | Every 4.5 seconds the game can add another plane if fewer than four are flying. Earlier planes keep following their routes as the player draws a new one. The result records collisions but omits the paths. |
+| [Tank Battle · Watch a hit undo a takedown](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/lose-tank-battle.mp4) · GitHub · waple0820 · [`SD-1585`](data/CASES-1501-1750.md#sd-1585) · [Tank Battle · Separate December 23 result](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L213-L218) | Sampled frames · [0:54](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/lose-tank-battle.mp4) · Test data | Watch the last recorded gain disappear. Between 0:54.60 and 0:56.27 the counter rises and falls. At 1:03.80 the clip ends the attempt with time still on the clock. The controls for ending the run are outside the crop. |
 
 ### Comparisons · 25
 
@@ -611,7 +615,7 @@ In Bounce Catch, Skydive puts the cursor near the landing point before the secon
 | [Aim for the landing zone before the second wall bounce](https://quickgamebench.com/recordings/?id=20261215-112111-bounce-catch-a3eadb) · QuickGameBench · Hui Kang Tong et al. · [`SD-1298`](data/CASES-1251-1500.md#sd-1298) · [Bounce Catch rules and scoring](https://github.com/gstar-2026-team-project/QuickGameBench/blob/e3cedb95208df7a607d2b7d5eedf4f18599a6c4b/games/bounce-catch/README.md) | Task log · Test data | The basket trails the pointer by up to several frames. It enters the 32 px catch tolerance at frame 563, 25 frames before contact at 24 fps. The three trials share a seed. This establishes early placement on this run, leaving the strategy open. |
 | [Reach the key before the note and still miss](https://x.com/masayan_ai_hack/status/2133472637607354796) · X · masayan\_ai\_hack · [`SD-1217`](data/CASES-1001-1250.md#sd-1217) · [The creator’s other upload of this chart](https://www.youtube.com/watch?v=VY01vFvzZG8&t=18s) | Sampled frames · [0:08](https://x.com/masayan_ai_hack/status/2133472637607354796) · [The creator’s shorter comparison · X 0:14](https://x.com/msyn_ai/status/2133819551574028606) | At 0:09.12 the pointer is still on the right. By 0:09.15 it is on the middle key. The lower edge of the falling note reaches the pointer row around 0:09.32. This shows early positioning on a fixed lane. The click time and strategy are unknown. |
 
-### Comparisons · 62
+### Comparisons · 67
 
 | Task and source | Timing evidence | What changed and what is still open |
 |---|---|
@@ -677,6 +681,11 @@ In Bounce Catch, Skydive puts the cursor near the landing point before the secon
 | [Stop a needle as it crosses a green zone](https://pc.place/articles/skydive-moving-targets) · PC Place · Kay · [`SD-1407`](data/CASES-1251-1500.md#sd-1407) · [PC Place · Hard run log](https://huggingface.co/datasets/pcplace/can-it-click-runs/blob/main/skydive/hard.json) | Task log · Test data | The Stop button stays put. The task measures when to press it, with no need to move a cursor to intercept the needle. |
 | [Separate spotting a player from the last aim adjustment](https://x.com/L98808Lju/status/2134898788603150349) · X · L98808Lju · [`SD-1439`](data/CASES-1251-1500.md#sd-1439) | Described by author · [0:00](https://x.com/L98808Lju/status/2134898788603150349) | A fast adjustment after a target appears is consistent with reacting to it. There is no comparison between cursor arrival and the target’s later position. |
 | [Aim and fire without the host touching the controls](https://www.youtube.com/watch?v=1mMQyJGu5Ro) · YouTube · Terry Chen 泰瑞 · [`SD-1532`](data/CASES-1501-1750.md#sd-1532) · [YTGet notes and stills](https://ytget.cc/entry/openai-skydive-computer-control-test) | Described by author · [3:12](https://www.youtube.com/watch?v=1mMQyJGu5Ro&t=192s) | Check the aim as the view changes. The author reports firing, but the chapter does not show how far in advance the crosshair moved. |
+| [Missile Defense · Choose where to intercept a moving target](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L389-L394) · GitHub · waple0820 · [`SD-1607`](data/CASES-1501-1750.md#sd-1607) · [Missile Defense · Game rules](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/games2.js#L62-L72) | Task log · Test data | The shell takes time to reach the selected point. An empty blast costs one point and a target getting through costs two. The log gives neither aiming coordinates nor how early the shot was placed. |
+| [Drone Delivery · Drop parcels onto two moving pads](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L461-L466) · GitHub · waple0820 · [`SD-1616`](data/CASES-1501-1750.md#sd-1616) · [Drone Delivery · Game rules](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/drone.js#L55-L73) | Task log · Test data | The game itself predicts where a parcel will land and accounts for motion of the pad. A player can wait for the indicator to turn green. The successful deliveries do not isolate the agent’s own prediction. |
+| [Claw Machine · Aim for a toy that keeps rotating](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L477-L482) · GitHub · waple0820 · [`SD-1618`](data/CASES-1501-1750.md#sd-1618) · [Claw Machine · Game rules](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/claw.js#L40-L60) | Task log · Test data | The game checks the nearest toy only when the claw reaches the bottom. During the descent the turntable keeps moving. Two correct grabs do not reveal where the toys were when Space was pressed. |
+| [City Shield · Defend five waves with limited shots](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L501-L506) · GitHub · waple0820 · [`SD-1621`](data/CASES-1501-1750.md#sd-1621) · [City Shield · Game rules](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/shield.js#L20-L36) | Task log · Test data | Each shot takes time to arrive, then its blast covers an area. A miss here means a target got through. An empty blast alone does not count, so the result cannot tell us whether the pointer led each target. |
+| [Air Hockey · Guard the near goal and score five](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L509-L514) · GitHub · waple0820 · [`SD-1622`](data/CASES-1501-1750.md#sd-1622) · [Air Hockey · Game rules](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/src/3d/hockey.js#L21-L30) | Task log · Test data | The puck moves while the player steers the mallet. The score records goals only. Without both paths, there is no way to tell whether the mallet reached an interception point ahead of the puck. |
 
 <a name="fusion"></a>
 

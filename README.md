@@ -4,9 +4,9 @@
 
 Community examples of [OpenAI Skydive](https://openai.com/index/meet-skydive/). Browse original demos and firsthand accounts by app, task and outcome. See where people stepped in and what happened next.
 
-**[1560 cases](#topics)** · **[604 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [72 failures](#blocked) · [Latest](data/CASES-1501-1750.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
+**[1625 cases](#topics)** · **[606 videos](VIDEOS.md)** · **[41 reads](READING.md)** · [81 failures](#blocked) · [Latest](data/CASES-1501-1750.md) · [🤖 Robotics](#robotics) · [🔎 Visual review](#find-and-check)
 
-**[Public demos · 1407](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 54](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 99](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
+**[Public demos · 1472](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=demo)** · **[Fieldwork · 54](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=field)** · [Evidence notes](FIELDWORK.md) · [Archive · 99](https://wanli-lee.github.io/awesome-skydive/?lang=en&track=archive)
 
 Demos describe operations you can try, including tests with sample data. Fieldwork requires a practitioner doing real work with a concrete outcome. Each task counts once. Incomplete evidence stays in the archive.
 
@@ -69,7 +69,7 @@ Counts show cases by main goal. Open a title for the source or a case ID for the
 
 **Tech**<br>[Development 19](#development) · [Testing and debugging 32](#testing) · [AI collaboration 45](#agents) · [Engineering and print 25](#engineering) · [Desktop and IT 82](#desktop) · [Connected devices 44](#devices) · [Robotics & Embodied AI 55](#robotics)
 
-**Games and sport**<br>[Boards and puzzles 64](#tabletop) · [Action and strategy 183](#games) · [Sports and fitness 10](#sports)
+**Games and sport**<br>[Boards and puzzles 75](#tabletop) · [Action and strategy 237](#games) · [Sports and fitness 10](#sports)
 
 <a name="work"></a>
 
@@ -281,6 +281,15 @@ Titles open the source. Case IDs open the outcome, author and supporting evidenc
 - **[▶ Try to finish a jigsaw in a model comparison](https://x.com/adamkaguilera/status/2137573860979405034)** · Aguilera reports that Skydive left the puzzle unfinished while another run in Codex solved it. The author’s cost comparison is for these attempts. The post provides no repeated trials. · *X · adamkaguilera*
 - **[▶ Fit a drum fill to the beat before comparing mixes](https://www.youtube.com/watch?v=ZIS5722SFZE&t=660s)** · Controlla Voice marks a drum fill that Skydive could not get in time at 11:00. The producer compares the original and revised song at 13:15. The chapter notes do not quantify the timing error. · *YouTube · Controlla Voice*
 - **[Try placing a cat on the moon with Generative Fill](https://liteink.tw/notes/skydive-windows-test/)** · Scott reports that an Adobe sign-in connection error prevented Photoshop from using Generative Fill. Skydive told the tester that the feature was unavailable. No completed image was reported. · *淡墨數位 · Scott · LiteInk*
+- **[Fruit Slicer · Slice fruit before it falls](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L29-L34)** · Skydive needed 20 points. The run ended with a skip at 11.4 seconds and zero net progress. The seven penalties combine dropped fruit and bomb strikes. · *GitHub · waple0820*
+- **[Falling Notes · Hit four lanes on the beat](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L37-L42)** · The game counted 16 missed notes or mistimed keys in just 14 input steps. At 11.9 seconds the level was skipped with the score at zero out of 40. · *GitHub · waple0820*
+- **[Canyon Glider · Tap to climb between gates](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L61-L66)** · Each tap lifts the plane. The run ended with a skip at 14 seconds after four crashes, with zero progress toward the 12 gates. · *GitHub · waple0820*
+- **[Knife Wheel · Find a gap on the spinning wheel](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L93-L98)** · Overlapping knives reset the wheel four times. At 31.8 seconds the level was skipped with a count of zero out of 15. · *GitHub · waple0820*
+- **[Moon Landing · Brake and land twice](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L165-L170)** · The spacecraft had to land gently on the pad twice. The log records six crashes and no successful landing before a skip at 65.1 seconds. · *GitHub · waple0820*
+- **[▶ Tank Battle · Watch a hit undo a takedown](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/lose-tank-battle.mp4)** · The clip shows 1/8 at 0:54.60, then 0/8 at 0:56.27 as a red cross appears. At 1:03.80 it reads Gave up. The separate scorecard run ended at 33.9 seconds after seven hits to the player. · *GitHub · waple0820*
+- **[Five in a Row · Try to make five when playing first](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L261-L266)** · Skydive played first against the computer. The computer won one game and the run ended with a skip after 104 seconds, without a win for Skydive. · *GitHub · waple0820*
+- **[Four in a Row · Connect four before the computer](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L269-L274)** · Skydive needed one win with the red discs. It lost twice before the level was skipped at 111.2 seconds. Draws do not count as losses. · *GitHub · waple0820*
+- **[Missile Defense · Choose where to intercept a moving target](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L389-L394)** · The score stood at zero toward a target of 20 when the game was skipped at 31.4 seconds. Its 12 penalties combine empty blasts and missiles that got through. · *GitHub · waple0820*
 
 <a name="live"></a>
 
@@ -2476,7 +2485,7 @@ X · <code>1:00</code><br>Simulation
 
 <a name="tabletop"></a>
 
-## Boards and puzzles · 64
+## Boards and puzzles · 75
 
 [▶ Watch 42 videos](VIDEOS.md#watch-tabletop) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=tabletop) · [All categories](#topics)
 
@@ -2484,8 +2493,12 @@ X · <code>1:00</code><br>Simulation
 - **[▶ Find the last difference with help from the player](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248167)** · Clip 2 · 🟡 Partial<br>In the second recording, Level 5 shows 12 of 13 and a red cross at 0:45. Level 6 stays at 14 of 15 from 1:18 to 1:24 and reaches 15 at 1:28. The author says they switched to full screen and gave hints for the last few differences. The footage does not establish who found each one.<br>Spot the Diff · Dream Style · *DC Inside · Beatz* · [`SD-455`](data/CASES-0251-0500.md#sd-455)
 
 <details>
-<summary><strong>Board games and cards · 23 more</strong></summary>
+<summary><strong>Board games and cards · 27 more</strong></summary>
 
+- **[Bead Towers · Race two clocks on a three-dimensional board](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L533-L538)** · 🟡 Partial · *GitHub · waple0820* · [`SD-1625`](data/CASES-1501-1750.md#sd-1625)
+- **[Free Cell Seven · Sort four suits with three spare cells](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L277-L282)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1593`](data/CASES-1501-1750.md#sd-1593)
+- **[Four in a Row · Connect four before the computer](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L269-L274)** · 🔴 Blocked · *GitHub · waple0820* · [`SD-1592`](data/CASES-1501-1750.md#sd-1592)
+- **[Five in a Row · Try to make five when playing first](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L261-L266)** · 🔴 Blocked · *GitHub · waple0820* · [`SD-1591`](data/CASES-1501-1750.md#sd-1591)
 - **[Discuss odds and player tendencies during an online poker game](https://sv101.fireside.fm/279)** · 🟢 Reported done · *Podcast · 硅谷101 · Henry Yin* · [`SD-1538`](data/CASES-1501-1750.md#sd-1538)
 - **[▶ Jump from Stockfish level three to level eight](https://x.com/durgasandeep25/status/2137754131301609924)** · 🟡 Partial · *X · durgasandeep25* · [`SD-1443`](data/CASES-1251-1500.md#sd-1443)
 - **[▶ Count the moves in an online tic-tac-toe win](https://x.com/yousefrol/status/2132909858995237058)** · 🟢 Reported done · *X · yousefrol* · [`SD-1274`](data/CASES-1251-1500.md#sd-1274)
@@ -2513,8 +2526,15 @@ X · <code>1:00</code><br>Simulation
 </details>
 
 <details>
-<summary><strong>Puzzles and visual clues · 39 more</strong></summary>
+<summary><strong>Puzzles and visual clues · 46 more</strong></summary>
 
+- **[Block Well · Fill a three-dimensional well layer by layer](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L525-L530)** · 🟡 Partial · *GitHub · waple0820* · [`SD-1624`](data/CASES-1501-1750.md#sd-1624)
+- **[100-Piece Jigsaw · Fit every piece over a faint guide](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L413-L418)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1610`](data/CASES-1501-1750.md#sd-1610)
+- **[Number Merge · Merge tiles toward 512](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L301-L306)** · 🟡 Partial · *GitHub · waple0820* · [`SD-1596`](data/CASES-1501-1750.md#sd-1596)
+- **[Car Escape · Free the red car without turning any others](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L293-L298)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1595`](data/CASES-1501-1750.md#sd-1595)
+- **[Pair Link · Link matching tiles in two turns or fewer](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L285-L290)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1594`](data/CASES-1501-1750.md#sd-1594)
+- **[Box Pusher · Push all three boxes into place](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L253-L258)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1590`](data/CASES-1501-1750.md#sd-1590)
+- **[Gem Match · Swap neighbors to clear 120 gems](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L245-L250)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1589`](data/CASES-1501-1750.md#sd-1589)
 - **[Look up the current FreeCell deal after getting stuck](https://www.v2ex.com/t/1266158#r_18405333)** · 🟡 Partial · *V2EX · dier* · [`SD-1543`](data/CASES-1501-1750.md#sd-1543)
 - **[▶ Split a locked-room mystery between the assistant and viewers](https://www.youtube.com/watch?v=-yn_cbYzWaM&t=12s)** · 🟡 Partial · *YouTube · ViruSs Reaction* · [`SD-1524`](data/CASES-1501-1750.md#sd-1524)
 - **[▶ Try to finish a jigsaw in a model comparison](https://x.com/adamkaguilera/status/2137573860979405034)** · 🔴 Blocked · *X · adamkaguilera* · [`SD-1450`](data/CASES-1251-1500.md#sd-1450)
@@ -2561,17 +2581,24 @@ X · <code>1:00</code><br>Simulation
 
 <a name="games"></a>
 
-## Action and strategy · 183
+## Action and strategy · 237
 
-[▶ Watch 101 videos](VIDEOS.md#watch-games) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=games) · [All categories](#topics)
+[▶ Watch 103 videos](VIDEOS.md#watch-games) · [Filter cases ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&view=cases&category=games) · [All categories](#topics)
 
 - **[▶ Put out a lava fire with two hearts left](https://x.com/ValsAI/status/2132620448202637597)** · 🟢 Reported done<br>The screen is on fire by 0:04. At 0:05 the selected slot switches to a water bucket. Before 0:06 water spreads and the flames disappear with two hearts left. Health begins recovering by 0:09. These are timestamps in a clip, not a response-time measurement.<br>Minecraft · *X · ValsAI* · [`SD-448`](data/CASES-0251-0500.md#sd-448)
 - **[Play StarCraft II against the computer](https://x.com/petergyang/status/2132709803478905193)** · [▶ Watch](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · 🟡 Partial<br>Peter Yang’s StarCraft II chapter starts at 0:40. He reports beating Easy opponents and losing on Hard, where controlling individual units was a struggle. His comparison comes from follow-up matches.<br>StarCraft II · *X · petergyang* · [`SD-074`](data/CASES-0001-0250.md#sd-074)
 - **[▶ Cross a field of moving dots](https://x.com/sir_lemmings/status/2132713458151903379)** · 🔴 Blocked<br>The task is to steer the red square between moving obstacles. The failure count reaches five by 1:06. The creator says the agent never cleared level one.<br>The World’s Hardest Game · *X · sir\_lemmings* · [`SD-129`](data/CASES-0001-0250.md#sd-129) · [A new run with pauses reaches level 6 at 7:08](https://x.com/sir_lemmings/status/2133235458645836033)
 
 <details>
-<summary><strong>Strategy and team play · 39 more</strong></summary>
+<summary><strong>Strategy and team play · 46 more</strong></summary>
 
+- **[Trade Route · Trade across five cities in thirty days](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L333-L338)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1600`](data/CASES-1501-1750.md#sd-1600)
+- **[Tactics · Move and attack once per turn](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L309-L314)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1597`](data/CASES-1501-1750.md#sd-1597)
+- **[▶ Tank Battle · Watch a hit undo a takedown](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/lose-tank-battle.mp4)** · 🔴 Blocked · *GitHub · waple0820* · [`SD-1585`](data/CASES-1501-1750.md#sd-1585)
+- **[Tower Defense · Budget for six waves](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L205-L210)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1584`](data/CASES-1501-1750.md#sd-1584)
+- **[Control Tower · Draw safe paths to matching runways](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L197-L202)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1583`](data/CASES-1501-1750.md#sd-1583)
+- **[Train Switch · Route twelve trains by color](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L189-L194)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1582`](data/CASES-1501-1750.md#sd-1582)
+- **[Traffic Control · Keep four traffic lights in sync](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L181-L186)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1581`](data/CASES-1501-1750.md#sd-1581)
 - **[Compare three ranked games with a match alongside a friend](https://www.v2ex.com/t/1266158#r_18405677)** · 🟢 Reported done · *V2EX · grimbedroom* · [`SD-1544`](data/CASES-1501-1750.md#sd-1544)
 - **[Ask for a battle update while the agent is still playing](https://jingxuan.douyin.com/m/video/7719893644454497571)** · [▶ Watch](https://www.youtube.com/watch?v=2aDi5urblSo&t=631s) · 🟡 Partial · *Douyin · 灵姐说AI · Ling Talk AI* · [`SD-1530`](data/CASES-1501-1750.md#sd-1530)
 - **[▶ Review a disputed sale when the human holds the mouse](https://www.youtube.com/watch?v=vV-bIHFV0tM&t=832s)** · 🟡 Partial · *YouTube · ViruSs Reaction* · [`SD-1522`](data/CASES-1501-1750.md#sd-1522)
@@ -2615,8 +2642,14 @@ X · <code>1:00</code><br>Simulation
 </details>
 
 <details>
-<summary><strong>Exploration and survival · 47 more</strong></summary>
+<summary><strong>Exploration and survival · 53 more</strong></summary>
 
+- **[Crystal Maze · Collect four crystals and find the way back](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L517-L522)** · 🟡 Partial · *GitHub · waple0820* · [`SD-1623`](data/CASES-1501-1750.md#sd-1623)
+- **[Dungeon Crawl · Take the key before descending](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L325-L330)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1599`](data/CASES-1501-1750.md#sd-1599)
+- **[Dark Maze · Find the exit by torchlight](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L317-L322)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1598`](data/CASES-1501-1750.md#sd-1598)
+- **[Maze Heist · Keep the loot when the guards catch up](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L229-L234)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1587`](data/CASES-1501-1750.md#sd-1587)
+- **[Bomb Hunter · Leave the blast zone and find five gems](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L221-L226)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1586`](data/CASES-1501-1750.md#sd-1586)
+- **[Platform Dash · Reach the flag past spikes and pits](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L141-L146)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1576`](data/CASES-1501-1750.md#sd-1576)
 - **[Reach the boss at the end of stage one together](https://dtf.ru/flood/5503307-igraem-s-chatgpt-v-klassicheskie-igry-sega-mega-drive)** · 🟢 Reported done · *DTF · Aeris* · [`SD-1507`](data/CASES-1501-1750.md#sd-1507)
 - **[Fight through the first stage with Skydive as a teammate](https://dtf.ru/flood/5503307-igraem-s-chatgpt-v-klassicheskie-igry-sega-mega-drive)** · [▶ Watch](https://www.youtube.com/watch?v=pBs2m7T4UbQ) · 🟢 Reported done · *DTF · Aeris* · [`SD-1505`](data/CASES-1501-1750.md#sd-1505)
 - **[▶ Let the assistant pick a game and try the opening level](https://x.com/Chrischen0617/status/2135302019191882137)** · 🟢 Reported done · *X · Chrischen0617* · [`SD-1452`](data/CASES-1251-1500.md#sd-1452)
@@ -2668,8 +2701,49 @@ X · <code>1:00</code><br>Simulation
 </details>
 
 <details>
-<summary><strong>Timing and precision · 94 more</strong></summary>
+<summary><strong>Timing and precision · 135 more</strong></summary>
 
+- **[Air Hockey · Guard the near goal and score five](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L509-L514)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1622`](data/CASES-1501-1750.md#sd-1622)
+- **[City Shield · Defend five waves with limited shots](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L501-L506)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1621`](data/CASES-1501-1750.md#sd-1621)
+- **[Fruit Storm · Slice four of six and avoid the bombs](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L493-L498)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1620`](data/CASES-1501-1750.md#sd-1620)
+- **[Free Kick · Time the kick to beat the keeper](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L485-L490)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1619`](data/CASES-1501-1750.md#sd-1619)
+- **[Claw Machine · Aim for a toy that keeps rotating](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L477-L482)** · 🟡 Partial · *GitHub · waple0820* · [`SD-1618`](data/CASES-1501-1750.md#sd-1618)
+- **[Forklift · Lift and place crates by color](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L469-L474)** · 🟡 Partial · *GitHub · waple0820* · [`SD-1617`](data/CASES-1501-1750.md#sd-1617)
+- **[Drone Delivery · Drop parcels onto two moving pads](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L461-L466)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1616`](data/CASES-1501-1750.md#sd-1616)
+- **[Lunar Hop · Control both descent and sideways drift](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L453-L458)** · 🟡 Partial · *GitHub · waple0820* · [`SD-1615`](data/CASES-1501-1750.md#sd-1615)
+- **[Sky Marble · Brake a rolling marble before the edge](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L445-L450)** · 🟡 Partial · *GitHub · waple0820* · [`SD-1614`](data/CASES-1501-1750.md#sd-1614)
+- **[Rail Runner · Switch tracks when a jump will not clear a train](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L437-L442)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1613`](data/CASES-1501-1750.md#sd-1613)
+- **[Paper Plane · Fly through twelve rings in sequence](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L429-L434)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1612`](data/CASES-1501-1750.md#sd-1612)
+- **[Coast Race · Pass slower cars in two-way traffic](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L421-L426)** · 🟡 Partial · *GitHub · waple0820* · [`SD-1611`](data/CASES-1501-1750.md#sd-1611)
+- **[Typing Defense · Finish a word before switching targets](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L405-L410)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1609`](data/CASES-1501-1750.md#sd-1609)
+- **[Parking · Park twice with incremental steering](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L397-L402)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1608`](data/CASES-1501-1750.md#sd-1608)
+- **[Missile Defense · Choose where to intercept a moving target](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L389-L394)** · 🔴 Blocked · *GitHub · waple0820* · [`SD-1607`](data/CASES-1501-1750.md#sd-1607)
+- **[Bubble Shooter · Clear the board with matching colors](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L381-L386)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1606`](data/CASES-1501-1750.md#sd-1606)
+- **[Catapult · Allow for wind when aiming at five targets](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L373-L378)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1605`](data/CASES-1501-1750.md#sd-1605)
+- **[Bowling · Knock down thirty pins across frames](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L365-L370)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1604`](data/CASES-1501-1750.md#sd-1604)
+- **[▶ Pool · Follow the last colored ball into the pocket](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/win-pool.mp4)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1603`](data/CASES-1501-1750.md#sd-1603)
+- **[Mini Golf · Set direction and power for three holes](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L349-L354)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1602`](data/CASES-1501-1750.md#sd-1602)
+- **[Tower Stack · Release a swinging floor over the last one](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L341-L346)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1601`](data/CASES-1501-1750.md#sd-1601)
+- **[Block Drop · Rotate falling pieces to clear eight rows](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L237-L242)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1588`](data/CASES-1501-1750.md#sd-1588)
+- **[Meteor Belt · Clear the fragments after each split](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L173-L178)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1580`](data/CASES-1501-1750.md#sd-1580)
+- **[Moon Landing · Brake and land twice](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L165-L170)** · 🔴 Blocked · *GitHub · waple0820* · [`SD-1579`](data/CASES-1501-1750.md#sd-1579)
+- **[Marble Maze · Tilt the board around the holes](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L157-L162)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1578`](data/CASES-1501-1750.md#sd-1578)
+- **[Sky Hopper · Guide a bouncing ball to the top](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L149-L154)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1577`](data/CASES-1501-1750.md#sd-1577)
+- **[Race Track · Finish two laps despite going off track 25 times](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L133-L138)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1575`](data/CASES-1501-1750.md#sd-1575)
+- **[Slalom · Thread twelve pairs of flags](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L125-L130)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1574`](data/CASES-1501-1750.md#sd-1574)
+- **[Table Tennis · Race the computer to five](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L117-L122)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1573`](data/CASES-1501-1750.md#sd-1573)
+- **[Brick Breaker · Keep cleared bricks from coming back](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L109-L114)** · 🟡 Partial · *GitHub · waple0820* · [`SD-1572`](data/CASES-1501-1750.md#sd-1572)
+- **[Snake · Keep the apples after a crash](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L101-L106)** · 🟡 Partial · *GitHub · waple0820* · [`SD-1571`](data/CASES-1501-1750.md#sd-1571)
+- **[Knife Wheel · Find a gap on the spinning wheel](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L93-L98)** · 🔴 Blocked · *GitHub · waple0820* · [`SD-1570`](data/CASES-1501-1750.md#sd-1570)
+- **[Big Fish, Small Fish · Pick prey by size](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L85-L90)** · 🟡 Partial · *GitHub · waple0820* · [`SD-1569`](data/CASES-1501-1750.md#sd-1569)
+- **[Space Squadron · Keep two waves behind the line](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L77-L82)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1568`](data/CASES-1501-1750.md#sd-1568)
+- **[Star Dodge · Hold on to ten stars under fire](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L69-L74)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1567`](data/CASES-1501-1750.md#sd-1567)
+- **[Canyon Glider · Tap to climb between gates](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L61-L66)** · 🔴 Blocked · *GitHub · waple0820* · [`SD-1566`](data/CASES-1501-1750.md#sd-1566)
+- **[Dusk Runner · Jump crates without stopping](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L53-L58)** · 🟡 Partial · *GitHub · waple0820* · [`SD-1565`](data/CASES-1501-1750.md#sd-1565)
+- **[Road Crossing · Cross three times despite the resets](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L45-L50)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1564`](data/CASES-1501-1750.md#sd-1564)
+- **[Falling Notes · Hit four lanes on the beat](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L37-L42)** · 🔴 Blocked · *GitHub · waple0820* · [`SD-1563`](data/CASES-1501-1750.md#sd-1563)
+- **[Fruit Slicer · Slice fruit before it falls](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L29-L34)** · 🔴 Blocked · *GitHub · waple0820* · [`SD-1562`](data/CASES-1501-1750.md#sd-1562)
+- **[Mole Patrol · Spare the red hats](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L21-L26)** · 🟢 Reported done · *GitHub · waple0820* · [`SD-1561`](data/CASES-1501-1750.md#sd-1561)
 - **[▶ Retry a turn after running into a wall](https://www.youtube.com/watch?v=1mMQyJGu5Ro&t=390s)** · 🟡 Partial · *YouTube · Terry Chen 泰瑞* · [`SD-1533`](data/CASES-1501-1750.md#sd-1533)
 - **[▶ Aim and fire without the host touching the controls](https://www.youtube.com/watch?v=1mMQyJGu5Ro&t=192s)** · 🟡 Partial · *YouTube · Terry Chen 泰瑞* · [`SD-1532`](data/CASES-1501-1750.md#sd-1532)
 - **[Face the same assistant across the fighting arena](https://dtf.ru/flood/5503307-igraem-s-chatgpt-v-klassicheskie-igry-sega-mega-drive)** · [▶ Watch](https://www.youtube.com/watch?v=0zG2K7zSidE) · 🟢 Reported done · *DTF · Aeris* · [`SD-1506`](data/CASES-1501-1750.md#sd-1506)

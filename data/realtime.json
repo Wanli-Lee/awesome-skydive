@@ -659,6 +659,39 @@
             "读者说注释跟得上阅读速度，访谈没有说明每次翻页后是否要重新开口。"
           ],
           "comparison": true
+        },
+        {
+          "id": "SD-1563",
+          "basis": "log",
+          "note": [
+            "At 320 pixels per second, the ±52-pixel scoring band gives roughly 0.325 seconds per note. A wrong press can count once and the unplayed note can count again when it falls past the band.",
+            "音符每秒下落 320 像素，判定线前后各 52 像素，每个音符的有效窗口约 0.325 秒。按错一次会记失误，漏掉的音符滑出判定区时还可能再记一次。"
+          ]
+        },
+        {
+          "id": "SD-1581",
+          "basis": "log",
+          "note": [
+            "A green light can release a queue into cross traffic. Leaving it red can block the next arrival. Both failures cost four cars, so simply waiting is risky.",
+            "绿灯放行太早会与横向车辆相撞，红灯留得太久又会堵住新来的车。两种情况都扣 4 辆车的进度。"
+          ]
+        },
+        {
+          "id": "SD-1583",
+          "basis": "log",
+          "note": [
+            "Every 4.5 seconds the game can add another plane if fewer than four are flying. Earlier planes keep following their routes as the player draws a new one. The result records collisions but omits the paths.",
+            "在空中少于四架飞机时，游戏每隔 4.5 秒就有机会再加入一架。画新路线时，先前的飞机还在飞。结果统计碰撞次数，没有保留航线。"
+          ]
+        },
+        {
+          "id": "SD-1585",
+          "basis": "frames",
+          "note": [
+            "Watch the last recorded gain disappear. Between 0:54.60 and 0:56.27 the counter rises and falls. At 1:03.80 the clip ends the attempt with time still on the clock. The controls for ending the run are outside the crop.",
+            "看最后一次得分如何消失。0:54.60 至 0:56.27，击毁计数刚增加就回退。1:03.80 出现放弃提示，计时仍有剩余。画面没有拍到结束操作的按钮。"
+          ],
+          "cue": 54
         }
       ]
     },
@@ -4703,6 +4736,51 @@
             "对照视角变化和准星位置。作者说助手开了枪，章节说明不足以判断准星有没有提前到位。"
           ],
           "cue": 192,
+          "comparison": true
+        },
+        {
+          "id": "SD-1607",
+          "basis": "log",
+          "note": [
+            "The shell takes time to reach the selected point. An empty blast costs one point and a target getting through costs two. The log gives neither aiming coordinates nor how early the shot was placed.",
+            "选定拦截点后，炮弹要飞一段时间才会炸开。空爆扣 1 分，漏防扣 2 分。记录没有瞄准坐标，也看不出是否提前开火。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1616",
+          "basis": "log",
+          "note": [
+            "The game itself predicts where a parcel will land and accounts for motion of the pad. A player can wait for the indicator to turn green. The successful deliveries do not isolate the agent’s own prediction.",
+            "游戏会预测包裹落点，还会计算平台在这段时间里的移动。玩家可以等提示变绿再投递。仅凭送达结果，无法判断助手是否独立预判了落点。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1618",
+          "basis": "log",
+          "note": [
+            "The game checks the nearest toy only when the claw reaches the bottom. During the descent the turntable keeps moving. Two correct grabs do not reveal where the toys were when Space was pressed.",
+            "抓爪到底时才判断哪件玩具最近，下落期间转台一直在动。两次抓对的结果都没给出按下空格那一刻玩具的位置。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1621",
+          "basis": "log",
+          "note": [
+            "Each shot takes time to arrive, then its blast covers an area. A miss here means a target got through. An empty blast alone does not count, so the result cannot tell us whether the pointer led each target.",
+            "发射后要等一段时间，爆炸还会覆盖一片范围。这一关只把漏防算作失误，单纯空爆不计。不能凭零漏防断定光标次次提前到了目标前方。"
+          ],
+          "comparison": true
+        },
+        {
+          "id": "SD-1622",
+          "basis": "log",
+          "note": [
+            "The puck moves while the player steers the mallet. The score records goals only. Without both paths, there is no way to tell whether the mallet reached an interception point ahead of the puck.",
+            "球槌移动时冰球也在滑行。比分只记录进球。缺少两者的轨迹，无法判断球槌是否抢先到了拦截点。"
+          ],
           "comparison": true
         }
       ]

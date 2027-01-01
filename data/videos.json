@@ -3898,5 +3898,19 @@
       "SD-1533": 390,
       "SD-1534": 455
     }
+  },
+  "SD-1585": {
+    "seconds": 65,
+    "embedded": true,
+    "chapters": {
+      "SD-1585": 0
+    }
+  },
+  "SD-1603": {
+    "seconds": 86,
+    "embedded": true,
+    "chapters": {
+      "SD-1603": 0
+    }
   }
 }

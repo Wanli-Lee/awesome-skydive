@@ -1113,5 +1113,21 @@
       [785, "Check the second explanation against the replay.", "对照第二局录像和助手自己的复盘。"],
       [944, "For ten seconds at normal speed, compare the answer with the action near the bridge.", "看十秒原速画面，核对回答与桥边的战况。"]
     ]
+  },
+  "SD-1585": {
+    "title": ["A hit wipes out a gain · View raw on GitHub", "刚得分又归零 · 在 GitHub 点 View raw"],
+    "steps": [
+      [54, "The counter reaches 1/8 at 54.60 s.", "54.60 秒，击毁数升到 1/8。"],
+      [56, "A red cross appears and the counter returns to zero.", "出现红叉，计数回到零。"],
+      [63, "The result says Gave up while time remains.", "还有时间，屏幕已显示放弃。"]
+    ]
+  },
+  "SD-1603": {
+    "title": ["The final two balls · View raw on GitHub", "最后两颗球 · 在 GitHub 点 View raw"],
+    "steps": [
+      [43, "The fourth ball counts at 43.57 s.", "43.57 秒，计数变为 4/6。"],
+      [64, "The fifth ball brings the total to 5/6.", "第 5 颗入袋，计数变为 5/6。"],
+      [84, "The display reaches 6/6 and shows Passed at 84.90 s.", "84.90 秒，计数变为 6/6，屏幕显示通过。"]
+    ]
   }
 }

@@ -2,7 +2,7 @@
 
 **[▶ 打开视频筛选器 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh)** · [← 返回案例库](README.zh-CN.md) · **[按场景](#topics)** · [按应用](APPS.zh-CN.md) · [延伸阅读](READING.zh-CN.md) · [English](VIDEOS.md)
 
-**604 条原片** · [YouTube · 212](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 135](#short) · [X 长视频 · 171](#long) · [文内录屏 · 36](#embedded)
+**606 条原片** · [YouTube · 212](#youtube) · [B 站 · 50](#bilibili) · [X 短片 · 135](#short) · [X 长视频 · 171](#long) · [文内录屏 · 38](#embedded)
 
 [🤖 跨平台机器人演示 · 43](#robotics) · [实时互动](#realtime) · [查图与审查](#find-and-check)
 
@@ -26,7 +26,7 @@ YouTube 和 B 站链接有章节时可直达对应操作。X 和文内录屏请�
 
 **技术与设备**<br>[软件开发 9](#watch-development) · [测试与排错 14](#watch-testing) · [多助手协作 24](#watch-agents) · [工程设计与印前 16](#watch-engineering) · [桌面与运维 21](#watch-desktop) · [跨设备与智能家居 25](#watch-devices) · [机器人与具身智能 43](#robotics)
 
-**游戏与运动**<br>[棋牌与解谜 42](#watch-tabletop) · [动作与策略游戏 101](#watch-games) · [运动与健身 7](#watch-sports)
+**游戏与运动**<br>[棋牌与解谜 42](#watch-tabletop) · [动作与策略游戏 103](#watch-games) · [运动与健身 7](#watch-sports)
 
 <a name="realtime"></a>
 
@@ -1405,6 +1405,8 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 | 3:09 | [▶ 建好日历事件，再为这个时段提议程](https://fr.linkedin.com/posts/clementherve_jai-parl%C3%A9-mon-ordinateur-a-ouvert-trois-activity-7540790643590221824-PrX2)<br>*Clément Hervé* · [`SD-1503`](data/CASES-1501-1750.zh-CN.md#sd-1503) · [沟通与日程](README.zh-CN.md#office) |
 | 1:01 | [▶ 打印前只把模型的粉色细节换成绿色](https://se.linkedin.com/posts/olle-soderqvist_chatgpt-skydive-3dprintning-activity-7540664941679366144-vEy3)<br>*Olle Söderqvist* · [`SD-1504`](data/CASES-1501-1750.zh-CN.md#sd-1504) · [工程设计与印前](README.zh-CN.md#engineering) |
 | 18:39 | [▶ 13:59 举一根手指，让手机报数、电脑点出烟花](https://jingxuan.douyin.com/m/video/7722445037170167090) · [`SD-1529`](data/CASES-1501-1750.zh-CN.md#sd-1529)<br>*灵姐说AI · Ling Talk AI* · [实时响应](README.zh-CN.md#live) |
+| 1:05 | [▶ Tank Battle · 中弹后，刚拿到的击毁数又掉了](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/lose-tank-battle.mp4) · [`SD-1585`](data/CASES-1501-1750.zh-CN.md#sd-1585)<br>*waple0820* · [动作与策略游戏](README.zh-CN.md#games) |
+| 1:26 | [▶ Pool · 盯住最后一颗彩球入袋的瞬间](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/win-pool.mp4) · [`SD-1603`](data/CASES-1501-1750.zh-CN.md#sd-1603)<br>*waple0820* · [动作与策略游戏](README.zh-CN.md#games) |
 
 <a name="short"></a>
 
@@ -2882,12 +2884,14 @@ ElevenLabs 负责朗读。约 0:17 蓝色箭头标出早期模型，0:20 绿色�
 
 <a name="watch-games"></a>
 
-## 动作与策略游戏 · 101
+## 动作与策略游戏 · 103
 
 [筛选本类视频 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&category=games) · [本类全部案例和结果](README.zh-CN.md#games) · [↑ 按场景看视频](#topics)
 
 | 时长 | 视频与作者 |
 |---:|---|
+| 1:26 | [▶ Pool · 盯住最后一颗彩球入袋的瞬间](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/win-pool.mp4) · 🟢 [自述完成](data/CASES-1501-1750.zh-CN.md#sd-1603)<br>GitHub · *waple0820* |
+| 1:05 | [▶ Tank Battle · 中弹后，刚拿到的击毁数又掉了](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/lose-tank-battle.mp4) · 🔴 [遇阻](data/CASES-1501-1750.zh-CN.md#sd-1585)<br>GitHub · *waple0820* |
 | 19:46 | [▶ 3:12 人不碰键鼠，让助手自己瞄准开火](https://www.youtube.com/watch?v=1mMQyJGu5Ro&t=192s) · 🟡 [部分完成](data/CASES-1501-1750.zh-CN.md#sd-1532)<br>[▶ 6:30 贪吃蛇撞墙后重开，再试着拐弯](https://www.youtube.com/watch?v=1mMQyJGu5Ro&t=390s) · 🟡 [部分完成](data/CASES-1501-1750.zh-CN.md#sd-1533)<br>YouTube · *Terry Chen 泰瑞* |
 | 26:16 | [▶ 10:31 正在交战，问操盘的助手打到哪了](https://www.youtube.com/watch?v=2aDi5urblSo&t=631s) · [原文](https://jingxuan.douyin.com/m/video/7719893644454497571) · 🟡 [部分完成](data/CASES-1501-1750.zh-CN.md#sd-1530)<br>YouTube · *灵姐说AI · Ling Talk AI* |
 | 1:45:20 | [▶ 13:52 助手建议卖棋子，人点完后一起复盘](https://www.youtube.com/watch?v=vV-bIHFV0tM&t=832s) · 🟡 [部分完成](data/CASES-1501-1750.zh-CN.md#sd-1522)<br>YouTube · *ViruSs Reaction* |

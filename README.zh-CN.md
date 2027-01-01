@@ -4,9 +4,9 @@
 
 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 社区案例库。按应用、场景和结果筛选原片与一手记录，看大家尝试了什么、何时接手、最后做到了哪一步。
 
-**[案例 1560](#topics)** · **[视频 604](VIDEOS.zh-CN.md)** · **[文章 41](READING.zh-CN.md)** · [遇阻 72](#blocked) · [最新收录](data/CASES-1501-1750.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
+**[案例 1625](#topics)** · **[视频 606](VIDEOS.zh-CN.md)** · **[文章 41](READING.zh-CN.md)** · [遇阻 81](#blocked) · [最新收录](data/CASES-1501-1750.zh-CN.md) · [🤖 具身](#robotics) · [🔎 查图与审查](#find-and-check)
 
-**[公开 Demo · 1407](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 54](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 99](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
+**[公开 Demo · 1472](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=demo)** · **[真实业务实测 · 54](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=field)** · [实测证据说明](FIELDWORK.zh-CN.md) · [待核记录 · 99](https://wanli-lee.github.io/awesome-skydive/?lang=zh&track=archive)
 
 公开 Demo 收录可照着尝试的操作，允许测试数据。业务实测要求本人经办、任务真实、结果明确。每项任务只计一次，证据不足的记录保留在待核区。
 
@@ -69,7 +69,7 @@ X · <code>0:37</code>
 
 **技术与设备**<br>[软件开发 19](#development) · [测试与排错 32](#testing) · [多助手协作 45](#agents) · [工程设计与印前 25](#engineering) · [桌面与运维 82](#desktop) · [跨设备与智能家居 44](#devices) · [机器人与具身智能 55](#robotics)
 
-**游戏与运动**<br>[棋牌与解谜 64](#tabletop) · [动作与策略游戏 183](#games) · [运动与健身 10](#sports)
+**游戏与运动**<br>[棋牌与解谜 75](#tabletop) · [动作与策略游戏 237](#games) · [运动与健身 10](#sports)
 
 <a name="work"></a>
 
@@ -281,6 +281,15 @@ OpenAI [早期的电脑操作智能体（CUA）](https://openai.com/index/comput
 - **[▶ 模型对照测试中没能拼完拼图](https://x.com/adamkaguilera/status/2137573860979405034)** · Aguilera 称 Skydive 没有拼完，另一次在 Codex 中完成了。费用对比只涉及这几次尝试，未公布重复试验。 · *X · adamkaguilera*
 - **[▶ 试着把鼓花对准节拍，再比较两个版本](https://www.youtube.com/watch?v=ZIS5722SFZE&t=660s)** · Controlla Voice 的章节说明写道，11:00 助手没能把过门鼓点对准节拍。制作人在 13:15 对比原版和修改版，没有给出节奏偏差的数值。 · *YouTube · Controlla Voice*
 - **[用生成式填色把猫放到月亮上](https://liteink.tw/notes/skydive-windows-test/)** · Scott 说 Adobe 登录连接报错，Photoshop 无法使用生成式填色。助手说明该功能暂时不可用，未交付合成图。 · *淡墨數位 · Scott · LiteInk*
+- **[Fruit Slicer · 水果落地前划过去](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L29-L34)** · 目标是攒满 20 分。11.4 秒时跳过，净进度为零。水果落地和切到炸弹合计记了 7 次。 · *GitHub · waple0820*
+- **[Falling Notes · 四条轨道，按键要踩准拍子](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L37-L42)** · 目标 40 分，11.9 秒时跳过，净分为零。引擎记下 14 步输入，漏拍或按键失误却有 16 次。 · *GitHub · waple0820*
+- **[Canyon Glider · 让纸飞机在石门间升降](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L61-L66)** · 点按让纸飞机升高，停手就会下沉。任务要求穿过 12 道石门，坠机 4 次，14 秒时跳过，净进度为零。 · *GitHub · waple0820*
+- **[Knife Wheel · 瞄准旋转轮上的空隙](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L93-L98)** · 两个转轮要插中 15 把飞刀，碰到已有的刀就得重来。共重来 4 次，31.8 秒时跳过，净进度为零。 · *GitHub · waple0820*
+- **[Moon Landing · 减速并对准着陆区](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L165-L170)** · 飞船需要在平台上软着陆两次。记录里有 6 次坠毁，65.1 秒时跳过，一次也没成功着陆。 · *GitHub · waple0820*
+- **[▶ Tank Battle · 中弹后，刚拿到的击毁数又掉了](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/lose-tank-battle.mp4)** · 录像在 0:54.60 显示击毁 1/8，0:56.27 红叉出现，计数退回 0/8。1:03.80 显示放弃。另一次汇总记录在 33.9 秒结束，己方中弹 7 次。 · *GitHub · waple0820*
+- **[Five in a Row · 执黑先手，争取五子连珠](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L261-L266)** · 助手执黑先手，与电脑对弈。电脑赢了 1 局，104 秒时跳过，助手没能拿下一局。 · *GitHub · waple0820*
+- **[Four in a Row · 逐列落子，抢先连成四个](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L269-L274)** · 助手用红棋，需要赢一局。电脑先后赢了两局，111.2 秒时跳过。平局不计入这两次失利。 · *GitHub · waple0820*
+- **[Missile Defense · 选定空中拦截点，等待炮弹飞到](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L389-L394)** · 目标是攒满 20 分，31.4 秒时跳过，净分为零。空爆和漏防合计记了 12 次，记录没区分两者各有多少。 · *GitHub · waple0820*
 
 <a name="live"></a>
 
@@ -2476,7 +2485,7 @@ X · <code>1:00</code><br>仿真
 
 <a name="tabletop"></a>
 
-## 棋牌与解谜 · 64
+## 棋牌与解谜 · 75
 
 [▶ 看本类的 42 条原片](VIDEOS.zh-CN.md#watch-tabletop) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=tabletop) · [返回分类](#topics)
 
@@ -2484,8 +2493,12 @@ X · <code>1:00</code><br>仿真
 - **[▶ 最后一处藏在哪？人给提示才找齐](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=248167)** · 第 2 段 · 🟡 部分完成<br>看原帖第二段。0:45 第五关找到 12 处，误点出现红叉。第六关 1:18 和 1:24 都是 14/15，1:28 达到 15/15。作者说切成全屏后仍给了最后一两处提示，无法逐项判断是谁找的。<br>Spot the Diff · Dream Style · *DC Inside · Beatz* · [`SD-455`](data/CASES-0251-0500.zh-CN.md#sd-455)
 
 <details>
-<summary><strong>棋类与卡牌 · 另 23 条</strong></summary>
+<summary><strong>棋类与卡牌 · 另 27 条</strong></summary>
 
+- **[Bead Towers · 立体四连棋，每手和整局都限时](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L533-L538)** · 🟡 部分完成 · *GitHub · waple0820* · [`SD-1625`](data/CASES-1501-1750.zh-CN.md#sd-1625)
+- **[Free Cell Seven · 借三个空位，按花色从 A 排到 7](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L277-L282)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1593`](data/CASES-1501-1750.zh-CN.md#sd-1593)
+- **[Four in a Row · 逐列落子，抢先连成四个](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L269-L274)** · 🔴 遇阻 · *GitHub · waple0820* · [`SD-1592`](data/CASES-1501-1750.zh-CN.md#sd-1592)
+- **[Five in a Row · 执黑先手，争取五子连珠](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L261-L266)** · 🔴 遇阻 · *GitHub · waple0820* · [`SD-1591`](data/CASES-1501-1750.zh-CN.md#sd-1591)
 - **[线上扑克对局中分析概率和对手风格](https://sv101.fireside.fm/279)** · 🟢 自述完成 · *Podcast · 硅谷101 · Henry Yin* · [`SD-1538`](data/CASES-1501-1750.zh-CN.md#sd-1538)
 - **[▶ 在 Lichess 赢下低难度后直跳八级](https://x.com/durgasandeep25/status/2137754131301609924)** · 🟡 部分完成 · *X · durgasandeep25* · [`SD-1443`](data/CASES-1251-1500.zh-CN.md#sd-1443)
 - **[▶ 在线井字棋，先看空盘再数到胜局](https://x.com/yousefrol/status/2132909858995237058)** · 🟢 自述完成 · *X · yousefrol* · [`SD-1274`](data/CASES-1251-1500.zh-CN.md#sd-1274)
@@ -2513,8 +2526,15 @@ X · <code>1:00</code><br>仿真
 </details>
 
 <details>
-<summary><strong>解谜与看图 · 另 39 条</strong></summary>
+<summary><strong>解谜与看图 · 另 46 条</strong></summary>
 
+- **[Block Well · 在立体井里逐层填满方块](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L525-L530)** · 🟡 部分完成 · *GitHub · waple0820* · [`SD-1624`](data/CASES-1501-1750.zh-CN.md#sd-1624)
+- **[100-Piece Jigsaw · 照着淡色底图拼完一百块](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L413-L418)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1610`](data/CASES-1501-1750.zh-CN.md#sd-1610)
+- **[Number Merge · 合并数字，能否凑到 512](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L301-L306)** · 🟡 部分完成 · *GitHub · waple0820* · [`SD-1596`](data/CASES-1501-1750.zh-CN.md#sd-1596)
+- **[Car Escape · 让车辆沿自身方向移动，给红车让路](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L293-L298)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1595`](data/CASES-1501-1750.zh-CN.md#sd-1595)
+- **[Pair Link · 连线最多拐两次，消完所有对子](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L285-L290)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1594`](data/CASES-1501-1750.zh-CN.md#sd-1594)
+- **[Box Pusher · 只能推不能拉，三个箱子各归其位](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L253-L258)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1590`](data/CASES-1501-1750.zh-CN.md#sd-1590)
+- **[Gem Match · 交换相邻宝石，凑成三连](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L245-L250)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1589`](data/CASES-1501-1750.zh-CN.md#sd-1589)
 - **[空当接龙算不下去，转去搜同一局的攻略](https://www.v2ex.com/t/1266158#r_18405333)** · 🟡 部分完成 · *V2EX · dier* · [`SD-1543`](data/CASES-1501-1750.zh-CN.md#sd-1543)
 - **[▶ 密室推理时助手读卷宗，观众核对证词](https://www.youtube.com/watch?v=-yn_cbYzWaM&t=12s)** · 🟡 部分完成 · *YouTube · ViruSs Reaction* · [`SD-1524`](data/CASES-1501-1750.zh-CN.md#sd-1524)
 - **[▶ 模型对照测试中没能拼完拼图](https://x.com/adamkaguilera/status/2137573860979405034)** · 🔴 遇阻 · *X · adamkaguilera* · [`SD-1450`](data/CASES-1251-1500.zh-CN.md#sd-1450)
@@ -2561,17 +2581,24 @@ X · <code>1:00</code><br>仿真
 
 <a name="games"></a>
 
-## 动作与策略游戏 · 183
+## 动作与策略游戏 · 237
 
-[▶ 看本类的 101 条原片](VIDEOS.zh-CN.md#watch-games) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=games) · [返回分类](#topics)
+[▶ 看本类的 103 条原片](VIDEOS.zh-CN.md#watch-games) · [筛选本类案例 ↗](https://wanli-lee.github.io/awesome-skydive/?lang=zh&view=cases&category=games) · [返回分类](#topics)
 
 - **[▶ 只剩两颗心，切水桶灭火](https://x.com/ValsAI/status/2132620448202637597)** · 🟢 自述完成<br>0:04 画面已起火，0:05 快捷栏切到水桶。还没到 0:06 水就铺开，火消失时只剩两颗心。0:09 血量开始恢复。这是片内时间，不能当作模型延迟。<br>Minecraft · *X · ValsAI* · [`SD-448`](data/CASES-0251-0500.zh-CN.md#sd-448)
 - **[星际争霸 II，简单和困难难度表现如何](https://x.com/petergyang/status/2132709803478905193)** · [▶ 视频](https://www.youtube.com/watch?v=2lDQHLyMngI&t=40s) · 🟡 部分完成<br>Peter Yang 的视频从 0:40 开始演示《星际争霸 II》。他在后续对局后发帖说，Skydive 能赢简单难度的电脑，打不过困难难度，弱点是单个单位的微操。<br>StarCraft II · *X · petergyang* · [`SD-074`](data/CASES-0001-0250.zh-CN.md#sd-074)
 - **[▶ 穿过移动的蓝点阵](https://x.com/sir_lemmings/status/2132713458151903379)** · 🔴 遇阻<br>要把红色方块送到另一端。约 1:06，失败次数已到五次。作者说这次一直没过第一关。<br>The World’s Hardest Game · *X · sir\_lemmings* · [`SD-129`](data/CASES-0001-0250.zh-CN.md#sd-129) · [新一轮使用暂停，7:08 已到第 6 关](https://x.com/sir_lemmings/status/2133235458645836033)
 
 <details>
-<summary><strong>策略与团队对局 · 另 39 条</strong></summary>
+<summary><strong>策略与团队对局 · 另 46 条</strong></summary>
 
+- **[Trade Route · 在五座城之间赶路和交易](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L333-L338)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1600`](data/CASES-1501-1750.zh-CN.md#sd-1600)
+- **[Tactics · 每回合分配移动和攻击机会](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L309-L314)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1597`](data/CASES-1501-1750.zh-CN.md#sd-1597)
+- **[▶ Tank Battle · 中弹后，刚拿到的击毁数又掉了](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/lose-tank-battle.mp4)** · 🔴 遇阻 · *GitHub · waple0820* · [`SD-1585`](data/CASES-1501-1750.zh-CN.md#sd-1585)
+- **[Tower Defense · 分配建塔和升级预算，守住六波](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L205-L210)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1584`](data/CASES-1501-1750.zh-CN.md#sd-1584)
+- **[Control Tower · 给十架飞机画出降落路线](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L197-L202)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1583`](data/CASES-1501-1750.zh-CN.md#sd-1583)
+- **[Train Switch · 扳道岔，把十二列车送到同色车站](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L189-L194)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1582`](data/CASES-1501-1750.zh-CN.md#sd-1582)
+- **[Traffic Control · 切换四盏信号灯，别让车流堵住](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L181-L186)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1581`](data/CASES-1501-1750.zh-CN.md#sd-1581)
 - **[三局排位都拿第一，和朋友组队打匹配得第四](https://www.v2ex.com/t/1266158#r_18405677)** · 🟢 自述完成 · *V2EX · grimbedroom* · [`SD-1544`](data/CASES-1501-1750.zh-CN.md#sd-1544)
 - **[正在交战，问操盘的助手打到哪了](https://jingxuan.douyin.com/m/video/7719893644454497571)** · [▶ 视频](https://www.youtube.com/watch?v=2aDi5urblSo&t=631s) · 🟡 部分完成 · *Douyin · 灵姐说AI · Ling Talk AI* · [`SD-1530`](data/CASES-1501-1750.zh-CN.md#sd-1530)
 - **[▶ 助手建议卖棋子，人点完后一起复盘](https://www.youtube.com/watch?v=vV-bIHFV0tM&t=832s)** · 🟡 部分完成 · *YouTube · ViruSs Reaction* · [`SD-1522`](data/CASES-1501-1750.zh-CN.md#sd-1522)
@@ -2615,8 +2642,14 @@ X · <code>1:00</code><br>仿真
 </details>
 
 <details>
-<summary><strong>探索与生存 · 另 47 条</strong></summary>
+<summary><strong>探索与生存 · 另 53 条</strong></summary>
 
+- **[Crystal Maze · 躲开巡逻者，收齐水晶再回到入口](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L517-L522)** · 🟡 部分完成 · *GitHub · waple0820* · [`SD-1623`](data/CASES-1501-1750.zh-CN.md#sd-1623)
+- **[Dungeon Crawl · 怪物跟着走，拿到钥匙再下楼](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L325-L330)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1599`](data/CASES-1501-1750.zh-CN.md#sd-1599)
+- **[Dark Maze · 靠脚印认路，在黑暗中找三枚水晶](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L317-L322)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1598`](data/CASES-1501-1750.zh-CN.md#sd-1598)
+- **[Maze Heist · 被抓后回起点，宝石留在身上](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L229-L234)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1587`](data/CASES-1501-1750.zh-CN.md#sd-1587)
+- **[Bomb Hunter · 炸开木箱找宝石，及时躲开爆炸](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L221-L226)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1586`](data/CASES-1501-1750.zh-CN.md#sd-1586)
+- **[Platform Dash · 跳过地刺和深坑，摸到终点旗](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L141-L146)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1576`](data/CASES-1501-1750.zh-CN.md#sd-1576)
 - **[一起打到第一关的关底首领](https://dtf.ru/flood/5503307-igraem-s-chatgpt-v-klassicheskie-igry-sega-mega-drive)** · 🟢 自述完成 · *DTF · Aeris* · [`SD-1507`](data/CASES-1501-1750.zh-CN.md#sd-1507)
 - **[和助手各控一个角色，打到第一关第三小节末尾](https://dtf.ru/flood/5503307-igraem-s-chatgpt-v-klassicheskie-igry-sega-mega-drive)** · [▶ 视频](https://www.youtube.com/watch?v=pBs2m7T4UbQ) · 🟢 自述完成 · *DTF · Aeris* · [`SD-1505`](data/CASES-1501-1750.zh-CN.md#sd-1505)
 - **[▶ 把选游戏和闯第一关都交给助手](https://x.com/Chrischen0617/status/2135302019191882137)** · 🟢 自述完成 · *X · Chrischen0617* · [`SD-1452`](data/CASES-1251-1500.zh-CN.md#sd-1452)
@@ -2668,8 +2701,49 @@ X · <code>1:00</code><br>仿真
 </details>
 
 <details>
-<summary><strong>时机与精细操控 · 另 94 条</strong></summary>
+<summary><strong>时机与精细操控 · 另 135 条</strong></summary>
 
+- **[Air Hockey · 守住近端球门，再攻进五球](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L509-L514)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1622`](data/CASES-1501-1750.zh-CN.md#sd-1622)
+- **[City Shield · 弹药有限，守住五波空袭](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L501-L506)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1621`](data/CASES-1501-1750.zh-CN.md#sd-1621)
+- **[Fruit Storm · 六个水果至少切中四个，还得避开炸弹](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L493-L498)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1620`](data/CASES-1501-1750.zh-CN.md#sd-1620)
+- **[Free Kick · 看准蓄力条，把球踢过门将](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L485-L490)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1619`](data/CASES-1501-1750.zh-CN.md#sd-1619)
+- **[Claw Machine · 抓爪下落时，玩具还在转](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L477-L482)** · 🟡 部分完成 · *GitHub · waple0820* · [`SD-1618`](data/CASES-1501-1750.zh-CN.md#sd-1618)
+- **[Forklift · 对准货叉，运箱到同色区域](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L469-L474)** · 🟡 部分完成 · *GitHub · waple0820* · [`SD-1617`](data/CASES-1501-1750.zh-CN.md#sd-1617)
+- **[Drone Delivery · 五次空投中，有两个平台在移动](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L461-L466)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1616`](data/CASES-1501-1750.zh-CN.md#sd-1616)
+- **[Lunar Hop · 既要降得慢，还要控制横向漂移](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L453-L458)** · 🟡 部分完成 · *GitHub · waple0820* · [`SD-1615`](data/CASES-1501-1750.zh-CN.md#sd-1615)
+- **[Sky Marble · 松开按键还会滑行，得提前刹住小球](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L445-L450)** · 🟡 部分完成 · *GitHub · waple0820* · [`SD-1614`](data/CASES-1501-1750.zh-CN.md#sd-1614)
+- **[Rail Runner · 碰上迎面来车，不能跳过去就得换轨](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L437-L442)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1613`](data/CASES-1501-1750.zh-CN.md#sd-1613)
+- **[Paper Plane · 纸飞机自动前进，依次穿过十二个环](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L429-L434)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1612`](data/CASES-1501-1750.zh-CN.md#sd-1612)
+- **[Coast Race · 看准对向车流，借道超车](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L421-L426)** · 🟡 部分完成 · *GitHub · waple0820* · [`SD-1611`](data/CASES-1501-1750.zh-CN.md#sd-1611)
+- **[Typing Defense · 首字母锁定目标，打完再换词](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L405-L410)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1609`](data/CASES-1501-1750.zh-CN.md#sd-1609)
+- **[Parking · 逐格调整方向盘，连续停好两次](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L397-L402)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1608`](data/CASES-1501-1750.zh-CN.md#sd-1608)
+- **[Missile Defense · 选定空中拦截点，等待炮弹飞到](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L389-L394)** · 🔴 遇阻 · *GitHub · waple0820* · [`SD-1607`](data/CASES-1501-1750.zh-CN.md#sd-1607)
+- **[Bubble Shooter · 同色凑三消除，侧墙还能反弹](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L381-L386)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1606`](data/CASES-1501-1750.zh-CN.md#sd-1606)
+- **[Catapult · 考虑风向调整弹道，打中五个目标](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L373-L378)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1605`](data/CASES-1501-1750.zh-CN.md#sd-1605)
+- **[Bowling · 每轮两球，累计击倒三十瓶](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L365-L370)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1604`](data/CASES-1501-1750.zh-CN.md#sd-1604)
+- **[▶ Pool · 盯住最后一颗彩球入袋的瞬间](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/win-pool.mp4)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1603`](data/CASES-1501-1750.zh-CN.md#sd-1603)
+- **[Mini Golf · 拖动选方向和力度，打完三个球洞](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L349-L354)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1602`](data/CASES-1501-1750.zh-CN.md#sd-1602)
+- **[Tower Stack · 楼板还在摆动，何时松手叠到上一层](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L341-L346)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1601`](data/CASES-1501-1750.zh-CN.md#sd-1601)
+- **[Block Drop · 旋转下落方块，累计消掉八行](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L237-L242)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1588`](data/CASES-1501-1750.zh-CN.md#sd-1588)
+- **[Meteor Belt · 打碎大陨石，再清理碎块](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L173-L178)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1580`](data/CASES-1501-1750.zh-CN.md#sd-1580)
+- **[Moon Landing · 减速并对准着陆区](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L165-L170)** · 🔴 遇阻 · *GitHub · waple0820* · [`SD-1579`](data/CASES-1501-1750.zh-CN.md#sd-1579)
+- **[Marble Maze · 倾斜迷宫，让钢球绕开洞口](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L157-L162)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1578`](data/CASES-1501-1750.zh-CN.md#sd-1578)
+- **[Sky Hopper · 小球自己弹跳，左右调整落点](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L149-L154)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1577`](data/CASES-1501-1750.zh-CN.md#sd-1577)
+- **[Race Track · 冲出赛道 25 次，还是跑完两圈](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L133-L138)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1575`](data/CASES-1501-1750.zh-CN.md#sd-1575)
+- **[Slalom · 绕树穿过十二道旗门](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L125-L130)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1574`](data/CASES-1501-1750.zh-CN.md#sd-1574)
+- **[Table Tennis · 移动球拍，抢先拿到五分](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L117-L122)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1573`](data/CASES-1501-1750.zh-CN.md#sd-1573)
+- **[Brick Breaker · 漏接一次，砖块又补回来](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L109-L114)** · 🟡 部分完成 · *GitHub · waple0820* · [`SD-1572`](data/CASES-1501-1750.zh-CN.md#sd-1572)
+- **[Snake · 撞墙重来，苹果还算数](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L101-L106)** · 🟡 部分完成 · *GitHub · waple0820* · [`SD-1571`](data/CASES-1501-1750.zh-CN.md#sd-1571)
+- **[Knife Wheel · 瞄准旋转轮上的空隙](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L93-L98)** · 🔴 遇阻 · *GitHub · waple0820* · [`SD-1570`](data/CASES-1501-1750.zh-CN.md#sd-1570)
+- **[Big Fish, Small Fish · 追小鱼，躲大鱼](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L85-L90)** · 🟡 部分完成 · *GitHub · waple0820* · [`SD-1569`](data/CASES-1501-1750.zh-CN.md#sd-1569)
+- **[Space Squadron · 躲避弹幕，拦下两波敌人](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L77-L82)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1568`](data/CASES-1501-1750.zh-CN.md#sd-1568)
+- **[Star Dodge · 边躲飞弹边攒够十颗星](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L69-L74)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1567`](data/CASES-1501-1750.zh-CN.md#sd-1567)
+- **[Canyon Glider · 让纸飞机在石门间升降](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L61-L66)** · 🔴 遇阻 · *GitHub · waple0820* · [`SD-1566`](data/CASES-1501-1750.zh-CN.md#sd-1566)
+- **[Dusk Runner · 跑动中跳过木箱和断崖](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L53-L58)** · 🟡 部分完成 · *GitHub · waple0820* · [`SD-1565`](data/CASES-1501-1750.zh-CN.md#sd-1565)
+- **[Road Crossing · 屡次回到路边，最终过街三次](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L45-L50)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1564`](data/CASES-1501-1750.zh-CN.md#sd-1564)
+- **[Falling Notes · 四条轨道，按键要踩准拍子](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L37-L42)** · 🔴 遇阻 · *GitHub · waple0820* · [`SD-1563`](data/CASES-1501-1750.zh-CN.md#sd-1563)
+- **[Fruit Slicer · 水果落地前划过去](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L29-L34)** · 🔴 遇阻 · *GitHub · waple0820* · [`SD-1562`](data/CASES-1501-1750.zh-CN.md#sd-1562)
+- **[Mole Patrol · 避开红帽地鼠](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/results/2026-12-27-skydive.json#L21-L26)** · 🟢 自述完成 · *GitHub · waple0820* · [`SD-1561`](data/CASES-1501-1750.zh-CN.md#sd-1561)
 - **[▶ 贪吃蛇撞墙后重开，再试着拐弯](https://www.youtube.com/watch?v=1mMQyJGu5Ro&t=390s)** · 🟡 部分完成 · *YouTube · Terry Chen 泰瑞* · [`SD-1533`](data/CASES-1501-1750.zh-CN.md#sd-1533)
 - **[▶ 人不碰键鼠，让助手自己瞄准开火](https://www.youtube.com/watch?v=1mMQyJGu5Ro&t=192s)** · 🟡 部分完成 · *YouTube · Terry Chen 泰瑞* · [`SD-1532`](data/CASES-1501-1750.zh-CN.md#sd-1532)
 - **[从队友变对手，在格斗场互相过招](https://dtf.ru/flood/5503307-igraem-s-chatgpt-v-klassicheskie-igry-sega-mega-drive)** · [▶ 视频](https://www.youtube.com/watch?v=0zG2K7zSidE) · 🟢 自述完成 · *DTF · Aeris* · [`SD-1506`](data/CASES-1501-1750.zh-CN.md#sd-1506)

@@ -2,7 +2,7 @@
 
 **[▶ Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en)** · [← All cases](README.md) · **[By task](#topics)** · [By app](APPS.md) · [Reading list](READING.md) · [简体中文](VIDEOS.zh-CN.md)
 
-**604 original videos** · [YouTube · 212](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 135](#short) · [Longer X clips · 171](#long) · [In posts · 36](#embedded)
+**606 original videos** · [YouTube · 212](#youtube) · [Bilibili · 50](#bilibili) · [X shorts · 135](#short) · [Longer X clips · 171](#long) · [In posts · 38](#embedded)
 
 [🤖 Robotics across platforms · 43](#robotics) · [Timing](#realtime) · [Visual review](#find-and-check)
 
@@ -26,7 +26,7 @@ Counts show original videos. A video can span several tasks. Each section shows 
 
 **Tech**<br>[Development 9](#watch-development) · [Testing and debugging 14](#watch-testing) · [AI collaboration 24](#watch-agents) · [Engineering and print 16](#watch-engineering) · [Desktop and IT 21](#watch-desktop) · [Connected devices 25](#watch-devices) · [Robotics & Embodied AI 43](#robotics)
 
-**Games and sport**<br>[Boards and puzzles 42](#watch-tabletop) · [Action and strategy 101](#watch-games) · [Sports and fitness 7](#watch-sports)
+**Games and sport**<br>[Boards and puzzles 42](#watch-tabletop) · [Action and strategy 103](#watch-games) · [Sports and fitness 7](#watch-sports)
 
 <a name="realtime"></a>
 
@@ -1405,6 +1405,8 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 | 3:09 | [▶ Create a calendar event and suggest an agenda for that slot](https://fr.linkedin.com/posts/clementherve_jai-parl%C3%A9-mon-ordinateur-a-ouvert-trois-activity-7540790643590221824-PrX2)<br>*Clément Hervé* · [`SD-1503`](data/CASES-1501-1750.md#sd-1503) · [Mail and meetings](README.md#office) |
 | 1:01 | [▶ Recolor only the pink details of a model before printing](https://se.linkedin.com/posts/olle-soderqvist_chatgpt-skydive-3dprintning-activity-7540664941679366144-vEy3)<br>*Olle Söderqvist* · [`SD-1504`](data/CASES-1501-1750.md#sd-1504) · [Engineering and print](README.md#engineering) |
 | 18:39 | [▶ 13:59 Raise one finger and let a phone call out which button to click](https://jingxuan.douyin.com/m/video/7722445037170167090) · [`SD-1529`](data/CASES-1501-1750.md#sd-1529)<br>*灵姐说AI · Ling Talk AI* · [Live reactions](README.md#live) |
+| 1:05 | [▶ Tank Battle · Watch a hit undo a takedown](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/lose-tank-battle.mp4) · [`SD-1585`](data/CASES-1501-1750.md#sd-1585)<br>*waple0820* · [Action and strategy](README.md#games) |
+| 1:26 | [▶ Pool · Follow the last colored ball into the pocket](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/win-pool.mp4) · [`SD-1603`](data/CASES-1501-1750.md#sd-1603)<br>*waple0820* · [Action and strategy](README.md#games) |
 
 <a name="short"></a>
 
@@ -2882,12 +2884,14 @@ At 0:20 Peter calls for a faster tempo during the piano performance. In his comp
 
 <a name="watch-games"></a>
 
-## Action and strategy · 101
+## Action and strategy · 103
 
 [Filter videos ↗](https://wanli-lee.github.io/awesome-skydive/?lang=en&category=games) · [All cases and outcomes](README.md#games) · [↑ Watch by task](#topics)
 
 | Length | Video and creator |
 |---:|---|
+| 1:26 | [▶ Pool · Follow the last colored ball into the pocket](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/win-pool.mp4) · 🟢 [Reported done](data/CASES-1501-1750.md#sd-1603)<br>GitHub · *waple0820* |
+| 1:05 | [▶ Tank Battle · Watch a hit undo a takedown](https://github.com/waple0820/skydive-game-bench/blob/31672f38d1aaed422220b4d88e174f34505692f3/docs/videos/skydive/lose-tank-battle.mp4) · 🔴 [Blocked](data/CASES-1501-1750.md#sd-1585)<br>GitHub · *waple0820* |
 | 19:46 | [▶ 3:12 Aim and fire without the host touching the controls](https://www.youtube.com/watch?v=1mMQyJGu5Ro&t=192s) · 🟡 [Partial](data/CASES-1501-1750.md#sd-1532)<br>[▶ 6:30 Retry a turn after running into a wall](https://www.youtube.com/watch?v=1mMQyJGu5Ro&t=390s) · 🟡 [Partial](data/CASES-1501-1750.md#sd-1533)<br>YouTube · *Terry Chen 泰瑞* |
 | 26:16 | [▶ 10:31 Ask for a battle update while the agent is still playing](https://www.youtube.com/watch?v=2aDi5urblSo&t=631s) · [Account](https://jingxuan.douyin.com/m/video/7719893644454497571) · 🟡 [Partial](data/CASES-1501-1750.md#sd-1530)<br>YouTube · *灵姐说AI · Ling Talk AI* |
 | 1:45:20 | [▶ 13:52 Review a disputed sale when the human holds the mouse](https://www.youtube.com/watch?v=vV-bIHFV0tM&t=832s) · 🟡 [Partial](data/CASES-1501-1750.md#sd-1522)<br>YouTube · *ViruSs Reaction* |
